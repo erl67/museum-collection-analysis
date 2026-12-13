@@ -137,6 +137,7 @@ Collection-data permissions are separate from the licenses for these geographic 
 
 ## Licensing & Attribution
 
-Eric Laslo’s original content is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
-The [software terms](LICENSE) allow noncommercial use, modification and sharing of his code with credit.
+Original content is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+The [software terms](LICENSE) allow noncommercial use, modification and sharing of the code.
+Credit the project by name and link to the source where practicable.
 Collection materials and third-party works retain their own terms.
