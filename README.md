@@ -135,4 +135,8 @@ Collection-data permissions are separate from the licenses for these geographic 
 - [`museum-scanner`](https://github.com/erl67/museum-scanner) — the related scanning project.
 - [`museum-transcription`](https://github.com/erl67/museum-transcription) — the related transcription project.
 
+## Licensing & Attribution
 
+Eric Laslo’s original content is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+The [software terms](LICENSE) allow noncommercial use, modification and sharing of his code with credit.
+Collection materials and third-party works retain their own terms.
