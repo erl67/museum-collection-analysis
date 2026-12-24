@@ -4,6 +4,11 @@ Jupyter notebooks and visualizations for exploring natural history collection da
 
 The notebooks use **pandas**, **matplotlib**, and **NumPy** to examine when specimens were collected, who collected them, and where they originated. Saved graphs can be viewed without running the notebooks; rerunning an analysis requires the source collection CSV.
 
+## Taxonomy reviews
+
+- [AviList reviews](AviList%20Taxonomy%20Review/README.md) cover bird eggs, fluid-preserved specimens and types.
+- [Vertebrate Paleontology mammal review](mammal-taxonomy-review/README.md) provides the original identifications, specimen links, screening decisions and research handoff for Phase 1.
+
 ## Graphs and maps
 
 Open any image below to view the full-size figure.

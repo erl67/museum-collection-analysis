@@ -1,0 +1,161 @@
+{
+  "source_sha256": "52be1e7e1165890e38e111f60f99b38293c3471049ba850cf1adefcf24f2da29",
+  "source_rows": 84309,
+  "dispositions": {
+    "included": 66463,
+    "excluded": 17720,
+    "ambiguous": 126
+  },
+  "raw_columns_checked": 231,
+  "unique_original_identifications": 4128,
+  "distinct_nonblank_names": 3448,
+  "wikipedia": {
+    "Species": 2717,
+    "Genus": 1064,
+    "Higher": 339,
+    "Name": 5,
+    "(blank)": 3
+  },
+  "catalogue_destinations": {
+    "included_atlas": 66445,
+    "included_gbif": 18,
+    "ambiguous_atlas": 126
+  },
+  "sqlite_integrity": "ok",
+  "raw_values_compared_per_format": 15382059,
+  "research_fields_blank": 61920,
+  "unmatched_source_rows": 0,
+  "formula_counts": {
+    "Specimens": 66463,
+    "Taxonomy Review": 4125,
+    "Ambiguous Records": 126,
+    "Summary": 78
+  },
+  "worksheet_validation": "All data rows, cached link labels, destinations, counts, table filters and panes verified.",
+  "workbook_sha256": "edda0f2ffb3cbb0da3290d94017c3fea73ba55c78cc0bb7812117248faf82dce",
+  "sha256": {
+    "CM_Mammal_Specimens.csv": "be1d139ce3dc9acf7f7eaba2055e10c85598f99b7ec3c4813650a55b741bbab2",
+    "CM_Mammal_Ambiguous.csv": "948f73fc87915d59a07d6764fb165f41c26c9a7c775b48bf6ce806c09a2926d2",
+    "CM_Mammal_Identifications.csv": "e10df53d4d69e7b7b7c2dfdf5c6483dd45227a1d53fdc7c4856b23f1fa070fa2",
+    "CM_Mammal_Research.sqlite": "cc8d02037582ac5040eaace482c7972b9c613dfb6217831c9dd4ebf1a17fe07b",
+    "screening.csv": "767a9f1941dec085c86c3bec699dd7aa4eb92931458c0143c88a0788e7fbfe7c",
+    "source_columns.csv": "d02f3c705e246d3ab026279c6046760c4c84538f35447707cd212a789eeccd68",
+    "summary.json": "466b459d3833f1ff407aa96735915d2dab2bc89bd2e5410c8f30645d1964645c",
+    "atlas_exceptions.csv": "0573ea785fd3268c5b17e3112739f0085752297fc85caba3cec0a6e0e20d96e7"
+  },
+  "loopback_card_tests": [
+    {
+      "layer": "paleontology-cast",
+      "number": "34964",
+      "gbif": "1271962469",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-cast&record=34964"
+    },
+    {
+      "layer": "paleontology-teeth",
+      "number": "29912",
+      "gbif": "1271957382",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-teeth&record=29912"
+    },
+    {
+      "layer": "paleontology-jaw",
+      "number": "71038",
+      "gbif": "1271991933",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-jaw&record=71038"
+    },
+    {
+      "layer": "paleontology-types",
+      "number": "71141",
+      "gbif": "1271991526",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-types&record=71141"
+    },
+    {
+      "layer": "paleontology-limb",
+      "number": "71142",
+      "gbif": "1271991568",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-limb&record=71142"
+    },
+    {
+      "layer": "paleontology-skull",
+      "number": "3118",
+      "gbif": "1271931664",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-skull&record=3118"
+    },
+    {
+      "layer": "paleontology-other",
+      "number": "409",
+      "gbif": "1271928995",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-other&record=409"
+    },
+    {
+      "layer": "paleontology-skeleton",
+      "number": "11796",
+      "gbif": "1271940636",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-skeleton&record=11796"
+    },
+    {
+      "layer": "suffix",
+      "number": "2974 B",
+      "gbif": "1271931727",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-jaw&record=2974+B"
+    },
+    {
+      "layer": "paleontology-axial",
+      "number": "28624",
+      "gbif": "1271956136",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-axial&record=28624"
+    },
+    {
+      "layer": "paleontology-whole",
+      "number": "24536",
+      "gbif": "1271952110",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-whole&record=24536"
+    },
+    {
+      "layer": "paleontology-armor",
+      "number": "12605",
+      "gbif": "1271941279",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-armor&record=12605"
+    },
+    {
+      "layer": "1159",
+      "number": "1159",
+      "gbif": "1271968507",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-types&record=1159"
+    },
+    {
+      "layer": "181",
+      "number": "181",
+      "gbif": "1271928551",
+      "url": "https://cmbirds.org/atlas/paleo?layer=paleontology-skull&record=181"
+    }
+  ],
+  "libreoffice_read_only": {
+    "tabs": [
+      "Specimens",
+      "Taxonomy Review",
+      "Ambiguous Records",
+      "Summary"
+    ],
+    "opening_sheet": "Specimens",
+    "A2": "34964",
+    "A1701": "19522",
+    "A1702": "19631",
+    "A33232": "73401",
+    "A65531": "88942",
+    "A65532": "88943",
+    "A66464": "88497",
+    "Summary!C6": 84309.0,
+    "Summary!C7": 66463.0,
+    "Summary!C8": 126.0,
+    "Summary!C9": 17720.0,
+    "Summary!C11": 0.0,
+    "Summary!G6": 4128.0,
+    "Summary!C25": 66463.0,
+    "Summary!D25": 4128.0,
+    "Summary!G25": 66463.0,
+    "Summary!H25": 4128.0,
+    "Summary!C35": 126.0,
+    "Summary!C41": 66463.0,
+    "workbook_sha256": "edda0f2ffb3cbb0da3290d94017c3fea73ba55c78cc0bb7812117248faf82dce"
+  }
+}

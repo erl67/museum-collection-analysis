@@ -1,0 +1,64 @@
+Carnegie Museum of Natural History
+Vertebrate Paleontology mammal taxonomy review, Phase 2
+
+Use the attached CM_Mammal_Research_Handoff.zip to research the collection's extinct and living mammal identifications. Begin substantive research in this conversation. Return evidence-backed proposals in downloadable files for SQLite and Excel. Preserve Phase 1 and leave all changes subject to curator approval.
+
+1. Verify the handoff
+
+Extract the ZIP. Read RESEARCH_HANDOFF.md, summary.json, scripts/schema.sql, scripts/check_return.py and all seven return_templates headers. Check SHA256SUMS.txt if possible. Never reconstruct missing source IDs.
+
+Confirm CM-VP-v1 contains 4,128 identification groups in CM_Mammal_Identifications.csv and 66,463 occurrences in specimen_context.csv. Join by identification_id and reconcile specimen_count and type_count. The 336 holotypes span 332 groups. Keep the 126 ambiguous occurrences separate.
+
+Use the exact CMI- identification_id as the research key and CMVP- specimen_id for individual records. Never join by name, catalogue number or row position. The 3,448 distinct nonblank names include 471 appearing in multiple groups. Assess each group separately, including the three with blank names.
+
+2. Investigate each identification
+
+Read verbatimScientificName, higherClassification, identificationQualifier and the museum labels together. Compare GBIF's interpretation separately. Preserve subspecies, historical names, alternatives, question marks, cf., aff., sp. and indeterminate identifications. A higher-rank GBIF match does not invalidate a more specific original label.
+
+Answer three questions. What did the recorded name mean? Which treatment is best supported today? How far can that treatment safely be applied to the actual specimens? Distinguish a nomenclatural change from a specimen redetermination. Never infer a species from locality, age, association or a genus alone.
+
+Search original combinations, spelling variants and later revisions. Consult original descriptions for authorship and types, specialist revisions and monographs for current usage, and systematic studies for higher classification. For fossils, trace Paleobiology Database opinions to their underlying literature. For living mammals, check the Mammal Diversity Database and current specialist treatments. Use Wikipedia, GBIF and search results for discovery. Verify substantive conclusions in the cited sources.
+
+Check authorship, year, priority, synonymy, homonymy, rank, family and order as relevant. Put the proposed name without authorship in accepted_scientific_name. Record verified zoological authorship and year in taxonomic_authority, distinguishing the original author from a later reviser. Leave unsupported ranks blank. Explain conflicting classifications and unresolved historical usage.
+
+Check specimen context for locality, formation, age, preparation, mixed lots and type status. For each holotype in a reviewed group, seek the original description, compare the type number and locality, cite the CMVP- ID and report discrepancies. Preserve type status and distinguish the original type name from its current combination.
+
+Explain exactly what each source supports and where the evidence ends. Cite pages, figures, tables or database records where available. Distinguish sources personally examined from secondary reports. Verify bibliographic details and DOIs. Never invent citations, identifiers, quotations or locators. State what would resolve an uncertain case.
+
+3. Work in resumable batches
+
+Aim to cover all 4,128 groups. Begin with type-bearing groups, then proceed through related genera and families. Reuse verified evidence where applicable. Complete as much rigorous research as possible per pass. Count only substantive assessments. Return usable partial results even if the whole collection cannot be completed.
+
+Start with CMVP-B001. Give new entities permanent batch-prefixed IDs such as CMVP-B001-O0001 for opinions, CMVP-B001-R0001 for references, CMVP-B001-N0001 for names and CMVP-B001-C0001 for conflicts. Reuse one reference_id per work. On continuation, resume from the latest results ZIP, advance the batch number, retain earlier IDs and document corrections.
+
+4. Produce a self-contained cumulative ZIP
+
+Name the first return CMVP-B001-results.zip. Include previous findings once in later snapshots. Keep the following seven UTF-8 CSVs together in sqlite/ with no other files there. Copy each template header exactly, in order. Include headers even for empty tables. Use YYYY-MM-DD dates, CSV quoting, plain text and empty fields for unknowns. Avoid formulas, Markdown links and chat citation tokens.
+
+- opinions.csv. For every reviewed identification, create exactly one whole-group assessment with review_status set to Proposed change, No change, Needs review or Unresolved. Use Alternative for other whole-group treatments and Specimen only for any opinion restricted to particular specimens. Record researcher, as_of, taxonomic_status, nature_of_change, evidence_summary, scope_note and High, Moderate or Low confidence with reasons. Withhold names or placements that cannot be supported across the group.
+- publications.csv. One full citation per work, with verified bare DOI and URL when available. Include database version, record ID and access date when relevant.
+- opinion_references.csv. Link each supported opinion to its evidence. Use primary for the single most relevant source, additional for other support and opposing for contrary evidence. Explain missing evidence for unresolved cases. Combine locators for the same opinion, reference and role.
+- historical_names.csv. One documented usage per row, linked to its opinion. Distinguish original combinations, recombinations, synonyms, misspellings and misidentifications.
+- name_references.csv. Link each historical name to supporting works and locators.
+- conflicts.csv. Link two distinct opinions for the same identification_id. Explain the disagreement and any preference. Preserve both positions.
+- opinion_specimens.csv. List every affected specimen_id with its opinion_id and identification_id for restricted opinions. Without these links an opinion covers the whole group. Never attach specimen links to the whole-group assessment.
+
+5. Generate the Excel return from the same findings
+
+Outside sqlite/, create excel/Taxonomy_Review.csv. Use exactly one row per reviewed identification. Omit unreviewed IDs. The first field matches Identification ID in column F of the Taxonomy Review worksheet. The next 15 fields map to G through U. Use this exact header.
+
+identification_id,accepted_scientific_name,accepted_genus,accepted_family,accepted_order,taxonomic_status,historical_names_and_synonyms,nature_of_change,taxonomic_authority,supporting_publication,doi,additional_references,evidence_summary,conflicting_taxonomic_opinions,confidence,review_status
+
+Copy the ten matching research fields verbatim from the whole-group assessment. Derive historical_names_and_synonyms from its documented names with relationship labels. Populate supporting_publication and doi from the same primary reference. Give readable citations and reference IDs for additional_references. Summarize linked opposing treatments with opinion IDs in conflicting_taxonomic_opinions. Flag specimen exceptions in the group evidence_summary. Never promote a specimen-specific finding to a group conclusion.
+
+If you investigate ambiguous membership, use notes/ambiguous_review.csv with specimen_id,candidate_id,proposed_membership,evidence_summary,citation,confidence. Keep these candidates out of the two main returns.
+
+6. Validate and deliver
+
+From the extracted handoff directory, run the supplied checker using the actual results path.
+
+python scripts/check_return.py path/to/results/sqlite
+
+Fix errors and rerun. Separately verify one whole-group assessment and one matching Excel row per reviewed ID, correct specimen scope, supporting references for all proposed changes and unchanged treatments, and agreement of all Excel fields with the relational tables. The checker tests structure and relationships only. If execution or file creation is unavailable, state what remains unverified and provide usable CSV content where possible.
+
+Include a manifest outside sqlite/ with batch ID, version and source_sha256 from summary.json, research date, file counts, validation results, corrections, unresolved questions and next starting point. Report new and cumulative groups reviewed, groups remaining, occurrences represented, individual specimens actually checked, holotypes checked and status totals. Avoid double-counting alternatives. End with the downloadable ZIP and a concise summary of findings and limitations.

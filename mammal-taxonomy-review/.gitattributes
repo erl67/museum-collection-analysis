@@ -1,0 +1,9 @@
+# Preserve byte-for-byte checksums in the export and validation manifest.
+*.csv -text
+*.json -text
+*.xlsx binary
+*.sqlite binary
+*.md text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.sql text eol=lf
