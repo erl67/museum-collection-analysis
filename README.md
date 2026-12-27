@@ -6,7 +6,7 @@ The notebooks use **pandas**, **matplotlib**, and **NumPy** to examine when spec
 
 ## Taxonomy reviews
 
-- [AviList reviews](AviList%20Taxonomy%20Review/README.md) cover bird eggs, fluid-preserved specimens and types.
+- [Bird specimen review](AviList%20Taxonomy%20Review/review/index.html) compares all 207,377 ORNIS records with AviList v2026. [Methods and earlier workbooks](AviList%20Taxonomy%20Review/README.md) include the egg, fluid and type reviews.
 - [Vertebrate Paleontology mammal review](mammal-taxonomy-review/README.md) provides the original identifications, specimen links, screening decisions and research handoff for Phase 1.
 
 ## Graphs and maps

@@ -1,0 +1,891 @@
+{
+  "checks": [
+    {
+      "id": "CMVP-B015-F0011",
+      "sid": "CMVP-1271929354",
+      "prior": "CMVP-B014-F0011",
+      "cat": "1021",
+      "name": "Ictops tenuis",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Specimen or label",
+      "topic": "Can the left jaw in the description be distinguished from a right jaw?",
+      "method": "Checked the continuation of the description on p. 220 and the plate key against the inventory.",
+      "finding": "Douglass describes two small openings in the lower jaw and draws attention to their positions. The next paragraph gives a radius nearly 4 cm long, an ulna with an 8 mm elbow projection and a front dorsal vertebra. The following account starts with CM 812. These are useful features for checking the lot, but do not settle the side of the jaw in figure 18.",
+      "follow": "Match the openings, broken rear margin, forearm bones and vertebra to the labelled lot. Retain left as the written account and right as catalogued. Do not add the vertebra to the modern inventory without inspection.",
+      "refs": [
+        "mand",
+        "skel",
+        "p11_2"
+      ],
+      "related": []
+    },
+    {
+      "id": "CMVP-B015-F0012",
+      "sid": "CMVP-1271929714",
+      "prior": "CMVP-B014-F0012",
+      "cat": "1122",
+      "name": "Ischyromys douglassi",
+      "scope": "Partial",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "Does the cited original figure show left P3 and M3?",
+      "method": "Traced the later tooth inventory to its cited page and checked which individuals contributed the later measurements.",
+      "finding": "Black described both end teeth as missing and drew the three intervening teeth, left P4–M2, in figure 16. Lofgren and colleagues list both end teeth as present and cite that figure. Their table 4 supplies no new measurement of either end tooth on CM 1122. The longer row in figure 17 belongs to CM 10966.",
+      "follow": "Propose a historical note that Black reported left P3 and M3 absent. Retain the contrary later inventory. Inspect the sockets and loose material before any edit. CM 1123, field 18, has a separate tooth row.",
+      "refs": [
+        "b12",
+        "teeth",
+        "lof"
+      ],
+      "related": [
+        "CMVP-1271940181",
+        "CMVP-1271929691"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0014",
+      "sid": "CMVP-1271929848",
+      "prior": "CMVP-B014-F0014",
+      "cat": "1191",
+      "name": "Ticholeptus breviceps",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Field records",
+      "topic": "Where was the illustrated skull found relative to Woodin?",
+      "method": "Checked the specimen number in the modern plate caption and compared each published bearing with the 1903 locality text.",
+      "finding": "The newer account repeats one mile southeast of Woodin. Its text points to figure 65, but the caption to 67D–F identifies CM 1191 in three views. The distorted skull is traceable across accounts. Carnegie gives three quarters to one mile south along Divide Creek for both CM 1191 and a turtle, CM 1186.",
+      "follow": "Use figure 67D–F for the skull. Keep the published southeast bearing and the recorded south bearing together until a 1903 map or label resolves the direction. A repeated literature citation cannot supply coordinates.",
+      "refs": [
+        "stev",
+        "woodin",
+        "p14_0"
+      ],
+      "related": [
+        "CMVP-1271929831",
+        "CMVP-1271929904"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0025",
+      "sid": "CMVP-1271931764",
+      "prior": "CMVP-B014-F0025",
+      "cat": "3022",
+      "name": "Proviverra longipes",
+      "scope": "Partial",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "Which tooth measurements belong to the cast of CM 3022?",
+      "method": "Compared the original lengths on p. 50 to the footnoted cast in table 3 and the caption to figure 13.5.",
+      "finding": "Peterson gives 11 mm for each of p4 and m1. Tomiya and colleagues explicitly identify AMNH FM 105378 as a cast of CM 3022. Its corresponding lengths of 10.70 and 10.83 mm both round to 11 mm. The cast is labelled right, while the original account says left.",
+      "follow": "Link the cast to the type as a separate object and cite the two measured teeth. Retain both side readings with their sources. Leave the unsided Carnegie preparation unchanged until the original can be examined.",
+      "refs": [
+        "pet50",
+        "p25_0",
+        "p25_2"
+      ],
+      "related": []
+    },
+    {
+      "id": "CMVP-B015-F0026",
+      "sid": "CMVP-1271931816",
+      "prior": "CMVP-B014-F0026",
+      "cat": "3045",
+      "name": "Isectolophus cuspidens",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Field records",
+      "topic": "Do independent dated records choose Chapita or Myton?",
+      "method": "Compared the four same-day fossil records with Peterson’s three botanical records and another use of the Myton distance.",
+      "finding": "All four fossils give west of Chapita Well on 11 July 1912. The three plant labels from that date identify only the Uinta Basin. Peterson also uses the six-mile distance east of Myton for the adjacent account of CM 3023. Its catalogue entry gives Myton Pocket and only the year.",
+      "follow": "Keep Chapita as the stronger dated lead and retain the published Myton alternative. Verify the paired jaws against the day book. Do not assign CM 3023 a July date.",
+      "refs": [
+        "p26_0",
+        "jul",
+        "pet51"
+      ],
+      "related": [
+        "CMVP-1271931789",
+        "CMVP-1271931824",
+        "CMVP-1271931803",
+        "CMVP-1271931800",
+        "CMVP-1271931764",
+        "CMVP-1271931772",
+        "CMVP-1271931669",
+        "CMVP-1271931812",
+        "CMVP-1271931820",
+        "CMVP-1271931795"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0027",
+      "sid": "CMVP-1271931824",
+      "prior": "CMVP-B014-F0027",
+      "cat": "3048",
+      "name": "Thisbemys uintensis",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Field records",
+      "topic": "Can the collecting day locate the jaw and upper teeth?",
+      "method": "Compared the July records with both sources of material collected by Peterson that day.",
+      "finding": "The four 11 July fossil records agree on west of Chapita Well but include both Uinta B and C assignments. Three botanical records from that date specify only the basin. A locality shared by the fossils cannot determine the bed or prove that the two jaw fragments were collected together.",
+      "follow": "Retain the Chapita entry, the competing Myton wording and the Uinta C entry. Check the original packet and 11 July notes for both fragments. Keep the Paramys medius type association distinct from later identifications.",
+      "refs": [
+        "p27_0",
+        "jul",
+        "petbot"
+      ],
+      "related": [
+        "CMVP-1271931764",
+        "CMVP-1271931816",
+        "CMVP-1271931812",
+        "CMVP-1271931820",
+        "CMVP-1271931788",
+        "CMVP-1271931772"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0028",
+      "sid": "CMVP-1271931628",
+      "prior": "CMVP-B014-F0028",
+      "cat": "3109",
+      "name": "Eomoropus annectens",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Field records",
+      "topic": "Does a publication name CM 3109 and explicitly say Uinta A?",
+      "method": "Compared the numbered specimen in the enamel study with Peterson’s type account and the origin of the B2 assignment.",
+      "finding": "The 2011 appendix lists CM 3109 as the type of annectens under Eomoropus amarorum and explicitly gives Uinta A. Peterson gives B. A database comment attributes B2 to Lucas and Schoch. The broader collection groups material from several sites and does not give a measured height for this skull.",
+      "follow": "Keep A, B and the later B2 interpretation attached to their respective sources. Look for the bed on the 1908 field slip for 08/88. Preserve the recorded name.",
+      "refs": [
+        "eomo",
+        "p28_0",
+        "occ3109"
+      ],
+      "related": [
+        "CMVP-1271939778",
+        "CMVP-1271939789"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0048",
+      "sid": "CMVP-1271966163",
+      "prior": "CMVP-B014-F0048",
+      "cat": "38762",
+      "name": "Microparamys reginensis",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Field records",
+      "topic": "Were both sets of station numbers used in the same seasons?",
+      "method": "Counted all Carnegie vertebrate entries in the two station pairs by season and compared them with the earlier Hyopsodus sample.",
+      "finding": "In the wider archive, 1978 has 16 entries at Almagre 2 and three at 5. In 1979 there are 17 at 4 and two at 3. The printed pair of stations 2 and 4 and the recorded pair 5 and 3 were all in use. The four previously noted Hyopsodus at station 2 are part of the 16, alongside other mammals.",
+      "follow": "Keep the recorded sites for CM 38762 and 38763. Compare each season’s field map to Korth’s numbers independently. Neither a simple swap nor one numerical offset explains the two pairs.",
+      "refs": [
+        "p48_0",
+        "p48_1",
+        "alm"
+      ],
+      "related": [
+        "CMVP-1271966162",
+        "CMVP-1271966396",
+        "CMVP-1271966412",
+        "CMVP-1271966165",
+        "CMVP-1271981741",
+        "CMVP-1271981743",
+        "CMVP-1271981727"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0049",
+      "sid": "CMVP-1271978318",
+      "prior": "CMVP-B014-F0049",
+      "cat": "54074",
+      "name": "Prosciurus clausulus",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Specimen or label",
+      "topic": "Does the Blue Ash illustration decide left or right?",
+      "method": "Compared figure 1B with the right upper molar in F, and checked the numbers in the type paragraph against table 1.",
+      "finding": "Panel B calls CM 54074 a left M1. The type paragraph says right M1 or M2. Panel F is a right molar of a different species, CM 76714. The plate gives no rule for reversing drawings. Another tooth, CM 54090, is listed as an upper molar in the account but is recorded as lower.",
+      "follow": "Keep left as catalogued, with the right reading attached to the publication. Check the 1.40 by 1.75 mm tooth directly. Do not transfer the side from CM 76714 or change a number on the basis of panel C.",
+      "refs": [
+        "ba2",
+        "p49_0",
+        "p4tab"
+      ],
+      "related": [
+        "CMVP-1271978316",
+        "CMVP-1271978342",
+        "CMVP-1271996724",
+        "CMVP-1271996047",
+        "CMVP-1271996726",
+        "CMVP-1271996750"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0050",
+      "sid": "CMVP-1271982930",
+      "prior": "CMVP-B014-F0050",
+      "cat": "62035",
+      "name": "Hemiacodon casamissus",
+      "scope": "Partial",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "Which side carries the worn first and second molars?",
+      "method": "Checked the original figure and measurements against a second description by authors who obtained Carnegie casts.",
+      "finding": "Beard and colleagues illustrate right m1–m2. Murphey and Dunn also describe the worn right pair on CM 62035 and an isolated p3. Their table gives the same dimensions, including 3.20 by 2.60 mm for m2. This supports a published right-side reading for that pair. The recorded pair is left.",
+      "follow": "Propose a note on the right m1–m2 only. Check each fragment before changing any side. Keep the level A versus B-2 question open because K-6 includes more than one level.",
+      "refs": [
+        "murphey",
+        "p50_1",
+        "red11"
+      ],
+      "related": [
+        "CMVP-1271983069",
+        "CMVP-1271982997"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0052",
+      "sid": "CMVP-1271990942",
+      "prior": "CMVP-B014-F0052",
+      "cat": "70463",
+      "name": "Eogale parydros",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Competing interpretations",
+      "topic": "What feature led to the alternative premolar position?",
+      "method": "Compared the argument in the dental revision with the original illustrations and the positions of the two other Carnegie teeth.",
+      "finding": "Solé and colleagues compare the asymmetrical crown and broad rear basin without a cusp to the third lower premolar in Dormaalocyon. The original describes a fourth lower premolar. CM 82408 is an upper third molar and CM 70464 an upper premolar. Neither supplies the missing adjacent lower teeth.",
+      "follow": "Retain the recorded p4 and flag p3 as a competing interpretation. Compare the roots and rear basin with associated lower rows. The proposed connection to igniculus is tentative.",
+      "refs": [
+        "p52_0",
+        "p52_1",
+        "ypm"
+      ],
+      "related": [
+        "CMVP-1272000216",
+        "CMVP-1271990966"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0055",
+      "sid": "CMVP-1272003161",
+      "prior": "CMVP-B014-F0055",
+      "cat": "85437",
+      "name": "Cylindrodontidae",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Specimen or label",
+      "topic": "Can the illustrated third molar establish the side of the type?",
+      "method": "Read both pages of the article, compared the anterior views and checked all six numbered teeth against the catalogue.",
+      "finding": "Figure 2B and D place the chewing surface down and show the taller edge on the same side of the page. The caption calls the first tooth left and the second right. The comparison itself is insecure. CM 85436 is a right M3 in the caption but a left M1 or M2 in the catalogue. CM 85438 also differs in position.",
+      "follow": "Keep right as the type text and catalogue reading, and left as the caption reading. Check the 1.82 by 2.26 mm type and reorient both teeth using their labels. Keep all six numbers distinct.",
+      "refs": [
+        "p55_1",
+        "p55_0",
+        "p55_2"
+      ],
+      "related": [
+        "CMVP-1272003187",
+        "CMVP-1272003206",
+        "CMVP-1272004002",
+        "CMVP-1272004003",
+        "CMVP-1272003168"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0059",
+      "sid": "CMVP-1271938643",
+      "prior": "CMVP-B014-F0059",
+      "cat": "9657",
+      "name": "Niglarodon progressus",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Original publication",
+      "topic": "Does the published locality help identify the Fort Logan jaw?",
+      "method": "Compared two public passages from Rensberger with the original illustration of a different Niglarodon jaw.",
+      "finding": "The progressus discussion includes a locality four miles southeast of Fort Logan. A separate passage identifies the mandible CM 9657 and treats the exact site as uncertain. Black’s illustrated right p4–m3 is YPM 14024 of N. koerneri. A match in tooth range cannot transfer that number or designation.",
+      "follow": "Keep the Fort Logan wording and leave the field number blank. Obtain the numbered type paragraph for N. progressus before confirming the designation or narrowing the locality.",
+      "refs": [
+        "rens",
+        "renloc",
+        "black61"
+      ],
+      "related": [
+        "CMVP-1271938672",
+        "CMVP-1271938670",
+        "CMVP-1271938678"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0060",
+      "sid": "CMVP-1271939185",
+      "prior": "CMVP-B014-F0060",
+      "cat": "9911",
+      "name": "Mylagaulidae",
+      "scope": "Index match",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "Which Dry Hollow jaw is the type, and which side is it?",
+      "method": "Read the type paragraph on p. 76 and compared the two numbered jaws in figures 2 and 5.",
+      "finding": "Korth and Tabrum designate CM 9911 as the type of Brachygaulus xerobothrus. It is a partial right lower jaw with m1–m3. Figure 2C reverses the image. Figure 5A shows the type, while 5B shows the more worn CM 85808. Dry Hollow, Dry Gulch and Dry Creek are mentioned together.",
+      "follow": "Propose the type-name link and right side for this jaw only. Preserve the family entry, field 25/37 and the question mark on the formation. Keep CM 37497 and 85808–85809 as separate referred material.",
+      "refs": [
+        "kt",
+        "p60_0",
+        "dry"
+      ],
+      "related": [
+        "CMVP-1272003656",
+        "CMVP-1271997523",
+        "CMVP-1271964955",
+        "CMVP-1272003640"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0063",
+      "sid": "CMVP-1271943186",
+      "prior": "CMVP-B014-F0063",
+      "cat": "14399",
+      "name": "Sciuravus",
+      "scope": "Partial",
+      "result": "Partial",
+      "need": "Specimen or label",
+      "topic": "Can the field lot connect this upper jaw to Natrona?",
+      "method": "Compared every Wyoming 13/62 entry in the Carnegie vertebrate archive by collector, site and skeletal element with the published abstract.",
+      "finding": "Of 21 records, CM 14399 alone says Badwater 6. The 20 at site 7 include 18 credited to Black and party, one to Dawson and crew, and one with no collector. CM 14399 has a different joint credit. CM 72403 is a toothless jaw. None supplies a fourth upper premolar associated with this maxilla.",
+      "follow": "Keep site 6 and field 13/62 visible together. Compare the packet and the full Natrona natronensis account for a possible reinterpretation of the two teeth. A majority of labels cannot move a specimen.",
+      "refs": [
+        "p63_1",
+        "nat",
+        "bad"
+      ],
+      "related": [
+        "CMVP-1271945213",
+        "CMVP-1271943296",
+        "CMVP-1271943182",
+        "CMVP-1271943255",
+        "CMVP-4455690422"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0064",
+      "sid": "CMVP-1271954377",
+      "prior": "CMVP-B014-F0064",
+      "cat": "26824",
+      "name": "Cebochoerus dawsoni",
+      "scope": "Still open",
+      "result": "Partial",
+      "need": "Original publication",
+      "topic": "Can the Bouxwiller maxilla be tied to the published sample?",
+      "method": "Traced the indexed occurrence to Sudre’s monograph separately from later name usage. Checked four consecutive exchange casts.",
+      "finding": "The record attributed to Sudre indexes 20 specimens of Cebochoerus (Gervachoerus) dawsoni in green marl at Bouxwiller. This matches the recorded deposit and explains the alternate genus. It does not number the type. CM 40801–40804 belong to a later exchange of casts representing several taxa and sites.",
+      "follow": "Treat the name and deposit as a partial match. Locate the numbered type in the 1978 monograph and the source of the cast on the 1981 slip. Keep CM 26824 and 40801 independent.",
+      "refs": [
+        "sud78",
+        "opinion",
+        "daw"
+      ],
+      "related": [
+        "CMVP-1271968215",
+        "CMVP-1271954382",
+        "CMVP-1271990716",
+        "CMVP-1271968234",
+        "CMVP-1271968238",
+        "CMVP-1271968218"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0066",
+      "sid": "CMVP-1271961978",
+      "prior": "CMVP-B014-F0066",
+      "cat": "34586",
+      "name": "Tuscahomys medius",
+      "scope": "Index match",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "Which right upper molar is the type of Tuscahomys medius?",
+      "method": "Matched the species heading and type statement on p. 138 to figure 1E, then checked the comparative list.",
+      "finding": "Dawson and Beard designate CM 34586, a right M1 or M2, at Red Hot, CM locality 517. Figure 1E shows the type. In 2012 Anemone and colleagues identified it as a right M1 from the high rear cusp, outline and slight indentation. They place CM 34591, shown in 1D, at left M2.",
+      "follow": "Propose right first upper molar as a later interpretation. Preserve the original M1 or M2. Do not extend the new position to CM 34588 or 34594.",
+      "refs": [
+        "md",
+        "p66_0",
+        "waPos"
+      ],
+      "related": [
+        "CMVP-1271961969",
+        "CMVP-1271962167",
+        "CMVP-1271997733",
+        "CMVP-1271962154"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0067",
+      "sid": "CMVP-1271961994",
+      "prior": "CMVP-B014-F0067",
+      "cat": "34587",
+      "name": "Tuscahomys major",
+      "scope": "Index match",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "Which tooth is the type of Tuscahomys major?",
+      "method": "Checked p. 140 and figure 3D against the 2012 position analysis and the separate cast measurement cited in the research notes.",
+      "finding": "Dawson and Beard explicitly designate CM 34587, a right upper M1 or M2 from Red Hot, CM locality 517. The 2012 comparison places both the type in figure 3D and CM 34590 in figure 3E at right M1. CM 76085 in figure 3C is interpreted as left M2.",
+      "follow": "Propose right first upper molar for CM 34587 from the published comparison. Retain the original alternative. A later cast measurement falls outside the first reported range, so avoid identifying other teeth by size alone.",
+      "refs": [
+        "md",
+        "p66_0",
+        "waPos"
+      ],
+      "related": [
+        "CMVP-1272000515",
+        "CMVP-1271962149",
+        "CMVP-4455687444"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0076",
+      "sid": "CMVP-1271989030",
+      "prior": "CMVP-B014-F0076",
+      "cat": "68251",
+      "name": "Tuscahomys minor",
+      "scope": "Index match",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "Which right upper molar is the type of Tuscahomys minor?",
+      "method": "Read the type account on p. 139 and checked each specimen in figure 2 against the catalogue.",
+      "finding": "Dawson and Beard designate CM 68251 as a right M1 or M2 at Red Hot, CM locality 517. Figure 2B shows the type. Anemone and colleagues interpret it as right M2 from its small inner cusp and nearly square outline. The right M3 in 2C belongs to CM 34589.",
+      "follow": "Propose right second upper molar as the 2012 interpretation. Preserve the original M1 or M2 wording and keep the M3 separate.",
+      "refs": [
+        "md",
+        "p66_0",
+        "waPos"
+      ],
+      "related": [
+        "CMVP-1271997693",
+        "CMVP-1271997665",
+        "CMVP-1271962136"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0083",
+      "sid": "CMVP-1271997523",
+      "prior": "CMVP-B014-F0083",
+      "cat": "78391",
+      "name": "Mylagaulidae",
+      "scope": "Index match",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "Which name and teeth belong to the Matador jaw?",
+      "method": "Checked the description on p. 75 against figures 2B and 4A–B and the catalogue.",
+      "finding": "Korth and Tabrum name CM 78391 as the type of Brachygaulus leistneri, a left lower jaw from the Matador Ranch fauna. They include the lower incisor as well as p4–m3. The catalogue records the cheek teeth. Figure 4C shows a different specimen.",
+      "follow": "Propose the type-name link and note the published incisor. Keep Matador Ranch No. 1 as recorded. The general locality in the type paragraph does not assign a station number.",
+      "refs": [
+        "kt",
+        "p60_0",
+        "mat"
+      ],
+      "related": [
+        "CMVP-1271997873",
+        "CMVP-1271939185"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0088",
+      "sid": "CMVP-1272003071",
+      "prior": "CMVP-B014-F0088",
+      "cat": "85300",
+      "name": "Tuscahomys walshi",
+      "scope": "Partial",
+      "result": "Supported",
+      "need": "Assess proposal",
+      "topic": "What was the last tooth on the published holotype?",
+      "method": "Read the 2012 type statement and compared all three views of CM 85300 with the two views of CM 85932.",
+      "finding": "Anemone and colleagues name CM 85300 as the holotype of Tuscahomys walshi on p. 188. Figure 2A–C on p. 190 explicitly includes the left third upper molar. The catalogue ends at M2. Panels D–E show CM 85932 on the right. CM 85933 is listed separately.",
+      "follow": "Add a proposed historical observation of left P3–M3. Before changing the inventory, check whether M3 is still present on the jaw or loose with WMU-VP 9017. Keep the recorded P3–M2 intact.",
+      "refs": [
+        "wa12",
+        "p88_0",
+        "p88_1"
+      ],
+      "related": [
+        "CMVP-1272003063",
+        "CMVP-1272003105",
+        "CMVP-1272003104",
+        "CMVP-1272003076",
+        "CMVP-1272003791",
+        "CMVP-1272003798"
+      ]
+    },
+    {
+      "id": "CMVP-B015-F0091",
+      "sid": "CMVP-1272006573",
+      "prior": "CMVP-B014-F0091",
+      "cat": "89403",
+      "name": "Carpolestes twelvemilensis",
+      "scope": "Index match",
+      "result": "Index match",
+      "need": "Original publication",
+      "topic": "Can the Twelvemile jaw be confirmed from the original account?",
+      "method": "Checked the journal, author listing, five-page supplement, conference abstract and the preserved teeth of the seven Carnegie entries.",
+      "finding": "Only CM 89403 is described as exactly a right p4–m1. CM 82418 has a longer right row including those teeth, CM 86944 has just the right p4 and CM 77286 is left. The abstract discusses p4 shape. Neither it nor the character list identifies the illustrated type by number.",
+      "follow": "Keep the index link provisional. Check the numbered type paragraph and illustration in the full article. The four jaws with a p4 cannot be assumed to be the four specimens indexed to the paper.",
+      "refs": [
+        "p91_0",
+        "svp",
+        "cm89"
+      ],
+      "related": [
+        "CMVP-1271997185",
+        "CMVP-1272000662",
+        "CMVP-1272004708"
+      ]
+    }
+  ],
+  "sources": {
+    "alm": {
+      "label": "CM record",
+      "url": "https://api.gbif.org/v1/occurrence/1271966163",
+      "locator": "Verbatim locality Almagre 5. Right lower m2–m3, collected in 1978.",
+      "citation": "Carnegie Museum of Natural History. Vertebrate Paleontology collection, CM 38762. GBIF occurrence 1271966163."
+    },
+    "b12": {
+      "label": "Type account",
+      "url": "https://archive.org/download/annalsofcarnegie3919carn/page/n286_w1150.jpg",
+      "locator": "p. 283, type and list of specimens.",
+      "citation": "Black (1968). The Oligocene rodent Ischyromys and discussion of the family Ischyromyidae. Annals of Carnegie Museum 39."
+    },
+    "ba2": {
+      "label": "Figure 1",
+      "url": "https://rivp-paludicola.org/wp-content/uploads/2018/05/7-3-korth-2009b.pdf#page=2",
+      "locator": "p. 90, compare panels B and F. The caption gives no instruction on mirroring. Panel C has a separate number discrepancy.",
+      "citation": "Korth, W. W. (2009). Mammals from the Blue Ash local fauna (Late Oligocene), South Dakota. Rodentia, Part 4: Family Aplodontidae. Paludicola 7(3), 89–106."
+    },
+    "bad": {
+      "label": "CM record",
+      "url": "https://api.gbif.org/v1/occurrence/1271943186",
+      "locator": "Site 6, field 13/62. Upper left M1 and M2. Compare site 7 records CM 14456–14474 and CM 72403.",
+      "citation": "Carnegie Museum of Natural History. Vertebrate Paleontology collection, CM 14399. GBIF occurrence 1271943186."
+    },
+    "black61": {
+      "label": "Other jaw",
+      "url": "https://archive.org/download/biostor-118660/biostor-118660.pdf#page=3",
+      "locator": "p. 3, fig. 1, YPM 14024. Compare name and repository before matching the tooth row.",
+      "citation": "Black (1961). Rodents and lagomorphs from the Miocene Fort Logan and Deep River formations of Montana. Postilla 48."
+    },
+    "cm89": {
+      "label": "CM record",
+      "url": "https://api.gbif.org/v1/occurrence/1272006573",
+      "locator": "Right dentary with lower p4 and m1, Twelvemile Bonanza, 19 June 2012.",
+      "citation": "Carnegie Museum of Natural History. Vertebrate Paleontology collection, CM 89403. GBIF occurrence 1272006573."
+    },
+    "daw": {
+      "label": "CM record",
+      "url": "https://api.gbif.org/v1/occurrence/1271954377",
+      "locator": "1968 original, upper P2–M3, Marnes Vertes. Compare with the separately numbered 1981 Montpellier exchange casts.",
+      "citation": "Carnegie Museum of Natural History. Vertebrate Paleontology collection, CM 26824. GBIF occurrence 1271954377."
+    },
+    "dry": {
+      "label": "Type index",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?id=365908&show=full&vocab=pbdb",
+      "locator": "CM 9911, m1–m3, locality 17191, pages and figures fields.",
+      "citation": "Paleobiology Database, entry 365908. Cites W. W. Korth and A. R. Tabrum. 2011. A new aplodontoid rodent (Mammalia) from the early Oligocene (Orellan) of Montana and a suggested origin for the family Mylagaulidae. Annals of Carnegie Museum 80(1):67-81"
+    },
+    "eomo": {
+      "label": "Appendix",
+      "url": "https://www.app.pan.pl/archive/published/app56/app20100021.pdf#page=22",
+      "locator": "p. 32, Eomoropidae, CM 3109 under Eomoropus amarorum. The appendix gives Uinta A.",
+      "citation": "von Koenigswald, Holbrook & Rose (2011). Diversity and evolution of Hunter–Schreger Band configuration in tooth enamel of perissodactyl mammals. Acta Palaeontologica Polonica 56."
+    },
+    "jul": {
+      "label": "Same date",
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1912-07-11&stateProvince=Utah&limit=300",
+      "locator": "11 July 1912. Fossils CM 3039, 3041, 3045, 3048 and herbarium accessions CM429005, CM183640, CM451060.",
+      "citation": "GBIF. Utah occurrences dated 11 July 1912. Compare Peterson’s Carnegie vertebrate and botanical records."
+    },
+    "kt": {
+      "label": "Full text",
+      "url": "https://www.researchgate.net/publication/274783799_A_New_Aplodontoid_Rodent_Mammalia_from_the_Early_Oligocene_Orellan_of_Montana_and_a_Suggested_Origin_for_the_Family_Mylagaulidae#read",
+      "locator": "pp. 75–76, type paragraphs. Compare figs. 2B–C, 4A–B and 5A–B.",
+      "citation": "Korth & Tabrum (2011). A new aplodontoid rodent from the early Oligocene of Montana. Annals of Carnegie Museum 80, 67–81. DOI 10.2992/007.080.0107"
+    },
+    "lof": {
+      "label": "Later inventory",
+      "url": "https://rivp-paludicola.org/wp-content/uploads/2022/05/12-4-lofgren-et-al-2020.pdf#page=10",
+      "locator": "pp. 272–273, Ischyromys douglassi and table 4. Compare the source of the type statement with the material measured.",
+      "citation": "Lofgren et al. (2020). Eocene and Oligocene mammals from the Gravelly Range of southwest Montana. Paludicola 12, 263–297."
+    },
+    "mand": {
+      "label": "Jaw description",
+      "url": "https://archive.org/download/memoirsofcarnegi02carn/page/n280_w970.jpg",
+      "locator": "p. 219, final paragraph under The Mandible. Compare the shorter inventory on p. 218.",
+      "citation": "Douglass, E. 1905. The Tertiary of Montana. Memoirs of Carnegie Museum 2(5), 203–224."
+    },
+    "mat": {
+      "label": "Locality index",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?taxon_id=365907&show=full,ref,rem&vocab=pbdb",
+      "locator": "Collection 17138. Compare the type account index for 365907, p. 75 and fig. 4.",
+      "citation": "Paleobiology Database. Occurrences for Brachygaulus leistneri citing Korth & Tabrum (2011)."
+    },
+    "md": {
+      "label": "Full text",
+      "url": "https://www.researchgate.net/publication/237065880_RODENTS_OF_THE_FAMILY_CYLINDRODONTIDAE_MAMMALIA_FROM_THE_EARLIEST_EOCENE_OF_THE_TUSCAHOMA_FORMATION_MISSISSIPPI#read",
+      "locator": "pp. 138–140, named type paragraphs. Compare figs. 1E, 2B and 3D.",
+      "citation": "Dawson & Beard (2007). Rodents of the family Cylindrodontidae from the earliest Eocene of the Tuscahoma Formation, Mississippi. Annals of Carnegie Museum 76, 135–144. DOI 10.2992/0097-4463(2007)76[135:ROTFCM]2.0.CO;2"
+    },
+    "murphey": {
+      "label": "Cast comparison",
+      "url": "https://www.academia.edu/76856266/Hemiacodon_engardae_a_new_species_of_omomyid_primate_from_the_earliest_Uintan_Turtle_Bluff_Member_of_the_Bridger_Formation_southwestern_Wyoming_USA",
+      "locator": "Comparison with H. casamissus, table 1 and acknowledgments for Carnegie casts. The measurements agree with the earlier account.",
+      "citation": "Murphey & Dunn (2009). Hemiacodon engardae, a new species of omomyid primate from the earliest Uintan Turtle Bluff Member of the Bridger Formation, southwestern Wyoming, USA. Journal of Human Evolution 57, 123–130. DOI 10.1016/j.jhevol.2009.05.006"
+    },
+    "nat": {
+      "label": "Phrase search",
+      "url": "https://bioone.org/search?term=%22Holotype+CM+14399%22",
+      "locator": "One result, Dawson 2019. Article match only.",
+      "citation": "BioOne, exact search “Holotype CM 14399”, 26 December 2026."
+    },
+    "occ3109": {
+      "label": "B2 attribution",
+      "url": "https://paleobiodb.org/data1.2/occs/single.json?id=176355&show=full,ref,rem&vocab=pbdb",
+      "locator": "Occurrence comments cite Lucas and Schoch (1989) for B2. The collection comments explain the regional grouping.",
+      "citation": "Paleobiology Database. Eomoropus annectens occurrence 176355, Wagonhound Canyon, collection 16646."
+    },
+    "opinion": {
+      "label": "Name history",
+      "url": "https://paleobiodb.org/data1.2/taxa/opinions.json?id=347708&op_type=all&show=full,ref&vocab=pbdb",
+      "locator": "Taxon 347708. Compare the indexed 1978 usage with Erfurt and Métais (2007), p. 61.",
+      "citation": "Paleobiology Database. Taxonomic opinions for Gervachoerus dawsoni."
+    },
+    "p11_2": {
+      "label": "Plate XXII",
+      "url": "https://archive.org/download/memoirsofcarnegi02carn/page/n286_w1150.jpg",
+      "locator": "Compare figs. 17–19, 22 and 23. The combined side view in 18 is unlabelled as to side.",
+      "citation": "Douglass, E. 1905. The Tertiary of Montana. Memoirs of Carnegie Museum 2(5), 203–224."
+    },
+    "p14_0": {
+      "label": "Original account",
+      "url": "https://archive.org/details/annalsofcarnegie0128carn",
+      "locator": "Douglass plate XXIX, breviceps",
+      "citation": "Annals of the Carnegie Museum 4, Peterson and Douglass on western mammals"
+    },
+    "p25_0": {
+      "label": "Cast and table",
+      "url": "https://doi.org/10.1017/jpa.2020.74",
+      "locator": "p. 27, fig. 13.5. Compare p. 29, table 3 footnote f, and p. 44. The material examined was the cast.",
+      "citation": "Tomiya, S., S. P. Zack, M. Spaulding & J. J. Flynn. 2021. Carnivorous mammals from the middle Eocene Washakie Formation, Wyoming, USA, and their diversity trajectory in a post-warming world. Journal of Paleontology 95, Memoir 82, 1–115."
+    },
+    "p25_2": {
+      "label": "Original plate",
+      "url": "https://archive.org/download/annalsofcarnegie12carn/page/n224_w1150.jpg",
+      "locator": "Plate XXXIV, figs. 6–7, crown and side views. Neither the orientation of the drawing alone nor that of a cast proves which side the original is.",
+      "citation": "Peterson, O. A. (1919). Report upon the material discovered in the Upper Eocene of the Uinta Basin. Annals of the Carnegie Museum 12, 40–168."
+    },
+    "p26_0": {
+      "label": "Paired jaws",
+      "url": "https://archive.org/download/annalsofcarnegie12carn/page/n203_w970.jpg",
+      "locator": "Printed page 122",
+      "citation": "Peterson (1919), Uinta Basin material"
+    },
+    "p27_0": {
+      "label": "Upper teeth",
+      "url": "https://archive.org/download/annalsofcarnegie12carn/page/n142_w970.jpg",
+      "locator": "Printed page 61",
+      "citation": "Peterson (1919), Uinta Basin material"
+    },
+    "p28_0": {
+      "label": "Original locality",
+      "url": "https://archive.org/download/annalsofcarnegie12carn/page/n220_w1150.jpg",
+      "locator": "p. 139, Eomoropus annectens, type 3109. Horizon B near Wagon-hound Bend.",
+      "citation": "Peterson, O. A. (1919). Report upon the material discovered in the Upper Eocene of the Uinta Basin. Annals of the Carnegie Museum 12, 40–168."
+    },
+    "p48_0": {
+      "label": "Type localities",
+      "url": "https://archive.org/download/biostor-216746/page/n35_w970.jpg",
+      "locator": "Printed page 36",
+      "citation": "Korth (1984), early Tertiary rodents"
+    },
+    "p48_1": {
+      "label": "Measurements",
+      "url": "https://archive.org/download/biostor-216746/page/n40_w1150.jpg",
+      "locator": "p. 41, table 8. Microparamys reginensis, CM 38762 and 38763. Compare pp. 8 and 10 for the neighbouring lots.",
+      "citation": "Korth (1984), early Tertiary rodents"
+    },
+    "p49_0": {
+      "label": "List and figure",
+      "url": "https://rivp-paludicola.org/wp-content/uploads/2018/05/7-3-korth-2009b.pdf",
+      "locator": "pp. 89–90, type and referred material. Compare fig. 1B–C with the printed specimen list.",
+      "citation": "Korth, W. W. (2009). Mammals from the Blue Ash local fauna (Late Oligocene), South Dakota. Rodentia, Part 4: Family Aplodontidae. Paludicola 7(3), 89–106."
+    },
+    "p4tab": {
+      "label": "Table 1",
+      "url": "https://rivp-paludicola.org/wp-content/uploads/2018/05/7-3-korth-2009b.pdf#page=3",
+      "locator": "p. 91, table 1. CM 76713, p4, 1.47 by 1.47 mm. Compare the M1 row for CM 54074.",
+      "citation": "Korth, W. W. (2009). Mammals from the Blue Ash local fauna (Late Oligocene), South Dakota. Rodentia, Part 4: Family Aplodontidae. Paludicola 7(3), 89–106."
+    },
+    "p50_1": {
+      "label": "Type measurements",
+      "url": "https://archive.org/download/annalsofcarnegi611992carn/page/n58_w1150.jpg",
+      "locator": "pp. 51–53, type and locality, figure 6 and individual descriptions of m2 and m3.",
+      "citation": "Beard, K. C., L. Krishtalka & R. K. Stucky. 1992. Revision of the Wind River faunas, Early Eocene of central Wyoming. Part 12. New species of omomyid Primates (Mammalia: Primates: Omomyidae) and omomyid taxonomic composition across the Early-Middle Eocene boundary. Annals of Carnegie Museum 61:39–62."
+    },
+    "p52_0": {
+      "label": "Type description",
+      "url": "https://www.researchgate.net/publication/237065529_Early_Wasatchian_Mammals_of_the_Red_Hot_Local_Fauna_Uppermost_Tuscahoma_Formation_Lauderdale_County_Mississippi",
+      "locator": "p. 223, type paragraph and fig. 17D–F.",
+      "citation": "Beard & Dawson (2009). Early Wasatchian mammals of the Red Hot local fauna, uppermost Tuscahoma Formation, Lauderdale County, Mississippi. Annals of Carnegie Museum 78, 193–243."
+    },
+    "p52_1": {
+      "label": "Alternative",
+      "url": "https://www.researchgate.net/publication/263409107_Dental_and_Tarsal_Anatomy_of_%27Miacis%27_latouri_and_a_Phylogenetic_Analysis_of_the_Earliest_Carnivoraforms_Mammalia_Carnivoramorpha",
+      "locator": "Comparison with Dormaalocyon latouri. The authors propose p3 and explicitly defer a systematic revision.",
+      "citation": "Solé, F., R. Smith, T. Coillot, E. De Bast & T. Smith. 2014. Dental and tarsal anatomy of “Miacis” latouri and a phylogenetic analysis of the earliest carnivoraforms (Mammalia, Carnivoramorpha). Journal of Vertebrate Paleontology 34(1), 1–21."
+    },
+    "p55_0": {
+      "label": "Three molars",
+      "url": "https://www.researchgate.net/publication/321279336_A_Unique_Rodent_Fauna_from_the_Whitneyan_Middle_Oligocene_of_Southwestern_Montana",
+      "locator": "Type and referred specimens, table 3, rows 85437, 86409 and 86410. Compare fig. 2A–B.",
+      "citation": "Korth & Tabrum (2017). A unique rodent fauna from the Whitneyan of southwestern Montana. Annals of Carnegie Museum 84, 319–340."
+    },
+    "p55_1": {
+      "label": "Figure 2",
+      "url": "https://www.researchgate.net/figure/Cheek-teeth-of-Lophicylindrodon-expiratus-new-species-from-White-Hills-local-fauna_fig2_321279336",
+      "locator": "Printed p. 324, figure 2A–D. B and D are anterior views with the chewing surface facing down. Compare the type account and table 3 on p. 325.",
+      "citation": "Korth & Tabrum (2017). A unique rodent fauna from the Whitneyan of southwestern Montana. Annals of Carnegie Museum 84, 319–340."
+    },
+    "p55_2": {
+      "label": "DOI",
+      "url": "https://doi.org/10.2992/007.084.0401",
+      "locator": "p. 325, fig. 2A–B and table 3.",
+      "citation": "Korth & Tabrum (2017). A unique rodent fauna from the Whitneyan of southwestern Montana. Annals of Carnegie Museum 84, 319–340. DOI 10.2992/007.084.0401"
+    },
+    "p60_0": {
+      "label": "Journal",
+      "url": "https://doi.org/10.2992/007.080.0107",
+      "locator": "pp. 75–76, type paragraphs. Compare figs. 2B–C, 4A–B and 5A–B.",
+      "citation": "Korth & Tabrum (2011). A new aplodontoid rodent from the early Oligocene of Montana. Annals of Carnegie Museum 80, 67–81. DOI 10.2992/007.080.0107"
+    },
+    "p63_1": {
+      "label": "Original abstract",
+      "url": "https://doi.org/10.2992/007.085.0402",
+      "locator": "Natrona natronensis, Hendry Ranch and the fourth upper premolar. No type number in the abstract.",
+      "citation": "Dawson, M. R. (2019). Paleontology and geology of the Badwater Creek area, central Wyoming. Part 21. Natrona, a new genus of rodent, family Sciuravidae (Mammalia). Annals of Carnegie Museum 85(4), 329–333."
+    },
+    "p66_0": {
+      "label": "Journal",
+      "url": "https://doi.org/10.2992/0097-4463(2007)76%5B135:ROTFCM%5D2.0.CO%3B2",
+      "locator": "pp. 138–140, named type paragraphs. Compare figs. 1E, 2B and 3D.",
+      "citation": "Dawson & Beard (2007). Rodents of the family Cylindrodontidae from the earliest Eocene of the Tuscahoma Formation, Mississippi. Annals of Carnegie Museum 76, 135–144. DOI 10.2992/0097-4463(2007)76[135:ROTFCM]2.0.CO;2"
+    },
+    "p88_0": {
+      "label": "Journal",
+      "url": "https://doi.org/10.2992/007.080.0302",
+      "locator": "p. 188, holotype and comparative list. Fig. 2A–E on p. 190.",
+      "citation": "Anemone, R. L., M. R. Dawson & K. C. Beard (2012). The early Eocene rodent Tuscahomys (Cylindrodontidae) from the Great Divide Basin, Wyoming: phylogeny, biogeography, and paleoecology. Annals of Carnegie Museum 80(3), 187–205."
+    },
+    "p88_1": {
+      "label": "PBDB 258360",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?id=258360&show=attr,type,ref,refattr&vocab=pbdb",
+      "locator": "Tuscahomys walshi · CM 85300 · maxilla. Data retrieved 26 Dec 2026.",
+      "citation": "Paleobiology Database, entry 258360. Cites R. L. Anemone, M. R. Dawson, and K. C. Beard. 2012. The early Eocene rodent Tuscahomys (Cylindrodontidae) from the Great Divide Basin, Wyoming: Phylogeny, biogeography, and paleoecology. Annals of Carnegie Museum 80(3):187-205"
+    },
+    "p91_0": {
+      "label": "Original paper",
+      "url": "https://doi.org/10.1080/08912963.2017.1328509",
+      "locator": "Historical Biology 30(8), pp. 1031–1042. First published online 20 May 2017.",
+      "citation": "Mattingly, Sanisidro & Beard (online 2017, issue 2018). A new species of Carpolestes from the late Paleocene of southern Wyoming. Historical Biology 30, 1031–1042. DOI 10.1080/08912963.2017.1328509"
+    },
+    "pet50": {
+      "label": "Measurements",
+      "url": "https://archive.org/download/annalsofcarnegie12carn/page/n131_w970.jpg",
+      "locator": "p. 50, lengths of the lower fourth premolar and first molar, immediately before the next species account.",
+      "citation": "Peterson (1919). Report upon the material discovered in the upper Eocene of the Uinta Basin by Earl Douglass and a party from the Carnegie Museum. Annals of Carnegie Museum 12."
+    },
+    "pet51": {
+      "label": "Myton wording",
+      "url": "https://archive.org/download/annalsofcarnegie12carn/page/n132_w970.jpg",
+      "locator": "p. 51, six miles east of Myton, in the account that begins on the preceding page.",
+      "citation": "Peterson (1919). Report upon the material discovered in the upper Eocene of the Uinta Basin by Earl Douglass and a party from the Carnegie Museum. Annals of Carnegie Museum 12."
+    },
+    "petbot": {
+      "label": "Plant records",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=f3f03cbf-1a01-4739-ae15-c1355b8c2dbf&recordedBy=Peterson%2C%20O.A.&year=1912&limit=300",
+      "locator": "Peterson collections for 1912. The three 11 July records give only the basin.",
+      "citation": "Carnegie Museum of Natural History Herbarium. Botanical collections by O. A. Peterson, 1912, via GBIF."
+    },
+    "red11": {
+      "label": "Two levels",
+      "url": "https://archive.org/download/annalsofcarnegi661997carn/page/n16_w970.jpg",
+      "locator": "p. 11, table 2 continued. K-6 and CM 1040.",
+      "citation": "Redline, A. D. (1997). Systematics and phylogenetic pattern of early Eocene Hyopsodus (Mammalia, Condylarthra). Annals of Carnegie Museum 66, 1–82."
+    },
+    "renloc": {
+      "label": "Locality excerpt",
+      "url": "https://www.jstor.org/action/doBasicSearch?Query=%22Niglarodon+progressus%22&so=rel",
+      "locator": "Search excerpt for the species, group II, Fort Logan and Spring Creek. The passage does not state the type number.",
+      "citation": "Rensberger, J. M. (1981). Evolution in a late Oligocene–early Miocene succession of meniscomyine rodents in the Deep River Formation, Montana. Journal of Vertebrate Paleontology 1(2), 185–209."
+    },
+    "rens": {
+      "label": "Jaw excerpt",
+      "url": "https://www.jstor.org/stable/4522850",
+      "locator": "JSTOR search “CM 9657”, UNK and fig. 18b. Excerpt only.",
+      "citation": "Rensberger, J. M. (1981). Evolution in a late Oligocene–early Miocene succession of meniscomyine rodents in the Deep River Formation, Montana. Journal of Vertebrate Paleontology 1(2), 185–209."
+    },
+    "skel": {
+      "label": "Inventory",
+      "url": "https://archive.org/download/memoirsofcarnegi02carn/page/n281_w970.jpg",
+      "locator": "p. 220, mandible and skeleton immediately before CM 812. See plate XXII, figs. 18, 20 and 23.",
+      "citation": "Douglass, E. 1905. The Tertiary of Montana. Memoirs of Carnegie Museum 2(5), 203–224."
+    },
+    "stev": {
+      "label": "Figure 67",
+      "url": "https://www.researchgate.net/publication/376080506_SYSTEMATICS_OF_THE_LATE_OLIGOCENE_AND_MIOCENE_OREODONTS_MERYCOIDODONTIDAE_ARTIODACTYLA",
+      "locator": "Hypsiops discussion and figure 67D–F. The text points to 65D–F, whereas the caption names CM 1191 in figure 67.",
+      "citation": "Stevens et al. (2023). Systematics of the late Oligocene and Miocene oreodonts (Merycoidodontidae, Artiodactyla)."
+    },
+    "sud78": {
+      "label": "Original lot",
+      "url": "https://paleobiodb.org/data1.2/occs/single.json?id=336681&show=full,ref,rem&vocab=pbdb",
+      "locator": "Occurrence 336681, Bouxwiller, 20 specimens in green marl. This is an index to the monograph, without individual numbers.",
+      "citation": "Paleobiology Database. Entry attributed to Sudre (1978), Les Artiodactyles de l’Éocène moyen et supérieur d’Europe occidentale, reference 8517."
+    },
+    "svp": {
+      "label": "Conference",
+      "url": "https://vertpaleo.org/wp-content/uploads/2021/03/SVP-2016-Program-Book-v10-with-covers.pdf#page=198",
+      "locator": "Abstract, p. 185. Lower fourth premolar analysis without individual numbers.",
+      "citation": "Mattingly and colleagues (2016). Carpolestid evolution at Twelvemile Bonanza. Society of Vertebrate Paleontology, 76th annual meeting abstracts."
+    },
+    "teeth": {
+      "label": "Tooth drawings",
+      "url": "https://archive.org/download/annalsofcarnegie3919carn/page/n290_w970.jpg",
+      "locator": "p. 287, figs. 16–17. Caption on p. 286. Compare the count and the different scales.",
+      "citation": "Black (1968). The Oligocene rodent Ischyromys and discussion of the family Ischyromyidae. Annals of Carnegie Museum 39."
+    },
+    "wa12": {
+      "label": "Full text",
+      "url": "https://www.researchgate.net/publication/237043677_The_Early_Eocene_Rodent_Tuscahomys_Cylindrodontidae_from_the_Great_Divide_Basin_Wyoming_Phylogeny_Biogeography_and_Paleoecology#read",
+      "locator": "p. 188, holotype and comparative list. Fig. 2A–E on p. 190.",
+      "citation": "Anemone, R. L., M. R. Dawson & K. C. Beard (2012). The early Eocene rodent Tuscahomys (Cylindrodontidae) from the Great Divide Basin, Wyoming: phylogeny, biogeography, and paleoecology. Annals of Carnegie Museum 80(3), 187–205."
+    },
+    "woodin": {
+      "label": "Type locality",
+      "url": "https://archive.org/download/bulletin-american-museum-natural-history-95-091-149/page/n32_w970.jpg",
+      "locator": "p. 120, holotype C.M. 1191 and collecting details.",
+      "citation": "Schultz, C. B. & C. H. Falkenbach (1950). Phenacocoelinae, a new subfamily of oreodonts. Bulletin of the American Museum of Natural History 95(3)."
+    },
+    "ypm": {
+      "label": "Comparison type",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Miacis%20igniculus&show=full,ref&vocab=pbdb",
+      "locator": "Entry 159161, p. 222, fig. 17A–C, type and accepted-name fields.",
+      "citation": "Paleobiology Database. Miacis igniculus, indexed as Gracilocyon igniculus. Cites Beard & Dawson (2009)."
+    },
+    "waPos": {
+      "label": "Later study",
+      "url": "https://www.researchgate.net/publication/237043677_The_Early_Eocene_Rodent_Tuscahomys_Cylindrodontidae_from_the_Great_Divide_Basin_Wyoming_Phylogeny_Biogeography_and_Paleoecology#read",
+      "locator": "pp. 195–196, comparison of upper molars from Red Hot with the newly described Wyoming sample. The authors give individual numbers and positions.",
+      "citation": "Anemone, R. L., M. R. Dawson & K. C. Beard (2012). The early Eocene rodent Tuscahomys (Cylindrodontidae) from the Great Divide Basin, Wyoming: phylogeny, biogeography, and paleoecology. Annals of Carnegie Museum 80(3), 187–205."
+    }
+  }
+}

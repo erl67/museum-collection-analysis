@@ -1,0 +1,113 @@
+{
+  "prong": {
+    "category": "Pronghorn",
+    "topic": "One species name in two genera",
+    "scope": "Name only",
+    "result": "Name proposal",
+    "evidence": "Leidy named Cosoryx furcatus in 1869. The U.S. National Museum links both combinations to no. 148. Voorhies used Merycodus at Verdigre. Later work separates the genera, although horn shapes overlap. The original material came from the Niobrara River.",
+    "proposal": "Consider Cosoryx furcatus Leidy, 1869 for the recorded name only. Preserve the original wording and the present uncertainty about the material.",
+    "limit": "Strong evidence for the name combination. No independent determination of this specimen.",
+    "refs": [
+      "le",
+      "us",
+      "h",
+      "mo",
+      "vh"
+    ],
+    "occ": "187299"
+  },
+  "skinner": {
+    "category": "Cranioceras",
+    "topic": "A subgenus becomes a genus",
+    "scope": "Comparison only",
+    "result": "Comparison only",
+    "evidence": "Frick named Cranioceras (Procranioceras) skinneri from a skull and jaw, F:AM 31250, at Devil’s Gulch Horse Quarry. Prothero and Liter recognize Procranioceras as a separate genus. None of the three Verdigre entries includes the diagnostic horn at the back of the skull.",
+    "limit": "Strong evidence for the rank change. The teeth still need comparison.",
+    "refs": [
+      "fr",
+      "pl",
+      "fa",
+      "co"
+    ],
+    "occ": "187297"
+  },
+  "camel": {
+    "category": "Procamelus",
+    "topic": "Two species or one?",
+    "scope": "Comparison only",
+    "result": "Species unresolved",
+    "evidence": "The site listing says Procamelus cf. grandis. May treated Procamelus grandis and Procamelus occidentalis separately. The index cites a 2026 opinion treating grandis as a synonym of occidentalis. May’s 44–46 versus 30–36 mm comparison concerns lower third molars. All three Carnegie records describe upper teeth.",
+    "limit": "The 2026 view is indexed only. The published measurements are Texas comparisons. No Carnegie dimensions were available.",
+    "refs": [
+      "may",
+      "ca",
+      "ch",
+      "pt"
+    ],
+    "occ": "187295"
+  },
+  "beaver": {
+    "category": "Beaver jaws",
+    "topic": "Which side and which teeth?",
+    "scope": "Anatomy only",
+    "result": "Anatomy conflict",
+    "evidence": "Korth lists both numbers under Eucastor tortus. Swapping the numbers would fix the sides but break both tooth sequences. None of the eight beaver records in field series 30/66 matches either published combination of side and tooth positions exactly.",
+    "limit": "The number matches. Neither side is verified. The figures do not show the disputed jaws.",
+    "refs": [
+      "vb",
+      "vt",
+      "vf"
+    ],
+    "occ": "187278"
+  },
+  "frick": {
+    "category": "Catalogue only",
+    "topic": "A date excludes one candidate",
+    "scope": "Cast provenance",
+    "result": "Model unknown",
+    "evidence": "The Carnegie entry dates this Childs Frick skull cast to 1928. Hunt reports that the Amphicyon galushai paratype skull F:AM 25400 was collected in 1939. If 1928 dates the gift, that skull is eleven years too late to be the model.",
+    "limit": "Conditional exclusion only. A search for the exact name in the index yielded no match.",
+    "refs": [
+      "hu",
+      "cp",
+      "neg"
+    ]
+  },
+  "flats": {
+    "category": "Catalogue only",
+    "topic": "An uncertain genus on a toothless jaw",
+    "scope": "Spelling and anatomy",
+    "result": "Genus unresolved",
+    "evidence": "The classification ends in ELIMYS. Among 31 Flats records, CM 29231, 29232 and 29237 are Eumys lower tooth rows. CM 29234 is Paradjidaumo with a lower premolar ahead of three molars. The toothless jaw lacks a recorded side or tooth positions.",
+    "limit": "The local comparisons suggest a test. Neither the spelling nor a new genus is established.",
+    "refs": [
+      "wa",
+      "es",
+      "neg"
+    ]
+  },
+  "coon": {
+    "category": "Catalogue only",
+    "topic": "Two casts under an untraced spelling",
+    "scope": "Cast provenance",
+    "result": "Model unknown",
+    "evidence": "Neither record supplies a date, place or model number. The index yielded no match for Procyon ursanus. Rodriguez and colleagues mapped the teeth of two living raccoon species. The published outlines can help establish tooth position, but cannot identify the original of a cast.",
+    "limit": "No independent match for the spelling or model. A shared label does not establish a common animal.",
+    "refs": [
+      "ra",
+      "fl",
+      "neg"
+    ]
+  },
+  "lagny": {
+    "category": "Catalogue only",
+    "topic": "Similar jaws with different field numbers",
+    "scope": "Provenance and anatomy",
+    "result": "Family unresolved",
+    "evidence": "The adjacent CM 47625 also has a jaw with two lower molars, but its code is 57-5 from Crawford, Nebraska. Code 70-3 fits the Lagny series. Codes 70-5 and 70-6 recur in other Lagny records, so numbering alone cannot establish identity.",
+    "limit": "The sequence supports checking Lagny first. It cannot establish the family or exclude a labelling error.",
+    "refs": [
+      "ti"
+    ]
+  }
+}

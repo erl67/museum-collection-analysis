@@ -1,0 +1,67 @@
+{
+  "horn": [
+    "Leidy, pl. XXVIII",
+    "https://archive.org/download/extinctmammalian00leiduoft/page/n532_w1100.jpg",
+    "Leidy (1869), fig. 8, the forked horn figured in the original account of Cosoryx furcatus. Compare the numbered figure with the description on p. 173."
+  ],
+  "author": [
+    "ICZN, art. 51.3",
+    "https://code.iczn.org/authorship/article-51-citation-of-names-of-authors/",
+    "An author and date in parentheses normally indicate that the species has moved out of the genus in which it was first named. See also art. 51.3.2 on subgenera."
+  ],
+  "type": [
+    "Frick, fig. 11",
+    "https://archive.org/download/bulletin-american-museum-natural-history-69-001-669/page/n103_w1100.jpg",
+    "Frick (1937), p. 74, type skull F:AM 31250. The appearance of its horns cannot be checked against the three tooth records."
+  ],
+  "cameltype": [
+    "USNM, p. 56",
+    "https://archive.org/download/bulletinunitedst5321907unit/page/n69_w1100.jpg",
+    "The 1907 catalogue lists no. 797 as the type lower jaw of Procamelus occidentalis. It lists part of a palate with broken teeth in the paratype series."
+  ],
+  "camelupper": [
+    "Leidy, p. 154",
+    "https://archive.org/download/extinctmammalian00leiduoft/page/n159_w1100.jpg",
+    "Leidy (1869), specimen 6. For fig. 7 he combined premolars from both sides of the palate and reconstructed the molars in outline."
+  ],
+  "camelshape": [
+    "Leidy, p. 155",
+    "https://archive.org/download/extinctmammalian00leiduoft/page/n160_w1100.jpg",
+    "Leidy (1869), fig. 7a–c. In modern notation compare the three upper premolars, including the notched inner lobe of P3. The accompanying measurements cover longer rows."
+  ],
+  "camelfig": [
+    "Leidy, pl. XV",
+    "https://archive.org/download/extinctmammalian00leiduoft/page/n506_w1100.jpg",
+    "Leidy (1869), fig. 7. The premolars and outlined molars have different evidential value. Figures 5–6 concern the lower jaw."
+  ],
+  "camelorig": [
+    "Leidy, p. 24",
+    "https://archive.org/download/proceedingsofac101858acad/page/n43_w1100.jpg",
+    "Leidy (1858), Procamelus occidentalis. The original account describes the upper jaw in fragments. Complete series lengths do not apply to partial rows."
+  ],
+  "leu": [
+    "Leidy (1858), p. 23",
+    "https://archive.org/download/proceedingsofac101858acad/page/n42_w1100.jpg",
+    "Leidy originally wrote Castor (Eucastor) tortus for an upper jaw. The same page begins the Procamelus occidentalis account."
+  ],
+  "ueu": [
+    "USNM, p. 28",
+    "https://archive.org/download/bulletinunitedst5321907unit/page/n41_w1100.jpg",
+    "The 1907 type catalogue records no. 1181, an upper jaw with teeth on both sides. This type is independent of the Carnegie lower jaws."
+  ],
+  "cope": [
+    "Cope, p. 369",
+    "https://archive.org/download/101724071.nlm.nih.gov/page/n10_w1100.jpg",
+    "Review of the Rodentia of the Miocene Period of North America. Cope distinguished Leidy’s subgeneric name from Allen’s later description at genus rank."
+  ],
+  "rank": [
+    "ICZN, art. 43.1",
+    "https://code.iczn.org/genus-group-nominal-taxa-and-their-names/article-43-principle-of-coordination/",
+    "Coordination of names in the genus group. Changing rank from subgenus to genus preserves the authorship of an available name."
+  ],
+  "early": [
+    "ICZN, art. 12.2.5",
+    "https://code.iczn.org/chapter-4-criteria-of-availability/article-12-names-published-before-1931/",
+    "For a genus-group name published before 1931, an unambiguous included species can provide an indication."
+  ]
+}

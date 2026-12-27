@@ -1,0 +1,85 @@
+{
+  "camel": {
+    "result": "Published synonymy",
+    "topic": "Which name does the new book support?",
+    "context": "Welsh and Prothero list Procamelus grandis under P. occidentalis and credit chapter 9. That explains the name shown in the fossil database. Verdigre still has a tentative 1969 identification. Only the California example here has a later identification on record.",
+    "limit": "Chapter 2 confirms the name treatment. Chapter 9 was unavailable in full. None of the 18 indexed Procamelus occurrences for it names Verdigre. The age proposal remains separate.",
+    "sources": [
+      "synthesis",
+      "intro",
+      "history",
+      "camel",
+      "records",
+      "may",
+      "chapter",
+      "book"
+    ]
+  },
+  "beaver": {
+    "result": "Anatomy conflict",
+    "topic": "Could the catalogue numbers have been switched?",
+    "context": "Four beaver records in this field series describe lower tooth rows precisely enough to compare. Of 24 possible ways to assign their numbers, none fits every published detail. Relaxing the disputed sides and molar positions leaves the original numbering as the only fit to the remaining features.",
+    "limit": "This tests the written descriptions, assuming complete tooth lists and one number per jaw. It cannot exclude a missing tooth, a different specimen or an error in a description.",
+    "sources": [
+      "korth",
+      "table",
+      "plate",
+      "socket",
+      "jawfig",
+      "correction",
+      "history",
+      "release"
+    ]
+  },
+  "frick": {
+    "result": "Family supported",
+    "topic": "What can the gift date and family names establish?",
+    "context": "All seven Amphicyon records in six museum releases list Canidae in the family field and Amphicyonidae in the classification. Both usages have a history. Hunt places these bear dogs in Amphicyonidae.",
+    "limit": "The meaning of the 1928 date is uncertain. Hunt also mentions F:AM 54415 from Long Quarry. A catalogue number linking the cast to its original is still missing.",
+    "sources": [
+      "hunt",
+      "ted",
+      "release",
+      "amp",
+      "neg"
+    ]
+  },
+  "flats": {
+    "result": "Spelling lead",
+    "topic": "Which label should be checked first?",
+    "context": "All six releases name Cricetidae and leave the genus blank. Only the longer classification contains ELIMYS. Its closest spelling, Eliomys, is filed with dormice. Eumys and Pliomys each take two edits. The sole Pliomys record comes from Pleistocene Poland.",
+    "limit": "Similar letters can suggest a search but cannot identify the jaw. The two published jaw descriptions are comparisons from other localities.",
+    "sources": [
+      "wa",
+      "will",
+      "release",
+      "neg"
+    ]
+  },
+  "coon": {
+    "result": "Cast untraced",
+    "topic": "Can the name or the tooth positions identify the original?",
+    "context": "The fossil index and 66,616 entries in the mammal synonym file gave no match for ursanus under Procyon. The latter includes 101 entries linked by genus or original name to Procyon. Neither cast has a recorded source number.",
+    "limit": "The synonym file covers living and recently extinct mammals. Missing names do not prove a spelling error. Consecutive cast numbers cannot establish a shared animal, age or place.",
+    "sources": [
+      "rac",
+      "mdd",
+      "procyon",
+      "release",
+      "ra",
+      "fl"
+    ]
+  },
+  "lagny": {
+    "result": "Provenance lead",
+    "topic": "Could the two similar jaw labels have been exchanged?",
+    "context": "Of 77 Germain records, only CM 47625 and 47626 use this two-molar jaw description with or without the blank mark. Both date to 25 August 1987. The question marks on CM 47626 apply to the family and the following classification entry.",
+    "limit": "The codes support separate localities. They cannot rule out a copied identification or a label mix-up. Other teeth from the pit are comparisons only.",
+    "sources": [
+      "release",
+      "par",
+      "horse",
+      "mammoth"
+    ]
+  }
+}

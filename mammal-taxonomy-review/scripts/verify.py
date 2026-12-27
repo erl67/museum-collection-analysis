@@ -158,7 +158,7 @@ def letter(i):
     return '' if i==0 else letter((i-1)//26)+chr((i-1)%26+65)
 
 
-def sheet_rows(book,index):
+def sheet_rows(book,index,*,spacers=()):
     path='xl/worksheets/sheet'+str(index)+'.xml'
     allowed='sheetPr dimension sheetViews sheetFormatPr cols sheetData autoFilter mergeCells conditionalFormatting dataValidations hyperlinks printOptions pageMargins pageSetup drawing tableParts'.split()
     stack=[]
@@ -182,6 +182,9 @@ def sheet_rows(book,index):
                       pane[0].get('topLeftCell')==('A4' if index==4 else 'C2'),'Incorrect freeze panes')
             if el.tag==ROW:
                 rowid=int(el.get('r'))
+                # Excel writers omit empty spacer rows on the summary. Data rows stay contiguous.
+                if index==4 and expected in spacers and rowid==expected+1:
+                    expected=rowid
                 check(rowid==expected,'Nonsequential worksheet row')
                 yield rowid,el
                 stack[-2].remove(el)

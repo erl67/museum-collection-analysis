@@ -1,0 +1,34 @@
+﻿reference_id,occurrence_no,reid_no,collection_no,collection_name,county,state,early_interval,late_interval,member,identified_name,accepted_name,difference,family,ref_author,ref_pubyr,reference_no
+beaver,187278,22589,18443,Verdigre Quarry,Knox,Nebraska,Barstovian,,Devil's Gulch,Eucastor tortus,Eucastor tortus,,Castoridae,Korth,2008,31435
+colorado,179453,3832,17081,Cedar Creek (Lower),Logan,Colorado,Orellan,,Cedar Creek,Scottimus ambiguus,Scottimus ambiguus,,Cricetidae,Korth,1981,2103
+colorado,179454,,17081,Cedar Creek (Lower),Logan,Colorado,Orellan,,Cedar Creek,Eumys elegans,Eumys elegans,,Cricetidae,Galbreath,1953,1570
+colorado,179462,,17081,Cedar Creek (Lower),Logan,Colorado,Orellan,,Cedar Creek,Wilsoneumys planidens,Wilsoneumys planidens,,Cricetidae,Korth,1989,2113
+colorado,179496,3850,17082,Cedar Creek (Middle),Logan,Colorado,Orellan,,Cedar Creek,Scottimus ambiguus,Scottimus ambiguus,,Cricetidae,Korth,1981,2103
+colorado,179497,,17082,Cedar Creek (Middle),Logan,Colorado,Orellan,,Cedar Creek,Eumys elegans,Eumys elegans,,Cricetidae,Galbreath,1953,1570
+colorado,179524,,17083,Cedar Creek (Upper),Logan,Colorado,Orellan,,Cedar Creek,Eumys elegans,Eumys elegans,,Cricetidae,Galbreath,1953,1570
+colorado,181145,,17426,Vista,Logan,Colorado,Whitneyan,,Vista,Eumys brachyodus,Eumys brachyodus,,Cricetidae,Galbreath,1953,1570
+nebraska,184125,,18031,Annie's Geese Crossing Quarry,Knox,Nebraska,Barstovian,,Crookston Bridge,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Voorhies,1990,3510
+nebraska,184625,,18092,Chokecherry Quarry,Knox,Nebraska,Clarendonian,,Cap Rock,Procamelus grandis,Procamelus occidentalis,subjective synonym of,Camelidae,Voorhies,1990,3510
+nebraska,186100,,18261,Miller Creek,Knox,Nebraska,Barstovian,,,Aepycamelus robustus,Procamelus occidentalis,subjective synonym of,Camelidae,Voorhies,1990,3510
+nebraska,186101,,18261,Miller Creek,Knox,Nebraska,Barstovian,,,Protolabis cf. gracilis,Procamelus occidentalis,subjective synonym of,Camelidae,Voorhies,1990,3510
+nebraska,187295,,18443,Verdigre Quarry,Knox,Nebraska,Barstovian,,Devil's Gulch,Procamelus cf. grandis,Procamelus occidentalis,subjective synonym of,Camelidae,Voorhies,1969,5714
+quarry,187278,22589,18443,Verdigre Quarry,Knox,Nebraska,Barstovian,,Devil's Gulch,Eucastor tortus,Eucastor tortus,,Castoridae,Korth,2008,31435
+quarry,187295,,18443,Verdigre Quarry,Knox,Nebraska,Barstovian,,Devil's Gulch,Procamelus cf. grandis,Procamelus occidentalis,subjective synonym of,Camelidae,Voorhies,1969,5714
+sites,184153,43588,18034,Arnett,Ellis,Oklahoma,Hemphillian,,,Procamelus webbi,Procamelus webbi,,Camelidae,Prothero et al.,2026,96578
+sites,184567,43587,18088,Capps/George Neu/Pratt Pitts,Ellis,Oklahoma,Hemphillian,,,Procamelus webbi,Procamelus webbi,,Camelidae,Prothero et al.,2026,96578
+sites,2081401,,18116,Dawson Pit,Ellis,Oklahoma,Hemphillian,,,Procamelus webbi,Procamelus webbi,,Camelidae,Prothero et al.,2026,96578
+sites,184880,43590,18124,Devil's Gulch Horse Quarry,Brown,Nebraska,Barstovian,,Devil's Gulch,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081404,,18132,Dutch Creek (Devil's Gulch),Brown,Nebraska,Barstovian,,Devil's Gulch,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081410,,18134,East Clayton Quarry,Brown,Nebraska,Clarendonian,Hemphillian,Merritt Dam,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081403,,18205,Horse Thief Canyon No. 3,Brown,Nebraska,Barstovian,,Devil's Gulch,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,185655,43589,18216,Jones Canyon,Brown,Nebraska,Barstovian,,Crookston Bridge,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081408,,18217,June Quarry,Brown,Nebraska,Clarendonian,,Burge,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081409,,18256,Mensinger Quarry,Cherry,Nebraska,Clarendonian,Hemphillian,,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081406,,18260,Midway Quarry,Cherry,Nebraska,Clarendonian,,Burge,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081412,,18334,Quinn Mastodon Quarry,Brown,Nebraska,Clarendonian,,Burge,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081411,,18336,Quinn Rhino Quarries,Brown,Nebraska,Clarendonian,,Merritt Dam,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081402,,18337,Rattlesnake Gulch Quarry,Brown,Nebraska,Barstovian,,Devil's Gulch,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081405,,18361,Sawyer Quarry,Cherry,Nebraska,Barstovian,,Devil's Gulch,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081407,,18414,Swallow Quarry,Cherry,Nebraska,Clarendonian,,Burge,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,2081413,,18430,Turtle Canyon,Sheridan,Nebraska,Clarendonian,,Cap Rock,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578
+sites,191104,43617,19185,"UCMP V-3310, Black Hawk Ranch",Contra Costa,California,Clarendonian,,,Procamelus occidentalis,Procamelus occidentalis,,Camelidae,Prothero et al.,2026,96578

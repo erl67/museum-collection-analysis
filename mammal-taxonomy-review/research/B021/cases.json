@@ -1,0 +1,86 @@
+{
+  "camel": {
+    "result": "Regional comparison",
+    "topic": "Does the chapter identify the Verdigre teeth?",
+    "context": "Chapter 2 puts Procamelus grandis under P. occidentalis. The index for chapter 9 lists six Barstovian occurrences of P. occidentalis in Brown and Cherry counties. The older Verdigre report in Knox County says “cf. grandis”, a tentative comparison. Its displayed name changed through synonymy.",
+    "limit": "The full text of chapter 9 remains unverified. The index has no Verdigre entry under that chapter. It cannot establish everything the authors discussed or which specimens they examined.",
+    "sources": [
+      "book",
+      "chapter",
+      "synthesis",
+      "sites",
+      "nebraska",
+      "quarry",
+      "vp",
+      "release"
+    ]
+  },
+  "beaver": {
+    "result": "Anatomy conflict",
+    "topic": "Could one left–right convention explain both jaws?",
+    "context": "Two other specimens in Korth’s list match the catalogue on both side and tooth positions. Reversing every side would fix the two disputed sides but break both agreements. Reversing just the two disputed sides would still leave the molar positions on CM 18877 in conflict.",
+    "limit": "These are checks on the written descriptions. One of the controls is an upper jaw. Neither disputed jaw is illustrated in Korth’s figure 7. A numbering or transcription error is still possible.",
+    "sources": [
+      "korth",
+      "table",
+      "plate",
+      "beaver",
+      "release",
+      "socket",
+      "jawfig",
+      "correction"
+    ]
+  },
+  "frick": {
+    "result": "Possible cast source",
+    "topic": "Could the skull be a cast of AMNH 18253?",
+    "context": "CM 11746 is a Tomarctus skull and jaw cast. CM 11747 is labelled Amphicyon frendens and records upper and lower jaw material. The 1924 paper describes both genera, including A. frendens jaws. A copied genus is one possible explanation for the name on CM 11748.",
+    "limit": "The 1924 publication predates the recorded 1928 event. The match concerns the species epithet and the kind of bone. No mould number, photograph or transfer record links this Carnegie cast to AMNH 18253.",
+    "sources": [
+      "matthew",
+      "wang",
+      "frendens",
+      "name",
+      "release",
+      "hunt"
+    ]
+  },
+  "flats": {
+    "result": "Genus unresolved",
+    "topic": "Does the Colorado record settle the spelling?",
+    "context": "Three other cricetid entries at Flats list Eumys. The wider Colorado sample is uneven. Forty-two of the 60 Carnegie entries that name Eumys come from Mellinger alone. A separate fossil index includes two other cricetid genera at Cedar Creek.",
+    "limit": "None of the indexed Colorado records in this comparison names Flats. Geography and the resemblance between ELIMYS and EUMYS can guide a label search but cannot identify a toothless jaw.",
+    "sources": [
+      "colorado",
+      "release",
+      "wa",
+      "will"
+    ]
+  },
+  "coon": {
+    "result": "Cast untraced",
+    "topic": "Which tooth would give the best comparison?",
+    "context": "Rodriguez and colleagues compared tooth outlines and cusp positions in two living raccoons, Procyon lotor and P. cancrivorus. They tested each tooth type by leaving specimens out one at a time. First molars separated these two species best in both jaws.",
+    "limit": "Neither cast has a documented original. The study tested two living species only. Its scores cannot authenticate the word “ursanus”, assign an age or measure confidence in a Carnegie identification.",
+    "sources": [
+      "teeth",
+      "rac",
+      "fl",
+      "release",
+      "mdd",
+      "procyon"
+    ]
+  },
+  "lagny": {
+    "result": "Notation unresolved",
+    "topic": "Does the gap in the tooth description indicate a side?",
+    "context": "The museum uses M/# for lower molars of unspecified position. An underscore can occur alongside an explicit side. For example, CM 20873 has “_ L M/2-M/3”. At Lagny, only CM 47626 carries 70-3. Both 70-5 and 70-6 occur on more than one record.",
+    "limit": "The underscore has no verified expansion. Neither a shared field number nor nearby horse and mammoth teeth can identify the family of this jaw.",
+    "sources": [
+      "release",
+      "par",
+      "horse",
+      "mammoth"
+    ]
+  }
+}

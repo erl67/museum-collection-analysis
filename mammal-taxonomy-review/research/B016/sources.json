@@ -1,0 +1,342 @@
+{
+ "wal": [
+  "Anemone, Dawson & Beard (2012)",
+  "https://www.researchgate.net/publication/237043677_The_Early_Eocene_Rodent_Tuscahomys_Cylindrodontidae_from_the_Great_Divide_Basin_Wyoming_Phylogeny_Biogeography_and_Paleoecology#read",
+  "pp. 188–189, specimens included in Tuscahomys walshi. Figure 2, p. 190. CM locality 4026, Smiley Draw fauna."
+ ],
+ "lag": [
+  "Korth et al. (2017)",
+  "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-3-korth-et-al-2017.pdf#page=2",
+  "pp. 87, 91, Cameron Springs. Referred material and fig. 3."
+ ],
+ "lagfig": [
+  "Korth et al. (2017)",
+  "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-3-korth-et-al-2017.pdf#page=6",
+  "Fig. 3, p. 91, stage 2 lower jaw (reversed)."
+ ],
+ "blue": [
+  "Korth (2009)",
+  "https://rivp-paludicola.org/wp-content/uploads/2018/05/7-3-korth-2009b.pdf#page=2",
+  "Blue Ash specimen list and figure 1A–F. Compare number, side and tooth position separately."
+ ],
+ "bluet": [
+  "Korth (2009)",
+  "https://rivp-paludicola.org/wp-content/uploads/2018/05/7-3-korth-2009b.pdf#page=3",
+  "Table 1. The uppercase and lowercase molar measurements appear in separate blocks."
+ ],
+ "ttu": [
+  "Mueller et al. (2020)",
+  "https://www.depts.ttu.edu/nsrl/publications/downloads/SP74.pdf#page=65",
+  "p. 61. TTU-P04093, the transfer to Carnegie, the mold, copies and 1989 loan information."
+ ],
+ "bat": [
+  "Sutton & Genoways (1974)",
+  "https://www.depts.ttu.edu/nsrl/publications/downloads/OP20.pdf#page=2",
+  "Original description, pp. 1–2. Anceney bat jaw TTU-P 4093."
+ ],
+ "big": [
+  "Wilf et al. (1998)",
+  "https://personal.ems.psu.edu/~pwilf/WilfBeardDaviesNorejko_1998_Palaios.pdf#page=7",
+  "Table 3, p. 520. Big Multi Quarry. The table gives sample and minimum individual counts without linking individual CM numbers."
+ ],
+ "uta": [
+  "Townsend et al. (2006)",
+  "https://static1.squarespace.com/static/60051be42f57da1e2e70c2a3/t/60825abb31964979d23b95a5/1619155645983/Townsendetal2006.pdf#page=8",
+  "Table 2 and the level chart on PDF p. 15. WU numbered localities are distinct stratigraphic points."
+ ],
+ "vel": [
+  "Schlosser (1921)",
+  "https://publikationen.badw.de/en/003071265/003071265.pdf#page=55",
+  "Veles, plate I, explanation of figs. 4–7 and 9. The illustration list does not identify these Carnegie numbers."
+ ],
+ "sam": [
+  "Vlachou & Koufos (2009)",
+  "https://opac.geologie.ac.at/ais312/dokumente/Beitr-Palaeontologie_31_0207-0281.pdf",
+  "Samos Equidae, p. 207. Seven hipparion species were distinguished using skulls and metapodials."
+ ],
+ "shod": [
+  "Montana map report",
+  "https://mbmg.mtech.edu/pdf-open-files/mbmg537_lowerjefferson.pdf#page=27",
+  "MBMG Open File 537. Shoddy Springs map unit and alternative ages. Regional context only."
+ ],
+ "tin": [
+  "Chester & Beard (2012)",
+  "https://www.researchgate.net/figure/Tinimomys-tribos-new-species-from-Big-Multi-Quarry-Holotype-right-maxilla_fig2_237043734",
+  "Illustrated upper teeth of Tinimomys tribos, including the right upper jaw CM 70062."
+ ],
+ "deer": [
+  "Guilday et al. (1969)",
+  "https://palaeovertebrata.com/articles/send-file-article/31/published_article#page=40",
+  "Robinson Cave, p. 64, figure 12 and specimen list."
+ ],
+ "g17190": [
+  "Catalogue 17190",
+  "https://api.gbif.org/v1/occurrence/1271945545",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g18190": [
+  "Catalogue 18190",
+  "https://api.gbif.org/v1/occurrence/1271946619",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g21241": [
+  "Catalogue 21241",
+  "https://api.gbif.org/v1/occurrence/1271949064",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g54093": [
+  "Catalogue 54093",
+  "https://api.gbif.org/v1/occurrence/4455688553",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g76173": [
+  "Catalogue 76173",
+  "https://api.gbif.org/v1/occurrence/1271996047",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g76713": [
+  "Catalogue 76713",
+  "https://api.gbif.org/v1/occurrence/1271996724",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g86717": [
+  "Catalogue 86717",
+  "https://api.gbif.org/v1/occurrence/1272004396",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g86718": [
+  "Catalogue 86718",
+  "https://api.gbif.org/v1/occurrence/1272004400",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g86748": [
+  "Catalogue 86748",
+  "https://api.gbif.org/v1/occurrence/1272004416",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "g86784": [
+  "Catalogue 86784",
+  "https://api.gbif.org/v1/occurrence/1272004467",
+  "Public Carnegie occurrence snapshot. Specimen, preparation, date and field number where present. The record is another rendering of the same catalogue."
+ ],
+ "cycl": [
+  "Peterson, plate XVIII",
+  "https://archive.org/download/memoirsofca1119271937carn/page/n231_w1140.jpg",
+  "Memoirs of Carnegie Museum 11, p. 174. Figures 10 and 11 label the skull Cyclopidius."
+ ],
+ "cyclpic": [
+  "Skull views",
+  "https://archive.org/download/memoirsofca1119271937carn/page/n232_w1140.jpg",
+  "Memoirs of Carnegie Museum 11, plate XVIII. Top and side views of CM 1307."
+ ],
+ "sciu": [
+  "Powder Wash (1968)",
+  "https://archive.org/download/annalsofcarnegie3919carn/page/n354_w1140.jpg",
+  "Annals of Carnegie Museum 39, p. 351. Figures 26, 28 and 38. Check upper and lower notation in the caption."
+ ],
+ "sciupic": [
+  "Powder Wash figures",
+  "https://archive.org/download/annalsofcarnegie3919carn/page/n353_w1140.jpg",
+  "Annals of Carnegie Museum 39, p. 350. Figures 26–38."
+ ],
+ "daws": [
+  "Dawson (1980)",
+  "https://archive.org/download/annalsofcarnegi491980carn/page/n107_w1140.jpg",
+  "Annals of Carnegie Museum 49, p. 88. Badwater Carnivora, figure 5 and discussion of CM 19735, 16053 and 15583. See also figure 6."
+ ],
+ "pit": [
+  "Barnosky & Rasmussen",
+  "https://archive.org/download/annalsofcarnegi571988carn/page/n307_w1140.jpg",
+  "Annals of Carnegie Museum 57, p. 284 (1988). Mictomys near meltoni, Pit levels 1, 2 and 5."
+ ],
+ "pit8": [
+  "Pit measurements",
+  "https://archive.org/download/annalsofcarnegi571988carn/page/n310_w1140.jpg",
+  "Annals of Carnegie Museum 57, p. 287. Table 8 gives dimensions of lower first molars by catalogue number and level."
+ ],
+ "bo": [
+  "Douglass, Montana",
+  "https://archive.org/download/annalsofcarnegie02carn/page/n210_w1140.jpg",
+  "Annals of Carnegie Museum 2, p. 197, historical Palaeomeryx comparison, CM 806."
+ ],
+ "bo2": [
+  "Douglass, Dromomeryx",
+  "https://archive.org/download/annalsofcarnegie05carn/page/n606_w1140.jpg",
+  "Annals of Carnegie Museum 5, p. 471, figs. 2–3. CM 806 from the Lower Madison Valley."
+ ],
+ "bo3": [
+  "Douglass, restoration",
+  "https://archive.org/download/annalsofcarnegie05carn/page/n605_w1140.jpg",
+  "Annals of Carnegie Museum 5, p. 470. Separate skulls for the reconstruction."
+ ],
+ "nc": [
+  "Guilday (1962)",
+  "https://archive.org/download/annalsofcarnegie3619carn/page/n129_w1140.jpg",
+  "Annals of Carnegie Museum 36, p. 104. Natural Chimneys, Peromyscus. Counts pooled under three numbers."
+ ],
+ "ncf": [
+  "Guilday (1962)",
+  "https://archive.org/download/annalsofcarnegie3619carn/page/n135_w1140.jpg",
+  "Annals of Carnegie Museum 36, p. 110. Natural Chimneys, canid milk tooth. Distinguish the following account and figure 4."
+ ],
+ "viv": [
+  "West & Dawson (1975)",
+  "https://archive.org/download/annalsofcarnegie4519carn/page/n261_w1140.jpg",
+  "Annals of Carnegie Museum 45, p. 238. Sand Wash, Viverravus sp., CM 23199."
+ ],
+ "mes": [
+  "Krishtalka et al. (1975)",
+  "https://archive.org/download/annalsofcarnegie4519carn/page/n211_w1140.jpg",
+  "Annals of Carnegie Museum 45, p. 190. Shotgun Member, cf. Mesodma, figure 15."
+ ],
+ "cyl": [
+  "Black (1969)",
+  "https://archive.org/download/annalsofcar4119691970carn/page/n230_w1140.jpg",
+  "Annals of Carnegie Museum 41, p. 211. Wood locality, uncertain small cylindrodontid, figures 33–35."
+ ],
+ "cylpic": [
+  "Wood locality plate",
+  "https://archive.org/download/annalsofcar4119691970carn/page/n229_w1140.jpg",
+  "Annals of Carnegie Museum 41, p. 210. Figures 33–35."
+ ],
+ "sir": [
+  "Comparative sample",
+  "https://archive.org/download/annalsofcarnegie5919carn/page/n305_w1140.jpg",
+  "Annals of Carnegie Museum 59, p. 290 (1990). Table 1, Sirenia, CM 24995."
+ ],
+ "dip": [
+  "Peterson, Uinta Basin",
+  "https://archive.org/download/annalsofcar2119311933carn/page/n105_w1140.jpg",
+  "Annals of Carnegie Museum 21, p. 74. Leota Ranch. The separate CM 11853 tooth is figure 10."
+ ],
+ "sub1": [
+  "Douglass, White Butte",
+  "https://archive.org/download/annalsofcarnegie0128carn/page/n428_w1140.jpg",
+  "Annals of Carnegie Museum 4, p. 265. Provisional assignment of two skulls and description of CM 1585."
+ ],
+ "sub2": [
+  "Douglass, White Butte",
+  "https://archive.org/download/annalsofcarnegie0128carn/page/n429_w1140.jpg",
+  "Annals of Carnegie Museum 4, p. 266. Measurements of CM 1585 and description and measurements of CM 1586."
+ ],
+ "dap": [
+  "Hatcher, Oligocene Canidae",
+  "https://archive.org/download/memoirsofcarnegi01carn/page/n120_w1140.jpg",
+  "Memoirs of Carnegie Museum 1, p. 65. CM 492, discovery in Sioux County, 1901. Compare CM 553 separately."
+ ],
+ "amp": [
+  "Quercy comparison",
+  "https://archive.org/download/annalsofcarnegie0128carn/page/n105_w1140.jpg",
+  "Annals of Carnegie Museum 4, p. 52. Describes a mandibular fragment as Carnegie vertebrate fossil 408."
+ ],
+ "leota": [
+  "Peterson, Uinta Basin",
+  "https://archive.org/download/annalsofcar2119311933carn/page/n97_w1140.jpg",
+  "Annals of Carnegie Museum 21, p. 66. Leota Ranch, CM 11850, two alternative comparisons."
+ ],
+ "lap": [
+  "Peterson (1934)",
+  "https://archive.org/download/annalsofcarnegi231934carn/page/n509_w1140.jpg",
+  "Annals of Carnegie Museum 23, p. 388. Lapoint jaw fragments CM 11916. The following type paragraph concerns CM 11914."
+ ],
+ "g21242": [
+  "Catalogue 21242",
+  "https://api.gbif.org/v1/occurrence/1271949072",
+  "Compare the separately catalogued lower jaw teeth from field series 12/68."
+ ],
+ "ish": [
+  "Wells & Gingerich",
+  "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/48515/ID367.pdf#page=11",
+  "Ishatherium subathuensis, fig. 1E and account of LUVP 1. Partial right upper molar, inner cusps 11 mm apart."
+ ],
+ "jig": [
+  "Thewissen et al.",
+  "https://backend.production.deepblue-documents.lib.umich.edu/server/api/core/bitstreams/b97e687b-b9ce-4009-9470-39b9ff07d9cb/content#page=25",
+  "Page 269, discussion of jigniensis. Upper P3–M2 of LUVP 15009 and lower p3–m2 of LUVP 15008. No Carnegie replicas identified."
+ ],
+ "tel": [
+  "Teleodus jaw study",
+  "https://www.researchgate.net/publication/281111247_O_C_MARSH_AND_THE_EOCENE_BRONTOTHERE_TELEODUS_A_PALEONTOLOGICAL_HOAX",
+  "New Mexico Museum of Natural History and Science Bulletin 26 (2004), introduction and fig. 3. Altered jaw YPM 10321."
+ ],
+ "clark": [
+  "Guilday et al. (1977)",
+  "https://archive.org/download/biostor-216724/biostor-216724.pdf#page=59",
+  "The Clark’s Cave Bone Deposit, Bulletin of Carnegie Museum of Natural History 2, p. 59. Genus Peromyscus and table 16. The printed range ends at 28685. Do not silently shorten it."
+ ],
+ "brand": [
+  "Young (1934)",
+  "https://upload.wikimedia.org/wikipedia/commons/0/09/NLC511-004031011023415-1348_%E5%91%A8%E5%8F%A3%E5%BA%97%E4%B8%AD%E5%9C%8B%E7%8C%BF%E4%BA%BA%E5%9C%B0%E9%BB%9E%E4%B9%8B%E5%B0%8F%E5%93%BA%E4%B9%B3%E9%A1%9E%E5%8C%96%E7%9F%B3.pdf#page=101",
+  "Palaeontologia Sinica C 8(3), pp. 95–101, figs. 38–40. Original description of Microtus brandtioides. The figured skull numbers include C. 1182, 1184 and 1185."
+ ],
+ "epi": [
+  "Young (1934)",
+  "https://upload.wikimedia.org/wikipedia/commons/0/09/NLC511-004031011023415-1348_%E5%91%A8%E5%8F%A3%E5%BA%97%E4%B8%AD%E5%9C%8B%E7%8C%BF%E4%BA%BA%E5%9C%B0%E9%BB%9E%E4%B9%8B%E5%B0%8F%E5%93%BA%E4%B9%B3%E9%A1%9E%E5%8C%96%E7%9F%B3.pdf#page=107",
+  "Palaeontologia Sinica C 8(3), pp. 101–104, figs. 41–43. Original description of Microtus epiratticeps. The pictured skulls are C. 1415 and 1416."
+ ],
+ "oecon": [
+  "Mammal Diversity Database",
+  "https://www.mammaldiversity.org/taxon/1002035/",
+  "Alexandromys oeconomus, synonym Microtus epiratticeps, Yang Zhongjian, 1934, p. 101. Name history and original type locality."
+ ],
+ "fortis": [
+  "Musser & Carleton (2005)",
+  "https://www.departments.bucknell.edu/biology/resources/msw3/browse.asp?id=13000262",
+  "Mammal Species of the World, third edition, Microtus fortis, comments. Distinguishes named taxa from the heterogeneous fossil samples discussed by Zheng and Li (1990) and Kaneko and Hasegawa (1995)."
+ ],
+ "sull": [
+  "Stucky & Hardy (2007)",
+  "https://doi.org/10.2992/0145-9058(2007)39[57:ANLHOM]2.0.CO;2",
+  "Bulletin of Carnegie Museum of Natural History 39, pp. 57–65. Malfelis badwaterensis, type locality and horizon. Gray MS9-U3 and the main red MS9-U6 are distinct."
+ ],
+ "pik": [
+  "Vlachou & Koufos (2009)",
+  "https://opac.geologie.ac.at/ais312/dokumente/Beitr-Palaeontologie_31_0207-0281.pdf#page=10",
+  "Pikermi as type locality, H. brachypus p. 216 and H. mediterraneum p. 227. Compare limb and skull evidence separately."
+ ],
+ "pw35": [
+  "Krishtalka & Stucky (1984)",
+  "https://archive.org/download/annalsofcarnegi531984carn/page/35_w1140.jpg",
+  "Annals of Carnegie Museum 53, p. 35. Referred Peratherium innominatum, including numbered upper and lower fourth molars."
+ ],
+ "pw41": [
+  "Krishtalka & Stucky (1984)",
+  "https://archive.org/download/annalsofcarnegi531984carn/page/41_w1140.jpg",
+  "Annals of Carnegie Museum 53, p. 41. Table 3, taxa at the upper fossiliferous zone at Powder Wash, Utah."
+ ],
+ "pw42": [
+  "Krishtalka & Stucky (1984)",
+  "https://archive.org/download/annalsofcarnegi531984carn/page/42_w1140.jpg",
+  "Annals of Carnegie Museum 53, p. 42. Table 3 continued, including Sciuravus eucristadens and an unnamed sciuravid."
+ ],
+ "ko29": [
+  "Korth (1984), fig. 12",
+  "https://archive.org/download/biostor-216746/biostor-216746.pdf#page=29",
+  "Bulletin of Carnegie Museum of Natural History 24, p. 29. Figure 12A identifies AMNH 22195. Figure 12B gives PU 14220, differing from p. 30."
+ ],
+ "ko30": [
+  "Korth (1984), Bear Creek",
+  "https://archive.org/download/biostor-216746/biostor-216746.pdf#page=30",
+  "Earliest Tertiary evolution and radiation of rodents in North America, p. 30. Specimen list and discussion under A. atavus."
+ ],
+ "ko34": [
+  "Korth (1984), p. 34",
+  "https://archive.org/download/biostor-216746/biostor-216746.pdf#page=34",
+  "Acritoparamys francesi. The CM list includes 21965, 30957, 35839 and 36928. The CU numbers at the end belong to another institution."
+ ],
+ "sec": [
+  "Secord (2008)",
+  "https://deepblue.lib.umich.edu/bitstream/2027.42/61362/1/SecordPapers35DeepBlue.pdf#page=51",
+  "The Tiffanian Land-Mammal Age, Papers on Paleontology 35, p. 36. Acritoparamys atavus, Bear Creek sample. Repeats the earlier incisor reports."
+ ],
+ "dbe": [
+  "Dawson & Beard (1996)",
+  "https://palaeovertebrata.com/articles/send-file-article/207/published_article#page=10",
+  "New late Paleocene rodents from Big Multi Quarry. Discussion of Paramys atavus, Bear Creek material and the broader Clarks Fork concept."
+ ],
+ "white": [
+  "Korth & Tabrum (2017)",
+  "https://doi.org/10.2992/007.084.0401",
+  "Annals of Carnegie Museum 84, pp. 319–340. Abstract on the White Hills rodent fauna and suggested Whitneyan age. No specimen referral inferred."
+ ]
+}

@@ -1,0 +1,611 @@
+{
+  "CMVP-1271947511": {
+    "catalogue": "19657",
+    "case": "prong",
+    "material": "Paired horns",
+    "observation": "This is the only skull here recorded with both horn cores. Frick figured both sides of another skull, F:AM 32902 from Burge Quarry.",
+    "test": "Photograph both forks in the same views. Check whether the same skull preserves teeth for a second comparison.",
+    "related": [
+      "CMVP-1271947503",
+      "CMVP-1271947372"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947503": {
+    "catalogue": "19654",
+    "case": "prong",
+    "material": "Skull and horn",
+    "observation": "The right horn core is recorded with part of a skull. This gives more context for the base than a loose core.",
+    "test": "Check the attachment and compare the right base with CM 19657 and Frick’s skull. Record any teeth on the same piece.",
+    "related": [
+      "CMVP-1271947511",
+      "CMVP-1271947509",
+      "CMVP-1271947520"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947526": {
+    "catalogue": "19661",
+    "case": "prong",
+    "material": "Skull and jaws",
+    "observation": "The articulated jaws give the best prospect of linking tooth proportions to a skull. No horn core is specified.",
+    "test": "Check for small premolars and relatively tall molars together. Record wear before comparing crown height.",
+    "related": [
+      "CMVP-1271947521",
+      "CMVP-1271947511"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947521": {
+    "catalogue": "19656",
+    "case": "prong",
+    "material": "Skull and jaw",
+    "observation": "The jaw remains articulated with a crushed skull. Compression can alter apparent proportions.",
+    "test": "Locate intact tooth rows. Measure premolars and molars only where crushing has spared the crowns.",
+    "related": [
+      "CMVP-1271947526",
+      "CMVP-1271947523"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947523": {
+    "catalogue": "19649",
+    "case": "prong",
+    "material": "Skull and teeth",
+    "observation": "The crushed skull includes two left and four right upper teeth. The tooth positions are unspecified.",
+    "test": "Map the six teeth by side and position. Compare intact premolars with molars at similar wear stages.",
+    "related": [
+      "CMVP-1271947526",
+      "CMVP-1271947369"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947372": {
+    "catalogue": "19507",
+    "case": "prong",
+    "material": "Horn series",
+    "observation": "The number 43 here counts horn cores within one catalogue entry. The 43 records under review span three different name questions.",
+    "test": "Separate left and right cores, intact forks and fragments. Check variation against CM 19657 before counting individuals.",
+    "related": [
+      "CMVP-1271947511",
+      "CMVP-1271947503",
+      "CMVP-1271947509",
+      "CMVP-1271947520"
+    ],
+    "extra": "fh"
+  },
+  "CMVP-1271947509": {
+    "catalogue": "19662",
+    "case": "prong",
+    "material": "Single horn",
+    "observation": "A single horn core lacks a recorded side. Frick described the partial type core and its cast separately.",
+    "test": "Check the base, shaft and fork against CM 19657. Require a physical fit or a shared label before pairing it with CM 19663.",
+    "related": [
+      "CMVP-1271947511",
+      "CMVP-1271947520"
+    ],
+    "extra": "fh"
+  },
+  "CMVP-1271947520": {
+    "catalogue": "19663",
+    "case": "prong",
+    "material": "Single horn",
+    "observation": "This is a separate entry from CM 19662. Neither side nor a skull attachment is recorded.",
+    "test": "Record side and break surfaces independently. Check the fork against the range within CM 19507.",
+    "related": [
+      "CMVP-1271947372",
+      "CMVP-1271947509"
+    ],
+    "extra": "fh"
+  },
+  "CMVP-1271947398": {
+    "catalogue": "19506",
+    "case": "prong",
+    "material": "Jaw fragments",
+    "observation": "The lot includes many jaw fragments. A published sample of lower jaws from the quarry predates this field series.",
+    "test": "Separate fragments by side and wear. Look for premolars and molars preserved in one row before comparing their proportions.",
+    "related": [
+      "CMVP-1271947513",
+      "CMVP-1271947526"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947369": {
+    "catalogue": "19511",
+    "case": "prong",
+    "material": "Upper jaws",
+    "observation": "The upper jaw fragments may preserve rows of teeth. Their positions are absent from the description.",
+    "test": "Check which fragments preserve adjacent premolars and molars. Keep measurements with their own jaw fragments.",
+    "related": [
+      "CMVP-1271947523",
+      "CMVP-1271947526"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947513": {
+    "catalogue": "19650",
+    "case": "prong",
+    "material": "Jaw",
+    "observation": "The record does not give side, tooth positions or the extent of the jaw.",
+    "test": "Establish side and tooth positions, then compare intact premolars and molars with the articulated jaws.",
+    "related": [
+      "CMVP-1271947526",
+      "CMVP-1271947398"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947486": {
+    "catalogue": "19651",
+    "case": "prong",
+    "material": "Associated molars",
+    "observation": "The two molars are recorded as associated. Neither their jaw nor their positions are specified.",
+    "test": "Test adjacency from wear facets and root spacing. Compare equivalent positions with an intact tooth row.",
+    "related": [
+      "CMVP-1271947526",
+      "CMVP-1271947505",
+      "CMVP-1271947492"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947505": {
+    "catalogue": "19652",
+    "case": "prong",
+    "material": "Isolated molar",
+    "observation": "A single molar offers no premolar proportions. Its position and wear are unrecorded.",
+    "test": "Establish upper or lower position and wear before measuring crown height. Keep it separate from CM 19653.",
+    "related": [
+      "CMVP-1271947486",
+      "CMVP-1271947492"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947492": {
+    "catalogue": "19653",
+    "case": "prong",
+    "material": "Isolated molar",
+    "observation": "This second isolated tooth has no stated connection to the associated pair.",
+    "test": "Check its position, wear and dimensions independently against teeth in a jaw. Avoid inferring association from numbering.",
+    "related": [
+      "CMVP-1271947486",
+      "CMVP-1271947505",
+      "CMVP-1271947526"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947386": {
+    "catalogue": "19517",
+    "case": "prong",
+    "material": "Skull roof",
+    "observation": "The description gives a skull roof without a horn or teeth.",
+    "test": "Check for a horn base or a preserved suture. Compare with the paired skull and keep the two roof records distinct.",
+    "related": [
+      "CMVP-1271947365",
+      "CMVP-1271947511"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947371": {
+    "catalogue": "19518",
+    "case": "prong",
+    "material": "Skull base",
+    "observation": "The partial skull includes its base. No horn or tooth row is listed.",
+    "test": "Document how far the skull extends forward. Check for teeth before comparing it with the skull bearing ear capsules.",
+    "related": [
+      "CMVP-1271947465",
+      "CMVP-1271947504"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947365": {
+    "catalogue": "19519",
+    "case": "prong",
+    "material": "Skull roof",
+    "observation": "A second roof is listed separately, with no side or associated elements recorded.",
+    "test": "Check horn attachment and fracture edges. Do not treat the roof as joining CM 19517 without a fit.",
+    "related": [
+      "CMVP-1271947386",
+      "CMVP-1271947503"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947384": {
+    "catalogue": "19520",
+    "case": "prong",
+    "material": "Back of skull",
+    "observation": "Two pieces from the back of a skull are listed together. Their association is uncertain.",
+    "test": "Check whether they join. Compare preserved landmarks with the better preserved rear of CM 19658.",
+    "related": [
+      "CMVP-1271947504",
+      "CMVP-1271947491"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947512": {
+    "catalogue": "19655",
+    "case": "prong",
+    "material": "Partial skull",
+    "observation": "The preserved part of this skull is unspecified.",
+    "test": "Inventory horn bases, tooth sockets and intact crowns before comparing with either horn-bearing skull.",
+    "related": [
+      "CMVP-1271947503",
+      "CMVP-1271947511"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947504": {
+    "catalogue": "19658",
+    "case": "prong",
+    "material": "Back of skull",
+    "observation": "The rear of the skull is described as well preserved. The description gives no horns or teeth.",
+    "test": "Check the roof and upper jaw for retained attachments. Compare only the preserved regions with CM 19520.",
+    "related": [
+      "CMVP-1271947384",
+      "CMVP-1271947511"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947491": {
+    "catalogue": "19659",
+    "case": "prong",
+    "material": "Braincase",
+    "observation": "The entry identifies a braincase without an associated face or teeth.",
+    "test": "Check the roof margins for horn bases and compare preserved regions with CM 19658.",
+    "related": [
+      "CMVP-1271947504",
+      "CMVP-1271947384"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947465": {
+    "catalogue": "19660",
+    "case": "prong",
+    "material": "Skull base",
+    "observation": "The skull preserves the ear capsules. These are separate from the horn and tooth features in the comparison.",
+    "test": "Record any remaining upper teeth and horn bases. Compare the skull base with CM 19518.",
+    "related": [
+      "CMVP-1271947371",
+      "CMVP-1271947526"
+    ],
+    "extra": "fc"
+  },
+  "CMVP-1271947364": {
+    "catalogue": "19502",
+    "case": "prong",
+    "material": "Articulated foot",
+    "observation": "The toe bone and long foot bone are articulated. No link to a skull is recorded.",
+    "test": "Keep the joint together and document side and proportions. Check field notes for association with teeth or horns.",
+    "related": [
+      "CMVP-1271947366",
+      "CMVP-1271947390",
+      "CMVP-1271947500"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947366": {
+    "catalogue": "19503",
+    "case": "prong",
+    "material": "Partial foot bones",
+    "observation": "Only parts of long foot bones are listed. The comparison of genera uses horns and teeth.",
+    "test": "Separate fragments by end and side. Check for joins before comparing with the larger lot.",
+    "related": [
+      "CMVP-1271947390",
+      "CMVP-1271947364"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947390": {
+    "catalogue": "19504",
+    "case": "prong",
+    "material": "Long foot bones",
+    "observation": "The 19 bones are one lot. Their number does not establish how many animals they represent.",
+    "test": "Separate front and hind foot elements, then record side and maturity. Check for size outliers and shared field tags.",
+    "related": [
+      "CMVP-1271947364",
+      "CMVP-1271947366"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947348": {
+    "catalogue": "19505",
+    "case": "prong",
+    "material": "Shin fragments",
+    "observation": "The partial shin bones have no recorded association with diagnostic head material.",
+    "test": "Sort by end and side. Document any attached ankle bones and retain the field tags for each subset.",
+    "related": [
+      "CMVP-1271947351",
+      "CMVP-1271947401"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947344": {
+    "catalogue": "19508",
+    "case": "prong",
+    "material": "Foot bones",
+    "observation": "The catalogue groups small foot bones together without individual positions.",
+    "test": "Identify each element and side. Test whether ankle bones are also present before comparing with the two named ankle lots.",
+    "related": [
+      "CMVP-1271947351",
+      "CMVP-1271947401"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947387": {
+    "catalogue": "19509",
+    "case": "prong",
+    "material": "Shoulder fragments",
+    "observation": "This lot has 24 shoulder blade fragments. CM 19515 holds another 18 under a separate number.",
+    "test": "Record preserved ends and side. Check for physical joins before counting repeated elements.",
+    "related": [
+      "CMVP-1271947399",
+      "CMVP-1271947356"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947356": {
+    "catalogue": "19510",
+    "case": "prong",
+    "material": "Upper arm fragments",
+    "observation": "Only partial upper arm bones are listed. No skull association is documented.",
+    "test": "Group by end, side and maturity. Compare joint surfaces only where field labels support association.",
+    "related": [
+      "CMVP-1271947387",
+      "CMVP-1271947391"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947380": {
+    "catalogue": "19512",
+    "case": "prong",
+    "material": "Vertebrae",
+    "observation": "The numerous vertebrae have no recorded position along the spine.",
+    "test": "Separate by region and maturity. Keep the two articulated vertebrae in CM 19514 distinct.",
+    "related": [
+      "CMVP-1271947379"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947391": {
+    "catalogue": "19513",
+    "case": "prong",
+    "material": "Forearm fragments",
+    "observation": "Ten ulna fragments are recorded together. The count refers to pieces.",
+    "test": "Document side and repeated ends. Check field notes before associating any elbow with the upper arm lot.",
+    "related": [
+      "CMVP-1271947356"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947379": {
+    "catalogue": "19514",
+    "case": "prong",
+    "material": "Articulated spine",
+    "observation": "Two adjacent vertebrae preserve an association within the spine only.",
+    "test": "Document the joint and spinal region. Look for a field connection to a skull or jaw.",
+    "related": [
+      "CMVP-1271947380"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947399": {
+    "catalogue": "19515",
+    "case": "prong",
+    "material": "Shoulder fragments",
+    "observation": "The lot of 18 shoulder blade fragments is distinct from the 24 under CM 19509.",
+    "test": "Compare socket preservation, side and maturity across the two lots. Keep original labels with each piece.",
+    "related": [
+      "CMVP-1271947387",
+      "CMVP-1271947356"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947382": {
+    "catalogue": "19516",
+    "case": "prong",
+    "material": "Thigh bones",
+    "observation": "The catalogue counts 18 thigh bones under a single number.",
+    "test": "Record side and maturity, test for more than one size class and seek an independent link to diagnostic material.",
+    "related": [
+      "CMVP-1271947348"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947351": {
+    "catalogue": "19521",
+    "case": "prong",
+    "material": "Ankle bones",
+    "observation": "Numerous ankle bones are identified as astragali. No paired heel bones are specified.",
+    "test": "Compare side and joint surfaces with the heel bones. Require field or physical evidence before pairing.",
+    "related": [
+      "CMVP-1271947401",
+      "CMVP-1271947344"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947401": {
+    "catalogue": "19522",
+    "case": "prong",
+    "material": "Heel bones",
+    "observation": "Multiple heel bones are grouped together without a stated link to other ankle elements.",
+    "test": "Check side, maturity and joint dimensions before comparing with CM 19521. Look for original sublabels.",
+    "related": [
+      "CMVP-1271947351",
+      "CMVP-1271947344"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947500": {
+    "catalogue": "19631",
+    "case": "prong",
+    "material": "Associated toes",
+    "observation": "The toe bones are recorded as associated. No other part of the animal is listed.",
+    "test": "Document the digit sequence and test the fit between adjacent bones. Check for a field connection to a larger skeleton.",
+    "related": [
+      "CMVP-1271947364",
+      "CMVP-1271947390"
+    ],
+    "extra": "vp"
+  },
+  "CMVP-1271947493": {
+    "catalogue": "19632",
+    "case": "skinner",
+    "material": "Lower tooth row",
+    "observation": "The right p2–m1 row offers the strongest test. Procranioceras has larger premolars and typically retains an extra enamel fold on lower molars. An open front basin on p4 can occur in both genera.",
+    "test": "Compare p4 proportions and the Palaeomeryx fold on m1 with the opposite side in F:AM 31253. Record wear and crown height.",
+    "related": [
+      "CMVP-1271947484",
+      "CMVP-1271947480"
+    ],
+    "proposal": "Record Procranioceras cf. skinneri as a comparison only. Keep the uncertainty expressed by cf. in the original name."
+  },
+  "CMVP-1271947484": {
+    "catalogue": "19630",
+    "case": "skinner",
+    "material": "Unworn lower molar",
+    "observation": "The unworn right m1 can show the extra enamel fold and crown height. It duplicates the tooth position and side in CM 19632, so it cannot fill a gap in that row.",
+    "test": "Compare both right first molars in the same orientation. Score the Palaeomeryx fold and crown height together, allowing for differences in wear.",
+    "related": [
+      "CMVP-1271947493"
+    ],
+    "proposal": "Keep the tentative comparison with Procranioceras cf. skinneri. Leave the identification open."
+  },
+  "CMVP-1271947480": {
+    "catalogue": "19629",
+    "case": "skinner",
+    "material": "Possible milk tooth",
+    "observation": "The entry questions whether this is an upper milk premolar. The lower p4 and m1 tests do not apply. Frick listed a juvenile upper jaw, F:AM 31260.",
+    "test": "Check tooth position, root resorption and crown pattern against the juvenile upper jaw before comparing genera.",
+    "related": [
+      "CMVP-1271947484",
+      "CMVP-1271947493"
+    ],
+    "proposal": "Keep Cranioceras sp. as recorded. Do not add skinneri from the site list."
+  },
+  "CMVP-1271947489": {
+    "catalogue": "19620",
+    "case": "camel",
+    "material": "Upper tooth row",
+    "observation": "The right P3–M2 overlaps two upper jaws May assigned to different species. For the left side of TMM 31081-543, P3 is 12.1 × 7.9, P4 12.4 × 11.4, M1 18.8 × 17.3 and M2 24.2 × 19.9 mm.",
+    "test": "Measure all four teeth in the same planes. Compare mirrored positions with TMM 31081-543 and the larger form represented by TMM 31081-469.",
+    "related": [
+      "CMVP-1271947477",
+      "CMVP-1271947487"
+    ],
+    "proposal": "Keep Procamelus sp. No species assignment follows from the quarry name."
+  },
+  "CMVP-1271947477": {
+    "catalogue": "19621",
+    "case": "camel",
+    "material": "Upper premolars",
+    "observation": "The right P2–P4 fragment has a probable association for P4. May gives upper P2 as 10.4 × 5.5, P3 as 12.1 × 7.9 and P4 as 12.4 × 11.4 mm for TMM 31081-543.",
+    "test": "Confirm that P4 fits the fragment before using the whole row. Compare P2 and P3 separately if the fit is uncertain.",
+    "related": [
+      "CMVP-1271947489",
+      "CMVP-1271947487"
+    ],
+    "proposal": "Retain the question about the genus and the uncertainty about P4. Leave species open."
+  },
+  "CMVP-1271947487": {
+    "catalogue": "19622",
+    "case": "camel",
+    "material": "Single upper molar",
+    "observation": "Neither position nor side is specified. On May’s TMM 31081-543 alone, M1 measures 18.8 × 17.3 and M2 24.2 × 19.9 mm. Size varies even within one jaw.",
+    "test": "Use the crown outline, roots and contact surfaces to establish M1, M2 or M3 before comparing equivalent teeth.",
+    "related": [
+      "CMVP-1271947489",
+      "CMVP-1271947477"
+    ],
+    "proposal": "Keep the genus in question. No species proposal."
+  },
+  "CMVP-1271946845": {
+    "catalogue": "18877",
+    "case": "beaver",
+    "material": "Side and tooth positions",
+    "observation": "The catalogue gives a right lower m1–m2. Korth lists a left m2–m3. Table 2 has no measurement row for this number. The illustrated left jaw is CM 18876.",
+    "test": "Photograph both faces and the chewing surface with the number visible. Look for a socket behind the last tooth and check where the jaw rises beside the molars.",
+    "related": [
+      "CMVP-1271946855",
+      "CMVP-1271946595",
+      "CMVP-1271946575",
+      "CMVP-1271946852"
+    ],
+    "proposal": "Keep both accounts. Leave the side, molar positions and species unresolved."
+  },
+  "CMVP-1271946855": {
+    "catalogue": "18878",
+    "case": "beaver",
+    "material": "Side only",
+    "observation": "Both accounts give lower p4–m1. The catalogue says left and Korth says right. Table 2 gives p4 at 4.62 × 4.54 mm and incisor width at 3.61 mm. The figured CM 18876 instead has p4 at 4.40 × 3.71 mm and incisor width at 3.34 mm.",
+    "test": "Verify the inked number and orientation. Remeasure the premolar at its base and the incisor if present. Do not use 3.61 mm as a molar measurement.",
+    "related": [
+      "CMVP-1271946845",
+      "CMVP-1271946595",
+      "CMVP-1271946575",
+      "CMVP-1271946852"
+    ],
+    "proposal": "Retain the shared tooth positions. Leave side and species open. Measurements alone cannot establish left or right."
+  },
+  "CMVP-1271940558": {
+    "catalogue": "11748",
+    "case": "frick",
+    "material": "Skull cast",
+    "observation": "Cope’s confertus belongs to Nimravus and the cited material is a left jaw. CM 11747 is a separate gift of copied jaws under Amphicyon frendens.",
+    "test": "Look for an inscription under the cast and compare the 1928 gift list with the separately dated CM 11749. Seek the donor’s original specimen number.",
+    "related": [
+      "CMVP-1271940555",
+      "CMVP-1271940532"
+    ],
+    "proposal": "Keep Amphicyon confertus as written. Set aside F:AM 25400 as a model unless the date changes."
+  },
+  "CMVP-1271956762": {
+    "catalogue": "29216",
+    "case": "flats",
+    "material": "Toothless jaw",
+    "observation": "A search hit in a Spanish paper reads Eliomys on the scan. Wahlert illustrates the lower jaw of Eumys with the mental opening ahead of m1, above mid-height. That feature alone cannot identify the genus.",
+    "test": "Establish which jaw and side survive. If lower, reconstruct tooth positions from sockets, allowing several roots per tooth. Check the incisor socket, mental opening and muscle fossa against the local jaws.",
+    "related": [
+      "CMVP-1271956784",
+      "CMVP-1271956786",
+      "CMVP-1271956807",
+      "CMVP-1271956780"
+    ],
+    "proposal": "Keep Cricetidae sp. and the written classification. No correction to Eumys or Eliomys."
+  },
+  "CMVP-1271973671": {
+    "catalogue": "46622",
+    "case": "coon",
+    "material": "Left upper molar cast",
+    "observation": "The catalogue specifies a left upper molar. Figure 2C–F shows right first and second upper molars separately. A reflected comparison could distinguish tooth position.",
+    "test": "Check the base for a mould number. Compare the outline and cusps with mirror views of M1 and M2 and record a scale.",
+    "related": [
+      "CMVP-1271973704"
+    ],
+    "proposal": "Preserve Procyon ursanus as written. Do not infer a species or a matching model from the neighbouring cast."
+  },
+  "CMVP-1271973704": {
+    "catalogue": "46623",
+    "case": "coon",
+    "material": "Two right tooth casts",
+    "observation": "The jaw and positions are missing. Emmert and Short illustrate an upper P4 and M1 together for USNM 73488 and UF 243697. Neither is linked to this cast.",
+    "test": "Check if the pieces share a base or matching contact facets. Establish upper or lower first, then test whether the premolar and molar are adjacent.",
+    "related": [
+      "CMVP-1271973671"
+    ],
+    "proposal": "Keep the recorded name and both teeth together under this number. Leave their association open."
+  },
+  "CMVP-1271974661": {
+    "catalogue": "47626",
+    "case": "lagny",
+    "material": "Jaw and field label",
+    "observation": "The record questions Camelidae and leaves an unclear character before the lower molars. Titov and Logvynenko illustrate a comparative jaw from Odessa, GIN 1127. It gives no evidence of a camel at Lagny.",
+    "test": "Check the Germain register against 70-3 and both physical labels. Record the tooth positions, chewing surfaces and both faces of the jaw. Compare the rear lobe if a third molar survives.",
+    "related": [
+      "CMVP-1271974634",
+      "CMVP-1271974692",
+      "CMVP-1271974610",
+      "CMVP-1271974674",
+      "CMVP-1271974524",
+      "CMVP-1271974642"
+    ],
+    "proposal": "Keep the family in question and retain the French locality. No exchange with CM 47625 is supported."
+  }
+}

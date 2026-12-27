@@ -1,0 +1,2843 @@
+{
+ "sources": {
+  "camelops.json": [
+   "https://paleobiodb.org/data1.2/taxa/opinions.json?ref_id=96578&show=full&vocab=pbdb",
+   "d8ad67e2bbdc20a8d105cf3b7f96c268a81f2c44b19aaad845386e64ebe4da67"
+  ],
+  "paper.json": [
+   "https://paleobiodb.org/data1.2/refs/list.json?ref_id=96578,31435&show=both&vocab=pbdb",
+   "068b06b2c8f6fe160fc8aa96e239b365843d4356004dd95aa863ade54e61c006"
+  ],
+  "verpro.json": [
+   "https://paleobiodb.org/data1.2/occs/list.json?ref_id=96578&show=class,ident,refattr,rem&vocab=pbdb&limit=3500",
+   "9ef65361a4009e1ff6b473be38a85ddacc1b655034ceaf0c0887996b2da7837b"
+  ],
+  "sitehistory.json": [
+   "https://paleobiodb.org/data1.2/occs/list.json?occ_id=184153,184567,184880,185655,191104,187295,187278,838491&ident=all&show=class,ident,refattr,rem,loc&vocab=pbdb",
+   "32d436a6b55ce3c79b4433be298bbf3ebfa47e9b49bee2bdb30a1597d5dadd85"
+  ],
+  "camesites.json": [
+   "https://paleobiodb.org/data1.2/colls/list.json?coll_id=18034,18088,18124,18216,19185,18116,18337,18205,18132,18361,18260,18414,18217,18256,18134,18336,18334,18430,18443&show=refattr,rem&vocab=pbdb",
+   "80dfaa302d76362c2daf36e20650bcbd35f77b273cf9cead303da9e9780b4973"
+  ],
+  "mintaxa.json": [
+   "https://paleobiodb.org/data1.2/taxa/list.json?base_name=Procamelus&show=attr,parent,full&vocab=pbdb",
+   "01d92b2a7f16d14e38a68fa1eb5d263f56e4b7c8f6877b21fc311aa44d8ee4bf"
+  ],
+  "roc.json": [
+   "https://paleobiodb.org/data1.2/taxa/list.json?base_name=Procyon&show=full,attr&vocab=pbdb",
+   "42c1f12323c47fcb264faf2c806cc2cc72d3fde3ebd0673578453a56a9bc3c2e"
+  ],
+  "ampty.json": [
+   "https://paleobiodb.org/data1.2/taxa/opinions.json?base_name=Amphicyon&show=full&vocab=pbdb",
+   "3bc3b06b4731c54e40e90ad743c33e570edb013fbbab34d03030009253e76627"
+  ],
+  "synonyms.csv": [
+   "https://zenodo.org/api/records/21654811/files/Species_Syn_v2.5.csv/content",
+   "6467d05eef4a45fddf2cab97fcd6dd19aeb1b4da3d70ff6d23e92c99351cdfd4"
+  ]
+ },
+ "published": {
+  "columns": [
+   "family",
+   "genus",
+   "specificEpithet",
+   "taxonRank",
+   "higherClassification",
+   "scientificName",
+   "identificationQualifier",
+   "preparations",
+   "fieldNumber",
+   "eventDate",
+   "verbatimLocality",
+   "recordedBy"
+  ],
+  "empty_fields": [
+   "otherCatalogNumbers",
+   "previousIdentifications",
+   "identificationRemarks",
+   "occurrenceRemarks",
+   "taxonRemarks",
+   "associatedMedia",
+   "associatedReferences"
+  ],
+  "versions": {
+   "4.0": "2016-07-26",
+   "4.1": "2022-12-22",
+   "4.2": "2022-12-23",
+   "4.3": "2023-09-07",
+   "4.4": "2023-12-08",
+   "4.5": "2024-09-25"
+  },
+  "records": {
+   "CMVP-1271928986": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "crucianus",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon crucianus",
+      "",
+      "TOOTH & CALCANEUM",
+      "",
+      "1901",
+      "FRANCE | QUERCY | QUERCY",
+      "EBERHARD FRAAS"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "crucianus",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon crucianus",
+      "",
+      "",
+      "",
+      "1901",
+      "FRANCE | QUERCY | QUERCY",
+      "EBERHARD FRAAS"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "crucianus",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon crucianus",
+      "",
+      "TOOTH & CALCANEUM | cast: NO",
+      "",
+      "1901",
+      "FRANCE | QUERCY | QUERCY",
+      "EBERHARD FRAAS"
+     ]
+    ]
+   ],
+   "CMVP-1271930209": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "",
+      "genus",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon",
+      "sp.",
+      "METAPODIALS",
+      "",
+      "1906",
+      "USA | NEBRASKA | AGATE SPRING QUARRIES",
+      "W H UTTERBACK"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "",
+      "genus",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon",
+      "sp.",
+      "",
+      "",
+      "1906",
+      "USA | NEBRASKA | AGATE SPRING QUARRIES",
+      "W H UTTERBACK"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "",
+      "genus",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon",
+      "sp.",
+      "METAPODIALS | cast: NO",
+      "",
+      "1906",
+      "USA | NEBRASKA | AGATE SPRING QUARRIES",
+      "W H UTTERBACK"
+     ]
+    ]
+   ],
+   "CMVP-1271930879": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "major",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon major",
+      "",
+      "L MAX | Cast",
+      "",
+      "1909",
+      "FRANCE | SANSAN",
+      "PARIS MNH: EXCH"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "major",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon major",
+      "",
+      "",
+      "",
+      "1909",
+      "FRANCE | SANSAN",
+      "PARIS MNH: EXCH"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "major",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon major",
+      "",
+      "L MAX | cast: YES",
+      "",
+      "1909",
+      "FRANCE | SANSAN",
+      "PARIS MNH: EXCH"
+     ]
+    ]
+   ],
+   "CMVP-1271930898": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "palaeolycos",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon palaeolycos",
+      "",
+      "R JAW RAMUS | Cast",
+      "",
+      "1909",
+      "FRANCE | QUERCY | QUERCY",
+      "PARIS MNH: EXCH"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "palaeolycos",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon palaeolycos",
+      "",
+      "",
+      "",
+      "1909",
+      "FRANCE | QUERCY | QUERCY",
+      "PARIS MNH: EXCH"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "palaeolycos",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon palaeolycos",
+      "",
+      "R JAW RAMUS | cast: YES",
+      "",
+      "1909",
+      "FRANCE | QUERCY | QUERCY",
+      "PARIS MNH: EXCH"
+     ]
+    ]
+   ],
+   "CMVP-1271940555": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "frendens",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon frendens",
+      "",
+      "MAX & JAWS WITH M#/ & M/# | Cast",
+      "",
+      "1928",
+      "UNKNOWN",
+      "CHILDS FRICK: GIFT"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "frendens",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon frendens",
+      "",
+      "",
+      "",
+      "1928",
+      "UNKNOWN",
+      "CHILDS FRICK: GIFT"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "frendens",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon frendens",
+      "",
+      "MAX & JAWS WITH M#/ & M/# | cast: YES",
+      "",
+      "1928",
+      "UNKNOWN",
+      "CHILDS FRICK: GIFT"
+     ]
+    ]
+   ],
+   "CMVP-1271940558": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "confertus",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon confertus",
+      "",
+      "SKULL | Cast",
+      "",
+      "1928",
+      "UNKNOWN",
+      "CHILDS FRICK: GIFT"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "confertus",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon confertus",
+      "",
+      "",
+      "",
+      "1928",
+      "UNKNOWN",
+      "CHILDS FRICK: GIFT"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "confertus",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon confertus",
+      "",
+      "SKULL | cast: YES",
+      "",
+      "1928",
+      "UNKNOWN",
+      "CHILDS FRICK: GIFT"
+     ]
+    ]
+   ],
+   "CMVP-1271946845": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Castoridae",
+      "Eucastor",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CASTORIDAE | EUCASTOR",
+      "Eucastor",
+      "sp.",
+      "JAW FRAG, R M/1-M/2",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Castoridae",
+      "Eucastor",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CASTORIDAE | EUCASTOR",
+      "Eucastor",
+      "sp.",
+      "",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Castoridae",
+      "Eucastor",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CASTORIDAE | EUCASTOR",
+      "Eucastor",
+      "sp.",
+      "JAW FRAG, R M/1-M/2 | cast: NO",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ]
+   ],
+   "CMVP-1271946855": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Castoridae",
+      "Eucastor",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CASTORIDAE | EUCASTOR",
+      "Eucastor",
+      "sp.",
+      "JAW, L P/4-M/1",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Castoridae",
+      "Eucastor",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CASTORIDAE | EUCASTOR",
+      "Eucastor",
+      "sp.",
+      "",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Castoridae",
+      "Eucastor",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CASTORIDAE | EUCASTOR",
+      "Eucastor",
+      "sp.",
+      "JAW, L P/4-M/1 | cast: NO",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ]
+   ],
+   "CMVP-1271947489": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS",
+      "Procamelus",
+      "sp.",
+      "R P3/-M2/",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS",
+      "Procamelus",
+      "sp.",
+      "",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS",
+      "Procamelus",
+      "sp.",
+      "R P3/-M2/ | cast: NO",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ]
+   ],
+   "CMVP-1271947477": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS?",
+      "Procamelus",
+      "genus in question",
+      "MAX FRAG, R P2/-P4/ (P4/ PROBABLY ASSOCIATED)",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS?",
+      "Procamelus",
+      "genus in question",
+      "",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS?",
+      "Procamelus",
+      "genus in question",
+      "MAX FRAG, R P2/-P4/ (P4/ PROBABLY ASSOCIATED) | cast: NO",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ]
+   ],
+   "CMVP-1271947487": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS?",
+      "Procamelus",
+      "genus in question",
+      "M#/",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS?",
+      "Procamelus",
+      "genus in question",
+      "",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Camelidae",
+      "Procamelus",
+      "",
+      "genus",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | PROCAMELUS?",
+      "Procamelus",
+      "genus in question",
+      "M#/ | cast: NO",
+      "30/66",
+      "1966-08-31",
+      "USA | NEBRASKA | VERDIGRE QUARRY, ORCHARD",
+      "MARY R DAWSON"
+     ]
+    ]
+   ],
+   "CMVP-1271948130": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Muridae",
+      "Pliomys",
+      "episcopalis",
+      "species",
+      "MAMMALIA | RODENTIA | CRICETIDAE | PLIOMYS",
+      "Pliomys episcopalis",
+      "",
+      "2 M/1",
+      "",
+      "1968",
+      "POLAND | KADZIELNIA IN KIELCA",
+      "KAZIMIERZ KOWALSKI, POLAND: EXCH"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Muridae",
+      "Pliomys",
+      "episcopalis",
+      "species",
+      "MAMMALIA | RODENTIA | CRICETIDAE | PLIOMYS",
+      "Pliomys episcopalis",
+      "",
+      "",
+      "",
+      "1968",
+      "POLAND | KADZIELNIA IN KIELCA",
+      "KAZIMIERZ KOWALSKI, POLAND: EXCH"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Muridae",
+      "Pliomys",
+      "episcopalis",
+      "species",
+      "MAMMALIA | RODENTIA | CRICETIDAE | PLIOMYS",
+      "Pliomys episcopalis",
+      "",
+      "2 M/1 | cast: NO",
+      "",
+      "1968",
+      "POLAND | KADZIELNIA IN KIELCA",
+      "KAZIMIERZ KOWALSKI, POLAND: EXCH"
+     ]
+    ]
+   ],
+   "CMVP-1271956762": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Cricetidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | RODENTIA | CRICETIDAE | ELIMYS",
+      "Cricetidae",
+      "sp.",
+      "JAW EDENTULOUS",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Cricetidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | RODENTIA | CRICETIDAE | ELIMYS",
+      "Cricetidae",
+      "sp.",
+      "",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Cricetidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | RODENTIA | CRICETIDAE | ELIMYS",
+      "Cricetidae",
+      "sp.",
+      "JAW EDENTULOUS | cast: NO",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ]
+   ],
+   "CMVP-1271956784": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "R M/1-M/3",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "R M/1-M/3 | cast: NO",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ]
+   ],
+   "CMVP-1271956786": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "L M/1-M/3",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "L M/1-M/3 | cast: NO",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ]
+   ],
+   "CMVP-1271956772": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Eomyidae",
+      "Paradjidaumo",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | EOMYIDAE | PARADJIDAUMO",
+      "Paradjidaumo",
+      "sp.",
+      "L M/1-M/2",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Eomyidae",
+      "Paradjidaumo",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | EOMYIDAE | PARADJIDAUMO",
+      "Paradjidaumo",
+      "sp.",
+      "",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Eomyidae",
+      "Paradjidaumo",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | EOMYIDAE | PARADJIDAUMO",
+      "Paradjidaumo",
+      "sp.",
+      "L M/1-M/2 | cast: NO",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ]
+   ],
+   "CMVP-1271956780": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Eomyidae",
+      "Paradjidaumo",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | EOMYIDAE | PARADJIDAUMO",
+      "Paradjidaumo",
+      "sp.",
+      "R P/4-M/3",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Eomyidae",
+      "Paradjidaumo",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | EOMYIDAE | PARADJIDAUMO",
+      "Paradjidaumo",
+      "sp.",
+      "",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Eomyidae",
+      "Paradjidaumo",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | EOMYIDAE | PARADJIDAUMO",
+      "Paradjidaumo",
+      "sp.",
+      "R P/4-M/3 | cast: NO",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ]
+   ],
+   "CMVP-1271956807": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "L M/1-M/3",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Cricetidae",
+      "Eumys",
+      "",
+      "genus",
+      "MAMMALIA | RODENTIA | CRICETIDAE | EUMYS",
+      "Eumys",
+      "sp.",
+      "L M/1-M/3 | cast: NO",
+      "",
+      "1974",
+      "USA | COLORADO | FLATS",
+      "JOHN F SUTTON"
+     ]
+    ]
+   ],
+   "CMVP-1271961670": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "intermedius cf",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon intermedius cf",
+      "",
+      "3 CANINES, 6 ISOLATED TEETH | Cast",
+      "",
+      "",
+      "USA | TEXAS | GARVIN GULLEY",
+      "TEXAS A & M; FRANCIS"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "intermedius cf",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon intermedius cf",
+      "",
+      "",
+      "",
+      "",
+      "USA | TEXAS | GARVIN GULLEY",
+      "TEXAS A & M; FRANCIS"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Canidae",
+      "Amphicyon",
+      "intermedius cf",
+      "species",
+      "MAMMALIA | CARNIVORA | AMPHICYONIDAE | AMPHICYON",
+      "Amphicyon intermedius cf",
+      "",
+      "3 CANINES, 6 ISOLATED TEETH | cast: YES",
+      "",
+      "",
+      "USA | TEXAS | GARVIN GULLEY",
+      "TEXAS A & M; FRANCIS"
+     ]
+    ]
+   ],
+   "CMVP-1271973671": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Procyonidae",
+      "Procyon",
+      "ursanus",
+      "species",
+      "MAMMALIA | CARNIVORA | PROCYONIDAE | PROCYON",
+      "Procyon ursanus",
+      "",
+      "L M#/ | Cast",
+      "",
+      "",
+      "UNKNOWN",
+      ""
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Procyonidae",
+      "Procyon",
+      "ursanus",
+      "species",
+      "MAMMALIA | CARNIVORA | PROCYONIDAE | PROCYON",
+      "Procyon ursanus",
+      "",
+      "",
+      "",
+      "",
+      "UNKNOWN",
+      ""
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Procyonidae",
+      "Procyon",
+      "ursanus",
+      "species",
+      "MAMMALIA | CARNIVORA | PROCYONIDAE | PROCYON",
+      "Procyon ursanus",
+      "",
+      "L M#/ | cast: YES",
+      "",
+      "",
+      "UNKNOWN",
+      ""
+     ]
+    ]
+   ],
+   "CMVP-1271973704": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Procyonidae",
+      "Procyon",
+      "ursanus",
+      "species",
+      "MAMMALIA | CARNIVORA | PROCYONIDAE | PROCYON",
+      "Procyon ursanus",
+      "",
+      "R PREMOLAR & MOLAR | Cast",
+      "",
+      "",
+      "UNKNOWN",
+      ""
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Procyonidae",
+      "Procyon",
+      "ursanus",
+      "species",
+      "MAMMALIA | CARNIVORA | PROCYONIDAE | PROCYON",
+      "Procyon ursanus",
+      "",
+      "",
+      "",
+      "",
+      "UNKNOWN",
+      ""
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Procyonidae",
+      "Procyon",
+      "ursanus",
+      "species",
+      "MAMMALIA | CARNIVORA | PROCYONIDAE | PROCYON",
+      "Procyon ursanus",
+      "",
+      "R PREMOLAR & MOLAR | cast: YES",
+      "",
+      "",
+      "UNKNOWN",
+      ""
+     ]
+    ]
+   ],
+   "CMVP-1271974634": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Camelidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | CAMELID",
+      "Camelidae",
+      "sp.",
+      "JAW WITH 2 M/#",
+      "57-5",
+      "1987-08-25",
+      "USA | NEBRASKA | CRAWFORD",
+      "GERMAIN COLLECTION"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Camelidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | CAMELID",
+      "Camelidae",
+      "sp.",
+      "",
+      "57-5",
+      "1987-08-25",
+      "USA | NEBRASKA | CRAWFORD",
+      "GERMAIN COLLECTION"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Camelidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE | CAMELID",
+      "Camelidae",
+      "sp.",
+      "JAW WITH 2 M/# | cast: NO",
+      "57-5",
+      "1987-08-25",
+      "USA | NEBRASKA | CRAWFORD",
+      "GERMAIN COLLECTION"
+     ]
+    ]
+   ],
+   "CMVP-1271974661": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Camelidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE? | CAMELID?",
+      "Camelidae",
+      "genus in question",
+      "JAW WITH 2 _ M/#",
+      "70-3",
+      "1987-08-25",
+      "FRANCE | SEINE ET MARNE | DILLUVIUM OF LAGNY, BALLASTIERE MAUREL",
+      "GERMAIN COLLECTION"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Camelidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE? | CAMELID?",
+      "Camelidae",
+      "genus in question",
+      "",
+      "70-3",
+      "1987-08-25",
+      "FRANCE | SEINE ET MARNE | DILLUVIUM OF LAGNY, BALLASTIERE MAUREL",
+      "GERMAIN COLLECTION"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Camelidae",
+      "",
+      "",
+      "family",
+      "MAMMALIA | ARTIODACTYLA | CAMELIDAE? | CAMELID?",
+      "Camelidae",
+      "genus in question",
+      "JAW WITH 2 _ M/# | cast: NO",
+      "70-3",
+      "1987-08-25",
+      "FRANCE | SEINE ET MARNE | DILLUVIUM OF LAGNY, BALLASTIERE MAUREL",
+      "GERMAIN COLLECTION"
+     ]
+    ]
+   ],
+   "CMVP-1271974676": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Equidae",
+      "Mesohippus",
+      "",
+      "genus",
+      "MAMMALIA | PERISSODACTYLA | EQUIDAE | MESOHIPPUS",
+      "Mesohippus",
+      "sp.",
+      "JAW WITH TEETH",
+      "57-4",
+      "1987-08-25",
+      "USA | NEBRASKA | CRAWFORD",
+      "GERMAIN COLLECTION"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Equidae",
+      "Mesohippus",
+      "",
+      "genus",
+      "MAMMALIA | PERISSODACTYLA | EQUIDAE | MESOHIPPUS",
+      "Mesohippus",
+      "sp.",
+      "",
+      "57-4",
+      "1987-08-25",
+      "USA | NEBRASKA | CRAWFORD",
+      "GERMAIN COLLECTION"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Equidae",
+      "Mesohippus",
+      "",
+      "genus",
+      "MAMMALIA | PERISSODACTYLA | EQUIDAE | MESOHIPPUS",
+      "Mesohippus",
+      "sp.",
+      "JAW WITH TEETH | cast: NO",
+      "57-4",
+      "1987-08-25",
+      "USA | NEBRASKA | CRAWFORD",
+      "GERMAIN COLLECTION"
+     ]
+    ]
+   ],
+   "CMVP-1271974684": [
+    [
+     [
+      "4.0"
+     ],
+     [
+      "Equidae",
+      "Mesohippus",
+      "",
+      "genus",
+      "MAMMALIA | PERISSODACTYLA | EQUIDAE | MESOHIPPUS",
+      "Mesohippus",
+      "sp.",
+      "JAW WITH TEETH",
+      "57-6",
+      "1987-08-25",
+      "USA | NEBRASKA | CHADRON",
+      "GERMAIN COLLECTION"
+     ]
+    ],
+    [
+     [
+      "4.1",
+      "4.2"
+     ],
+     [
+      "Equidae",
+      "Mesohippus",
+      "",
+      "genus",
+      "MAMMALIA | PERISSODACTYLA | EQUIDAE | MESOHIPPUS",
+      "Mesohippus",
+      "sp.",
+      "",
+      "57-6",
+      "1987-08-25",
+      "USA | NEBRASKA | CHADRON",
+      "GERMAIN COLLECTION"
+     ]
+    ],
+    [
+     [
+      "4.3",
+      "4.4",
+      "4.5"
+     ],
+     [
+      "Equidae",
+      "Mesohippus",
+      "",
+      "genus",
+      "MAMMALIA | PERISSODACTYLA | EQUIDAE | MESOHIPPUS",
+      "Mesohippus",
+      "sp.",
+      "JAW WITH TEETH | cast: NO",
+      "57-6",
+      "1987-08-25",
+      "USA | NEBRASKA | CHADRON",
+      "GERMAIN COLLECTION"
+     ]
+    ]
+   ]
+  }
+ },
+ "mammals": {
+  "rows": 66616,
+  "procyon": {
+   "Lycalopex gymnocerca": 1,
+   "Procyon cancrivorus": 23,
+   "Procyon lotor": 76,
+   "Procyon pygmaeus": 1
+  },
+  "hits": {
+   "ursanus": 0,
+   "Procyon ursanus": 0,
+   "Elimys": 0,
+   "Amphicyon confertus": 0
+  },
+  "release": "2.5",
+  "file": "Species_Syn_v2.5.csv"
+ },
+ "opinions": [
+  {
+   "opinion_no": "1030821",
+   "taxon_name": "Aepycamelus",
+   "status": "belongs to",
+   "parent_name": "Lamini",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "190",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030837",
+   "taxon_name": "Blancocamelus",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030811",
+   "taxon_name": "Procamelus",
+   "status": "belongs to",
+   "parent_name": "Camelini",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030828",
+   "taxon_name": "Aepycamelus bradyi",
+   "status": "belongs to",
+   "parent_name": "Aepycamelus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "205",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030822",
+   "taxon_name": "Alticamelus",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "190",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030826",
+   "taxon_name": "Alticamelus alexandrae",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus giraffinus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "192",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030823",
+   "taxon_name": "Aepycamelus giraffinus",
+   "status": "belongs to",
+   "parent_name": "Aepycamelus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "192",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030818",
+   "taxon_name": "Alticamelus leptocolon",
+   "status": "subjective synonym of",
+   "parent_name": "Procamelus occidentalis",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030834",
+   "taxon_name": "Honeycamelus priscus",
+   "status": "belongs to",
+   "parent_name": "Honeycamelus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "213",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030824",
+   "taxon_name": "Alticamelus procerus",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus giraffinus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "192",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030827",
+   "taxon_name": "Alticamelus stocki",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus giraffinus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "192",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030829",
+   "taxon_name": "Aepycamelus major",
+   "status": "belongs to",
+   "parent_name": "Aepycamelus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "206",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030831",
+   "taxon_name": "Blancocamelus meadei",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus major",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "207",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030830",
+   "taxon_name": "Leptotylopus percelsus",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus major",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "206",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030832",
+   "taxon_name": "Megatylopus primaevus",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus major",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "207",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030835",
+   "taxon_name": "Alticamelus altus",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus giraffinus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "192",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030819",
+   "taxon_name": "Procamelus dakotensis",
+   "status": "subjective synonym of",
+   "parent_name": "Procamelus occidentalis",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030825",
+   "taxon_name": "Procamelus elrodi",
+   "status": "subjective synonym of",
+   "parent_name": "Aepycamelus giraffinus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "192",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030814",
+   "taxon_name": "Procamelus gracilis",
+   "status": "subjective synonym of",
+   "parent_name": "Procamelus occidentalis",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030817",
+   "taxon_name": "Procamelus grandis",
+   "status": "subjective synonym of",
+   "parent_name": "Procamelus occidentalis",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030816",
+   "taxon_name": "Procamelus madisonius",
+   "status": "subjective synonym of",
+   "parent_name": "Procamelus occidentalis",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030812",
+   "taxon_name": "Procamelus occidentalis",
+   "status": "belongs to",
+   "parent_name": "Procamelus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030813",
+   "taxon_name": "Procamelus robustus",
+   "status": "subjective synonym of",
+   "parent_name": "Procamelus occidentalis",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030815",
+   "taxon_name": "Auchenia virginiensis",
+   "status": "subjective synonym of",
+   "parent_name": "Procamelus occidentalis",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "181",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030820",
+   "taxon_name": "Procamelus webbi",
+   "status": "belongs to",
+   "parent_name": "Procamelus",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "186",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "1030833",
+   "taxon_name": "Honeycamelus",
+   "status": "belongs to",
+   "parent_name": "Camelinae",
+   "author": "Prothero et al.",
+   "pubyr": "2026",
+   "pages": "213",
+   "reference_no": "96578"
+  },
+  {
+   "opinion_no": "968289",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Amphicyoninae",
+   "author": "van der Hoek et al.",
+   "pubyr": "2022",
+   "pages": "",
+   "reference_no": "88858"
+  },
+  {
+   "opinion_no": "1016154",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Amphicyonidae",
+   "author": "Eshelman et al.",
+   "pubyr": "2026",
+   "pages": "108",
+   "reference_no": "94744"
+  },
+  {
+   "opinion_no": "923655",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Amphicyonini",
+   "author": "Morales et al.",
+   "pubyr": "2021",
+   "pages": "",
+   "reference_no": "84748"
+  },
+  {
+   "opinion_no": "474703",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Amphicyonidae",
+   "author": "Werdelin and Peigne",
+   "pubyr": "2010",
+   "pages": "605",
+   "reference_no": "47339"
+  },
+  {
+   "opinion_no": "167484",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Amphicyoninae",
+   "author": "Sach and Heizmann",
+   "pubyr": "2001",
+   "pages": "28",
+   "reference_no": "23602"
+  },
+  {
+   "opinion_no": "94016",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Amphicyoninae",
+   "author": "Hunt",
+   "pubyr": "1998",
+   "pages": "213",
+   "reference_no": "1977"
+  },
+  {
+   "opinion_no": "41517",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Amphicyonidae",
+   "author": "Carroll",
+   "pubyr": "1988",
+   "pages": "",
+   "reference_no": "4783"
+  },
+  {
+   "opinion_no": "968346",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Canidae",
+   "author": "Kuss",
+   "pubyr": "1965",
+   "pages": "22",
+   "reference_no": "88968"
+  },
+  {
+   "opinion_no": "948395",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Canidae",
+   "author": "Rovereto",
+   "pubyr": "1914",
+   "pages": "150",
+   "reference_no": "63683"
+  },
+  {
+   "opinion_no": "1031865",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Canidae",
+   "author": "Cope",
+   "pubyr": "1883",
+   "pages": "236",
+   "reference_no": "53562"
+  },
+  {
+   "opinion_no": "936805",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Carnivora",
+   "author": "Lydekker",
+   "pubyr": "1876",
+   "pages": "",
+   "reference_no": "86178"
+  },
+  {
+   "opinion_no": "932455",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Canidae",
+   "author": "Bourguignat",
+   "pubyr": "1875",
+   "pages": "",
+   "reference_no": "85616"
+  },
+  {
+   "opinion_no": "45013",
+   "taxon_name": "Amphicyon",
+   "status": "belongs to",
+   "parent_name": "Amphicyonidae",
+   "author": "Lartet",
+   "pubyr": "1836",
+   "pages": "",
+   "reference_no": "6294"
+  }
+ ],
+ "collections": [
+  {
+   "collection_no": "18034",
+   "collection_name": "Arnett"
+  },
+  {
+   "collection_no": "18088",
+   "collection_name": "Capps/George Neu/Pratt Pitts"
+  },
+  {
+   "collection_no": "18116",
+   "collection_name": "Dawson Pit"
+  },
+  {
+   "collection_no": "18124",
+   "collection_name": "Devil's Gulch Horse Quarry"
+  },
+  {
+   "collection_no": "18132",
+   "collection_name": "Dutch Creek (Devil's Gulch)"
+  },
+  {
+   "collection_no": "18134",
+   "collection_name": "East Clayton Quarry"
+  },
+  {
+   "collection_no": "18205",
+   "collection_name": "Horse Thief Canyon No. 3"
+  },
+  {
+   "collection_no": "18216",
+   "collection_name": "Jones Canyon"
+  },
+  {
+   "collection_no": "18217",
+   "collection_name": "June Quarry"
+  },
+  {
+   "collection_no": "18256",
+   "collection_name": "Mensinger Quarry"
+  },
+  {
+   "collection_no": "18260",
+   "collection_name": "Midway Quarry"
+  },
+  {
+   "collection_no": "18334",
+   "collection_name": "Quinn Mastodon Quarry"
+  },
+  {
+   "collection_no": "18336",
+   "collection_name": "Quinn Rhino Quarries"
+  },
+  {
+   "collection_no": "18337",
+   "collection_name": "Rattlesnake Gulch Quarry"
+  },
+  {
+   "collection_no": "18361",
+   "collection_name": "Sawyer Quarry"
+  },
+  {
+   "collection_no": "18414",
+   "collection_name": "Swallow Quarry"
+  },
+  {
+   "collection_no": "18430",
+   "collection_name": "Turtle Canyon"
+  },
+  {
+   "collection_no": "18443",
+   "collection_name": "Verdigre Quarry"
+  },
+  {
+   "collection_no": "19185",
+   "collection_name": "UCMP V-3310, Black Hawk Ranch"
+  }
+ ],
+ "chapter": [
+  {
+   "occurrence_no": "183447",
+   "reid_no": "43580",
+   "collection_no": "17908",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Hemingfordian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "184153",
+   "reid_no": "43588",
+   "collection_no": "18034",
+   "identified_name": "Procamelus webbi",
+   "accepted_name": "Procamelus webbi",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Hemphillian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "184467",
+   "reid_no": "43583",
+   "collection_no": "18077",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": "Clarendonian"
+  },
+  {
+   "occurrence_no": "184567",
+   "reid_no": "43587",
+   "collection_no": "18088",
+   "identified_name": "Procamelus webbi",
+   "accepted_name": "Procamelus webbi",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Hemphillian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "184880",
+   "reid_no": "43590",
+   "collection_no": "18124",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "185655",
+   "reid_no": "43589",
+   "collection_no": "18216",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "186416",
+   "reid_no": "43585",
+   "collection_no": "18301",
+   "identified_name": "Aepycamelus major",
+   "accepted_name": "Aepycamelus major",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "189671",
+   "reid_no": "43586",
+   "collection_no": "18894",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "190308",
+   "reid_no": "43582",
+   "collection_no": "19022",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Miocene",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "191104",
+   "reid_no": "43617",
+   "collection_no": "19185",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "191406",
+   "reid_no": "43584",
+   "collection_no": "19287",
+   "identified_name": "Aepycamelus bradyi",
+   "accepted_name": "Aepycamelus bradyi",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "192273",
+   "reid_no": "43581",
+   "collection_no": "19510",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081370",
+   "reid_no": "",
+   "collection_no": "18203",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081371",
+   "reid_no": "",
+   "collection_no": "17955",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Early Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081372",
+   "reid_no": "",
+   "collection_no": "17905",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Early Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081373",
+   "reid_no": "",
+   "collection_no": "18989",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081374",
+   "reid_no": "",
+   "collection_no": "18260",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081375",
+   "reid_no": "",
+   "collection_no": "18336",
+   "identified_name": "Aepycamelus bradyi",
+   "accepted_name": "Aepycamelus bradyi",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081376",
+   "reid_no": "",
+   "collection_no": "18155",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081377",
+   "reid_no": "",
+   "collection_no": "18465",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081395",
+   "reid_no": "",
+   "collection_no": "18352",
+   "identified_name": "Aepycamelus bradyi",
+   "accepted_name": "Aepycamelus bradyi",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": "Hemphillian"
+  },
+  {
+   "occurrence_no": "2081397",
+   "reid_no": "",
+   "collection_no": "19548",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081398",
+   "reid_no": "",
+   "collection_no": "19364",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081399",
+   "reid_no": "",
+   "collection_no": "19432",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081400",
+   "reid_no": "",
+   "collection_no": "19366",
+   "identified_name": "Aepycamelus giraffinus",
+   "accepted_name": "Aepycamelus giraffinus",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081401",
+   "reid_no": "",
+   "collection_no": "18116",
+   "identified_name": "Procamelus webbi",
+   "accepted_name": "Procamelus webbi",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Hemphillian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081402",
+   "reid_no": "",
+   "collection_no": "18337",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081403",
+   "reid_no": "",
+   "collection_no": "18205",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081404",
+   "reid_no": "",
+   "collection_no": "18132",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081405",
+   "reid_no": "",
+   "collection_no": "18361",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081406",
+   "reid_no": "",
+   "collection_no": "18260",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081407",
+   "reid_no": "",
+   "collection_no": "18414",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081408",
+   "reid_no": "",
+   "collection_no": "18217",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081409",
+   "reid_no": "",
+   "collection_no": "18256",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": "Hemphillian"
+  },
+  {
+   "occurrence_no": "2081410",
+   "reid_no": "",
+   "collection_no": "18134",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": "Hemphillian"
+  },
+  {
+   "occurrence_no": "2081411",
+   "reid_no": "",
+   "collection_no": "18336",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081412",
+   "reid_no": "",
+   "collection_no": "18334",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "2081413",
+   "reid_no": "",
+   "collection_no": "18430",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  }
+ ],
+ "history": [
+  {
+   "occurrence_no": "184153",
+   "reid_no": "",
+   "collection_no": "18034",
+   "identified_name": "Procamelus sp.",
+   "accepted_name": "Procamelus",
+   "ref_author": "Schultz",
+   "ref_pubyr": "1990",
+   "reference_no": "6208",
+   "early_interval": "Hemphillian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "184153",
+   "reid_no": "43588",
+   "collection_no": "18034",
+   "identified_name": "Procamelus webbi",
+   "accepted_name": "Procamelus webbi",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Hemphillian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "184567",
+   "reid_no": "",
+   "collection_no": "18088",
+   "identified_name": "Procamelus sp.",
+   "accepted_name": "Procamelus",
+   "ref_author": "Schultz",
+   "ref_pubyr": "1990",
+   "reference_no": "6208",
+   "early_interval": "Hemphillian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "184567",
+   "reid_no": "43587",
+   "collection_no": "18088",
+   "identified_name": "Procamelus webbi",
+   "accepted_name": "Procamelus webbi",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Hemphillian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "184880",
+   "reid_no": "",
+   "collection_no": "18124",
+   "identified_name": "Procamelus sp.",
+   "accepted_name": "Procamelus",
+   "ref_author": "Skinner and Johnson",
+   "ref_pubyr": "1984",
+   "reference_no": "6193",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "184880",
+   "reid_no": "43590",
+   "collection_no": "18124",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "185655",
+   "reid_no": "",
+   "collection_no": "18216",
+   "identified_name": "Procamelus sp.",
+   "accepted_name": "Procamelus",
+   "ref_author": "Skinner",
+   "ref_pubyr": "1968",
+   "reference_no": "3173",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "185655",
+   "reid_no": "5796",
+   "collection_no": "18216",
+   "identified_name": "Camelidae indet.",
+   "accepted_name": "Camelidae",
+   "ref_author": "Alroy",
+   "ref_pubyr": "2002",
+   "reference_no": "6294",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "185655",
+   "reid_no": "43589",
+   "collection_no": "18216",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "187278",
+   "reid_no": "",
+   "collection_no": "18443",
+   "identified_name": "Eucastor sp.",
+   "accepted_name": "Eucastor",
+   "ref_author": "Voorhies",
+   "ref_pubyr": "1969",
+   "reference_no": "5714",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "187278",
+   "reid_no": "22589",
+   "collection_no": "18443",
+   "identified_name": "Eucastor tortus",
+   "accepted_name": "Eucastor tortus",
+   "ref_author": "Korth",
+   "ref_pubyr": "2008",
+   "reference_no": "31435",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "187295",
+   "reid_no": "",
+   "collection_no": "18443",
+   "identified_name": "Procamelus cf. grandis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Voorhies",
+   "ref_pubyr": "1969",
+   "reference_no": "5714",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "191104",
+   "reid_no": "",
+   "collection_no": "19185",
+   "identified_name": "Procamelus cf. grandis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Richey",
+   "ref_pubyr": "1948",
+   "reference_no": "2902",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "191104",
+   "reid_no": "43617",
+   "collection_no": "19185",
+   "identified_name": "Procamelus occidentalis",
+   "accepted_name": "Procamelus occidentalis",
+   "ref_author": "Prothero et al.",
+   "ref_pubyr": "2026",
+   "reference_no": "96578",
+   "early_interval": "Clarendonian",
+   "late_interval": ""
+  },
+  {
+   "occurrence_no": "838491",
+   "reid_no": "",
+   "collection_no": "18443",
+   "identified_name": "Prodipoides burgensis",
+   "accepted_name": "Prodipoides burgensis",
+   "ref_author": "Korth",
+   "ref_pubyr": "2008",
+   "reference_no": "31435",
+   "early_interval": "Barstovian",
+   "late_interval": ""
+  }
+ ],
+ "refs": [
+  {
+   "reference_no": "31435",
+   "reftitle": "Cranial morphology, systematics and succession of beavers from the middle Miocene Valentine Formation of Nebraska, USA",
+   "pubyr": "2008",
+   "firstpage": "169",
+   "lastpage": "182"
+  },
+  {
+   "reference_no": "96578",
+   "reftitle": "Aepycamelus, Procamelus, and the divergence of the Tribes Camelini\nand Lamini (Artiodactyla: Camelidae)",
+   "pubyr": "2026",
+   "firstpage": "179",
+   "lastpage": "220"
+  }
+ ],
+ "procyon": [
+  {
+   "taxon_no": "41262",
+   "taxon_name": "Procyon",
+   "accepted_name": "Procyon"
+  },
+  {
+   "taxon_no": "50732",
+   "taxon_name": "Procyon rexroadensis",
+   "accepted_name": "Procyon rexroadensis"
+  },
+  {
+   "taxon_no": "374813",
+   "taxon_name": "Procyon (Procyon)",
+   "accepted_name": "Procyon (Procyon)"
+  },
+  {
+   "taxon_no": "50729",
+   "taxon_name": "Procyon lotor",
+   "accepted_name": "Procyon lotor"
+  },
+  {
+   "taxon_no": "50730",
+   "taxon_name": "Procyon nanus",
+   "accepted_name": "Procyon lotor"
+  },
+  {
+   "taxon_no": "50731",
+   "taxon_name": "Procyon priscus",
+   "accepted_name": "Procyon lotor"
+  },
+  {
+   "taxon_no": "50733",
+   "taxon_name": "Procyon simus",
+   "accepted_name": "Procyon lotor"
+  },
+  {
+   "taxon_no": "206222",
+   "taxon_name": "Lotor",
+   "accepted_name": "Procyon"
+  },
+  {
+   "taxon_no": "501208",
+   "taxon_name": "Procyon megalokolos",
+   "accepted_name": "Procyon megalokolos"
+  },
+  {
+   "taxon_no": "475122",
+   "taxon_name": "Procyon gymnocercus",
+   "accepted_name": "Procyon gymnocercus"
+  },
+  {
+   "taxon_no": "232926",
+   "taxon_name": "Procyon cancrivorus",
+   "accepted_name": "Procyon cancrivorus"
+  },
+  {
+   "taxon_no": "501206",
+   "taxon_name": "Procyon gipsoni",
+   "accepted_name": "Procyon gipsoni"
+  },
+  {
+   "taxon_no": "374812",
+   "taxon_name": "Procyon (Euprocyon)",
+   "accepted_name": "Procyon (Euprocyon)"
+  }
+ ],
+ "webbi": [
+  {
+   "taxon_no": "527268",
+   "taxon_name": "Procamelus webbi",
+   "type_specimen": "F:AM 38223",
+   "type_body_part": "skull"
+  }
+ ]
+}

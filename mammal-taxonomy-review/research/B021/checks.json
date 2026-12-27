@@ -1,0 +1,127 @@
+{
+  "CMVP-1271947489": {
+    "cat": "19620",
+    "case": "camel",
+    "material": "Right upper third premolar through second molar",
+    "finding": "This entry and CM 19621 both include a right upper third premolar (P3). If these are two distinct permanent P3s and both labels are correct, they came from at least two animals. Treating the two rows as one would duplicate a tooth.",
+    "follow": "Compare the two P3s independently. Keep the species open and leave the individual count blank.",
+    "need": "Photograph both numbered P3s at the same scale. Check that each is a permanent right upper tooth. Compare the outline, wear and enamel crescent on the side facing the tongue.",
+    "related": [
+      "CMVP-1271947477",
+      "CMVP-1271947487"
+    ]
+  },
+  "CMVP-1271947477": {
+    "cat": "19621",
+    "case": "camel",
+    "material": "Right upper second through fourth premolars",
+    "finding": "P3 overlaps the row listed for CM 19620, even if the fourth premolar does not belong with this fragment. The two rows cannot safely be used as a single P2–M2 series.",
+    "follow": "Keep this fragment separate and preserve both the uncertain genus and the tentative association of P4.",
+    "need": "Check how P3 sits in this fragment. If P4 is loose, compare its root, contact surface and wear before including it in any row measurement.",
+    "related": [
+      "CMVP-1271947489",
+      "CMVP-1271947487"
+    ]
+  },
+  "CMVP-1271947487": {
+    "cat": "19622",
+    "case": "camel",
+    "material": "Upper molar of unknown side and position",
+    "finding": "This record gives no side or molar number. It cannot extend either premolar row or establish a third animal. The museum release supplies no link to an individual, and the county index does not verify this specimen.",
+    "follow": "Keep the upper molar separate. Retain the question about the genus and leave the species open.",
+    "need": "Establish side and molar position from the crown, roots and contact facets. Compare with the two numbered molars of CM 19620 only after identifying the tooth position.",
+    "related": [
+      "CMVP-1271947489",
+      "CMVP-1271947477"
+    ]
+  },
+  "CMVP-1271946845": {
+    "cat": "18877",
+    "case": "beaver",
+    "material": "Two lower molars on a fragment",
+    "finding": "Both descriptions include the second molar. In the catalogue it is the back tooth of a right pair. In the paper it is the front tooth of a left pair. A side correction alone cannot reconcile those two positions.",
+    "follow": "Track side and tooth position as two separate questions. Keep the catalogue and published readings together.",
+    "need": "Photograph both faces and the chewing surface with the number visible. Look behind the back tooth for a third molar socket. If that edge is broken, record the break and leave the position open.",
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271946855",
+      "CMVP-1271947506"
+    ]
+  },
+  "CMVP-1271946855": {
+    "cat": "18878",
+    "case": "beaver",
+    "material": "Fourth lower premolar and first molar",
+    "finding": "Both sources give the same teeth. Changing only the two disputed sides would reconcile this entry. But neither control supports reversing all sides, and the printed tooth measurements do not establish left or right.",
+    "follow": "Record agreement on p4–m1. Keep side open independently of the outcome for CM 18877.",
+    "need": "Look for the small opening (mental foramen) in front of the tooth row, if that part survives. Photograph both faces with the label and compare with the left CM 18876 and the published premolar dimensions.",
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271947506"
+    ]
+  },
+  "CMVP-1271940558": {
+    "cat": "11748",
+    "case": "frick",
+    "material": "Skull cast labelled Amphicyon confertus",
+    "finding": "Matthew illustrated a skull as Tomarctus confertus in 1924. Wang and colleagues identified that same skull, AMNH 18253, as Microtomarctus conferta, a canid. The published skull is a comparison specimen. The name-bearing specimen is a different lower jaw, AMNH 17203.",
+    "follow": "Put the earlier family proposal on hold. Record AMNH 18253 as a possible model only. Keep the original name and both family entries.",
+    "need": "Look for 18253 or a mould number on the base and in the Frick gift register. Compare the broken snout, missing cheek arches and preserved upper P3–M2 with all three views in figure 17.",
+    "related": [
+      "CMVP-1271940552",
+      "CMVP-1271940555"
+    ]
+  },
+  "CMVP-1271956762": {
+    "cat": "29216",
+    "case": "flats",
+    "material": "Toothless jaw from Flats, Colorado",
+    "finding": "In 63 Colorado Oligocene records filed under Cricetidae, 60 name Eumys and three stop at family. In the regional index, seven occurrences include Eumys, Scottimus and Wilsoneumys. Family and age alone leave several possibilities.",
+    "follow": "Treat Eumys as a possible reading of the label only. Preserve ELIMYS in the classification and the empty genus field.",
+    "need": "Check the 1974 Sutton slip against the three Flats tooth rows. Record surviving sockets, the small opening toward the front and the outline of the ascending jaw before proposing a genus.",
+    "related": [
+      "CMVP-1271956784",
+      "CMVP-1271956786",
+      "CMVP-1271956807"
+    ]
+  },
+  "CMVP-1271973671": {
+    "cat": "46622",
+    "case": "coon",
+    "material": "Cast of a left upper molar",
+    "finding": "The study correctly separated 64 of 66 specimens using the first upper molar and 56 of 66 using the second. The Carnegie record gives no molar number, so the two comparisons need to stay separate.",
+    "follow": "Record position as unknown. Prioritize an M1 comparison only if the tooth can be placed independently.",
+    "need": "Look for a cast number. Photograph the entire crown from above with a scale. Orient a mirrored right-hand reference and check both M1 and M2 before comparing cusp positions.",
+    "related": [
+      "CMVP-1271973704"
+    ]
+  },
+  "CMVP-1271973704": {
+    "cat": "46623",
+    "case": "coon",
+    "material": "Right premolar and molar recorded as cast material",
+    "finding": "If the teeth are adjacent and permanent, the first molar is the better starting point. In the study the lower first molar separated 61 of 66 specimens and the lower fourth premolar 55 of 66. The upper teeth showed the same ranking.",
+    "follow": "Treat the right pair independently of CM 46622. Retain the uncertainty about the jaw and positions.",
+    "need": "Check the base for a model number. Establish upper or lower from crown and root form. Test for a shared contact surface before using a fourth premolar and first molar as a pair.",
+    "related": [
+      "CMVP-1271973671"
+    ]
+  },
+  "CMVP-1271974661": {
+    "cat": "47626",
+    "case": "lagny",
+    "material": "Jaw recorded as “JAW WITH 2 _ M/#”",
+    "finding": "Of 66,463 mammal records, 261 contain an underscore in the preparation. Only this one has a number followed by a separate underscore and M/#. The gap cannot reliably be expanded to “left”, “right” or a tooth number.",
+    "follow": "Preserve the full wording, the uncertainty about the family and the field number 70-3. Leave side and tooth positions blank.",
+    "need": "Check the notation against the Germain register and the inked number on the jaw. Count complete and broken crowns separately. Compare the chewing surfaces with the other Lagny teeth.",
+    "related": [
+      "CMVP-1271974634",
+      "CMVP-1271974524",
+      "CMVP-1271974610",
+      "CMVP-1271974642",
+      "CMVP-1271974692",
+      "CMVP-1271974674"
+    ]
+  }
+}

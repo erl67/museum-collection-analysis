@@ -1,0 +1,58 @@
+{
+  "prong": [
+    "The GBIF Backbone links the recorded name to Cosoryx furcatus. Catalogue of Life matches only the genus Merycodus here. GBIF encloses Leidy’s name in parentheses. The proposal follows the original combination, without parentheses. Neither match identifies the bone.",
+    [
+      "horn",
+      "author"
+    ]
+  ],
+  "skinner": [
+    "The Backbone retains Cranioceras skinneri without the tentative “cf” in the museum name. Catalogue of Life stops at Cranioceras. Both lists place the genus in Dromomerycidae. The original classification says Palaeomerycidae. Keep both questions separate from species identity.",
+    [
+      "type",
+      "author"
+    ]
+  ],
+  "milk": [
+    "Both lists return Cranioceras at genus level in Dromomerycidae. The original classification says Palaeomerycidae. Neither list assigns a species or checks whether this is a milk tooth.",
+    [
+      "type"
+    ]
+  ],
+  "camel": [
+    "Both lists stop at Procamelus. The type listed for P. occidentalis is a lower jaw. In Leidy’s upper jaw drawing, premolars come from both sides and the molar outlines are reconstructed. Use the drawing to locate teeth. Do not measure the outlines as preserved crowns.",
+    [
+      "cameltype",
+      "camelupper",
+      "camelfig",
+      "camelshape",
+      "camelorig"
+    ]
+  ],
+  "beaver": [
+    "The lists differ on authorship. Leidy used Eucastor as a subgenus in 1858. Allen later treated it as a genus. The original account and Korth support Leidy, 1858. The type is an upper jaw and cannot settle the side of either lower jaw.",
+    [
+      "leu",
+      "ueu",
+      "cope",
+      "rank",
+      "early"
+    ]
+  ],
+  "frick": [
+    "Both lists match only Amphicyon. The original species wording survives in the published record. A genus match cannot verify confertus or establish which skull was copied.",
+    []
+  ],
+  "flats": [
+    "Both lists return Cricetidae at family level. Neither resolves ELIMYS in the original classification or identifies the toothless jaw to genus.",
+    []
+  ],
+  "coon": [
+    "Both lists return Procyon at genus level. The original entry retains ursanus. Nothing in the name matches identifies a model or establishes a different spelling.",
+    []
+  ],
+  "lagny": [
+    "Both lists return Camelidae. The separate qualifier still questions the genus. The original classification also marks the family with a question mark. The automated family match cannot settle that doubt.",
+    []
+  ]
+}

@@ -1,5 +1,15 @@
 # AviList Taxonomy Review
 
+**[Open the bird specimen review](review/index.html)** · [Methods and checks](REVIEW.md) · [Validation](validation.json)
+
+The single HTML file compares all 207,377 records from the 20 August 2026 ORNIS snapshot with [AviList v2026](https://www.avilist.org/checklist/v2026/). Download the file and open it in a current browser. The catalogue, review and source index work offline. External publications and collection links open online.
+
+Select a preparation or collection period, search a catalogue number, or start with a paper in **Source index**. Each dropdown shows counts for the current search, dates and other filters. Expand a record for the original details, proposed placement, differences in classification and sources. **Download CSV** includes the entire filtered selection. **Evidence & links → Reassessed outcomes** shows findings that differ from the saved workbooks. The catalogue and the three workbooks remain unchanged.
+
+[Follow-up results](research/README.md) · [Latest review of 79 skins](research/deep.csv) · [Recheck of 141 held skins](research/revisit.csv) · [465 additional skins and evidence](research/skins.csv) · [Subspecies evidence for 698 skins and 18 related records](research/subspecies.csv) · [All 8,237 flagged records and their sources](research/records.csv) · [Website handoff](WEBSITE_HANDOFF.md) · [Flamingo icon](flamingo.svg)
+
+## Earlier reviews
+
 These workbooks compare the bird egg, fluid-preserved specimen, and type catalogues of the Carnegie Museum of Natural History with [**AviList v2026**](https://www.avilist.org/checklist/v2026/). They document direct taxonomic updates and flag determinations that need review.
 
 - [Bird eggs](https://docs.google.com/spreadsheets/d/1E7LpFObmTzfDGmwIsvtUQZV9UnkNOrd6t6YgbxsfeOE/edit?usp=sharing)

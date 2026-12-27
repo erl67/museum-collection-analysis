@@ -1,0 +1,5 @@
+﻿scenario,sides_in_agreement,complete_agreements,remaining_conflicts
+Catalogue,2,2,"18877, 18878"
+Reverse all,2,1,"18876, 18877, 19672"
+Reverse lower only,3,2,"18876, 18877"
+Reverse disputed pair,4,3,18877

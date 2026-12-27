@@ -1,0 +1,11 @@
+﻿category,question_id,identification_id,opinion_id,original_name,qualifier,scope,result,records
+Beaver jaws,beaver,CMI-6e927a16fa3f7119aecb,CMVP-B003-O3116,Eucastor,sp.,Anatomy only,Anatomy conflict,2
+Procamelus,camel,CMI-4f78d653d93f54326102,CMVP-B002-O2066,Procamelus,sp.,Comparison only,Species unresolved,1
+Procamelus,camel,CMI-55c2c401f9db05033179,CMVP-B002-O2067,Procamelus,genus in question,Comparison only,Species unresolved,2
+Catalogue only,coon,CMI-09dc3836ae6493215be9,CMVP-B005-O0204,Procyon ursanus,,Cast provenance,Model unknown,2
+Catalogue only,flats,CMI-07c19789a3a7fe7dccb4,CMVP-B008-O2017,Cricetidae,sp.,Spelling and anatomy,Genus unresolved,1
+Catalogue only,frick,CMI-0401648b4d425192552b,CMVP-B001-O1084,Amphicyon confertus,,Cast provenance,Model unknown,1
+Catalogue only,lagny,CMI-c92ba6c34c06e51bf059,CMVP-B002-O2108,Camelidae,genus in question,Provenance and anatomy,Family unresolved,1
+Pronghorn,prong,CMI-85943bf332315a06cbed,CMVP-B006-O0103,Merycodus furcatus,,Name only,Name proposal,37
+Cranioceras,skinner,CMI-b734255c1d7f43a379b5,CMVP-B006-O0121,Cranioceras skinneri cf,,Comparison only,Comparison only,2
+Cranioceras,skinner,CMI-d5aa358482f7677f4274,CMVP-B006-O0118,Cranioceras,sp.,Comparison only,Comparison only,1

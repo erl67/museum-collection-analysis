@@ -1,0 +1,12 @@
+# Keep the single-file release byte-for-byte consistent with validation.json.
+review/index.html text eol=lf linguist-generated=true
+research/records.csv text eol=lf linguist-generated=true
+scripts/research.tsv text eol=lf
+scripts/subspecies.tsv text eol=lf
+scripts/skins.tsv text eol=lf
+scripts/revisit.tsv text eol=lf
+scripts/deep.tsv text eol=lf
+research/deep.csv text eol=lf linguist-generated=true
+research/revisit.csv text eol=lf linguist-generated=true
+research/skins.csv text eol=lf linguist-generated=true
+research/subspecies.csv text eol=lf linguist-generated=true

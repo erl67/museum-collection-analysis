@@ -1,0 +1,1097 @@
+{
+  "CMVP-1271928986": {
+    "catalogue": "408",
+    "kind": "Open conflict",
+    "topic": "Which part carried the number?",
+    "finding": "Peterson explicitly discusses the third lower molar of a jaw with the tooth row still in place. His following skull measurements concern the American comparison. Schlosser’s account of Filhol’s material describes a different jaw missing its first lower molar and gives Saint-Gérand-le-Puy, not Quercy. Neither reference accounts for the heel bone.",
+    "follow": "Keep the object unresolved. Check for a jaw, loose tooth and heel bone under 408. Compare the old number on each piece with the Fraas register. Do not transfer the name, measurements, locality or number.",
+    "need": "Register and object labels",
+    "sources": [
+      "pet",
+      "sch",
+      "pub"
+    ],
+    "related": [
+      "CMVP-1271928979",
+      "CMVP-1271928993",
+      "CMVP-1271930898"
+    ]
+  },
+  "CMVP-1271928916": {
+    "catalogue": "427",
+    "kind": "Published context",
+    "topic": "One historical name covers different material",
+    "finding": "The synonymy includes Peratherium huntii under Nanodelphys hunti, but assigns part of that old usage to Copedelphys stevensoni. The Orellan age is compatible with the former. Neither of these fragments is one of the two Colorado specimens in the older account.",
+    "follow": "Keep both pieces separate. Establish the position and size of the two molars on each, then compare their cusps with the two treatments before proposing a name.",
+    "need": "Two measured rows",
+    "sources": [
+      "hunti",
+      "mar",
+      "mrev"
+    ],
+    "related": [
+      "CMVP-1271929021"
+    ]
+  },
+  "CMVP-1271928991": {
+    "catalogue": "473",
+    "kind": "Published context",
+    "topic": "A foot without an associated jaw",
+    "finding": "White River faunas include Merycoidodon and Mesohippus. The skull study distinguishes Merycoidodon from other artiodactyls on cranial structures. None of those structures is listed for this foot. The historical epithet alone cannot sort it.",
+    "follow": "Document the individual foot bones and joint surfaces. Seek an original articulation or field drawing before retaining a species identification in a revised list.",
+    "need": "Foot inventory",
+    "sources": [
+      "bads",
+      "skull"
+    ],
+    "related": [
+      "CMVP-1271929015",
+      "CMVP-1271929018"
+    ]
+  },
+  "CMVP-1271929121": {
+    "catalogue": "497",
+    "kind": "Published context",
+    "topic": "A cranial comparison is possible",
+    "finding": "The comparative skull study contrasts the nasal region of Poebrotherium with Merycoidodon. Here the skull is fragmentary and upper teeth are present. Which parts of the face survive is unknown. The other Badland Creek limb entries do not supply that information.",
+    "follow": "Inventory the surviving face, palate and upper tooth positions. Keep the question mark on Poebrotherium and keep separately collected limbs apart.",
+    "need": "Face and upper teeth",
+    "sources": [
+      "skull"
+    ],
+    "related": [
+      "CMVP-1271932362",
+      "CMVP-1271932380"
+    ]
+  },
+  "CMVP-1271929061": {
+    "catalogue": "559",
+    "kind": "Published context",
+    "topic": "Catalogue name and skull label diverge",
+    "finding": "The classification says Cyclopidius while the displayed genus is Mycterus. Peterson’s separate Carnegie skull CM 1307 illustrates the historical usage. The revision distributes old Cyclopidius names among multiple oreodont genera. Neither source validates the combined name on this skull.",
+    "follow": "Use Cyclopidius as a search term for the original card. Photograph the skull and check the Running Water level before considering a revised name for any of the fragments.",
+    "need": "Card and skull views",
+    "sources": [
+      "ore",
+      "cycl"
+    ],
+    "related": [
+      "CMVP-1271929972",
+      "CMVP-1271930088",
+      "CMVP-1271932651"
+    ]
+  },
+  "CMVP-1271929367": {
+    "catalogue": "715",
+    "kind": "Published context",
+    "topic": "More than one Toston identification",
+    "finding": "The regional inventory lists both Colodon cingulatus and an unnamed Colodon. The place and original collector fit that history. This entry questions the identification and even the position of the single upper tooth. The records reviewed do not tie field 63 to a figured tooth.",
+    "follow": "Check the side, rear margin and root pattern for an upper third molar and seek field 63 in the Douglass notes. Keep the formation and genus qualifications.",
+    "need": "Field 63 and crown",
+    "sources": [
+      "tost",
+      "dou"
+    ],
+    "related": []
+  },
+  "CMVP-1271929401": {
+    "catalogue": "739",
+    "kind": "Published context",
+    "topic": "A questioned canid from Lower Madison",
+    "finding": "Douglass’s partial Madison Valley list includes Aelurodon and Dinocyon. Multiple carnivores in the regional account make the exact jaw important. No teeth are specified on the right ramus and no published number ties it to a named species.",
+    "follow": "Preserve the questioned Canis. Record which teeth or sockets remain and compare the carnassial area with numbered jaws before choosing a genus.",
+    "need": "Right jaw and teeth",
+    "sources": [
+      "dou"
+    ],
+    "related": []
+  },
+  "CMVP-1271929475": {
+    "catalogue": "824",
+    "kind": "Published context",
+    "topic": "A pooled horse sample",
+    "finding": "Douglass’s list includes Protohippus and Hippotherium in the Madison Valley discussion. The entry explicitly pools teeth from many animals and the classification includes ETC. A historical genus occurrence cannot establish that all the teeth agree.",
+    "follow": "Inventory each tooth by side, tooth position, wear and crown pattern. Record distinct forms under the lot without splitting or renumbering it.",
+    "need": "Lot inventory",
+    "sources": [
+      "dou"
+    ],
+    "related": [
+      "CMVP-1271929435",
+      "CMVP-1271929328"
+    ]
+  },
+  "CMVP-1271929499": {
+    "catalogue": "896",
+    "kind": "Published context",
+    "topic": "Two kinds of material on one line",
+    "finding": "Douglass reports horses in the Missouri Valley discussion. This less precise Loup Fork entry also explicitly mentions part of a Mammut tooth. The published regional occurrence does not associate an elephant relative’s tooth with the jaw.",
+    "follow": "Check field 2 and the packet contents. Document the jaw and the large tooth fragment separately under the existing number. Preserve the mixed lot description.",
+    "need": "Packet and field 2",
+    "sources": [
+      "dou"
+    ],
+    "related": []
+  },
+  "CMVP-1271929953": {
+    "catalogue": "1294",
+    "kind": "Published context",
+    "topic": "Three premolars and a questioned name",
+    "finding": "Cyclopidius is questioned in the original classification. A revision documents CM 1325 at the same broadly named headwaters under a different oreodont. The three upper premolars here need an independent comparison. The genus mismatch alone cannot decide the name.",
+    "follow": "Check the middle Monroe Creek label and compare premolar outlines and the palate. Do not treat the neighbouring erupting molars as the missing teeth of this piece.",
+    "need": "Premolars and horizon",
+    "sources": [
+      "ore",
+      "war2"
+    ],
+    "related": [
+      "CMVP-1271929956",
+      "CMVP-1271929927",
+      "CMVP-1271929981"
+    ]
+  },
+  "CMVP-1271929907": {
+    "catalogue": "1302",
+    "kind": "Published context",
+    "topic": "Warbonnet is broader than a single horizon",
+    "finding": "The published Warbonnet discussion distinguishes several exposed units. Even nearby CM 1263 has a published Harrison assignment and an upper Monroe Creek catalogue entry. That uncertainty matters for this mixed set of teeth, pelvis, limbs and vertebrae.",
+    "follow": "Verify this lot’s field horizon independently. Use its teeth to test the questioned camel identification before assuming the bones belong together.",
+    "need": "Lot labels and teeth",
+    "sources": [
+      "war",
+      "war2"
+    ],
+    "related": [
+      "CMVP-1271929805",
+      "CMVP-1271930096"
+    ]
+  },
+  "CMVP-1271930006": {
+    "catalogue": "1350",
+    "kind": "Published context",
+    "topic": "A historical ruminant name",
+    "finding": "The Montana review records that Douglass considered some North American Palaeomeryx species when discussing Dromomeryx. This lot supplies only foot bones and fragments, with no species epithet. That discussion does not identify these feet.",
+    "follow": "Compare the foot elements and check the New Chicago field entry. Keep both names available for searching and avoid a genus transfer from the regional discussion.",
+    "need": "Original association",
+    "sources": [
+      "flint"
+    ],
+    "related": [
+      "CMVP-1271929448",
+      "CMVP-1271929147"
+    ]
+  },
+  "CMVP-1271930088": {
+    "catalogue": "1402",
+    "kind": "Published context",
+    "topic": "Do the backbones belong to the named skull material?",
+    "finding": "Merycochoerus is treated separately in the modern revision. The name gracilis also occurs in other historical oreodont combinations. The Loup Fork record has a series of vertebrae, ribs and limb fragments, with no identified skull or teeth to test the combination.",
+    "follow": "Seek an associated jaw or skull in the 1901 notes before using a species name. Preserve the Loup Fork wording without borrowing a horizon from CM 3915.",
+    "need": "Axial skeleton association",
+    "sources": [
+      "prop",
+      "ore"
+    ],
+    "related": [
+      "CMVP-1271932651",
+      "CMVP-1271929061"
+    ]
+  },
+  "CMVP-1271930096": {
+    "catalogue": "1508",
+    "kind": "Published context",
+    "topic": "Middle and upper levels are distinct labels",
+    "finding": "Several units crop out in the headwaters and published section assignments have varied. This forelimb is entered from middle Monroe Creek near the head of Warbonnet Creek. CM 1302 has a different level and a wider inventory.",
+    "follow": "Compare the elbow and wrist ends with associated camel material if present. Require a field connection before linking this piece to the upper lot.",
+    "need": "Forelimb and field slip",
+    "sources": [
+      "war",
+      "war2"
+    ],
+    "related": [
+      "CMVP-1271929907",
+      "CMVP-1271929978",
+      "CMVP-1271930003"
+    ]
+  },
+  "CMVP-1271930125": {
+    "catalogue": "1522",
+    "kind": "Published context",
+    "topic": "The species label needs checking",
+    "finding": "The revision retains P. typus and P. kayi in Phenacocoelus. It also revisits the horizon of Carnegie’s type CM 1263. The spelling brachypodus on this separate jaw entry cannot be converted to either species from shared geography.",
+    "follow": "Check the original spelling, record which teeth survive, then compare the jaw with the two species accounts. Keep this horizon independent of CM 1263.",
+    "need": "Jaw, teeth and original label",
+    "sources": [
+      "war"
+    ],
+    "related": [
+      "CMVP-1271929805",
+      "CMVP-1271929700"
+    ]
+  },
+  "CMVP-1271932651": {
+    "catalogue": "3915",
+    "kind": "Published context",
+    "topic": "A similar spelling under a different genus",
+    "finding": "The published name Merycochoerus proprius differs from Merychyus proprious in both words. The upper Harrison entry records only limb and foot fragments. No named skull is explicitly attached to this number.",
+    "follow": "Search both spellings in the register and check the original genus. Avoid correcting one letter in isolation or assigning a species from the shared Running Water locality.",
+    "need": "Card and associated material",
+    "sources": [
+      "prop"
+    ],
+    "related": [
+      "CMVP-1271929061",
+      "CMVP-1271930088"
+    ]
+  },
+  "CMVP-1271932749": {
+    "catalogue": "3989",
+    "kind": "Published context",
+    "topic": "A jaw cannot settle a skull comparison",
+    "finding": "Stevens and colleagues challenge distinctions based on skull width and tooth size in the Sheep Creek Brachycrus sample. This is only part of a left lower jaw, and its formation is entered as Sheep Creek or Olcott. The spelling brachyramum remains unverified.",
+    "follow": "Record the surviving lower teeth and compare with described lower jaws. Check the original spelling and retain the alternative formation.",
+    "need": "Left jaw and label",
+    "sources": [
+      "sheep"
+    ],
+    "related": [
+      "CMVP-1271932725",
+      "CMVP-1271932744"
+    ]
+  },
+  "CMVP-1271937565": {
+    "catalogue": "8927",
+    "kind": "Published context",
+    "topic": "Which Sage Creek and which bed?",
+    "finding": "Douglass’s tentative Eocene account refers to a small sample near Lima. Kay collected this partial skull later, with no formation and a Uintan label. Similar localities or another skull named gracilis do not establish a bed or a valid affinis determination.",
+    "follow": "Find the 1940 site slip before using an age to test the skull. Compare the palate and cheek teeth with CM 6497 once the horizons are known.",
+    "need": "Site slip and palate",
+    "sources": [
+      "sage",
+      "ore"
+    ],
+    "related": [
+      "CMVP-1271935035"
+    ]
+  },
+  "CMVP-1271937736": {
+    "catalogue": "9001",
+    "kind": "Published context",
+    "topic": "Two right jaw fragments in field 20/48",
+    "finding": "Published Cyclopidius usages lead to more than one genus. The field lot contains two right lower fragments and an upper dentition. This first right fragment has no association note. An overlap of preserved teeth could demonstrate two jaws.",
+    "follow": "Map the breaks and tooth positions against CM 9002 first. Test for a refit or repeated right teeth before comparing with the skull.",
+    "need": "Right jaw overlap",
+    "sources": [
+      "ore"
+    ],
+    "related": [
+      "CMVP-1271937729",
+      "CMVP-1271937772"
+    ]
+  },
+  "CMVP-1271937729": {
+    "catalogue": "9002",
+    "kind": "Published context",
+    "topic": "Only this jaw mentions the skull",
+    "finding": "The revision makes the historical genus ambiguous. A possible association with CM 9003 is recorded specifically on this right fragment. Another right jaw, CM 9001, comes from the same field number. The note does not prove an individual match.",
+    "follow": "Test edge fit with CM 9001 and compare wear and alignment with the upper dentition of CM 9003. Keep the association provisional.",
+    "need": "Jaw fit and wear",
+    "sources": [
+      "ore"
+    ],
+    "related": [
+      "CMVP-1271937736",
+      "CMVP-1271937772"
+    ]
+  },
+  "CMVP-1271937772": {
+    "catalogue": "9003",
+    "kind": "Published context",
+    "topic": "The skull offers the best comparison",
+    "finding": "This crushed skull has all upper teeth. Historical Cyclopidius usages include Leptauchenia and Sespia in the revision. The upper row offers more to compare with published skulls than either of the detached lower fragments. Crushing can distort widths.",
+    "follow": "Photograph the palate and side of the skull with a scale. Compare the complete row first, then examine whether the jaw suggested on CM 9002 fits.",
+    "need": "Skull and palate",
+    "sources": [
+      "ore",
+      "cycl"
+    ],
+    "related": [
+      "CMVP-1271937736",
+      "CMVP-1271937729",
+      "CMVP-1271929972"
+    ]
+  },
+  "CMVP-1271938141": {
+    "catalogue": "9429",
+    "kind": "Published context",
+    "topic": "Town and member require separate checks",
+    "finding": "Different species of Eumys have been reported from the Scenic and Poleslide members of the Brule Formation. This mixed packet gives a distance from the town of Scenic, with an unclear digit. That place name alone cannot establish which member was sampled.",
+    "follow": "Read the original distance and field label. Sort the packet anatomically before comparing it with the adjacent Eumys and rabbit records. Keep the question on Rodentia.",
+    "need": "Site and packet",
+    "sources": [
+      "scenic",
+      "dak"
+    ],
+    "related": [
+      "CMVP-1271938152",
+      "CMVP-1271938175"
+    ]
+  },
+  "CMVP-1271938323": {
+    "catalogue": "9606",
+    "kind": "Published context",
+    "topic": "Another Dry Hollow collection",
+    "finding": "A published Dry Hollow sample from the Chris Miller Ranch, collected in 1957, includes Eumys cricetodontoides. The Carnegie fragments date from 1938 and give a distance from Toston. Those landmarks and the questioned Dunbar Creek assignment need checking.",
+    "follow": "Compare field 74/38 with the published section and with the jaw in CM 9617. Do not transfer the Smithsonian species or age to these fragments.",
+    "need": "Field notes and jaw",
+    "sources": [
+      "dry"
+    ],
+    "related": [
+      "CMVP-1271938302",
+      "CMVP-1271938191"
+    ]
+  },
+  "CMVP-1271939978": {
+    "catalogue": "11459",
+    "kind": "Published context",
+    "topic": "Two jaws, two separate tests",
+    "finding": "A Willwood Palaeonictis diagnosis uses the gap between lower p2 and p3. This entry specifies left p3–p4 for one jaw and two unplaced premolar fragments for another. The described diagnostic gap cannot be assumed from either line, and the published example comes from a different level.",
+    "follow": "Check for the socket ahead of p3 on the left jaw. Record the side and tooth positions of the second piece before comparing either with early carnivores.",
+    "need": "Two labelled views",
+    "sources": [
+      "pmx",
+      "wy"
+    ],
+    "related": []
+  },
+  "CMVP-1271940196": {
+    "catalogue": "11473",
+    "kind": "Published context",
+    "topic": "The suffix belongs to a separate record",
+    "finding": "Bown and Schankler provide a Willwood review under the historical group Proteutheria. The unlettered 1924 entry gives only m1 or m2. The Pantolestes entry carrying suffix A has a different year. There is no basis for importing its name.",
+    "follow": "Keep the suffix in every lookup. Determine the isolated molar’s position and measure its two ends before comparing it with the Willwood material.",
+    "need": "Unlettered packet",
+    "sources": [
+      "prote",
+      "wy"
+    ],
+    "related": [
+      "CMVP-1271940193"
+    ]
+  },
+  "CMVP-1271940558": {
+    "catalogue": "11748",
+    "kind": "Catalogue comparison",
+    "topic": "An untraced Frick skull",
+    "finding": "The adjacent gift CM 11747 is a copy of jaws under A. frendens. Hunt places that name in a North American sequence with A. galushai and A. ingens. The name confertus on this separate skull remains unexplained. No locality ties the replica to that sequence.",
+    "follow": "Check the underside of the copy and the 1928 gift list for an original collection number and handwritten name. Do not borrow the adjacent cast’s name.",
+    "need": "Cast inscription",
+    "sources": [
+      "frk",
+      "pub"
+    ],
+    "related": [
+      "CMVP-1271940552",
+      "CMVP-1271940555",
+      "CMVP-1271940532"
+    ]
+  },
+  "CMVP-1271940674": {
+    "catalogue": "11863",
+    "kind": "Published context",
+    "topic": "Which historical skull concept applies?",
+    "finding": "The presence of both skull and jaws offers a useful test of the Cyclopidius label behind the displayed Mycterus. The revision places different uses of the name in separate genera. The two nearby skulls have their own field codes.",
+    "follow": "Record the teeth and facial proportions and confirm the Brule horizon. Match a field code to this specimen before comparing the skulls as a series.",
+    "need": "Skull and field code",
+    "sources": [
+      "ore",
+      "cycl"
+    ],
+    "related": [
+      "CMVP-1271940660",
+      "CMVP-1271940680",
+      "CMVP-1271929972"
+    ]
+  },
+  "CMVP-1271940794": {
+    "catalogue": "12024",
+    "kind": "Published context",
+    "topic": "Historical name and age both need checking",
+    "finding": "Older work used Bothriodon in discussing White River anthracotheres. The American revision records South Dakota Aepinacodon in the late Eocene and early Oligocene. The Bayet entry gives Miocene, no formation and only two lower teeth. No support for the complete name was found.",
+    "follow": "Check the two teeth and Bayet label against CM 12027 and CM 12029. Document genus and age independently. Keep the current age pending a site match.",
+    "need": "Bayet labels and crowns",
+    "sources": [
+      "anto",
+      "anc"
+    ],
+    "related": [
+      "CMVP-1271940807",
+      "CMVP-1271940804"
+    ]
+  },
+  "CMVP-1271940804": {
+    "catalogue": "12029",
+    "kind": "Published context",
+    "topic": "A repeated epithet is insufficient",
+    "finding": "The historical genus has been applied to anthracothere material. The nearby entry CM 12027 has the same preparation wording and epithet under Colodon. Neither the published anthracothere range nor identical wording shows that the two records describe one jaw.",
+    "follow": "Compare the fractures, tooth pattern and original Bayet labels side by side. Preserve both catalogue numbers and investigate the Miocene reading separately.",
+    "need": "Paired jaw photographs",
+    "sources": [
+      "anto",
+      "anc"
+    ],
+    "related": [
+      "CMVP-1271940794",
+      "CMVP-1271940807"
+    ]
+  },
+  "CMVP-1271940811": {
+    "catalogue": "12040",
+    "kind": "Published context",
+    "topic": "The Yoder fauna is a comparison",
+    "finding": "The Yoder index includes a different bear dog name, Daphoenocyon dodgei, now indexed there under Brachyrhynchocyon. This entry questions Daphoenus and preserves left p4–m1. A general Yoder listing cannot locate the canal bank within that sample.",
+    "follow": "Verify field 1/61 and compare the junction between the fourth premolar and first molar. Keep the genus questioned and the recorded age separate from the index.",
+    "need": "Field horizon and tooth row",
+    "sources": [
+      "yod",
+      "yod2"
+    ],
+    "related": []
+  },
+  "CMVP-1271941047": {
+    "catalogue": "12299",
+    "kind": "Published context",
+    "topic": "Two genera in the same broad grouping",
+    "finding": "The Willwood list includes multiple species of both Hyopsodus and Phenacodus. Among field 23/53 entries, the useful overlap is a second lower molar on the opposite side in CM 12298. A separate first premolar cannot make the same comparison.",
+    "follow": "Verify that the two left molars belong together. Compare m2 outline and size to the right m2 after checking their field labels. Leave the historical order intact.",
+    "need": "Two second molars",
+    "sources": [
+      "wy"
+    ],
+    "related": [
+      "CMVP-1271941032",
+      "CMVP-1271962048"
+    ]
+  },
+  "CMVP-1271940930": {
+    "catalogue": "12310",
+    "kind": "Published context",
+    "topic": "Can the Adobetown tooth be positioned?",
+    "finding": "The Washakie literature revisits a qualified record of Sciuravus cf. nitidus from the Kinney Rim Member. This upper molar lacks a position and measured level. Similar spelling between the place Adobetown and a named rock unit cannot place it in that sample.",
+    "follow": "Identify the molar position and check Kay’s 1926 level. Compare it with an upper tooth series only after the member is established.",
+    "need": "Tooth and section",
+    "sources": [
+      "sci",
+      "sci2"
+    ],
+    "related": []
+  },
+  "CMVP-1271946233": {
+    "catalogue": "17457",
+    "kind": "Published context",
+    "topic": "A single left upper premolar",
+    "finding": "Published Washakie discussions concern a qualified species occurrence in one part of the formation. The comparative series contains several Sciuravus species. A left P4 from the anthill has no recorded molar row or precise section height.",
+    "follow": "Confirm that the tooth is P4, photograph the crown and find the collecting horizon for field 16/65. Keep the anthill independent of the Adobetown material.",
+    "need": "P4 and field horizon",
+    "sources": [
+      "sci",
+      "sci2"
+    ],
+    "related": [
+      "CMVP-1271940930"
+    ]
+  },
+  "CMVP-1271947622": {
+    "catalogue": "19807",
+    "kind": "Published context",
+    "topic": "Which Badwater unit?",
+    "finding": "The regional Badwater literature includes Eocene Wagon Bed sites. This record instead gives White River and Orellan. The later marsupial review recognizes several groups in the late Paleogene. Two left lower premolars alone do not justify moving the entry to an older Badwater fauna.",
+    "follow": "Verify the numbered site 19 in field 37/65, then compare p2–p3 with material from that horizon. Keep the original family pending that check.",
+    "need": "Site 19 field sheet",
+    "sources": [
+      "mrev",
+      "wet"
+    ],
+    "related": [
+      "CMVP-1271945460",
+      "CMVP-1271945464"
+    ]
+  },
+  "CMVP-1271949357": {
+    "catalogue": "21419",
+    "kind": "Published context",
+    "topic": "A premolar and first molar under an old genus",
+    "finding": "The review divides historical Cyclopidius forms among more than one genus. This upper pair straddles the change from premolars to molars. A second field 5/68 entry contains upper premolars but is recorded as a camel.",
+    "follow": "Measure the fourth premolar and first molar and check the field label independently. Do not join the two entries on a shared collection code.",
+    "need": "Tooth outlines and card",
+    "sources": [
+      "ore"
+    ],
+    "related": [
+      "CMVP-1271949375"
+    ]
+  },
+  "CMVP-1271953350": {
+    "catalogue": "25747",
+    "kind": "Possible cast source",
+    "topic": "Possible model for the plaster skull",
+    "finding": "Leidy described Hayden’s nearly complete skull and lower jaw under Agriochoerus latifrons. He documented a missing front of the face, broken cheek arches and an ear capsule exposed by a fracture. The plaster set preserves a cranium and right jaw but gives no donor number.",
+    "follow": "Compare the painted skull with plate XIII, figure 1, especially the exposed ear capsule and fracture pattern. Check whether the jaw was cast separately. Leave any type association unassigned.",
+    "need": "Mould details and number",
+    "sources": [
+      "leidy"
+    ],
+    "related": []
+  },
+  "CMVP-1271956564": {
+    "catalogue": "28995",
+    "kind": "Published context",
+    "topic": "An upper second molar in a diverse genus",
+    "finding": "The Willwood faunal list contains Didymictis proteus and D. lysitensis as well as another Didymictis entry. This questioned Basin identification specifies upper M2 but supplies no side. The lower tooth of CM 86159 cannot verify it.",
+    "follow": "Photograph the crown and roots, establish the side and compare with upper second molars of multiple species. Preserve the question mark.",
+    "need": "Upper molar comparison",
+    "sources": [
+      "wy"
+    ],
+    "related": [
+      "CMVP-1272003963"
+    ]
+  },
+  "CMVP-1271956762": {
+    "catalogue": "29216",
+    "kind": "Catalogue comparison",
+    "topic": "Read the label before naming the jaw",
+    "finding": "The classification reads ELIMYS. Eumys occurs at Flats, but the published comparisons rely in part on the second molar and tooth dimensions. None of those teeth is preserved in this jaw. No independent match to the entry was located.",
+    "follow": "Check the handwritten genus, incisor socket, tooth sockets and jaw outline. Leave the spelling untouched and retain the wider family pending examination.",
+    "need": "Original slip and jaw",
+    "sources": [
+      "jaws",
+      "ema",
+      "pub"
+    ],
+    "related": [
+      "CMVP-1271956786",
+      "CMVP-1271956780"
+    ]
+  },
+  "CMVP-1271960304": {
+    "catalogue": "32754",
+    "kind": "Published context",
+    "topic": "A row of three lower molars",
+    "finding": "The Willwood list includes Peradectes and Mimoperadectes under the historical marsupial classification. The locality reads only as university sites in the basin. The nearby name Didelphodus is no support for assigning the specimen to either of the listed marsupials.",
+    "follow": "Locate the university number and verify the molar sequence and the rear of the jaw. Compare the three teeth together before revisiting the family.",
+    "need": "University number and tooth row",
+    "sources": [
+      "wy"
+    ],
+    "related": [
+      "CMVP-1271960286"
+    ]
+  },
+  "CMVP-1271960249": {
+    "catalogue": "32812",
+    "kind": "Published context",
+    "topic": "Longer Valentine tooth row",
+    "finding": "The Valentine fauna includes multiple pocket mouse relatives. Cupidinimus occurs at Cornell Dam and a named Perognathus occurs in the formation. Neither identifies the Arizona exchange casts or establishes the meaning of HALTIKOSOMYS. This copy extends through the last lower molar.",
+    "follow": "Compare the right p4 and all three molars with the model. Seek the University of Arizona exchange number before interpreting the label as a genus.",
+    "need": "Donor number and m3",
+    "sources": [
+      "cv",
+      "val"
+    ],
+    "related": [
+      "CMVP-1271960245",
+      "CMVP-1271960259"
+    ]
+  },
+  "CMVP-1271960259": {
+    "catalogue": "32813",
+    "kind": "Published context",
+    "topic": "Two copies with the same tooth positions",
+    "finding": "Regional sources document more than one heteromyid. CM 32810 is entered under Cupidinimus and has the same right p4–m2 span, locality and donor as this cast. The longer CM 32812 adds m3. The formation alone cannot distinguish two moulds from duplicate copies.",
+    "follow": "Compare the fracture edges, tooth wear and socket behind m2 on all three copies. Seek a donor number for each, keeping the HALTIKOSOMYS reading visible.",
+    "need": "Cast edges and donor numbers",
+    "sources": [
+      "cv",
+      "val"
+    ],
+    "related": [
+      "CMVP-1271960245",
+      "CMVP-1271960249"
+    ]
+  },
+  "CMVP-1271961678": {
+    "catalogue": "34194",
+    "kind": "Published context",
+    "topic": "Do the casts reproduce a single animal?",
+    "finding": "Several species of Sciuravus are recognized in comparative material. The published Carnegie jaw CM 11871 is from Utah and preserves only three lower molars and an incisor. It cannot account for the Wyoming set of upper and lower rows, including premolars, recorded as field 996.",
+    "follow": "Inventory the separate pieces and compare any mould numbers with the Miller expedition register. Test the upper and lower rows independently.",
+    "need": "Field 996 and moulds",
+    "sources": [
+      "sci2",
+      "bur"
+    ],
+    "related": [
+      "CMVP-1271940667"
+    ]
+  },
+  "CMVP-1271961943": {
+    "catalogue": "34297",
+    "kind": "Published context",
+    "topic": "The longest Adobe Creek row",
+    "finding": "Among three entries from Adobe Creek this is the one with a continuous upper P3–M3 row, the most useful starting point for comparison. The Willwood list includes several carnivorous forms. The two loose left lower premolars cannot be assumed to fit the upper row.",
+    "follow": "Photograph the left upper sequence at scale. Check the opposite P3 against it, then record the lower teeth separately. Keep field 24/53 distinct.",
+    "need": "Upper tooth row",
+    "sources": [
+      "wy",
+      "pmx"
+    ],
+    "related": [
+      "CMVP-1271961774",
+      "CMVP-1272003832"
+    ]
+  },
+  "CMVP-1271961774": {
+    "catalogue": "34355",
+    "kind": "Published context",
+    "topic": "Unplaced teeth in field 22/53",
+    "finding": "The Willwood fauna has multiple possible carnivore comparisons. This lot combines an upper molar and a lower premolar, neither with a position. The upper row in CM 34297 provides useful reference positions but comes from field 24/53.",
+    "follow": "Determine side and position independently for each tooth. Use the longer row for comparison without combining the two lots or borrowing its identification.",
+    "need": "Crown views and field slip",
+    "sources": [
+      "wy"
+    ],
+    "related": [
+      "CMVP-1271961943",
+      "CMVP-1272003832"
+    ]
+  },
+  "CMVP-1271962466": {
+    "catalogue": "34968",
+    "kind": "Possible cast source",
+    "topic": "Possible source for the rice rat cast",
+    "finding": "The locality, donor surnames and provisional label fit a figured upper row from Truth or Consequences. Repenning and May illustrate USNM 264303 as cf. Oryzomys. A later comparison discusses Jacobsomys. The catalogue says only partial upper jaw, with no list of preserved teeth.",
+    "follow": "Compare the cast with figure 1. If all three molars survive, check their lengths against 1.9, 1.4 and 0.8 mm and the arrangement of the cusps. Verify the source number before linking either name.",
+    "need": "Cast surface and ledger",
+    "sources": [
+      "rep",
+      "nm"
+    ],
+    "related": []
+  },
+  "CMVP-1271962479": {
+    "catalogue": "34999",
+    "kind": "Published context",
+    "topic": "The El Golfo tooth",
+    "finding": "The El Golfo inventory distinguishes two woodrat entries, including Neotoma (Hodomys), and more than one Sigmodon entry. It does not provide a match to the spelling HUAMYS. The catalogue gives neither tooth position nor a donor number.",
+    "follow": "Identify the tooth and jaw from the occlusal pattern. Compare the spelling with an original mould slip before considering a woodrat name.",
+    "need": "Cast number and crown",
+    "sources": [
+      "gol"
+    ],
+    "related": []
+  },
+  "CMVP-1271962833": {
+    "catalogue": "35131",
+    "kind": "Published context",
+    "topic": "Two different levels of locality evidence",
+    "finding": "The DeBeque overview records creodonts across a broader fossil assemblage. The index for the mouth of Blacks Gulch lists Microsyops and Hyopsodus. That list has no entry for this jaw and may refer to a narrower place. It cannot rule out a carnivore.",
+    "follow": "Read the original locality and check the questioned right m1–m2 positions, including wear and the shearing edges. Avoid borrowing a determination from the site list.",
+    "need": "Jaw and locality notes",
+    "sources": [
+      "hya",
+      "gul"
+    ],
+    "related": [
+      "CMVP-1271938690",
+      "CMVP-1271962127"
+    ]
+  },
+  "CMVP-1271963304": {
+    "catalogue": "35839",
+    "kind": "Open conflict",
+    "topic": "A measurable test for the right upper first molar",
+    "finding": "Korth lists 35839 with Acritoparamys francesi. His nine upper first molars measure 2.13–2.33 mm in length. Figure 12C illustrates CM 38727 from the same site. For comparison, a published Vulpavus right upper first molar from another site measures 6.2 × 7.9 mm. No individual measurement for CM 35839 was found.",
+    "follow": "Keep the questioned Vulpavus and the rodent referral separate. Photograph the chewing surface with a scale, measure length and width, then compare cusp arrangement with both drawings. Neither sample defines a cutoff.",
+    "need": "Scaled view and measurements",
+    "sources": [
+      "k84",
+      "kfig",
+      "vul"
+    ],
+    "related": [
+      "CMVP-1271966397",
+      "CMVP-1271966381",
+      "CMVP-1271966126"
+    ]
+  },
+  "CMVP-1271963794": {
+    "catalogue": "36351",
+    "kind": "Published context",
+    "topic": "Lower teeth among upper tooth casts",
+    "finding": "Li and Qiu describe three isolated lower third molars under Tataromys suni. The later account under Yindirteymys suni identifies its holotype as an upper jaw. That rules out the holotype as a model for these two lower teeth. The isolated teeth remain comparisons without an IVPP number on the cast.",
+    "follow": "Check each side, crown pattern and IVPP number separately. Avoid copying the Plesiosminthus names from the two upper tooth casts or assuming Tataromys.",
+    "need": "IVPP numbers",
+    "sources": [
+      "xie",
+      "xregional",
+      "xsuni"
+    ],
+    "related": [
+      "CMVP-1271963780",
+      "CMVP-1271963781"
+    ]
+  },
+  "CMVP-1271963782": {
+    "catalogue": "36352",
+    "kind": "Published context",
+    "topic": "Which Saint Jacques horizon?",
+    "finding": "Published work distinguishes multiple fossil levels at Saint Jacques. The exchange record gives a lower p4–m3 series without a bed. The next cast, CM 36353, has upper molars. A common locality and year do not establish a matching jaw pair.",
+    "follow": "Look for an IVPP number or horizon on the base and compare the lower premolar separately. Keep the two casts independent.",
+    "need": "Donor horizon",
+    "sources": [
+      "sja"
+    ],
+    "related": [
+      "CMVP-1271963812"
+    ]
+  },
+  "CMVP-1271965530": {
+    "catalogue": "38265",
+    "kind": "Published context",
+    "topic": "A premolar and a nonadjacent molar",
+    "finding": "The Beaver Rim account describes variation within the Wagon Bed Formation. The general Sciuravus comparison includes several species. At Eaton 2, p4 and m2 are listed without the intervening m1 or an explicit association.",
+    "follow": "Establish whether both teeth are in the same right jaw. Check the green and brown unit against a measured section before applying a regional species comparison.",
+    "need": "Association and level",
+    "sources": [
+      "wab",
+      "sci2"
+    ],
+    "related": [
+      "CMVP-1271965469"
+    ]
+  },
+  "CMVP-1271970378": {
+    "catalogue": "42929",
+    "kind": "Possible cast source",
+    "topic": "Possible source for the Wyoming cast",
+    "finding": "Eaton, the Wiggins Formation, the old Prodaphaenus label and a lower second molar all point to a testable candidate. Friscia and Rasmussen discuss UW 12566 under Miocyon and list it as Miocyon sp. The text and table in the PDF agree on the number. The Carnegie cast has a side and locality code but no model number.",
+    "follow": "Check the cast and exchange ledger against UW 12566, a 12.4 × 9.4 mm m2. Confirm a left tooth and UW V-77026. Keep Miacis and the older label intact until the model is verified.",
+    "need": "UW label and dimensions",
+    "sources": [
+      "fris",
+      "eat"
+    ],
+    "related": [
+      "CMVP-1271970388"
+    ]
+  },
+  "CMVP-1271971336": {
+    "catalogue": "43898",
+    "kind": "Published context",
+    "topic": "An ambiguous New Mexico molar",
+    "finding": "San Juan Basin revisions discuss changes to family boundaries and names previously included in Promioclaenus. This cast could be a first or second lower molar. CM 43897 has the same code, BUNM-77-199A, but is a separately catalogued fragment under Promioclaenus lemuroides.",
+    "follow": "Check whether the code denotes a site, sample or model. Compare the crowns and fracture surfaces before associating these Torrejonian records.",
+    "need": "Donor register and crown",
+    "sources": [
+      "nmc",
+      "pub"
+    ],
+    "related": [
+      "CMVP-1271971331"
+    ]
+  },
+  "CMVP-1271973671": {
+    "catalogue": "46622",
+    "kind": "Catalogue comparison",
+    "topic": "Unplaced raccoon cast",
+    "finding": "Arata and Hutchinson discuss priscus, simus and nanus in North American Pleistocene material. The paper gives no basis for equating ursanus with any of those names. This copy lacks a locality and age. Only the side and upper jaw are recorded.",
+    "follow": "Find the mould inscription and establish M1 or M2 before testing the name. No geographic or age assignment is supported.",
+    "need": "Cast inscription",
+    "sources": [
+      "rac",
+      "pub"
+    ],
+    "related": [
+      "CMVP-1271973704"
+    ]
+  },
+  "CMVP-1271973704": {
+    "catalogue": "46623",
+    "kind": "Catalogue comparison",
+    "topic": "An unnumbered tooth pair",
+    "finding": "The North American fossil review covers other named forms. This entry gives neither the jaw nor the positions of the two right teeth. The left upper molar CM 46622 is a separate model with no shared original number.",
+    "follow": "Check whether the two teeth run together in one jaw or are separate casts. Seek the source number and retain the spelling ursanus as recorded.",
+    "need": "Model and tooth positions",
+    "sources": [
+      "rac",
+      "pub"
+    ],
+    "related": [
+      "CMVP-1271973671"
+    ]
+  },
+  "CMVP-1271974661": {
+    "catalogue": "47626",
+    "kind": "Catalogue comparison",
+    "topic": "The Lagny jaw needs its own evidence",
+    "finding": "The Germain series at the same place has four horse family records and one mammoth. None shares the exact field code 70-3. The jaw entry questions Camelidae and leaves part of the lower molar notation unclear. No independent match to the Maurel pit specimen was located.",
+    "follow": "Check the 70-3 label, read the unclear character and photograph the chewing surfaces and side of the jaw. Do not infer a horse from the other lots.",
+    "need": "Original label and scaled jaw",
+    "sources": [
+      "pub"
+    ],
+    "related": [
+      "CMVP-1271974524",
+      "CMVP-1271974610",
+      "CMVP-1271974642",
+      "CMVP-1271974692",
+      "CMVP-1271974674"
+    ]
+  },
+  "CMVP-1271983054": {
+    "catalogue": "62093",
+    "kind": "Published context",
+    "topic": "Only sockets remain",
+    "finding": "The Lost Cabin literature limits precise correlation away from type sections. The regional carnivore inventory is therefore a comparison only. At Frenchie Draw the upper jaw is described by its sockets. The separate Viverravus fragments provide no matching upper tooth row.",
+    "follow": "Determine side and map socket spacing and root counts. Keep the original broad identification and avoid joining the separate jaw fragments on locality alone.",
+    "need": "Socket map and level",
+    "sources": [
+      "wind2",
+      "wind"
+    ],
+    "related": [
+      "CMVP-1271982807"
+    ]
+  },
+  "CMVP-1271988818": {
+    "catalogue": "68110",
+    "kind": "Published context",
+    "topic": "Regional occurrence and specimen identity",
+    "finding": "Miacis is indexed from the Lost Cabin assemblage. Published section work warns against relying on the member alone for fine correlations. The middle grays label and the associated tooth-bearing pieces at Coryphodon Butte provide more specific evidence to test.",
+    "follow": "Keep the uncertainty on Miacis. Check that the pieces fit, record tooth positions, and seek the section log for the middle grays before comparing named species.",
+    "need": "Fragment fit and horizon",
+    "sources": [
+      "wind",
+      "wind2"
+    ],
+    "related": []
+  },
+  "CMVP-1271991382": {
+    "catalogue": "70938",
+    "kind": "Published context",
+    "topic": "A lower molar from Conman’s Bluff",
+    "finding": "WU-114 could not be tied to the measured Uinta section table. Burke’s separate Utah specimen CM 11871 illustrates a complete lower molar series in the Green River Formation. It can help position this isolated molar without providing a species assignment.",
+    "follow": "Check field 98-157 for the WU-114 section and establish the side and tooth position. Keep the Uinta B label without interpolating a height.",
+    "need": "Site log and molar",
+    "sources": [
+      "uint",
+      "bur"
+    ],
+    "related": [
+      "CMVP-1271940667"
+    ]
+  },
+  "CMVP-1271993592": {
+    "catalogue": "73319",
+    "kind": "Published context",
+    "topic": "Which Tepee Trail level?",
+    "finding": "Eaton reports a tentative comparison with Viverravus sicarius in lower Tepee Trail beds. This AMNH cast has a questioned genus and one lower fourth premolar, without a precise level. CM 36006 is an upper premolar and cannot be the same tooth.",
+    "follow": "Check the AMNH source number and bed. Compare the lower tooth with material from that bed before using a species name.",
+    "need": "AMNH cast ledger",
+    "sources": [
+      "eat"
+    ],
+    "related": [
+      "CMVP-1271963650"
+    ]
+  },
+  "CMVP-1271993986": {
+    "catalogue": "73694",
+    "kind": "Published context",
+    "topic": "A premolar from an earlier visit",
+    "finding": "Secord’s Tiffanian comparison shows why individual molar positions matter for these archaic ungulates. This Good to See You entry is a second lower premolar from 1999. The 2008 first molars do not preserve the same position.",
+    "follow": "Keep the visits separate and compare this right p2 only to a known premolar row. Seek a jaw preserving both p2 and the molars before narrowing the family.",
+    "need": "Premolar series",
+    "sources": [
+      "sech"
+    ],
+    "related": [
+      "CMVP-1272000737",
+      "CMVP-1272000704"
+    ]
+  },
+  "CMVP-1271994021": {
+    "catalogue": "73741",
+    "kind": "Published context",
+    "topic": "A lower molar with a provisional species label",
+    "finding": "The publisher gives Clarkforkian at Windy Day. A published wash-site study explicitly warns of overlap between isolated Ignacius and Phenacolemur teeth and uses fourth premolars to help separate them. This specimen is a left lower first molar alone.",
+    "follow": "Retain sp. nov. as written. Compare the first molar with described rows and seek an associated fourth premolar or a publication naming this number. Do not combine the three sites.",
+    "need": "Scaled lower m1",
+    "sources": [
+      "cf",
+      "sec"
+    ],
+    "related": [
+      "CMVP-1271994237",
+      "CMVP-1271999545"
+    ]
+  },
+  "CMVP-1271994237": {
+    "catalogue": "73806",
+    "kind": "Published context",
+    "topic": "The only upper tooth of the three",
+    "finding": "The publisher gives Tiffanian here and Clarkforkian at the other two sites. Secord illustrates Tiffanian Ignacius frugivorus, whose type includes upper first and second molars. The Aki Too entry leaves those two positions unresolved.",
+    "follow": "Compare the left tooth with both positions in upper jaws. Keep the provisional label and test the age independently. It cannot be matched directly to the two lower teeth.",
+    "need": "Upper molar position",
+    "sources": [
+      "sec",
+      "cf"
+    ],
+    "related": [
+      "CMVP-1271994021",
+      "CMVP-1271999545"
+    ]
+  },
+  "CMVP-1271995911": {
+    "catalogue": "75934",
+    "kind": "Published context",
+    "topic": "A boundary fauna and a questioned tooth",
+    "finding": "Korth’s Mill Point rodent sample suggests latest Whitneyan or the Whitneyan–Arikareean boundary. That qualifies use of a simple Arikareean label as evidence for Parictis. The study concerns rodents and gives no identification for this possible first upper molar.",
+    "follow": "Confirm the collection horizon and the tooth position, then seek a carnivore comparison. Do not change the age on the strength of the rodent assemblage alone.",
+    "need": "Horizon and crown",
+    "sources": [
+      "mi"
+    ],
+    "related": []
+  },
+  "CMVP-1271999369": {
+    "catalogue": "80836",
+    "kind": "Published context",
+    "topic": "A fragment and an uncertain horizon",
+    "finding": "The measured Washington University sites concern upper Uinta B and Uinta C. The record says Uinta A with a question mark. WU-98 was not located in the table. Only the front portion of a right lower molar is recorded.",
+    "follow": "Check field 95-329 for the site’s position and image the surviving cusps. Neither a section height nor a narrower identification is supported.",
+    "need": "Site log and crown",
+    "sources": [
+      "uint"
+    ],
+    "related": []
+  },
+  "CMVP-1271999545": {
+    "catalogue": "81205",
+    "kind": "Published context",
+    "topic": "A second lower molar from a third site",
+    "finding": "The Storm on the Horizon specimen is a right second molar entered as Clarkforkian by the publisher. The Windy Day tooth is a left first molar. Published comparisons show overlap between isolated lower teeth of Ignacius and Phenacolemur. Neither entry supplies the informative fourth premolar.",
+    "follow": "Photograph m2 with a scale and compare it with known second molars. Require a numbered publication or associated material before linking either provisional species entry.",
+    "need": "Lower m2 and association",
+    "sources": [
+      "cf",
+      "sec"
+    ],
+    "related": [
+      "CMVP-1271994021",
+      "CMVP-1271994237"
+    ]
+  },
+  "CMVP-1272000737": {
+    "catalogue": "82493",
+    "kind": "Published context",
+    "topic": "Use this two-tooth jaw first",
+    "finding": "Secord describes Tiffanian teeth resembling more than one genus while retaining a family identification. This left jaw preserves the m1–m2 transition. It gives the best opportunity in this group to compare the first and second molars in their original order.",
+    "follow": "Measure both molars and compare m1 to the reversed view of CM 82494. Test whether their shapes agree without assuming the same animal.",
+    "need": "Left row and scale",
+    "sources": [
+      "sech"
+    ],
+    "related": [
+      "CMVP-1272000704",
+      "CMVP-1271993986"
+    ]
+  },
+  "CMVP-1272000704": {
+    "catalogue": "82494",
+    "kind": "Published context",
+    "topic": "A same-day opposite tooth",
+    "finding": "The right m1 can be compared directly with the left first molar in CM 82493. In the published Tiffanian series similarities between genera vary by position. The second premolar collected nine years earlier offers no direct match.",
+    "follow": "Compare crown length, width and wear with the first molar on CM 82493. Record any mismatch independently of the shared date and site.",
+    "need": "Right m1 and scale",
+    "sources": [
+      "sech"
+    ],
+    "related": [
+      "CMVP-1272000737",
+      "CMVP-1271993986"
+    ]
+  },
+  "CMVP-1272003832": {
+    "catalogue": "86122",
+    "kind": "Published context",
+    "topic": "Which premolar is in the jaw?",
+    "finding": "Some Willwood comparisons use lower premolar spacing. Field 21/53 contains the only dentary in this three-entry Adobe Creek comparison. It may retain evidence from adjacent sockets that is missing on loose teeth. No tooth number is supplied.",
+    "follow": "Record the side, sockets and position before comparing field 22/53 and field 24/53. Keep the three field lots independent.",
+    "need": "Dentary and sockets",
+    "sources": [
+      "pmx",
+      "wy"
+    ],
+    "related": [
+      "CMVP-1271961943",
+      "CMVP-1271961774"
+    ]
+  },
+  "CMVP-1272003963": {
+    "catalogue": "86159",
+    "kind": "Published context",
+    "topic": "A lower jaw from a broadly named basin",
+    "finding": "More than one Didymictis species appears in the Willwood fauna. A right lower molar without a position or a precise locality cannot be tested against the isolated upper M2 from Basin by number or crown position.",
+    "follow": "Use neighbouring sockets to establish the lower tooth position and locate the field label. Keep the questioned genus until a lower tooth comparison is possible.",
+    "need": "Jaw and site record",
+    "sources": [
+      "wy"
+    ],
+    "related": [
+      "CMVP-1271956564"
+    ]
+  },
+  "CMVP-1272005415": {
+    "catalogue": "88462",
+    "kind": "Published context",
+    "topic": "The site and the bed have the same name",
+    "finding": "Published work places CM locality 3989 below the Rattlesnake Creek bed within upper Climbing Arrow deposits. It records Carnegie collecting there in 2010. This matches the site, unit and year, but the paper does not identify the partial lower third molar.",
+    "follow": "Check the locality card against site 3989 and compare the back of the molar with camel material. Treat 3989 as a site code, never as this specimen’s number.",
+    "need": "Site card and m3",
+    "sources": [
+      "ratt"
+    ],
+    "related": [
+      "CMVP-1272005443"
+    ]
+  },
+  "CMVP-1272006945": {
+    "catalogue": "89970",
+    "kind": "Published context",
+    "topic": "A lower tooth without a position",
+    "finding": "The Uinta carnivore study compares different genera using measured first and second lower molars. This entry questions even the family and supplies no position. WU-198 was not traced to a level in the measured locality table.",
+    "follow": "Use field 01-089 to verify the Uinta C level. Determine the tooth position before using the m1 or m2 columns of the published table.",
+    "need": "Site log and measurement",
+    "sources": [
+      "uint",
+      "fris"
+    ],
+    "related": []
+  },
+  "CMVP-4455688282": {
+    "catalogue": "91933",
+    "kind": "Published context",
+    "topic": "A boundary label and an associated hind limb",
+    "finding": "Rasmussen and colleagues distinguish the limb build of Protoreodon and Diplobunops. The associated femoral head, ankle and metapodial offer a comparison. WU-60 was not located in the measured section table, so the Uinta B/C reading still needs local control.",
+    "follow": "Keep the three elements together. Verify field 94-232 and use a skeleton with associated teeth for comparison. Do not infer the boundary from nearby site numbers.",
+    "need": "Site log and hind limb",
+    "sources": [
+      "uint",
+      "uit"
+    ],
+    "related": []
+  }
+}

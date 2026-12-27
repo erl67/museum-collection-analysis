@@ -1,0 +1,316 @@
+{
+  "researchSHA256": "b09d3f6c78be355d5cf074629886ee87436087a0e7f20f8ca2fb06bd41dd686c",
+  "subspeciesSHA256": "563392f79ae92baaf01a1e4027d51b4ad57178732d652294a353b4298b9c5b7f",
+  "skinsSHA256": "27e5861d6b72f3c58150894f3577f26a559fe14b53163f1c0b6d70b23396499c",
+  "revisitSHA256": "2395c1359d69fceb9097bf67cab9b4057949cc372c4d8eba0fc8222d6b8deea0",
+  "deepSHA256": "c1aeae0bd1d619dd02a01d151a13482b2325a9c4a2773757b71941a65b39f3c0",
+  "ornisSnapshot": "2026-08-20",
+  "ornisWorkbook": "ORNIS_202612071753.xlsx",
+  "ornisSHA256": "e7a9e5f42a32c8ad55fae3dff1eed6bbd6e6e1ce2fd5d161b5d05d7ac86e3554",
+  "releaseManifest": "987e33b8e8178a5042f7a8a8b060ce0fe158e54a8582e6b87497ead370a8dcd3",
+  "aviListSHA256": "df031d392b766673ce8a9eb37b8e57a91baabf9576b6b2bcfd6cf9aa4902797d",
+  "aliasesSHA256": "611114b669e2843ccb981cb21fcc2bd11bd5d464df56580a4abda222b392635e",
+  "records": 207377,
+  "earlierUniqueRecords": 17543,
+  "names": 12952,
+  "decisions": 881,
+  "discussions": 885,
+  "publications": 1254,
+  "linkedPublications": 828,
+  "earlier": {
+    "Eggs": {
+      "totals": {
+        "Review": 448,
+        "Update": 671,
+        "No change": 9046,
+        "Outside scope": 1,
+        "Unresolved": 8
+      },
+      "affected": 1128,
+      "decisions": 88,
+      "hash": "71e257117b46039f77fad726da64ad8240d1944a0eefec5e1795c631d50f7f54",
+      "confirmedNames": 1043,
+      "changedNames": 85,
+      "compared": 1128,
+      "sourceSHA256": "db61f0fe178fd224ebfe239375ab3b1dadff658907abc00247d87ac03021cdad"
+    },
+    "Fluids": {
+      "totals": {
+        "Update": 631,
+        "Review": 140,
+        "No change": 5987,
+        "Unresolved": 78
+      },
+      "affected": 849,
+      "decisions": 115,
+      "hash": "9865ad5ced39bc5a7c6197d6080cc6a75c2c524ea94acdf01cd253ca8209b9bb",
+      "confirmedNames": 849,
+      "changedNames": 0,
+      "compared": 849
+    },
+    "Types": {
+      "totals": {
+        "Update": 178,
+        "Review": 40,
+        "No change": 315,
+        "Unresolved": 1
+      },
+      "affected": 219,
+      "decisions": 76,
+      "hash": "78bd1a2ebc098538981aa124257bb153fd11e15d1d53f09f136099c0f0472101",
+      "confirmedNames": 219,
+      "changedNames": 0,
+      "compared": 219
+    }
+  },
+  "reassessments": {
+    "Fluids · No change to Review": 12,
+    "Eggs · No change to Update": 137,
+    "Fluids · No change to Update": 51,
+    "Eggs · Review to Update": 356,
+    "Eggs · Update to Review": 4,
+    "Eggs · No change to Review": 4,
+    "Types · Review to Update": 3,
+    "Fluids · Review to Update": 73,
+    "Fluids · No change to Unresolved": 1,
+    "Types · Update to Review": 12,
+    "Types · No change to Review": 11
+  },
+  "reassessedRecords": 663,
+  "status": {
+    "Match": 174485,
+    "Update": 30016,
+    "Review": 2158,
+    "Unresolved": 485,
+    "No specimen": 232,
+    "Outside scope": 1
+  },
+  "methods": {
+    "Exact": 183178,
+    "Earlier": 3855,
+    "Alias": 5274,
+    "Research": 6350,
+    "Nominate": 1607,
+    "Moved": 2083,
+    "Protonym": 1154,
+    "Transfer": 400,
+    "Workbook": 1750,
+    "Species limits": 97,
+    "Placeholder": 232,
+    "Species": 9,
+    "Open": 398,
+    "Mixed": 984,
+    "Name check": 6
+  },
+  "preparations": {
+    "Skins": 169811,
+    "Skeletons": 17217,
+    "Taxidermy": 1897,
+    "Eggs": 10422,
+    "Misc / Other": 184,
+    "Nests": 18,
+    "Fluids": 6846,
+    "Types": 534,
+    "Flatskins": 449
+  },
+  "byPreparation": {
+    "Skins · Match": 141838,
+    "Skins · Update": 26247,
+    "Skins · Review": 1699,
+    "Skeletons · Match": 15071,
+    "Skeletons · Update": 1461,
+    "Taxidermy · Match": 1685,
+    "Eggs · Match": 9099,
+    "Skeletons · Review": 175,
+    "Eggs · Review": 103,
+    "Misc / Other · Match": 116,
+    "Taxidermy · Update": 178,
+    "Nests · Update": 1,
+    "Taxidermy · Review": 31,
+    "Fluids · Match": 5929,
+    "Fluids · Update": 757,
+    "Fluids · Review": 79,
+    "Eggs · Update": 1183,
+    "Fluids · Unresolved": 79,
+    "Fluids · No specimen": 2,
+    "Types · Update": 169,
+    "Flatskins · Match": 427,
+    "Eggs · Outside scope": 1,
+    "Flatskins · Update": 14,
+    "Flatskins · Review": 8,
+    "Eggs · No specimen": 28,
+    "Misc / Other · No specimen": 59,
+    "Eggs · Unresolved": 8,
+    "Skins · Unresolved": 27,
+    "Skeletons · Unresolved": 367,
+    "Skeletons · No specimen": 143,
+    "Misc / Other · Review": 2,
+    "Types · Match": 304,
+    "Taxidermy · Unresolved": 3,
+    "Nests · Match": 16,
+    "Types · Review": 60,
+    "Types · Unresolved": 1,
+    "Misc / Other · Update": 7,
+    "Nests · Review": 1
+  },
+  "flags": {
+    "Name": 21451,
+    "Genus": 11073,
+    "Order": 979,
+    "Rank": 4632,
+    "Family": 8429,
+    "Structured fields": 421,
+    "Source disagreement": 85,
+    "Species limits": 1316,
+    "Hybrid or intergrade": 1067,
+    "Subspecies open": 309,
+    "Type series reviewed": 15,
+    "Type conflict": 7,
+    "Type citation": 18
+  },
+  "coverage": {
+    "withAviListEntry": 205195,
+    "recordedStringInChecklist": 184971,
+    "withDecision": 48739,
+    "withStudy": 60201,
+    "updatesWithReference": 28334,
+    "undated": 7765
+  },
+  "skinFollowup": {
+    "Resolved": 404,
+    "Hold": 61
+  },
+  "researchBasis": {
+    "Checklist entry": 421,
+    "AviList decision": 3376,
+    "Study and checklist": 1797
+  },
+  "skinFollowupBasis": {
+    "Checklist entry": 75,
+    "AviList decision": 195,
+    "Study and checklist": 134
+  },
+  "secondPass": {
+    "Resolved": 5594,
+    "Hold": 447,
+    "Pending": 1887,
+    "Species only": 309
+  },
+  "researchByPreparation": {
+    "Skins · Resolved": 4793,
+    "Skins · Hold": 415,
+    "Skeletons · Pending": 519,
+    "Eggs · Pending": 111,
+    "Nests · Resolved": 1,
+    "Taxidermy · Pending": 33,
+    "Fluids · Pending": 152,
+    "Eggs · Resolved": 414,
+    "Fluids · Resolved": 86,
+    "Flatskins · Pending": 8,
+    "Skins · Pending": 1002,
+    "Taxidermy · Resolved": 38,
+    "Skeletons · Hold": 23,
+    "Skins · Species only": 309,
+    "Skeletons · Resolved": 253,
+    "Fluids · Hold": 6,
+    "Flatskins · Resolved": 4,
+    "Misc / Other · Pending": 2,
+    "Types · Pending": 59,
+    "Taxidermy · Hold": 1,
+    "Misc / Other · Resolved": 2,
+    "Nests · Pending": 1,
+    "Types · Resolved": 3,
+    "Types · Hold": 2
+  },
+  "transitions": {
+    "Review → Update": 5488,
+    "Review → Review": 2103,
+    "Unresolved → Unresolved": 485,
+    "Review → Match": 85,
+    "Unresolved → Review": 55,
+    "Unresolved → Update": 21
+  },
+  "skinRevisit": {
+    "Hold": 79,
+    "Name mapping": 28,
+    "Series": 15,
+    "Population": 19
+  },
+  "skinNeeds": {
+    "Provenance": 27,
+    "Specimen comparison": 26,
+    "Population limits": 8
+  },
+  "skinDeep": {
+    "Hold": 61,
+    "Population": 10,
+    "Name mapping": 7,
+    "Series": 1
+  },
+  "links": {
+    "taxidermy": 1900,
+    "fieldNotes": 2911,
+    "eggSlips": 10294,
+    "ornisTypes": 755,
+    "ornis": 207377,
+    "atlas": 207377,
+    "atlasMemberships": 207378
+  },
+  "typeEntries": {
+    "Topotype": 692,
+    "Near-topotype": 3,
+    "Paratype": 132,
+    "Syntype": 40,
+    "Paratopotype": 36,
+    "Lectotype": 2,
+    "Paralectotype": 25,
+    "Other notation": 2,
+    "Possible paratype": 1,
+    "Holotype": 520
+  },
+  "subspecies": {
+    "skins": 698,
+    "skinResolved": 389,
+    "related": 18,
+    "otherResolved": 14,
+    "skinSpeciesonly": 309,
+    "otherHold": 4,
+    "monotypic": 28
+  },
+  "subspeciesBasis": {
+    "Range and name": 306,
+    "Published population": 73,
+    "Open": 313,
+    "Earlier determination": 24
+  },
+  "skinBasis": {
+    "Range and name": 298,
+    "Open": 309,
+    "Published population": 68,
+    "Earlier determination": 23
+  },
+  "pendingReview": {
+    "Skeletons": 147,
+    "Eggs": 103,
+    "Taxidermy": 28,
+    "Fluids": 71,
+    "Flatskins": 6,
+    "Misc / Other": 2,
+    "Types": 55,
+    "Nests": 1
+  },
+  "compared": {
+    "Eggs": 10174,
+    "Fluids": 6836,
+    "Types": 534
+  },
+  "holotypeSources": {
+    "AviList original description": 329,
+    "Publication": 45,
+    "Same paper": 131,
+    "Journal volume or issue": 8,
+    "Library lookup by ISBN": 7
+  },
+  "htmlBytes": 8011987,
+  "htmlSHA256": "593ca40921172969eb405d90a6f077fa946e9c6e96ba3d36b1aebb79686bc7cd"
+}

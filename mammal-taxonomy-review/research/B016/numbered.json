@@ -1,0 +1,489 @@
+[
+ [
+  1307,
+  "Historical name",
+  "Cyclopidius",
+  "The top and side views on plate XVIII identify the skull by number as Cyclopidius. This agrees with the last name in the museum hierarchy. The verbatim name is Mycterus. The figure gives no species.",
+  "Attach the illustrated genus as historical usage for this skull. Trace the name export before changing anything in the other Mycterus groups.",
+  [
+   "cycl",
+   "cyclpic"
+  ],
+  [
+   1308
+  ]
+ ],
+ [
+  19618,
+  "Published anatomy",
+  "Sciuravid sp.",
+  "Figure 26 identifies this Powder Wash tooth as a left lower fourth premolar. CM 19617 in figure 27 is a separate tooth.",
+  "Retain the illustrated position. Keep the qualified family assignment and compare the crown with figure 26.",
+  [
+   "sciu",
+   "sciupic"
+  ],
+  [
+   19619,
+   19644
+  ]
+ ],
+ [
+  19619,
+  "Published caution",
+  "Sciuravid sp.",
+  "Figure 28 explicitly allows two readings for this left lower tooth, a permanent fourth premolar or its milk predecessor. The catalogue questions the position.",
+  "Record both alternatives. Check wear and the base of the crown before resolving tooth generation.",
+  [
+   "sciu",
+   "sciupic"
+  ],
+  [
+   19618,
+   19644
+  ]
+ ],
+ [
+  19644,
+  "Published caution",
+  "Probable sciuravid",
+  "Figure 38 identifies the left upper fourth milk premolar. The author treats its assignment to the sciuravid sample as probable.",
+  "Retain the qualification. Compare with the upper teeth separately from the two lower premolars.",
+  [
+   "sciu",
+   "sciupic"
+  ],
+  [
+   19618,
+   19619
+  ]
+ ],
+ [
+  15583,
+  "Published caution",
+  "Carnivora, family uncertain",
+  "Dawson identifies a left m1 trigonid at Badwater 5A. She tentatively compares it with the broken m1 of the separate locality 6 jaw CM 16053 and withholds a family assignment.",
+  "Link the two for comparison only. Keep the localities and individuals separate and preserve the family question.",
+  [
+   "daws"
+  ],
+  [
+   16053,
+   19735
+  ]
+ ],
+ [
+  16053,
+  "Published caution",
+  "Carnivora, family uncertain",
+  "Dawson describes a right jaw from locality 6 with a damaged p4–m1 row. The comparison to the left trigonid from 5A was tentative. The article withholds family assignment.",
+  "Check the broken crown and original figure 6. Do not supply its missing features from the separate tooth CM 15583.",
+  [
+   "daws"
+  ],
+  [
+   15583,
+   19735
+  ]
+ ],
+ [
+  19735,
+  "Published caution",
+  "Carnivora, family uncertain",
+  "The locality 6 left maxilla carries M1–M2 in figure 5. Its first molar is chipped on the cheek side. Dawson explicitly withheld a family assignment.",
+  "Propose the figure link and retain uncertainty at family level. Keep this upper jaw distinct from CM 16053.",
+  [
+   "daws"
+  ],
+  [
+   16053
+  ]
+ ],
+ [
+  45414,
+  "Published level",
+  "Mictomys near meltoni",
+  "The paper places the right incisor-to-m2 jaw in Pit level 1. Table 8 gives m1 length 2.59 mm and width 0.99 mm. The catalogue gives the Pit without that level in its locality.",
+  "Propose level 1 as a published observation. Preserve the comparison to meltoni as tentative and the catalogue alternatives.",
+  [
+   "pit",
+   "pit8"
+  ],
+  [
+   45415,
+   45416
+  ]
+ ],
+ [
+  45415,
+  "Conflicting accounts",
+  "Mictomys near meltoni",
+  "The level 1 list combines CM 45415 and 45416 as two left and one right m1. Both catalogue lines describe a left tooth. Table 8 records width 0.95 mm for CM 45415 without a length.",
+  "Check both lots for the third tooth. Propose level 1 without allocating the right tooth or changing the count.",
+  [
+   "pit",
+   "pit8"
+  ],
+  [
+   45416,
+   45414
+  ]
+ ],
+ [
+  45416,
+  "Conflicting accounts",
+  "Mictomys near meltoni",
+  "Table 8 reports 2.62 × 1.05 mm for the level 1 m1. The account groups three teeth under CM 45415 and 45416. Both catalogue records specify left teeth.",
+  "Check the lot and labels with CM 45415. Preserve level 1 as proposed evidence while leaving the third tooth unassigned.",
+  [
+   "pit",
+   "pit8"
+  ],
+  [
+   45415,
+   45414
+  ]
+ ],
+ [
+  45509,
+  "Published level",
+  "Mictomys near meltoni",
+  "The two right m1s in Pit level 2 are CM 45509 and 45510. Table 8 gives a length of 2.81 mm for CM 45509. This accords with the catalogue describing this tooth as complete.",
+  "Propose the level 2 association and qualified historical name. Keep the less complete CM 45510 separate.",
+  [
+   "pit",
+   "pit8"
+  ],
+  [
+   45510
+  ]
+ ],
+ [
+  45510,
+  "Published level",
+  "Mictomys near meltoni",
+  "The authors place this right m1 in level 2. Table 8 omits length and width. The catalogue states that the rear of the tooth is missing.",
+  "Propose the level 2 citation. Do not borrow the length of the complete tooth CM 45509.",
+  [
+   "pit",
+   "pit8"
+  ],
+  [
+   45509
+  ]
+ ],
+ [
+  806,
+  "Historical name",
+  "Dromomeryx borealis (?)",
+  "Douglass first compared this skull fragment tentatively with Palaeomeryx borealis. His later figures 2 and 3 identify CM 806 from the Lower Madison Valley under Dromomeryx, with species still queried.",
+  "Link the two historical usages to this braincase. Preserve the species question and avoid extending this referral to the Flint Creek material.",
+  [
+   "bo",
+   "bo2"
+  ],
+  [
+   826,
+   847
+  ]
+ ],
+ [
+  7513,
+  "Conflicting accounts",
+  "Peromyscus cf. maniculatus",
+  "Guilday lists CM 7508, 7509 and 7513 together, with one partial skull and 67 jaw halves. CM 7513 alone now records two partial skulls. The paper gives a tentative identification.",
+  "Reconcile all three lots and any later additions. Keep the printed qualifier separate from the current two-name alternative.",
+  [
+   "nc"
+  ],
+  [
+   7508,
+   7509
+  ]
+ ],
+ [
+  23199,
+  "Published caution",
+  "Viverravus sp.",
+  "The Sand Wash account tentatively assigns this isolated upper second molar to Viverravus. The authors note similarities to V. minutus but explicitly stop short of a species identification.",
+  "Preserve the tentative genus. Distinguish the separately listed CM 14915 premolar in the preceding species account.",
+  [
+   "viv"
+  ],
+  [
+   14915
+  ]
+ ],
+ [
+  16118,
+  "Published caution",
+  "cf. Mesodma",
+  "The Badwater account identifies a left upper fourth premolar about 3.5 mm long with a broken rear base. The authors use cf. Mesodma. A different lower tooth is discussed above.",
+  "Retain the published qualifier. Keep the upper premolar separate from the three Bug Creek molars in this group.",
+  [
+   "mes"
+  ],
+  [
+   32419
+  ]
+ ],
+ [
+  21366,
+  "Published caution",
+  "Possible cylindrodontid",
+  "Black includes the right lower third molar as the third Wood locality tooth with two fourth premolars. The heading explicitly questions the family. The figure list identifies the tooth as figure 35.",
+  "Preserve the historical uncertainty. Associate the illustration only and compare the three teeth without combining them into a jaw.",
+  [
+   "cyl",
+   "cylpic"
+  ],
+  [
+   21369,
+   21371
+  ]
+ ],
+ [
+  21369,
+  "Published caution",
+  "Possible cylindrodontid",
+  "The Wood locality list identifies this left lower fourth premolar, illustrated as figure 34. The right premolar CM 21371 is upper. The account questions the family.",
+  "Keep the lower and upper comparisons separate. No species is named for this small sample.",
+  [
+   "cyl",
+   "cylpic"
+  ],
+  [
+   21366,
+   21371
+  ]
+ ],
+ [
+  21371,
+  "Published caution",
+  "Possible cylindrodontid",
+  "Figure 33 identifies this right upper P4. Black discusses an extra crest on it and explicitly questions the family. CM 21369 is the lower premolar.",
+  "Propose the figure reference and check the crest on the original. Leave the family tentative.",
+  [
+   "cyl",
+   "cylpic"
+  ],
+  [
+   21366,
+   21369
+  ]
+ ],
+ [
+  24995,
+  "Conflicting accounts",
+  "Halitherium sp.",
+  "The comparative study lists CM 24995 at genus level with a Miocene age. The Wavre skull entry records Oligocene, Rupelian. A comparative table cannot select the correct deposit.",
+  "Retain both age readings and check the exchange label. Do not apply this citation to the separate Niel skeleton.",
+  [
+   "sir"
+  ],
+  [
+   24996
+  ]
+ ],
+ [
+  11848,
+  "Published caution",
+  "Diplobunops (?)",
+  "Peterson describes the fragmentary skeleton three miles north of Leota Ranch, including upper tooth fragments. The limb proportions differ from the comparison species and the genus is provisional. Figure 10 is CM 11853.",
+  "Cite the skeleton account and check whether the teeth remain with the limb material. Retain uncertainty about the genus.",
+  [
+   "dip"
+  ],
+  [
+   11853,
+   11850
+  ]
+ ],
+ [
+  1585,
+  "Historical name",
+  "Aceratherium tridactylum",
+  "Douglass provisionally grouped two White Butte skulls. CM 1585 preserves a jaw and skull from hard green sandstone. He records a damaged left jaw angle.",
+  "Link the earlier combination to this object. Check the mandible against the description and keep the second skull separate.",
+  [
+   "sub1",
+   "sub2"
+  ],
+  [
+   1586
+  ]
+ ],
+ [
+  1586,
+  "Conflicting accounts",
+  "Aceratherium tridactylum",
+  "The second skull is from soft gray sandstone and may have come from a higher bed. His introduction says one mandible was attached and he describes that jaw with CM 1585. Both catalogue records mention a jaw.",
+  "Check whether there is a separate mandible or a later association. Preserve the historical usage without assuming identical collecting levels.",
+  [
+   "sub2",
+   "sub1"
+  ],
+  [
+   1585
+  ]
+ ],
+ [
+  492,
+  "Historical name",
+  "Daphoenus felinus",
+  "Hatcher identifies the nearly complete skeleton found by Peterson in the Hat Creek Basin of Sioux County in 1901 as CM 492. CM 553 appears separately in the account.",
+  "Propose the historical referral, basin and collection year as sourced notes. Check mounting history separately from the natural-size model CM 2501.",
+  [
+   "dap"
+  ],
+  [
+   553,
+   2501
+  ]
+ ],
+ [
+  8375,
+  "Published caution",
+  "Sangamona cf. furtiva",
+  "Figure 12b shows the left lower milk fourth premolar under the tentative spelling furtiva. This establishes printed usage. It cannot settle whether the intended name was fugitiva.",
+  "Record the published spelling and qualification exactly. Check the original name and label before proposing a spelling change.",
+  [
+   "deer"
+  ],
+  [
+   8377
+  ]
+ ],
+ [
+  8377,
+  "Published caution",
+  "Sangamona cf. furtiva",
+  "Figure 12f identifies this right lower third premolar under the same tentative spelling as CM 8375. Figure 12a is a different third premolar under CM 8376a.",
+  "Add the qualified citation. Preserve both the catalogue spelling and the distinction from the adjacent deer in the plate.",
+  [
+   "deer"
+  ],
+  [
+   8375
+  ]
+ ],
+ [
+  408,
+  "Conflicting accounts",
+  "Amphicyon ? crucians",
+  "Page 52 describes Carnegie vertebrate fossil 408 from Quercy as a jaw fragment with the molar row. The catalogue says tooth and heel bone and spells the epithet crucianus. A shared number and region do not establish the object.",
+  "Check the early register and any split lots. Keep this as a conflicting citation with no change to the physical inventory or spelling.",
+  [
+   "amp"
+  ],
+  []
+ ],
+ [
+  11850,
+  "Published caution",
+  "Pleurocyon or Uintacyon",
+  "Peterson records limb and foot fragments three miles north of Leota Ranch. He considers Pleurocyon and Uintacyon, discussing the metatarsal and toe bones separately. The catalogue queries Simidectes.",
+  "Retain the alternative published comparisons. Check element association and the original determination before adopting one name.",
+  [
+   "leota"
+  ],
+  [
+   11848
+  ]
+ ],
+ [
+  7588,
+  "Conflicting accounts",
+  "Canidae, fox",
+  "Guilday describes a broken, unworn left upper milk premolar possibly belonging to Urocyon or Vulpes. The catalogue records a lower tooth. The next illustrated right upper premolar is CM 7482.",
+  "Check the side and jaw notation against the tooth. Preserve both genus alternatives and exclude figure 4 from this record.",
+  [
+   "ncf"
+  ],
+  [
+   7482
+  ]
+ ],
+ [
+  11916,
+  "Conflicting accounts",
+  "Mesamynodon comparison",
+  "Peterson compares the premolar-bearing fragment with Mesamynodon but questions whether the front of the jaw belongs with it. He considered that front portion inconsistent with an amynodont. The Hyracodon type described immediately below is CM 11914.",
+  "Check the fit and field label of each fragment before resolving the conflicting genus fields. Keep both pieces under the existing specimen key.",
+  [
+   "lap"
+  ],
+  [
+   11914
+  ]
+ ],
+ [
+  24682,
+  "Conflicting accounts",
+  "Peromyscus, species uncertain",
+  "Table 16 reports 48 measurements of the m1–m3 row under CM 24682. The catalogue lists 42 right jaws retaining at least m1. The text gives 163 right and 221 left jaws, compared with 163 right and 222 left in the four packets. The printed range ends at 28685, a Wyoming insectivore.",
+  "Check the original tally, lot divisions and measured jaws. Preserve both counts and the printed range. Verify the possible endpoint 24685. Keep the comparative teeth CM 29569 and 29570 separate.",
+  [
+   "clark"
+  ],
+  [
+   24683,
+   24684,
+   24685,
+   28685,
+   29569,
+   29570,
+   29571
+  ]
+ ],
+ [
+  11552,
+  "Published caution",
+  "Acritoparamys atavus",
+  "Korth explicitly includes this lower incisor and CM 11690. The discussion mentions three added incisors, but supplies two CM numbers. Secord repeats the earlier referrals. Dawson and Beard use Paramys atavus for Bear Creek material.",
+  "Record the published use. Check whether this lot contains more than one incisor. Keep the distinction between a historical referral and a species identification based on cheek teeth.",
+  [
+   "ko30",
+   "sec",
+   "dbe"
+  ],
+  [
+   11690,
+   11708
+  ]
+ ],
+ [
+  11690,
+  "Published caution",
+  "Acritoparamys atavus",
+  "The distal incisor fragment has a numbered referral in Korth, repeated in Secord. The two CM numbers in the discussion account for an unspecified share of three incisors. Several later Carnegie entries also describe incisor fragments.",
+  "Compare the fragment and packet counts with CM 11552. Keep the alternative generic treatments visible. Do not allocate a third incisor from the later numbers by elimination.",
+  [
+   "ko30",
+   "sec",
+   "dbe"
+  ],
+  [
+   11552,
+   79369
+  ]
+ ],
+ [
+  35839,
+  "Conflicting accounts",
+  "Acritoparamys francesi",
+  "Korth lists this number under a rodent. The catalogue describes a right upper first molar under queried Vulpavus. Of the 68 Carnegie numbers in the list, 65 have the printed species, one another Acritoparamys and two different genera. CM 38728 and 38732 are matching right upper teeth already in the list.",
+  "Check CM 35839 against the original worksheet and the tooth. Keep both accounts separate. The list also prints 21965, a Leptomeryx record. Check the possible transposition 29165 independently.",
+  [
+   "ko34",
+   "sull"
+  ],
+  [
+   38728,
+   38732,
+   21965,
+   29165,
+   30957
+  ]
+ ]
+]

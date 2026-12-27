@@ -1,0 +1,200 @@
+[
+  [
+    408,
+    "Still open",
+    "Which Quercy object did Peterson examine?",
+    "Peterson described a jaw with its molars. The 1901 Fraas entry lists a tooth and a heel bone. In the 21 Fraas records from Quercy that year, the adjacent jaw CM 407 is filed as Cynodictis. The other Quercy Amphicyon jaw, CM 2252, is a Paris cast dated 1909, later than the printed volume.",
+    "Keep the reference separate from the inventory. Check the Fraas register for a detached tooth row or split entry. Neither nearby number is a safe substitute.",
+    "Early register",
+    "amp",
+    [
+      407,
+      410,
+      2252
+    ]
+  ],
+  [
+    1586,
+    "Narrowed",
+    "Which skull had a jaw attached?",
+    "Douglass names Harry Roberts as finder of the fallen sandstone block. He explicitly pairs the attached jaw with CM 1585. For CM 1586 he gives a skull length of 514 mm from nasal tips to occipital crest. The nasal-to-occiput entry for CM 1585 is 477 mm. Check landmarks before comparing the lengths. Both catalogue entries say skull and jaw, with the same Oreodon bed.",
+    "Record the published skull measurement and finder separately. An unattached jaw could have been added later. Check for a separate mandible label and do not infer an identical horizon from the common bed field.",
+    "Skull and label",
+    "sub1 sub2",
+    [
+      1585
+    ]
+  ],
+  [
+    7513,
+    "Narrowed",
+    "Does the discrepancy extend to the jaws?",
+    "The 35 left and 32 right mandibles in Guilday’s account are fully accounted for by CM 7508 and 7509 respectively. CM 7510 is a different series of 12 left and seven right jaws. This leaves just the skull count to reconcile. The account reports one partial skull, the catalogue two.",
+    "Retain the tentative published identification. Check whether the two pieces are matching parts of one skull or an additional individual. Keep both counts visible.",
+    "Skull inventory",
+    "nc",
+    [
+      7508,
+      7509,
+      7510,
+      7512
+    ]
+  ],
+  [
+    7588,
+    "Supported detail",
+    "Which jaw did the author describe?",
+    "In the scan the 4 is raised, and Guilday names the paracone and metacone. Both details support a left upper milk premolar in the paper. The catalogue slash indicates a lower tooth. Figure 4 shows the permanent right upper tooth CM 7482 and a modern comparison labelled CM mammal 7451.",
+    "Record upper as the published reading. Verify the broken crown against its tag before altering the catalogue. Keep both fox genera open and keep figure 4 with CM 7482.",
+    "Tooth position",
+    "ncf",
+    [
+      7482
+    ]
+  ],
+  [
+    11916,
+    "Narrowed",
+    "Can the two jaw fragments be identified together?",
+    "Peterson compares the small single root of p2, roots of p3 and preserved p4 with Mesamynodon. For the jaw front he instead suggests a triplopodine based on small round canine roots and explicitly doubts the association. Field 21 has only this mammal entry at the recorded locality. The adjacent named type CM 11914 is an upper jaw.",
+    "Record two separate anatomical observations under one number. Inspect the contact surfaces and field 21 label before linking the fragments or assigning a common genus.",
+    "Fragment fit",
+    "lap",
+    [
+      11914,
+      11915
+    ]
+  ],
+  [
+    24682,
+    "Narrowed",
+    "Do the counts refer to the same sample?",
+    "Table 16 gives 48 tooth rows under CM 24682, six more than its 42 right jaws. All four packets together give 163 right and 222 left jaws, one left above the text. The separate CM 29569 count of 41 agrees with the length sample in table 16, while the text lists 45. CM 29570 has 37 in both. Neither loose sample supplies the six extra rows.",
+    "Check the row measurements against both toothed packets and the earlier sorting sheets. Keep CM 29571 separate. Flag 24685 as a likely range endpoint, with the printed 28685 visible. Do not transfer counts between packets.",
+    "Measurement sheets",
+    "clark",
+    [
+      24683,
+      24684,
+      24685,
+      28685,
+      29569,
+      29570,
+      29571
+    ]
+  ],
+  [
+    24995,
+    "Likely explanation",
+    "Is a Miocene date supported for the Wavre skeleton?",
+    "The comparative table assigns a Miocene age. Both 1903 Bayet skeletons have Rupelian, Oligocene in the catalogue, with different localities and preservation. Belgium’s stratigraphic commission places Boom Clay between about 32 and 29.3 million years ago. The word Boom in the locality does not prove a formation assignment.",
+    "Favor the recorded Oligocene age provisionally and retain the conflicting citation. Check the Bayet locality label for a deposit before assigning a formation or revising Halitherium. Several sea cows are known in the early Oligocene of central Europe. Keep Niel CM 24996 separate.",
+    "Exchange ledger",
+    "sir boom dug",
+    [
+      24996
+    ]
+  ],
+  [
+    35839,
+    "Still open",
+    "Can a simple number error explain the rodent referral?",
+    "No other five-digit Acritoparamys number in the mammal catalogue is a single substitution or transposition away from 35839. CM 35837 in the same 1978 collection is a lower second molar, and CM 35840 is a left upper tooth. Neither matches this right upper first molar. The possible 21965 to 29165 reversal in the list is a separate problem.",
+    "Keep both identifications visible. Compare the actual crown with CM 38728 and 38732 and seek Korth’s original list. No replacement catalogue number is supported.",
+    "Tooth and worksheet",
+    "ko34 sull",
+    [
+      35837,
+      35840,
+      38728,
+      38732,
+      21965,
+      29165
+    ]
+  ],
+  [
+    45415,
+    "Narrowed",
+    "Which measurement and tooth belong to CM 45415?",
+    "The 1988 table puts 0.95 mm under Lac, the length of the front part of the tooth in figure 6. Both overall length and width are blank. This corrects the earlier width reading. In 2000 Bell and Barnosky list one left lower first molar at level 1 and report it missing at that time. The earlier pooled list includes an extra right tooth.",
+    "Record the left tooth and level 1 as published. Check the loan and inventory history since 2000 before describing its present location. Leave the extra tooth unassigned. CM 45417 has a separate conflict.",
+    "Inventory history",
+    "bell107 pit8 pit",
+    [
+      45416,
+      45417,
+      45414
+    ]
+  ],
+  [
+    45416,
+    "Supported detail",
+    "Which tooth is shown at Pit level 1?",
+    "The caption to figure 7a explicitly identifies CM 45416 as the left lower first molar from level 1. Bell and Barnosky later list that number and side. Their next page assigns CM 45417 to a left upper first molar, although the catalogue records a right lower first molar. Its position in the number sequence is insufficient to recover the extra right tooth.",
+    "Attach the illustrated usage and level 1 to the proposed record for CM 45416. Retain the qualified identification. Compare the label of CM 45417 with the two publications before allocating any extra tooth.",
+    "Published figure",
+    "fig7 bell107 bell108",
+    [
+      45415,
+      45417,
+      45418,
+      45419
+    ]
+  ],
+  [
+    8450,
+    "Lower molar test",
+    "Left jaw with first and second molars",
+    "Young distinguished four closed triangles on the first lower molar from five in brandtioides. The left m1 is present here. The left jaw CM 8448 has loose teeth and comes from locality 3. The two exchange entries use different locality wording.",
+    "Photograph the chewing surface, count closed triangles and check the front loop against figure 43. Verify the exchange number independently. Keep the Alexandromys oeconomus link limited to name history.",
+    "Crown photograph",
+    "young103 oecon fortis",
+    [
+      8448,
+      8451,
+      8452
+    ]
+  ],
+  [
+    8451,
+    "Lower molar test",
+    "Right jaw with first and second molars",
+    "The right m1 can be tested for four closed triangles and the way the next triangle joins the front loop. CM 8453 has the same two positions and side under complicidens at locality 3. Side and tooth numbers alone do not establish the species or a pair with CM 8450.",
+    "Compare the right m1 with Young’s illustrations and CM 8449 and 8453 from the exchange. Do not infer a shared individual. Keep Alexandromys oeconomus as a proposed name link only.",
+    "Crown photograph",
+    "young103 oecon fortis",
+    [
+      8449,
+      8453,
+      8450
+    ]
+  ],
+  [
+    8452,
+    "Missing diagnostic tooth",
+    "Which upper molars does Young distinguish?",
+    "Young gave little diagnostic weight to the incisor and upper M1 and M2. He emphasized an additional fold on the upper M3. The catalogue lists M1 and M2 on each side and an incisor. CM 8447 has the same recorded tooth positions under brandtioides at locality 3.",
+    "Check for an unrecorded third molar or a source label. Neither the listed teeth nor Young’s two figured skulls establish the specimen identity. Limit the proposed Alexandromys oeconomus link to name history.",
+    "Skull inventory",
+    "young103 oecon fortis",
+    [
+      8447,
+      8450,
+      8451
+    ]
+  ],
+  [
+    38570,
+    "Association uncertain",
+    "Can the skull and two jaws be treated as one animal?",
+    "This IVPP gift and CM 38569 have the same preparation wording and broad Peking locality, under different historical names. Neither record lists tooth positions, side or an original number. CM 38571 is a separate right jaw. The 1962 Young exchange is a different source.",
+    "Find the IVPP inventory and record each jaw separately. If present, check the first lower and third upper molars independently. Keep the proposed Alexandromys oeconomus link at name level until the association and anatomy can be checked.",
+    "Gift inventory",
+    "young103 oecon fortis",
+    [
+      38569,
+      38571,
+      8452
+    ]
+  ]
+]

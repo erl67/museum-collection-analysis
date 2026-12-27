@@ -1,0 +1,147 @@
+{
+  "chapter": [
+    "Chapter 9 record",
+    "https://paleobiodb.org/data1.2/refs/list.json?ref_id=96578,31435&show=both&vocab=pbdb",
+    "Paleobiology Database (PBDB) reference 96578. Prothero, Marriott, Lukowski, Forcellati, Oganesyan & Parod (2026), pp. 179–220. Bibliographic entry only."
+  ],
+  "book": [
+    "Prothero’s book",
+    "https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels",
+    "The Evolution of North American Camels. The book page offers a PDF. Chapters 1 and 2 could be checked separately. Chapter 9 itself could not be read in full."
+  ],
+  "camel": [
+    "Indexed diagnoses",
+    "https://paleobiodb.org/data1.2/taxa/opinions.json?ref_id=96578&show=full&vocab=pbdb",
+    "PBDB 1030811, 1030812 and 1030817 cite p. 181 for the genus, P. occidentalis and the treatment of P. grandis as a synonym. Entry 1030820 cites p. 186 for P. webbi."
+  ],
+  "records": [
+    "Chapter occurrences",
+    "https://paleobiodb.org/data1.2/occs/list.json?ref_id=96578&show=class,ident,refattr,rem&vocab=pbdb&limit=3500",
+    "PBDB reference 96578. Of 38 entries, 15 are P. occidentalis and three are P. webbi. The six dated only to the Barstovian among those 18 are all P. occidentalis. None lists Verdigre (18443)."
+  ],
+  "history": [
+    "Quarry history",
+    "https://paleobiodb.org/data1.2/occs/list.json?occ_id=184153,184567,184880,185655,191104,187295,187278,838491&ident=all&show=class,ident,refattr,rem,loc&vocab=pbdb",
+    "PBDB occurrence 187295 at Verdigre retains its original identification. At Black Hawk Ranch, 191104 has revision 43617. The two Verdigre beaver entries are 187278 and 838491."
+  ],
+  "may": [
+    "May (2019)",
+    "https://palaeo-electronica.org/content/2019/2445-lapara-creek",
+    "Lapara Creek Fauna, Procamelus accounts, fig. 82 and table 9. TMM 31081-543 is a left upper jaw. The 44–46 versus 30–36 mm comparison concerns lower third molars."
+  ],
+  "korth": [
+    "Korth, p. 177",
+    "https://www.app.pan.pl/archive/published/app53/app53-169.pdf#page=9",
+    "Korth (2008), p. 177. The material list assigns CM 18876, 18877 and 18878 to Eucastor tortus. For CM 18875 see the account of Prodipoides burgensis and table 2."
+  ],
+  "table": [
+    "Korth, table 2",
+    "https://www.app.pan.pl/archive/published/app53/app53-169.pdf#page=7",
+    "Korth (2008), p. 175. Compare the fourth lower premolar measurements for CM 18875, 18876 and 18878 and the paired sides of F:AM 64966. CM 18877 has no measurement row."
+  ],
+  "plate": [
+    "Korth, fig. 7",
+    "https://www.app.pan.pl/archive/published/app53/app53-169.pdf#page=10",
+    "Korth (2008), p. 178. A is a right tooth row of F:AM 65262. B is the left row of CM 18876. Both are drawn with the front toward the left."
+  ],
+  "release": [
+    "Museum releases",
+    "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.5",
+    "Carnegie Museum of Natural History, Vertebrate Paleontology. Darwin Core editions 4.0–4.5, July 2016 to September 2024. Linked using occurrence IDs and published aliases."
+  ],
+  "hunt": [
+    "Hunt, chapter 4",
+    "https://digitalcommons.unl.edu/geosciencefacpub/545/",
+    "Hunt (2003), type series and account of the ear region. F:AM 25400 was collected in 1939. The comparison lists F:AM 54415 at Long Quarry and F:AM 28307 at Horse and Mastodon Quarry."
+  ],
+  "ted": [
+    "Tedford, Pawnee Buttes",
+    "https://coloscisoc.org/wp-content/uploads/2018/09/Rocks_and_Faunas_Ogallala_Group_Pawnee_Buttes_Area_CO.pdf",
+    "Rocks and Faunas, Ogallala Group, Pawnee Buttes Area. The Davis Ranch discussion preceding the Keota Fauna dates the discovery and collecting by Blick’s parties to 1931–33. See figs. 17 and 19."
+  ],
+  "amp": [
+    "Family history",
+    "https://paleobiodb.org/data1.2/taxa/opinions.json?base_name=Amphicyon&show=full&vocab=pbdb",
+    "PBDB records Canidae under Kuss (1965), opinion 968346, and Amphicyonidae under Werdelin and Peigné (2010), opinion 474703. Neither identifies a cast."
+  ],
+  "wa": [
+    "Wahlert (2004)",
+    "https://www.researchgate.net/publication/232670067_THE_SKULL_AND_DENTITION_OF_EUMYS_ELEGANS_FROM_THE_OLIGOCENE_OF_NORTH_DAKOTA",
+    "Wahlert (2004), Eumys elegans. In side view the front edge of the ascending part covers the back of the second molar. The small mental opening is a little in front of the first molar."
+  ],
+  "will": [
+    "Willeumys comparison",
+    "https://doi.org/10.1206/582-12.1",
+    "Wahlert (2009), pp. 442–443 and figs. 5–6. In the Wyoming comparison jaw F:AM 97815, the ascending part hides the back of the third molar in side view. Figure 6A is reversed."
+  ],
+  "mdd": [
+    "Mammal names 2.5",
+    "https://zenodo.org/records/21654811",
+    "Mammal Diversity Database 2.5, Species_Syn_v2.5.csv. The file covers living and recently extinct mammals. The search included original combinations and all text columns."
+  ],
+  "procyon": [
+    "Fossil name index",
+    "https://paleobiodb.org/data1.2/taxa/list.json?base_name=Procyon&show=full,attr&vocab=pbdb",
+    "PBDB Procyon query. Thirteen entries across several ranks and spellings, including Procyon lotor, P. cancrivorus and P. rexroadensis. No exact entry for Procyon ursanus."
+  ],
+  "rac": [
+    "Koomen et al. (2026)",
+    "https://doi.org/10.1002/jmor.70142",
+    "Journal of Morphology 287, e70142. Figure 1 compares right upper P4, M1 and M2 with left lower m1 and m2 in Procyon lotor. Figure 2 maps wear."
+  ],
+  "ra": [
+    "Rodriguez et al. (2016)",
+    "https://doi.org/10.4404/hystrix-27.2-11647",
+    "Hystrix, fig. 2A–F. Upper right P4, M1 and M2 in two living Procyon species. Compare tooth positions before using species comparisons."
+  ],
+  "fl": [
+    "Emmert & Short",
+    "https://flmnhbulletin.com/index.php/flmnh/article/download/flmnh-vol55-no8/vol55-no8/66#page=1",
+    "Three new procyonids from the Blancan of Florida, figs. 1–2. Upper P4 and M1 of USNM 73488 and UF 243697, and lower dentition for comparison."
+  ],
+  "par": [
+    "Titov & Logvynenko (2006)",
+    "https://www.isez.pan.krakow.pl/system/files/1866/10.pdf#page=4",
+    "Early Paracamelus in Eastern Europe, figs. 2–3 and table II. GIN 1127 from Odessa, Ukraine, is a lower jaw with p4–m3 illustrated from several angles."
+  ],
+  "horse": [
+    "Horse molars",
+    "https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/41/2019/09/Pony-Express-Vol02-No02.pdf#page=7",
+    "Florida Museum, Pony Express 2(2), June 1993. The lower molar illustration shows variation in the enamel fold on the tongue side of Equus teeth."
+  ],
+  "mammoth": [
+    "Mammoth molars",
+    "https://www.pabproject.org/wp-content/uploads/2020/10/Fossils-Mammoth-fact-sheet.pdf#page=2",
+    "Mammoths, geology fact sheet, second page. Illustrations of molar chewing surfaces show repeated plates across the crown."
+  ],
+  "neg": [
+    "Literal name search",
+    "https://paleobiodb.org/data1.2/taxa/opinions.json?taxon_name=Amphicyon%20confertus,Procyon%20ursanus,Elimys&show=full&vocab=pbdb",
+    "PBDB returned no exact taxonomic entry for Amphicyon confertus, Procyon ursanus or Elimys. The result concerns index coverage only and cannot establish a misspelling."
+  ],
+  "synthesis": [
+    "Welsh & Prothero, table 1",
+    "https://www.researchgate.net/publication/417572178_A_synopsis_of_North_American_camel_research_from_1847_to_present",
+    "Bulletin 104 (2026), chapter 2. On p. 15 the row for Gregory’s P. grandis gives P. occidentalis and attributes the revision to chapter 9. The table also lists P. webbi on p. 17."
+  ],
+  "intro": [
+    "Prothero et al., p. 8",
+    "https://www.researchgate.net/publication/417572238_Introduction_The_Evolution_of_North_America_Camelidae_Mammalia_Artiodactyla",
+    "Bulletin 104 (2026), chapter 1. The authors describe P. occidentalis on the High Plains in the Barstovian and Clarendonian, followed by P. webbi in the Hemphillian. This is a regional pattern."
+  ],
+  "socket": [
+    "Korth (2005), p. 79",
+    "https://rivp-paludicola.org/wp-content/uploads/2025/09/5-3-korth-2005.pdf#page=1",
+    "The specimen list and locality on pp. 79–80 describe UNSM 50990 and 50991 from Stewart Quarry. Both retain p4–m2 and the socket for m3. Wear differs between them."
+  ],
+  "jawfig": [
+    "Korth (2005), fig. 3",
+    "https://rivp-paludicola.org/wp-content/uploads/2025/09/5-3-korth-2005.pdf#page=4",
+    "Page 82, fig. 3A–C. The caption identifies the left p4–m2 of UNSM 50991 and 50990. The ascending jaw hides most of m2 in side view. Use the specimen list for the socket and the 2006 correction for the name."
+  ],
+  "correction": [
+    "Korth (2006), correction",
+    "https://rivp-paludicola.org/wp-content/uploads/2018/05/6-1-korth-2006a.pdf#page=1",
+    "Paludicola 6(1), p. 1. Korth reassigns the 2005 material from Monosaulax valentinensis to Eucastor tortus. This does not amend either Carnegie number or its side."
+  ]
+}

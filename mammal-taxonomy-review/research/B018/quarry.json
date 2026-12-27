@@ -1,0 +1,2076 @@
+{
+  "CMVP-1271946795": {
+    "catalogue": "18837",
+    "kind": "Field series",
+    "topic": "Camel remains",
+    "finding": "The original list questions Pliauchenia and includes other camels. Index 187296 stops at Camelidae. The same locality cannot identify an individual piece as Pliauchenia. Keep the separate skull identification question open.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187296"
+  },
+  "CMVP-1271946840": {
+    "catalogue": "18855",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. This is the sole year-only date in the series. Both Black and Dawson are named as collectors. Do not supply a day.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946846": {
+    "catalogue": "18856",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. CM 18857 has the same right tooth positions. Keep the two numbers separate.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946832": {
+    "catalogue": "18857",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. CM 18856 has the same right tooth positions. No shared individual is implied.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946844": {
+    "catalogue": "18858",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946837": {
+    "catalogue": "18859",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. The opposite row in CM 18855 has a less precise date.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946869": {
+    "catalogue": "18860",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. The inventory gives no tooth positions.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946849": {
+    "catalogue": "18861",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. CM 18862 has the same side and position.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946838": {
+    "catalogue": "18862",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. CM 18861 has the same side and position.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946856": {
+    "catalogue": "18863",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. This entry groups four lower molars.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946858": {
+    "catalogue": "18864",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. Another complete left upper row is entered as CM 18868.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946860": {
+    "catalogue": "18865",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946865": {
+    "catalogue": "18866",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. Three upper molars share this number.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946835": {
+    "catalogue": "18867",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946850": {
+    "catalogue": "18868",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. The same side and tooth span recur in CM 18864.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946843": {
+    "catalogue": "18869",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946526": {
+    "catalogue": "18870",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece. Two other entries give this same left upper span.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946576": {
+    "catalogue": "18871",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946568": {
+    "catalogue": "18872",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946558": {
+    "catalogue": "18873",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946590": {
+    "catalogue": "18874",
+    "kind": "Field series",
+    "topic": "A jumping mouse from the quarry",
+    "finding": "Table 1 lists Megasminthus tiheni and index 187280 follows that usage. The field series includes both jaws and loose teeth. The species occurrence does not identify each piece.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271946575": {
+    "catalogue": "18875",
+    "kind": "Numbered specimen",
+    "topic": "A measured beaver under a different genus",
+    "finding": "Korth lists CM 18875 as Prodipoides burgensis. Its lower fourth premolar measures 5.43 × 4.90 mm. The catalogue says Eucastor and gives a right p4–m2. The table does not specify side. Check the jaw and label before any separate name review.",
+    "sources": [
+      "vb",
+      "vbt",
+      "vc"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271946855",
+      "CMVP-1271947506"
+    ],
+    "site_occurrence": "838491"
+  },
+  "CMVP-1271946595": {
+    "catalogue": "18876",
+    "kind": "Numbered specimen",
+    "topic": "The illustrated left jaw",
+    "finding": "Korth’s figure 7B shows this left lower p4–m2 row under Eucastor tortus. The side and tooth sequence agree. Table 2 gives a p4 of 4.40 × 3.71 mm. The publication supports the site and age independently of a decision on species.",
+    "sources": [
+      "vb",
+      "vbf",
+      "vbt"
+    ],
+    "related": [
+      "CMVP-1271946575",
+      "CMVP-1271946845",
+      "CMVP-1271946855",
+      "CMVP-1271947506"
+    ],
+    "site_occurrence": "187278"
+  },
+  "CMVP-1271946845": {
+    "catalogue": "18877",
+    "kind": "Anatomy conflict",
+    "topic": "Side and teeth both disagree",
+    "finding": "Korth lists a left m2–m3 under Eucastor tortus. The entry gives a right m1–m2. Neither description includes p4, and table 2 gives no measurements for this number. Switching the two adjacent numbers would not reconcile the tooth positions. Inspect the fragment.",
+    "sources": [
+      "vb",
+      "vbt",
+      "vc"
+    ],
+    "related": [
+      "CMVP-1271946575",
+      "CMVP-1271946595",
+      "CMVP-1271946855",
+      "CMVP-1271947506"
+    ],
+    "site_occurrence": "187278"
+  },
+  "CMVP-1271946855": {
+    "catalogue": "18878",
+    "kind": "Anatomy conflict",
+    "topic": "The tooth pair agrees but the side differs",
+    "finding": "Korth lists a right lower p4–m1 under Eucastor tortus. The entry gives the left side. Table 2 records p4 at 4.62 × 4.54 mm and does not specify side. Compare this measurement with the fragment before deciding whether the side was transcribed incorrectly.",
+    "sources": [
+      "vb",
+      "vbt",
+      "vc"
+    ],
+    "related": [
+      "CMVP-1271946575",
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271947506"
+    ],
+    "site_occurrence": "187278"
+  },
+  "CMVP-1271946852": {
+    "catalogue": "18879",
+    "kind": "Field series",
+    "topic": "Unnumbered in the beaver study",
+    "finding": "The early study lists two sizes of Eucastor. Later work places other Carnegie beavers in two genera. This number is outside the five cited by Korth, so neither published species can be assigned by proximity. The right jaw lacks teeth.",
+    "sources": [
+      "vb",
+      "vc",
+      "vp"
+    ],
+    "related": [
+      "CMVP-1271946575",
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271946855",
+      "CMVP-1271947506"
+    ]
+  },
+  "CMVP-1271946870": {
+    "catalogue": "18880",
+    "kind": "Field series",
+    "topic": "Unnumbered in the beaver study",
+    "finding": "The early study lists two sizes of Eucastor. Later work places other Carnegie beavers in two genera. This number is outside the five cited by Korth, so neither published species can be assigned by proximity. The inventory estimates about 40 molars in this one lot.",
+    "sources": [
+      "vb",
+      "vc",
+      "vp"
+    ],
+    "related": [
+      "CMVP-1271946575",
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271946855",
+      "CMVP-1271947506"
+    ]
+  },
+  "CMVP-1271946829": {
+    "catalogue": "18881",
+    "kind": "Field series",
+    "topic": "Rodent teeth",
+    "finding": "The original list includes Mylagaulus, while index 187277 records material only to the family Mylagaulidae. The differing levels of identification do not establish a new genus for this lot. Check the upper and lower premolars independently.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187277"
+  },
+  "CMVP-1271946826": {
+    "catalogue": "18882",
+    "kind": "Field series",
+    "topic": "Rodent teeth",
+    "finding": "The original list includes Mylagaulus, while index 187277 records material only to the family Mylagaulidae. The differing levels of identification do not establish a new genus for this lot. The six molars should be inventoried separately.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187277"
+  },
+  "CMVP-1271946851": {
+    "catalogue": "18883",
+    "kind": "Field series",
+    "topic": "Mouse jaws",
+    "finding": "The quarry study and index 187279 report Peromyscus without a species. Neither distinguishes these Carnegie jaws by number.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187279"
+  },
+  "CMVP-1271946833": {
+    "catalogue": "18884",
+    "kind": "Field series",
+    "topic": "Pocket mice and relatives",
+    "finding": "The family appears in the original list and in index 187276. Neither gives a genus for this Carnegie entry. Treat the isolated teeth and the toothless jaw as separate records. One number covers five teeth.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187276"
+  },
+  "CMVP-1271946857": {
+    "catalogue": "18885",
+    "kind": "Field series",
+    "topic": "Pocket gopher tooth",
+    "finding": "The original quarry list and index 187275 stop at family. The entry supplies neither tooth position nor side, so the regional occurrence does not justify naming a genus.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187275"
+  },
+  "CMVP-1271947364": {
+    "catalogue": "19502",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The foot bones are recorded in articulation. Separate the 1966 lot from the earlier study’s counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947366": {
+    "catalogue": "19503",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947390": {
+    "catalogue": "19504",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. This record contains 19 metapodials.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947348": {
+    "catalogue": "19505",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947398": {
+    "catalogue": "19506",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947372": {
+    "catalogue": "19507",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The record covers 43 horn cores. Published work warns that different horn shapes occur within a single population at Verdigre.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947344": {
+    "catalogue": "19508",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947387": {
+    "catalogue": "19509",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The 24 shoulder blade fragments here are a separate entry from the 18 in CM 19515.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947356": {
+    "catalogue": "19510",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947369": {
+    "catalogue": "19511",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947380": {
+    "catalogue": "19512",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947391": {
+    "catalogue": "19513",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The entry covers ten ulna fragments.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947379": {
+    "catalogue": "19514",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. Two articulated vertebrae are recorded. The earlier study excluded articulated skeletons from its frequency tabulation.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947399": {
+    "catalogue": "19515",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The 18 fragments are catalogued separately from the 24 in CM 19509.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947382": {
+    "catalogue": "19516",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. Eighteen femora share one number.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947386": {
+    "catalogue": "19517",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947371": {
+    "catalogue": "19518",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947365": {
+    "catalogue": "19519",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947384": {
+    "catalogue": "19520",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. Two skull parts share this number.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947351": {
+    "catalogue": "19521",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947401": {
+    "catalogue": "19522",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947489": {
+    "catalogue": "19620",
+    "kind": "Field series",
+    "topic": "Camel teeth",
+    "finding": "The original list and index 187295 qualify the comparison with Procamelus grandis. The index treats grandis as a synonym of P. occidentalis. Patton separated those species using Texas jaws and limb bones. Neither treatment resolves these teeth.",
+    "sources": [
+      "vp",
+      "vc",
+      "ptx"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187295"
+  },
+  "CMVP-1271947477": {
+    "catalogue": "19621",
+    "kind": "Field series",
+    "topic": "Camel teeth",
+    "finding": "The original list and index 187295 qualify the comparison with Procamelus grandis. The index treats grandis as a synonym of P. occidentalis. Patton separated those species using Texas jaws and limb bones. Neither treatment resolves these teeth. Even the association of P4 with the upper jaw is qualified. The genus is questioned.",
+    "sources": [
+      "vp",
+      "vc",
+      "ptx"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187295"
+  },
+  "CMVP-1271947487": {
+    "catalogue": "19622",
+    "kind": "Field series",
+    "topic": "Camel teeth",
+    "finding": "The original list and index 187295 qualify the comparison with Procamelus grandis. The index treats grandis as a synonym of P. occidentalis. Patton separated those species using Texas jaws and limb bones. Neither treatment resolves these teeth. The genus is questioned.",
+    "sources": [
+      "vp",
+      "vc",
+      "ptx"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187295"
+  },
+  "CMVP-1271947466": {
+    "catalogue": "19623",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947440": {
+    "catalogue": "19624",
+    "kind": "Field series",
+    "topic": "Even-toed ungulate",
+    "finding": "The quarry contains camels, pronghorns and other even-toed ungulates. A right upper P4–M1 does not by itself distinguish them. Keep the wider classification.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947496": {
+    "catalogue": "19625",
+    "kind": "Field series",
+    "topic": "Questioned horse identification",
+    "finding": "The classification reads CALIPPUS? and the displayed name reads Callippus. Index 187302 has Calippus cf. placidus. The shared locality cannot settle the spelling or identify this left third lower molar.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187302"
+  },
+  "CMVP-1271947485": {
+    "catalogue": "19626",
+    "kind": "Field series",
+    "topic": "Camel remains",
+    "finding": "The original list questions Pliauchenia and includes other camels. Index 187296 stops at Camelidae. The same locality cannot identify an individual piece as Pliauchenia. The two milk teeth and a permanent first molar should be compared as a juvenile row. The genus is questioned.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187296"
+  },
+  "CMVP-1271947467": {
+    "catalogue": "19627",
+    "kind": "Field series",
+    "topic": "Camel remains",
+    "finding": "The original list questions Pliauchenia and includes other camels. Index 187296 stops at Camelidae. The same locality cannot identify an individual piece as Pliauchenia. The genus is questioned.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187296"
+  },
+  "CMVP-1271947481": {
+    "catalogue": "19628",
+    "kind": "Field series",
+    "topic": "Camel remains",
+    "finding": "The original list questions Pliauchenia and includes other camels. Index 187296 stops at Camelidae. The same locality cannot identify an individual piece as Pliauchenia. The genus is questioned.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187296"
+  },
+  "CMVP-1271947480": {
+    "catalogue": "19629",
+    "kind": "Field series",
+    "topic": "Questioned deciduous tooth",
+    "finding": "Index 187297 lists Cranioceras skinneri. The source questions the position of this possible milk tooth. It cannot be compared directly with the permanent lower teeth under the adjacent numbers. The index places skinneri in Procranioceras. The change of genus requires a separate name review.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187297"
+  },
+  "CMVP-1271947484": {
+    "catalogue": "19630",
+    "kind": "Field series",
+    "topic": "A qualified comparison",
+    "finding": "The catalogue qualifies the comparison with C. skinneri. The unqualified index entry 187297 concerns the locality. It cannot remove the qualification on either Carnegie number. The index places skinneri in Procranioceras. The change of genus requires a separate name review.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187297"
+  },
+  "CMVP-1271947500": {
+    "catalogue": "19631",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The phalanges are associated. No articulation is specified.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947493": {
+    "catalogue": "19632",
+    "kind": "Field series",
+    "topic": "A qualified comparison",
+    "finding": "The catalogue qualifies the comparison with C. skinneri. The unqualified index entry 187297 concerns the locality. It cannot remove the qualification on either Carnegie number. The index places skinneri in Procranioceras. The change of genus requires a separate name review.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187297"
+  },
+  "CMVP-1271947523": {
+    "catalogue": "19649",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The crushed skull retains teeth on both sides.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947513": {
+    "catalogue": "19650",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947486": {
+    "catalogue": "19651",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The catalogue explicitly associates two molars.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947505": {
+    "catalogue": "19652",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947492": {
+    "catalogue": "19653",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947503": {
+    "catalogue": "19654",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. A right horn core is recorded with the partial skull.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947512": {
+    "catalogue": "19655",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947521": {
+    "catalogue": "19656",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The jaw is articulated. Keep this skull independent of CM 19661.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947511": {
+    "catalogue": "19657",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. Both horn cores belong to this skull entry. Compare them as a pair, allowing for variation within a population.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947504": {
+    "catalogue": "19658",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947491": {
+    "catalogue": "19659",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947465": {
+    "catalogue": "19660",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947526": {
+    "catalogue": "19661",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. The jaws are articulated. Keep this skull independent of CM 19656.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947509": {
+    "catalogue": "19662",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. No link to a particular skull is recorded for this horn core.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947520": {
+    "catalogue": "19663",
+    "kind": "Field series",
+    "topic": "Pronghorn material",
+    "finding": "The quarry index records the study’s Merycodus furcatus under 187299 and places it in Cosoryx. That genus assignment is a separate question. The study counts bones and estimates individuals. A Carnegie entry can include many bones and has no automatic match to those counts. Keep this horn core distinct from CM 19662.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187299"
+  },
+  "CMVP-1271947534": {
+    "catalogue": "19664",
+    "kind": "Field series",
+    "topic": "Mole limb bone",
+    "finding": "The faunal table separates large and small mole material without naming a genus. Index 187272 is at family level. The size of a single humerus cannot connect it to a species.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187272"
+  },
+  "CMVP-1271947502": {
+    "catalogue": "19665",
+    "kind": "Field series",
+    "topic": "Three small humeri",
+    "finding": "The original list distinguishes two sizes of mole. Index 187272 is a family occurrence. Neither settles the tentative comparison to D. mimicus or the number of individuals represented by these three bones.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187272"
+  },
+  "CMVP-1271947497": {
+    "catalogue": "19666",
+    "kind": "Field series",
+    "topic": "An assemblage of jaw and teeth",
+    "finding": "The early table uses Meterix and index 187270 lists Plesiosorex. Those are site usages. No numbered association was found for the lower molar, loose tooth and toothless jaw in this entry.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187270"
+  },
+  "CMVP-1271947507": {
+    "catalogue": "19667",
+    "kind": "Field series",
+    "topic": "A separate jaw",
+    "finding": "The quarry list and index 187280 include M. tiheni. This right jaw is recorded only to genus. Do not carry the species name over from the twenty other entries in the series.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187280"
+  },
+  "CMVP-1271947519": {
+    "catalogue": "19668",
+    "kind": "Field series",
+    "topic": "Mouse jaws",
+    "finding": "The quarry study and index 187279 report Peromyscus without a species. Neither distinguishes these Carnegie jaws by number.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187279"
+  },
+  "CMVP-1271947524": {
+    "catalogue": "19669",
+    "kind": "Field series",
+    "topic": "Pocket mice and relatives",
+    "finding": "The family appears in the original list and in index 187276. Neither gives a genus for this Carnegie entry. Treat the isolated teeth and the toothless jaw as separate records.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187276"
+  },
+  "CMVP-1271947515": {
+    "catalogue": "19670",
+    "kind": "Field series",
+    "topic": "Rodent teeth",
+    "finding": "The original list includes Mylagaulus, while index 187277 records material only to the family Mylagaulidae. The differing levels of identification do not establish a new genus for this lot.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187277"
+  },
+  "CMVP-1271947525": {
+    "catalogue": "19671",
+    "kind": "Field series",
+    "topic": "Unnumbered in the beaver study",
+    "finding": "The early study lists two sizes of Eucastor. Later work places other Carnegie beavers in two genera. This number is outside the five cited by Korth, so neither published species can be assigned by proximity. Neither jaw nor tooth position is recorded.",
+    "sources": [
+      "vb",
+      "vc",
+      "vp"
+    ],
+    "related": [
+      "CMVP-1271946575",
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271946855",
+      "CMVP-1271947506"
+    ]
+  },
+  "CMVP-1271947506": {
+    "catalogue": "19672",
+    "kind": "Numbered specimen",
+    "topic": "Upper beaver teeth",
+    "finding": "Korth lists this partial upper jaw with right M1–M2 as Eucastor tortus from Verdigre. Both side and teeth agree. The lower premolar measurements in table 2 do not apply to this maxilla. Keep the published species as evidence only.",
+    "sources": [
+      "vb",
+      "vbf",
+      "vc"
+    ],
+    "related": [
+      "CMVP-1271946575",
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271946855"
+    ],
+    "site_occurrence": "187278"
+  },
+  "CMVP-1271947550": {
+    "catalogue": "19673",
+    "kind": "Field series",
+    "topic": "Rabbit remains",
+    "finding": "Voorhies records Hypolagus and the index qualifies comparison to H. fontinalis in 187273. Neither account supplies an individual link to the Carnegie jaw or to the teeth in the next packet. The lower third premolar is broken.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187273"
+  },
+  "CMVP-1271947518": {
+    "catalogue": "19674",
+    "kind": "Field series",
+    "topic": "Rabbit remains",
+    "finding": "Voorhies records Hypolagus and the index qualifies comparison to H. fontinalis in 187273. Neither account supplies an individual link to the Carnegie jaw or to the teeth in the next packet. Five teeth share one number.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187273"
+  },
+  "CMVP-1271947530": {
+    "catalogue": "19675",
+    "kind": "Numbered specimen",
+    "topic": "Left lower first molar",
+    "finding": "Tedford and colleagues place CMNH 19675 under Leptocyon vafer at Verdigre and describe a detached left m1. This agrees with the entry. The second molar in the next record is listed separately. Neither their association nor a species change follows.",
+    "sources": [
+      "vcimg",
+      "vc",
+      "vp"
+    ],
+    "related": [
+      "CMVP-1271947508",
+      "CMVP-1271947536",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187284"
+  },
+  "CMVP-1271947508": {
+    "catalogue": "19676",
+    "kind": "Numbered specimen",
+    "topic": "Left lower second molar",
+    "finding": "The Verdigre list includes CMNH 19676 as an isolated left m2 of Leptocyon vafer. Position and side agree. The authors distinguish it from the first molar CM 19675. No shared individual is established.",
+    "sources": [
+      "vcimg",
+      "vc",
+      "vp"
+    ],
+    "related": [
+      "CMVP-1271947530",
+      "CMVP-1271947536",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187284"
+  },
+  "CMVP-1271947538": {
+    "catalogue": "19677",
+    "kind": "Field series",
+    "topic": "A gap in the published list",
+    "finding": "The authors list CMNH 19675, 19676, 19678 and 19679 under L. vafer. CM 19677 is absent. Its possible left lower milk premolar differs from the upper permanent tooth entered next. Keep this record at field-series level.",
+    "sources": [
+      "vcimg",
+      "vc",
+      "vp"
+    ],
+    "related": [
+      "CMVP-1271947530",
+      "CMVP-1271947508",
+      "CMVP-1271947536",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947536": {
+    "catalogue": "19678",
+    "kind": "Numbered specimen",
+    "topic": "Published side for an uncertain tooth",
+    "finding": "Tedford and colleagues list CMNH 19678 as the right upper fourth premolar of Leptocyon vafer. The entry allows either side. Their list also contains upper premolars of both sides under UW numbers. Verify the right side on the CM tooth separately.",
+    "sources": [
+      "vcimg",
+      "vc",
+      "vp"
+    ],
+    "related": [
+      "CMVP-1271947530",
+      "CMVP-1271947508",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187284"
+  },
+  "CMVP-1271947529": {
+    "catalogue": "19679",
+    "kind": "Numbered specimen",
+    "topic": "A lower jaw with matching teeth",
+    "finding": "The authors list CMNH 19679 under Leptocyon vafer. The left jaw and p4–m1 agree with the catalogue. The authors also mention sockets in front of the row and a broken socket behind it. These give a further check without changing the inventory.",
+    "sources": [
+      "vcimg",
+      "vc",
+      "vp"
+    ],
+    "related": [
+      "CMVP-1271947530",
+      "CMVP-1271947508",
+      "CMVP-1271947536"
+    ],
+    "site_occurrence": "187284"
+  },
+  "CMVP-1271947516": {
+    "catalogue": "19680",
+    "kind": "Field series",
+    "topic": "Different comparisons in print",
+    "finding": "The quarry study compares Aelurodon with A. platyrhinus. Index 187282 gives cf. ferox. Neither comparison identifies this number or resolves a species choice.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187282"
+  },
+  "CMVP-1271947488": {
+    "catalogue": "19681",
+    "kind": "Field series",
+    "topic": "Different comparisons in print",
+    "finding": "The quarry study compares Aelurodon with A. platyrhinus. Index 187282 gives cf. ferox. Neither comparison identifies this number or resolves a species choice. The catalogue leaves the upper premolar position open.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187282"
+  },
+  "CMVP-1271947537": {
+    "catalogue": "19682",
+    "kind": "Field series",
+    "topic": "Different comparisons in print",
+    "finding": "The quarry study compares Aelurodon with A. platyrhinus. Index 187282 gives cf. ferox. Neither comparison identifies this number or resolves a species choice.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187282"
+  },
+  "CMVP-1271947517": {
+    "catalogue": "19683",
+    "kind": "Field series",
+    "topic": "Two different canid teeth",
+    "finding": "The quarry table names Tomarctus at genus level. Index 187281 records an indeterminate borophagine. The two references cannot be linked to the same object. Keep the two Carnegie teeth independent. Only the back part of a lower first molar is recorded.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187281"
+  },
+  "CMVP-1271947546": {
+    "catalogue": "19684",
+    "kind": "Field series",
+    "topic": "Two different canid teeth",
+    "finding": "The quarry table names Tomarctus at genus level. Index 187281 records an indeterminate borophagine. The two references cannot be linked to the same object. Keep the two Carnegie teeth independent. The upper fourth premolar cannot be paired with the lower fragment by field number alone.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187281"
+  },
+  "CMVP-1271947535": {
+    "catalogue": "19685",
+    "kind": "Field series",
+    "topic": "A qualified canid comparison",
+    "finding": "The original table and index 187283 give Cynarctus without a species. They do not establish C. crucidens for this left upper molar. A family or species change requires a separate test.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187283"
+  },
+  "CMVP-1271947554": {
+    "catalogue": "19686",
+    "kind": "Field series",
+    "topic": "An uncertain mustelid",
+    "finding": "The early study questions Brachypsalis and the index includes mustelids without a genus. Neither identifies this right upper first molar. Preserve the comparison in the original classification.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947527": {
+    "catalogue": "19687",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947528": {
+    "catalogue": "19688",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947545": {
+    "catalogue": "19689",
+    "kind": "Field series",
+    "topic": "Horse teeth from field 30/66",
+    "finding": "Merychippus appears in the original quarry list. These teeth carry field 30/66. Eight other Verdigre entries under the same genus lack that field number and have a different epoch. Keep the series separate.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947577": {
+    "catalogue": "19690",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947559": {
+    "catalogue": "19691",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947549": {
+    "catalogue": "19692",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established. The broken ulna distinguishes this entry from CM 19693.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947531": {
+    "catalogue": "19693",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established. The radius and ulna are articulated. The 1966 record cannot be equated with the earlier study’s articulated horse.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947532": {
+    "catalogue": "19694",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271948025": {
+    "catalogue": "19695",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271948028": {
+    "catalogue": "19696",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271948035": {
+    "catalogue": "19697",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271948013": {
+    "catalogue": "19698",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947644": {
+    "catalogue": "19699",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established. Four consecutive entries list individual lumbar vertebrae. No association is recorded.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947671": {
+    "catalogue": "19700",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947665": {
+    "catalogue": "19701",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947617": {
+    "catalogue": "19702",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947677": {
+    "catalogue": "19703",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947695": {
+    "catalogue": "19704",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established. The skull is in two pieces. The genus is questioned.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947676": {
+    "catalogue": "19705",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947687": {
+    "catalogue": "19706",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947672": {
+    "catalogue": "19707",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established. A mix of milk and permanent teeth is recorded.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947688": {
+    "catalogue": "19708",
+    "kind": "Field series",
+    "topic": "Horse teeth from field 30/66",
+    "finding": "Merychippus appears in the original quarry list. These teeth carry field 30/66. Eight other Verdigre entries under the same genus lack that field number and have a different epoch. Keep the series separate.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947698": {
+    "catalogue": "19709",
+    "kind": "Field series",
+    "topic": "Horse material",
+    "finding": "Voorhies compares Protohippus with P. perditus. Several other horses occur at Verdigre. No direct link between the named form and this Carnegie entry was established.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  },
+  "CMVP-1271947656": {
+    "catalogue": "19710",
+    "kind": "Field series",
+    "topic": "Two horse jaws",
+    "finding": "Voorhies names H. affinis and index 187300 repeats that comparison. The Carnegie entry describes both lower jaws. There is no numbered basis for identifying them with the articulated horse material from the earlier study.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187300"
+  },
+  "CMVP-1271954039": {
+    "catalogue": "26264",
+    "kind": "Field series",
+    "topic": "An isolated humerus",
+    "finding": "The quarry study distinguishes two mole sizes and index 187272 records the family. The separate humeri under CM 19664 and 19665 cannot supply a genus for this bone.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ],
+    "site_occurrence": "187272"
+  },
+  "CMVP-1271961867": {
+    "catalogue": "34430",
+    "kind": "Field series",
+    "topic": "Two mole limb elements",
+    "finding": "The older mole inventory distinguishes size classes only. The other Domninoides comparison in this series involves humeri. A radius and femur do not overlap anatomically with those bones.",
+    "sources": [
+      "vp",
+      "vc",
+      "vo"
+    ],
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271947529"
+    ]
+  }
+}

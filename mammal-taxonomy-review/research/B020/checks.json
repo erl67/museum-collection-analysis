@@ -1,0 +1,130 @@
+{
+  "CMVP-1271940558": {
+    "cat": "11748",
+    "case": "frick",
+    "material": "Skull cast from Childs Frick, recorded in 1928",
+    "finding": "Hunt cites F:AM 28307 from Horse and Mastodon Quarry. Tedford dates that discovery to 1931–33. If the cast was already at Carnegie in 1928, this skull is too late, as is F:AM 25400 collected in 1939.",
+    "follow": "Use Amphicyonidae as the comparison family if the genus holds. Preserve both published fields and leave the species and model unresolved.",
+    "need": "Look for a model number on the base and a matching entry in the 1928 gift register. Check CM 11747 separately. It records jaws under a different name.",
+    "related": [
+      "CMVP-1271940555"
+    ]
+  },
+  "CMVP-1271946845": {
+    "cat": "18877",
+    "case": "beaver",
+    "material": "Right m1–m2 in the catalogue, left m2–m3 in print",
+    "finding": "This is the only one of the four descriptions with two molars and no premolar. Korth measured a fourth premolar on each of the other three numbers. A switch with any of them would put a measured premolar on a row that lists none.",
+    "follow": "Keep CM 18877 with its record. Leave both the side and the tooth positions in dispute.",
+    "need": "Photograph the number and both faces. Look behind the last tooth for an m3 socket as in UNSM 50990 and 50991. A socket would favor m1–m2. A broken edge would be inconclusive.",
+    "related": [
+      "CMVP-1271946575",
+      "CMVP-1271946595",
+      "CMVP-1271946855"
+    ]
+  },
+  "CMVP-1271946855": {
+    "cat": "18878",
+    "case": "beaver",
+    "material": "Lower p4 and m1, left in the catalogue and right in print",
+    "finding": "Both descriptions give p4–m1. Korth’s p4 for CM 18878 is 0.22 mm longer and 0.83 mm wider than for the illustrated CM 18876. The paired left and right p4s of F:AM 64966 both measure 4.47 mm wide. Width alone cannot establish side.",
+    "follow": "Retain the number and agreed tooth positions. Leave the side open.",
+    "need": "Compare the inner and outer faces with the illustrated left jaws from Stewart Quarry. Remeasure p4 at the base against 4.62 × 4.54 mm and check the incisor width of 3.61 mm. Figure 7 shows opposite sides facing the same way.",
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271946575"
+    ]
+  },
+  "CMVP-1271947489": {
+    "cat": "19620",
+    "case": "camel",
+    "material": "Right upper P3 through M2",
+    "finding": "This row includes the third upper premolar (P3). The indexed genus description gives an incomplete crescent on its inner side. That feature could help check the genus. It does not distinguish the two proposed species.",
+    "follow": "Retain Procamelus at genus level. Use P. occidentalis only for comparison with the tentative quarry report.",
+    "need": "Photograph P3 from above and from the tongue side with a scale. Check whether wear or damage interrupts the crescent. Measure P3 through M2 separately and compare the Texas upper jaw TMM 31081-543.",
+    "related": [
+      "CMVP-1271947477",
+      "CMVP-1271947487"
+    ]
+  },
+  "CMVP-1271947477": {
+    "cat": "19621",
+    "case": "camel",
+    "material": "Right upper P2 through P4, last tooth possibly associated",
+    "finding": "The book makes P. occidentalis a useful regional comparison. The indexed size test uses lower premolars. These are upper teeth, and P4 may be separate. A 38 mm lower row would fit both P. occidentalis and P. webbi.",
+    "follow": "Retain the question about the genus. Keep the possible association of P4 separate.",
+    "need": "Check the inner crescent on P3 before using the loose or associated tooth. See whether the root, contact surface and wear of P4 fit this jaw. Record P2 and P3 independently.",
+    "related": [
+      "CMVP-1271947489",
+      "CMVP-1271947487"
+    ]
+  },
+  "CMVP-1271947487": {
+    "cat": "19622",
+    "case": "camel",
+    "material": "One upper molar, position unspecified",
+    "finding": "This upper molar has no recorded side or position. It cannot show the P3 feature or provide a lower molar row. Even a 115 mm lower row would fit the indexed descriptions of both P. occidentalis and P. webbi.",
+    "follow": "Retain the uncertain genus and leave the species open.",
+    "need": "Identify the front and back from the crown and contact surfaces. Establish side and position before comparing a matching tooth in CM 19620. Do not assume that the two lots belong together.",
+    "related": [
+      "CMVP-1271947489",
+      "CMVP-1271947477"
+    ]
+  },
+  "CMVP-1271956762": {
+    "cat": "29216",
+    "case": "flats",
+    "material": "Toothless jaw from Flats, Colorado",
+    "finding": "Reading the two letters LI as U gives EUMYS. Three tooth rows from Flats are catalogued as Eumys. Among the 1,958 distinct fourth entries in the classification, only ELIMYS produces another recorded entry by this substitution.",
+    "follow": "Keep Cricetidae. Check Eumys first as a possible label reading.",
+    "need": "Look for the original slip. If the sockets and ascending jaw survive, see whether its front edge hides the back of the second molar as in Eumys elegans or the third as in Willeumys. Check for a premolar socket too.",
+    "related": [
+      "CMVP-1271956784",
+      "CMVP-1271956786",
+      "CMVP-1271956807",
+      "CMVP-1271956780",
+      "CMVP-1271948130"
+    ]
+  },
+  "CMVP-1271973671": {
+    "cat": "46622",
+    "case": "coon",
+    "material": "Left upper molar cast, position unknown",
+    "finding": "The left side and upper jaw are recorded. Koomen and colleagues show right upper M1 and M2 at the same scale. Both positions share several wear features, so a single worn patch is a poor guide.",
+    "follow": "Retain the literal name. Leave the species, tooth position and model open.",
+    "need": "Look under the cast for a mould number. Photograph the chewing surface with a scale. Mirror the right upper comparison and compare the whole crown and cusp arrangement at both positions.",
+    "related": [
+      "CMVP-1271973704"
+    ]
+  },
+  "CMVP-1271973704": {
+    "cat": "46623",
+    "case": "coon",
+    "material": "Cast of a right premolar and molar",
+    "finding": "The side is recorded, but the jaw and tooth numbers are blank. If these are adjacent permanent upper teeth, the last premolar and first molar form a testable pair. The upper designation on CM 46622 cannot be carried over.",
+    "follow": "Keep this cast separate. Leave the jaw, tooth positions and species unresolved.",
+    "need": "Check the base for a source number and the teeth for matching contact facets. Establish upper or lower first. If upper and adjacent, compare directly with the right P4 and M1 in figure 1.",
+    "related": [
+      "CMVP-1271973671"
+    ]
+  },
+  "CMVP-1271974661": {
+    "cat": "47626",
+    "case": "lagny",
+    "material": "Two lower molars in a jaw, Lagny, France",
+    "finding": "The Lagny code 70-3 is followed by 70-4 through 70-7 at the same pit. CM 47625 carries 57-5, between Nebraska records 57-4 and 57-6. The codes and localities remain paired across six releases. Exchanging them would break both sequences.",
+    "follow": "Keep the localities separate. Retain the family question and the blank mark in the tooth description.",
+    "need": "Compare the inked numbers with the Germain register. Photograph both jaws with a scale. Check for a horse-like inner enamel fold, repeated mammoth plates or crescent-shaped lobes. Document wear before any family proposal.",
+    "related": [
+      "CMVP-1271974634",
+      "CMVP-1271974676",
+      "CMVP-1271974684",
+      "CMVP-1271974692",
+      "CMVP-1271974524",
+      "CMVP-1271974610",
+      "CMVP-1271974674",
+      "CMVP-1271974642"
+    ]
+  }
+}

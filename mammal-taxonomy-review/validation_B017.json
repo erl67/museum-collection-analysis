@@ -1,0 +1,393 @@
+{
+  "batch": "CMVP-B017",
+  "workbook": "CM_Mammal_Taxonomy_Review_B017.xlsx",
+  "workbook_sha256": "2c05e8921f7b71e3c54a1c45a2aeb66e21b1601428f07218cfcb4cfed98e5a78",
+  "B009_sha256": "835a40faeec4fdbd70a17d1477c85e4fb6e3eacc8d51620da50b5952a6a3a1ab",
+  "original_database": "4f76173f8e322036a6b6694472a409094c5345305d44ab655bdf414f71262885",
+  "B010_sha256": "d788914fb94b16e44d63d88b4784bd4833e7b7f8ecb07e2dc637da0b1edfda85",
+  "publisher_extract": "cc4be211c50c78de25023cc0505cacc13a305860ccfeca561ed52572653d8b1f",
+  "pending_opinions": 5099,
+  "pending_holotypes": 336,
+  "pending_ages": 330,
+  "pending_related": 10,
+  "approved": 0,
+  "identification_groups": 332,
+  "original_specimens": 66463,
+  "specimen_sheet": "unchanged",
+  "formula_counts": {
+    "Specimens": 66463,
+    "Taxonomy Review": 6486,
+    "Ambiguous Records": 126,
+    "Decisions": 2869,
+    "Summary": 518,
+    "Holotype Review": 800,
+    "Age Review": 1316,
+    "Related Records": 20,
+    "Type Follow-up": 329,
+    "Literature Review": 231,
+    "Evidence Review": 159,
+    "Source Review": 112,
+    "Priority Records": 36,
+    "Unresolved Names": 1591,
+    "Further Evidence": 1375,
+    "Verdigre Age": 520,
+    "Publication Checks": 88,
+    "Other Specimens": 1601
+  },
+  "summary": {
+    "C60": 4128,
+    "D60": 66463,
+    "D61": 5084,
+    "G56": 4128,
+    "H56": 5099,
+    "G60": 4128,
+    "H60": 5099,
+    "G61": 0,
+    "H61": 0,
+    "G6": 4128,
+    "C7": 66463,
+    "C8": 126,
+    "C11": 0,
+    "C56": 605,
+    "D56": 5678,
+    "C57": 1636,
+    "D57": 22635,
+    "C58": 388,
+    "D58": 1073,
+    "C59": 1499,
+    "D59": 37077,
+    "G57": 0,
+    "H57": 0,
+    "G58": 0,
+    "H58": 0,
+    "G59": 0,
+    "H59": 0
+  },
+  "holotypes": {
+    "Partial match": 72,
+    "Discrepancy": 56,
+    "Agreement": 173,
+    "Needs review": 35
+  },
+  "ages": {
+    "Keep alternatives": 49,
+    "Restore wording": 90,
+    "Check identity": 1,
+    "Check interval": 47,
+    "Keep period": 143
+  },
+  "companions": {
+    "Caption conflict": 1,
+    "Historical wording": 1,
+    "Number conflict": 3,
+    "Possible paratype": 4,
+    "Site conflict": 1
+  },
+  "followups": {
+    "Supported": 37,
+    "Still open": 9,
+    "Partial": 34,
+    "Index match": 22
+  },
+  "literature": {
+    "Index match": 8,
+    "Supported": 23,
+    "Partial": 28,
+    "Still open": 5
+  },
+  "evidence": {
+    "Index match": 7,
+    "Supported": 13,
+    "Partial": 17,
+    "Still open": 4
+  },
+  "rechecks": {
+    "Index match": 6,
+    "Supported": 6,
+    "Partial": 15,
+    "Still open": 1
+  },
+  "priority": {
+    "Likely": 3,
+    "Partial": 1,
+    "Supported": 5
+  },
+  "unresolved": {
+    "Conflicting accounts": 10,
+    "Historical name": 4,
+    "Published anatomy": 1,
+    "Published caution": 16,
+    "Published level": 3,
+    "Cast comparison": 50,
+    "Competing names": 4,
+    "Dental comparison": 26,
+    "Different number": 8,
+    "Locality comparison": 187,
+    "Lot association": 25,
+    "Manuscript name": 4,
+    "Series discrepancy": 3,
+    "Synonym proposal": 4,
+    "Historical grouping": 129,
+    "Identification limit": 103,
+    "Label discrepancy": 4,
+    "Name conflict": 33,
+    "Name history": 73,
+    "Provisional name": 15,
+    "Referral limit": 51
+  },
+  "further": {
+    "Likely explanation": 1,
+    "Narrowed": 5,
+    "Still open": 2,
+    "Supported detail": 2,
+    "Association uncertain": 1,
+    "Lower molar test": 2,
+    "Missing diagnostic tooth": 1,
+    "Anatomy supported": 1,
+    "Historical usage": 12,
+    "Illustrated jaw": 1,
+    "Multiple individuals": 1,
+    "Qualified usage": 1,
+    "Alternative usage": 13,
+    "Cast comparison": 4,
+    "Class needs review": 1,
+    "Comparison species": 4,
+    "Competing names": 16,
+    "Different number": 4,
+    "Different object": 1,
+    "Different quarry": 3,
+    "Different site code": 3,
+    "Family comparison": 4,
+    "Faunal comparison": 42,
+    "Field comparison": 13,
+    "Genus comparison": 10,
+    "Historical grouping": 9,
+    "Inventory range": 6,
+    "Level comparison": 49,
+    "Locality discrepancy": 1,
+    "Locality limit": 48,
+    "Locality series": 9,
+    "Mixed assemblage": 9,
+    "Name conflict": 2,
+    "Name history": 14,
+    "Number discrepancy": 2,
+    "Original description": 2,
+    "Possible cast source": 2,
+    "Published qualifier": 14,
+    "Reference jaw": 3,
+    "Regional comparison": 1,
+    "Site code": 40,
+    "Site comparison": 28,
+    "Site separation": 26,
+    "Spelling lead": 9,
+    "Tooth comparison": 2,
+    "Anatomy check": 33,
+    "Association test": 9,
+    "Cast register": 13,
+    "Label comparison": 3,
+    "Mixed lot": 3
+  },
+  "verdigre": {
+    "Anatomy conflict": 2,
+    "Numbered specimen": 3,
+    "Field series": 125
+  },
+  "publications": {
+    "Supported": 9,
+    "Index match": 1,
+    "Partial": 12
+  },
+  "otherRecords": {
+    "Cast source": 5,
+    "Number conflict": 9,
+    "Identifier check": 33,
+    "Anatomy conflict": 8,
+    "Type series": 8,
+    "Name comparison": 46,
+    "Published qualifier": 35,
+    "Tooth position": 3,
+    "Inventory check": 9,
+    "Field number": 2,
+    "Type wording": 5,
+    "Juvenile material": 58,
+    "List comparison": 505
+  },
+  "B010_workbook_sha256": "1085dc55cbcbd4b0466a212ac0fb55b604eb29f4b060b5e14a8d772fc68a6b53",
+  "B011_sha256": "bacef562a8a43fda4678ba6facaaa6bedaa936761c9aa62d8d5c89450656bc7e",
+  "input_sha256": "e4bb62a57b42da56189c61bdc99807b4e0b75acd31541b97515d2116b1d9136d",
+  "pending_followups": 102,
+  "by_prior_result": {
+    "Discrepancy": {
+      "Supported": 23,
+      "Still open": 2,
+      "Partial": 31
+    },
+    "Needs review": {
+      "Still open": 7,
+      "Supported": 4,
+      "Index match": 22,
+      "Partial": 2
+    },
+    "Possible paratype": {
+      "Supported": 4
+    },
+    "Additional paratype": {
+      "Supported": 6,
+      "Partial": 1
+    }
+  },
+  "requested": {
+    "Supported": 31,
+    "Still open": 9,
+    "Partial": 33,
+    "Index match": 22
+  },
+  "B011_workbook_sha256": "f87f56ec50eb02b046a427d6702a63271ad8ac57d5fa3c06fb18335d5ae4a8b8",
+  "B012_sha256": "0ad3209b1af5ec5df15c987c42989f331183ca5d2d7e1a4af50dc13a717c41d0",
+  "B011_input_sha256": "efd241c9bb5a69bba7d79f018edce4c48aebbc463a7885bb24be11a24e33a044",
+  "pending_literature": 64,
+  "literature_by_prior_result": {
+    "Index match": {
+      "Index match": 8,
+      "Supported": 14
+    },
+    "Partial": {
+      "Supported": 7,
+      "Partial": 26
+    },
+    "Still open": {
+      "Still open": 5,
+      "Partial": 2,
+      "Supported": 2
+    }
+  },
+  "current_95": {
+    "Supported": 82,
+    "Index match": 1,
+    "Partial": 12,
+    "Still open": 0
+  },
+  "B012_workbook_sha256": "618d954c9dac3f914c6fb0f08e83cdbccdaf48f276592d14908871f8160b8cd9",
+  "B013_sha256": "cb1e464eeb830d975da1529240741007251b7e6d4684f970d0acce284f9882c3",
+  "B012_input_sha256": "6cdba749b8814224ed1010f0230e5c2f24fbcde41c5b6a3291bdee0ec0bfe723",
+  "pending_evidence": 41,
+  "evidence_by_prior_result": {
+    "Index match": {
+      "Index match": 7,
+      "Supported": 1
+    },
+    "Partial": {
+      "Supported": 11,
+      "Partial": 17
+    },
+    "Still open": {
+      "Supported": 1,
+      "Still open": 4
+    }
+  },
+  "next_steps": {
+    "Original publication": 8,
+    "Assess proposal": 6,
+    "Specimen or label": 8,
+    "Field records": 5,
+    "Competing interpretations": 1
+  },
+  "B013_workbook_sha256": "0631fc3bab663f44acea5a089c040dcdfc862e26cf9786b726411c8b00166354",
+  "B014_sha256": "60bce214caad60d8d7a4b1ae8ca3a38b1f4c004aa3c0b3b76fe90c7d309fc629",
+  "B013_input_sha256": "1c41bd99ebcb23f8a68c0ed0f529225853e3de9b4243f61288689a624b50a10b",
+  "pending_rechecks": 28,
+  "rechecks_by_prior_result": {
+    "Index match": {
+      "Index match": 6,
+      "Supported": 1
+    },
+    "Partial": {
+      "Supported": 4,
+      "Partial": 13
+    },
+    "Still open": {
+      "Supported": 1,
+      "Partial": 2,
+      "Still open": 1
+    }
+  },
+  "source_review_hyperlinks": 112,
+  "B014_workbook_sha256": "b904e50cdb7a9ef71e010c8673feb1eff8eeb5ea32f7ad5df7959c594bcce588",
+  "B015_sha256": "0854c863edda92973af05230cbb80f2bd8f363f8aa3376c4ebc29915a3e85124",
+  "B014_input_sha256": "62d76dedfb7fc8e7293623f97fc131ba1fafb3462d4f37d8ac0cf0485bb4fc41",
+  "pending_publications": 22,
+  "publication_checks_by_prior_result": {
+    "Index match": {
+      "Supported": 5,
+      "Index match": 1
+    },
+    "Partial": {
+      "Partial": 11,
+      "Supported": 4
+    },
+    "Still open": {
+      "Partial": 1
+    }
+  },
+  "publication_next_steps": {
+    "Assess proposal": 9,
+    "Original publication": 3,
+    "Specimen or label": 4,
+    "Field records": 5,
+    "Competing interpretations": 1
+  },
+  "publication_hyperlinks": 88,
+  "other_supplement": "82ab93d9e9315b54732d6f6b958d75da366ffcb14141161f3a28c6ddbadaeb19",
+  "other_checks": "749d53b6cec27f965c255c07ac645f0dd72151b0988d4e5d54eeee760a8350f8",
+  "other_groups": "a66fd9b5a05c2d95b7947e16f81f0a0d8575593ee511396d4ade93b44be2cd09",
+  "pending_other_records": 726,
+  "printed_numbers": 578,
+  "prior_type_records": 55,
+  "screen_only": 64593,
+  "other_identifications": 52,
+  "badwater": {
+    "listed": 27,
+    "outside_list": 41
+  },
+  "B015_workbook_sha256": "745e735c17444aedd93a9d3d4a59756d33e1b80fd9a80337ec9aeec6a6c5ff65",
+  "B016_sha256": "8e7eb17cf882b0aa9b5ccd117205aaa742afbabf019240256b944aa942d73714",
+  "B016_inputs": {
+    "CM_Mammal_Research.sqlite": "4f76173f8e322036a6b6694472a409094c5345305d44ab655bdf414f71262885",
+    "CMVP-other-specimens.sqlite": "82ab93d9e9315b54732d6f6b958d75da366ffcb14141161f3a28c6ddbadaeb19",
+    "comparisons.json": "716152053e486424f1823f0281fcc1597b7072ec21847e5bcc1347219c94dccf",
+    "groups.json": "3f2a1294c8d3a4489ba9256cdfcddc2f275a26a9a9d2b77c619cb451c52f2762",
+    "sources.json": "1bc0edb2a8cc78f5cb5fb53cb93fe3ca670055085d7c79fa283248a2f2098ca0",
+    "priority.json": "33d5a15cf8b071e8f87292867bade775836affb540271cc11592d3de60f56255",
+    "numbered.json": "2d7f504e96620095adf47c6be87b480772616a4bb1c9423e64adb2fe6a64fe1a"
+  },
+  "pending_priority": 9,
+  "pending_unresolved": 753,
+  "evidence_levels": {
+    "Numbered account": 34,
+    "Published context": 248,
+    "Catalogue comparison": 471
+  },
+  "unresolved_groups": 148,
+  "new_links": 1627,
+  "earlier_screen_only": 65346,
+  "distinct_followed_up": 1479,
+  "B016_workbook_sha256": "a10d9c311d642b87c27495c61adcb0e2e0e76bc06334ddb76be477922021c70f",
+  "B017_sha256": "2af3ac81eb75b471f272733cc2e43fadc6eefc8149a7cf91ad37206cd0454efb",
+  "B017_inputs": {
+    "CM_Mammal_Research.sqlite": "4f76173f8e322036a6b6694472a409094c5345305d44ab655bdf414f71262885",
+    "CMVP-B016-evidence.sqlite": "8e7eb17cf882b0aa9b5ccd117205aaa742afbabf019240256b944aa942d73714",
+    "publisher_ages.tsv.gz": "cc4be211c50c78de25023cc0505cacc13a305860ccfeca561ed52572653d8b1f",
+    "sources.json": "5d660c15991daf3381d8b6b1c6646e5739da252dcc310dc3b3e5ec2a8e110457",
+    "priority.json": "a232ee445f92e84f0557e41daf52a547d8bbea47c9f08039b2e9a04db5e65598",
+    "checks.json": "6283d60bee5fd23328dd45af5ca14ba21c7a817eb1261e83b777c49ef28e178a"
+  },
+  "pending_further": 485,
+  "pending_verdigre": 130,
+  "updated_comparison_levels": {
+    "Numbered account": 16,
+    "Published context": 384,
+    "Catalogue comparison": 71
+  },
+  "distinct_in_this_review": 611,
+  "additional_links": 1895
+}

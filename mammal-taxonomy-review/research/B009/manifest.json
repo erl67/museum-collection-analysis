@@ -1,0 +1,125 @@
+{
+  "batch": "CMVP-B009",
+  "base": "CMVP-B008",
+  "version": "CM-VP-v1",
+  "research_date_utc": "2026-12-26",
+  "source_sha256": "52be1e7e1165890e38e111f60f99b38293c3471049ba850cf1adefcf24f2da29",
+  "b008_sha256": {
+    "archive_sha256": "b827571950858e25772c7cb75b72686880945fc2be2f9390dc5946abd9d57b56",
+    "database_sha256": "4f76173f8e322036a6b6694472a409094c5345305d44ab655bdf414f71262885",
+    "workbook_sha256": "e4708f482ea6973b986f28b3f1a9f72ced8c7cfdd0cff5426f4e256ab72d8cd3"
+  },
+  "scope": "Documentary rechecks of previously assessed groups, limited to the listed flagged records.",
+  "queue": {
+    "groups": 175,
+    "flags": 179,
+    "occurrences_in_groups": 4626,
+    "b008_status": {
+      "Unresolved": 20,
+      "Needs review": 155
+    }
+  },
+  "compared": {
+    "groups": 175,
+    "flags": 179,
+    "occurrences_in_groups": 4626,
+    "b008_status": {
+      "Unresolved": 20,
+      "Needs review": 155
+    }
+  },
+  "remaining": {
+    "groups": 0,
+    "flags": 0,
+    "occurrences_in_groups": 0,
+    "b008_status": {}
+  },
+  "leads_in_remaining": {
+    "groups": 0,
+    "flags": 0,
+    "occurrences_in_groups": 0,
+    "b008_status": {}
+  },
+  "untouched": {
+    "groups": 0,
+    "flags": 0,
+    "occurrences_in_groups": 0,
+    "b008_status": {}
+  },
+  "next_queue_positions": [],
+  "documentary_results": {
+    "Partial match": 47,
+    "Discrepancy": 33,
+    "Agreement": 71,
+    "Needs review": 28
+  },
+  "groups_with_discrepancies": 33,
+  "methods": {
+    "Original PDF and abstract": 1,
+    "Meeting abstract and original PDF": 1,
+    "Page scan": 20,
+    "Article PDF and digitized text": 1,
+    "Digitized text": 62,
+    "Article PDF": 5,
+    "Abstract, digitized text and catalogue": 1,
+    "Catalogue comparison with earlier evidence or abstract": 21,
+    "Published figure and text extracts": 2,
+    "Digitized text and catalogue": 28,
+    "Published text and catalogue": 17,
+    "Secondary account and catalogue": 2,
+    "Published abstract and catalogue": 5,
+    "Page scan and catalogue, with comparative paper": 3,
+    "Page scan and catalogue": 5,
+    "Page scan, digitized text and catalogue": 1,
+    "Published figure caption and catalogue": 1,
+    "Published abstract and field lot": 1,
+    "Partial article and field lot": 1,
+    "Geologic synopsis and catalogue": 1
+  },
+  "works": 121,
+  "new_works": 9,
+  "distinct_context_records": 212,
+  "context_outside_queue": 180,
+  "pending_findings": 179,
+  "approvals": 0,
+  "museum_edits": 0,
+  "physical_examinations": 0,
+  "new_whole_group_assessments": 0,
+  "cumulative_whole_group_assessments": 4128,
+  "group_assessments": {
+    "Proposed change": 605,
+    "No change": 1499,
+    "Needs review": 1636,
+    "Unresolved": 388
+  },
+  "b008_individual_checks": 5084,
+  "changes": "Only supplemental findings, documentary comparisons and sources. No B008 field replaced.",
+  "open_questions": "See proposed_follow_up by finding ID. Needs review marks insufficient evidence.",
+  "supplement_tables": {
+    "b009_groups": 175,
+    "b009_flags": 179,
+    "b009_findings": 179,
+    "b009_sources": 121,
+    "b009_citations": 215,
+    "b009_related_records": 216
+  },
+  "checks": [
+    "Read-only B008 database and SHA-256 verification before and after",
+    "Full type flag and research state set agrees with positions 1 to 175",
+    "Unique specimen, group, opinion and reference joins, complete coverage of multi-flag groups",
+    "SQLite integrity and foreign keys, CSV round trips and one primary work per finding",
+    "B008 seven table checker, exact B008 exchange bytes and Excel status and summary agreement for 175 groups",
+    "No B009 approvals, no catalogue, B008 workbook or accepted-name writes"
+  ],
+  "cumulative_files_carried_verbatim": [
+    "sqlite/opinions.csv",
+    "sqlite/publications.csv",
+    "sqlite/opinion_references.csv",
+    "sqlite/historical_names.csv",
+    "sqlite/name_references.csv",
+    "sqlite/opinion_specimens.csv",
+    "sqlite/conflicts.csv",
+    "excel/Taxonomy_Review.csv"
+  ],
+  "file_count_including_manifest_and_checksums": 30
+}

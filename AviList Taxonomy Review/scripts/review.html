@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="cm-review" content="all-birds">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Compare every record in the Carnegie Museum of Natural History ORNIS bird catalogue with AviList v2026. Browse specimens, decisions, type descriptions and studies.">
+<title>Bird specimen review · AviList v2026</title>
+<link rel="icon" type="image/svg+xml" href="%ICON%">
+<style>%STYLE%</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+ <div class="top">
+  <div><div class="brand">Carnegie Museum of Natural History &nbsp;·&nbsp; Birds</div>
+   <h1><img alt="" class="flamingo" src="%ICON%">Bird specimen review</h1>
+   <p class="subtitle">ORNIS catalogue <span>compared with</span> <a href="https://www.avilist.org/checklist/v2026/">AviList v2026</a> · <button id="openIndex" aria-haspopup="dialog" aria-controls="library" disabled>Source index</button></p>
+  </div>
+  <button id="guide-open" aria-haspopup="dialog" aria-controls="guide"><span class="qmark" aria-hidden="true">?</span>Review guide</button>
+ </div>
+ <nav class="tabs" id="tabs" aria-label="Review sets"></nav>
+</div></header>
+<main class="wrap">
+ <p id="loading" role="status">Opening the collection…</p>
+ <noscript>Enable JavaScript to read the embedded catalogue.</noscript>
+ <div id="browser" hidden>
+ <section class="time" aria-label="Year collected">
+  <div class="timeIntro">
+   <div class="mode">Year collected</div>
+   <div class="ends"><select id="from" aria-label="First year"></select><span aria-hidden="true">–</span><select id="to" aria-label="Last year"></select></div>
+  </div>
+  <div class="axis">
+   <div id="histogram" role="group" aria-label="Records by collection year. Choose a bar to narrow the range."></div>
+   <div id="barTip" hidden></div>
+   <div id="rail"><div class="track"><div id="activeRange"></div></div>
+    <input type="range" id="lower" aria-label="Start year" step="1" min="0">
+    <input type="range" id="upper" aria-label="End year" step="1" min="0">
+   </div>
+   <div id="ticks" aria-hidden="true"></div>
+  </div>
+  <div class="timeActions"><button id="allTime" aria-pressed="true">All time</button><button id="unknown" aria-pressed="false">Undated</button></div>
+ </section>
+ <div class="tools">
+  <label class="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7.2"></circle><path d="m15.6 15.6 6 6"></path></svg>
+   <input type="search" id="search" aria-label="Search records" placeholder="Number, name, place or proposal" autocomplete="off" spellcheck="false">
+  </label>
+  <button id="more" class="light morebtn" aria-expanded="false" aria-controls="extra">
+   <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 5h6m4 0h8M1 15h10m4 0h4"/><circle cx="9" cy="5" r="2"/><circle cx="13" cy="15" r="2"/></svg>
+   <span>More filters</span>
+  </button>
+  <button class="plain" id="clear">Reset all</button>
+ </div>
+ <div class="filters">
+  <label>Preparation<select id="prep"></select></label>
+  <label>Name review<select id="status"></select></label>
+  <label>Type status<select id="type"></select></label>
+  <label>Change or issue<select id="change"></select></label>
+  <label>Evidence &amp; links<select id="link"></select></label>
+ </div>
+ <div class="extras" id="extra" hidden>
+  <label>ORNIS order<select id="order"></select></label>
+  <label>ORNIS family<select id="family"></select></label>
+  <label>AviList family<select id="avfamily"></select></label>
+  <label>Country<select id="country"></select></label>
+  <label>Comparison method<select id="method"></select></label>
+  <label>Sort records<select id="sort"></select></label>
+ </div>
+ <div id="typeNote" class="research-note" hidden>The <a href="#prep=types">534 Atlas Types</a> include 520 holotypes, 13 syntypes and one associated clutch. <a href="#record=E841">E841</a> belongs to both Eggs and Types. The holotype is <a href="#record=P57348">P57348</a>. <a href="#set=ornis-types">ORNIS Types</a> covers 755 records across six type designations.</div>
+ <div id="context" hidden></div>
+ <div class="nav" id="results">
+  <output id="count" aria-live="polite" aria-atomic="true"></output>
+  <button id="expand" class="textbtn">Expand page</button>
+  <button id="export" class="textbtn">Download CSV</button>
+  <div class="pager" id="navTop"></div>
+ </div>
+ <div class="head" aria-label="Sort records">
+  <button data-sort="cat">Catalogue</button><button data-sort="old">ORNIS name</button>
+  <button data-sort="new">AviList comparison</button><button data-sort="prep">Preparation</button>
+  <button data-sort="year">Year</button><button data-sort="status">Review</button>
+ </div>
+ <section id="records" aria-label="Bird catalogue records"></section>
+ <div id="empty" hidden><p>No records match these filters.</p><button class="light" id="clearEmpty">Show all records</button></div>
+ <div class="nav"><div id="navBottom" class="pager"></div><button id="back" class="plain">Back to filters ↑</button></div>
+ </div>
+ <section class="sources" id="sources" aria-label="Sources and related projects">
+  <h2>Sources &amp; related projects</h2>
+  <p><a href="https://cmbirds.org/ornis/">ORNIS Bird Catalogue</a> · 20 August 2026 snapshot · <a href="https://cmbirds.org/atlas/">Museum Atlas</a> · <a href="https://cmbirds.org/egg-reader/">Egg slips</a> · <a href="https://cmbirds.org/taxidermy/">Taxidermy</a> · <a href="https://cmbirds.org/field-notes/">Field notes</a></p>
+  <p><a href="https://explore.avilist.org/">AviList Explorer</a> · <a href="https://github.com/aviantaxonomy/Proposals-Public">Proposals and discussions</a> · <a href="https://www.avilist.org/checklist/v2026/">Extended checklist</a></p>
+  <p id="sheets"></p>
+  <p><button id="sourceIndex" class="inline" aria-haspopup="dialog" aria-controls="library" disabled>Browse decisions, references and holotype descriptions</button></p>
+  <p class="credit">AviList Core Team. 2026. <a href="https://doi.org/10.2173/avilist.v2026"><i>AviList: The Global Avian Checklist</i>, v2026</a>. Checklist entries, ranges and decision summaries reproduced and compared under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Review findings are independent proposals. The original catalogue remains unchanged.</p>
+ </section>
+</main>
+%FOOTER%
+<dialog id="guide" aria-labelledby="guide-title">
+ <div class="dialog-head"><h2 id="guide-title">Review guide</h2><button class="close" aria-label="Close review guide" autofocus>×</button></div>
+ <div class="info">
+  <p>This review compares the names on Carnegie Museum of Natural History bird records with the 20 October 2026 extended release of AviList. Each row represents one ORNIS catalogue number. A clutch can contain several eggs.</p>
+  <h3>Reading the comparison</h3>
+  <dl>
+   <dt>Match</dt><dd>The recorded name, separate name fields, order and family agree with the checklist. A matching name alone cannot confirm an identification.</dd>
+   <dt>Update</dt><dd>The recorded identification supports a proposed spelling, classification or rank change. Expand the record to see each field that differs.</dd>
+   <dt>Review</dt><dd>Check the identification, range, type history or conflicting fields. A displayed candidate is provisional. A hybrid or intergrade may have several components.</dd>
+   <dt>Unresolved</dt><dd>The identification is too broad or the available evidence does not establish a placement.</dd>
+   <dt>Outside scope</dt><dd>The checklist has no entry for the elephant bird in this catalogue.</dd>
+   <dt>No specimen</dt><dd>ORNIS retains these numbers as placeholders. They remain visible for completeness.</dd>
+  </dl>
+  <h3>Follow-up research</h3>
+  <p id="researchSummary"></p>
+  <p>Under Evidence &amp; links, select the original queue, resolved records, species-only results or records held for further checks. Species-only results retain the recorded wording and stay in Review. A source can concern a broader group. The explanation states which finding supports the comparison.</p>
+  <p><b>Skin follow-up</b> covers 465 skins. <b>Review of 141 skins</b> and <b>Review of 79 skins</b> show the two later rounds. Each round has a separate placements filter. <b>Series or locality</b> uses specimen, expedition or geographic evidence. <b>Recorded name only</b> follows the existing identification. Choose <b>Skins held for evidence</b> for the current open cases, or narrow them by the evidence needed. A candidate on a held record is provisional. Expand the earlier reviews in a record to see why it was held.</p>
+  <p><b>Pending review excluding hybrids and intergrades</b> shows records in Review still awaiting a first follow-up. Choose a preparation to narrow the set. The separate Unresolved records and previously examined cases are excluded.</p>
+  <p>Use <b>Subspecies review</b> for the original 698 skins. Select <b>Subspecies proposed</b>, <b>Subspecies still open</b> or <b>No subspecies in AviList</b> to see each result separately. Select <b>Related records checked</b> for associated types and other material. Expand a record to see the previous comparison.</p>
+  <p><b>Published population</b> connects a named population with a published description or specimen series. Only some papers mention the individual skin. <b>Earlier determination</b> uses an older identification in ORNIS. <b>Range and name</b> uses the historical name together with the documented distribution. Every proposal assumes the original specimen identification can be trusted unless the note says otherwise.</p>
+  <h3>Finding records</h3>
+  <p>Enter a complete catalogue number for one record. Otherwise search scientific or English names, earlier determinations, localities, collectors, field numbers, proposal numbers or study authors. Search terms can span fields. Expand a row to compare the record and its sources.</p>
+  <p>Each menu counts records that meet all your other filters, search terms and dates. Its first option clears just that filter. Options with no matches disappear unless selected. Choosing an outcome or Holotypes keeps your other filters. All records resets everything. The count above the records follows every filter. Preparation follows the nine Atlas layers. The separate type filter uses the full ORNIS type field. A topotype indicates a locality association.</p>
+  <p>Choose <b>Original Types worksheet</b> for all 534 catalogue numbers. The same 534 records appear under Preparation → Types. They include 520 holotypes, 13 syntypes and E841, eggs from the holotype P57348. ORNIS assigns no type status to the eggs. E841 appears under Eggs and Types and counts once in the collection total. The 40 syntypes in the full catalogue include 27 outside the Atlas Types group.</p>
+  <p><b>ORNIS Types</b> includes 520 holotypes, 132 paratypes, 40 syntypes, 36 paratopotypes, 25 paralectotypes and 2 lectotypes. <b>Any type entry</b> includes other notations such as topotypes.</p>
+  <p>Under Change or issue, <b>Type series reviewed</b> shows placements tied to a type name and corroborating locality or publication. <b>Type conflict</b> retains cases where the original series and current evidence still disagree.</p>
+  <p>Under Evidence &amp; links, Earlier worksheets shows records from the three original audits. Reassessed outcomes shows records whose current result differs from at least one earlier worksheet. Source disagreement under Change or issue shows cases where the earlier sheet and ORNIS use different scientific names.</p>
+  <h3>Collection dates</h3>
+  <p>Drag either handle, select years or choose a histogram bar. Bars count dated records within the other filters. The first position represents the single year 1560 as recorded for S2067. The scale resumes in 1840. All time includes undated material. Use Undated to see it separately.</p>
+  <h3>Evidence and limits</h3>
+  <p>Open the Source index to search the full text of decision summaries and citations or find a holotype by its original name. Choose a result to start a fresh selection of related catalogue records.</p>
+  <p>AviList is the only checklist used for accepted names. The review compares complete names, genus and epithets, family, order, original combinations and selected range conflicts. Earlier worksheets and Atlas cross-references supply leads. A shared epithet, locality or old synonym alone cannot establish identity.</p>
+  <p>Original descriptions belong to the names for which specimens were designated. A link to another page of the same paper, a volume or a library lookup is labelled accordingly. The ORNIS citation supplies the printed page. Keep it and the determination history when considering a change.</p>
+  <p>Decisions can concern a genus or species shared with the entry. The heading identifies their scope. A committee can retain a name after discussion. Studies are drawn from the decision bibliography and selected classification papers. A search link indicates that a direct publication URL was unavailable.</p>
+  <p>These are catalogue comparisons. They do not certify the identification or type status of a specimen. Some historical labels have no published AviList decision. Field-note links follow the catalogue’s number index and need a check against the expedition and date.</p>
+  <p id="scope" class="sample"></p>
+  <p><a href="#sources" id="toSources">Sources and related projects ↓</a></p>
+ </div>
+</dialog>
+<dialog id="library" aria-labelledby="index-title">
+ <div class="library-head">
+  <div class="dialog-head"><h2 id="index-title">Source index</h2><button class="close" aria-label="Close source index">×</button></div>
+  <div class="index-tools">
+   <select id="indexMode" aria-label="Source category"></select>
+   <input type="search" id="indexQuery" aria-label="Search the source index" placeholder="Name, author, title or number" autocomplete="off" spellcheck="false" autofocus>
+  </div>
+  <div class="index-nav"><output id="indexCount" aria-live="polite"></output><button class="light" id="indexPrev" aria-label="Previous sources">←</button><button class="light" id="indexNext" aria-label="Next sources">→</button></div>
+ </div>
+ <div id="indexResults"></div>
+</dialog>
+<script type="application/octet-stream" id="payload">%PAYLOAD%</script>
+<script>
+%SCRIPT%
+</script>
+</body>
+</html>

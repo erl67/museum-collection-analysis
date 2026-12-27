@@ -1,0 +1,1038 @@
+{
+ "CMI-ef7b437c2ecac988ef01": {
+  "op": "CMVP-B005-O3102",
+  "name": "Creodonta",
+  "count": 71,
+  "issue": "Historical grouping",
+  "check": "Compare the cutting teeth separately by jaw and level. Start with the associated upper row CM 43838 at K-5 and the lower row CM 43810 at LC-1. Neither determines all 56 Wind River entries."
+ },
+ "CMI-5aabeee3593be03cf977": {
+  "op": "CMVP-B006-O1016",
+  "name": "Didelphidae",
+  "count": 53,
+  "issue": "Historical grouping",
+  "check": "Separate the eight Lance records, the ten Wagon Bed records and the Shoddy Springs series. Compare tooth position and replacement within each locality before testing a narrower family."
+ },
+ "CMI-f11984ee7e48b0ef91c5": {
+  "op": "CMVP-B005-O1162",
+  "name": "Hipparion gracile",
+  "count": 44,
+  "issue": "Name history",
+  "check": "Check the exchange lists separately for Veles, Samos and Pikermi. Use tooth rows of known side, wear and length to test the old gracile label. A locality name alone cannot select a species."
+ },
+ "CMI-4abc44ce789f7cb4ef34": {
+  "op": "CMVP-B003-O1054",
+  "name": "Sciuravus",
+  "count": 43,
+  "issue": "Referral limit",
+  "check": "Keep the 19 Wagon Bed records separate from the 15 Uinta B entries. Match tooth position within a quarry before comparison with a named series. Do not copy the type association of CM 14399."
+ },
+ "CMI-1f02d128f9016d6671a0": {
+  "op": "CMVP-B002-O3102",
+  "name": "Ignacius sp nov",
+  "count": 24,
+  "issue": "Provisional name",
+  "check": "Look for an illustrated referral that gives the actual number. Keep Windy Day, Aki Too and Storm on the Horizon separate from the Big Multi sample."
+ },
+ "CMI-d776fe6918605b06c1f7": {
+  "op": "CMVP-B007-O1079",
+  "name": "Domnina n sp",
+  "count": 23,
+  "issue": "Provisional name",
+  "check": "The hierarchy also questions Domnina. Compare the White Hills upper row CM 85268 and the lower rows CM 85278 and 85282 by side and tooth position. Avoid reconstructing a single animal from the series."
+ },
+ "CMI-1a33d04dc87621e27a9b": {
+  "op": "CMVP-B002-O3042",
+  "name": "Arctodontomys sp nov",
+  "count": 21,
+  "issue": "Provisional name",
+  "check": "Test the tentative species label against an illustrated lower row beginning with CM 69336. Check each isolated tooth independently against the named and unnamed Big Multi samples."
+ },
+ "CMI-c350c26b47ec8d3d657e": {
+  "op": "CMVP-B007-O2074",
+  "name": "Condylarthra",
+  "count": 18,
+  "issue": "Historical grouping",
+  "check": "Separate the four Hell Creek records from the twelve Fort Union records and check the horizon for each. Compare complete molar patterns before trying to narrow the old grouping."
+ },
+ "CMI-e590ebac8307fc249377": {
+  "op": "CMVP-B001-O2074",
+  "name": "Mycterus simus",
+  "count": 15,
+  "issue": "Name conflict",
+  "check": "Trace Mycterus and Cyclopidius in the Canyon Ferry and Lone Butte registers independently. Distinguish the juvenile material in CM 1297 and 9283 from the adult comparison series."
+ },
+ "CMI-b0f9132e14ad4363b458": {
+  "op": "CMVP-B007-O2040",
+  "name": "Hyopsodontidae",
+  "count": 13,
+  "issue": "Historical grouping",
+  "check": "Compare the Twin Buttes teeth at equivalent positions. Verify the Nacimiento outlier against its own fauna before narrowing the historical family."
+ },
+ "CMI-7d9ca6c412f05d51937d": {
+  "op": "CMVP-B001-O2071",
+  "name": "Mycterus",
+  "count": 12,
+  "issue": "Name conflict",
+  "check": "Look for the label history behind Mycterus and Cyclopidius. The illustrated Chadron skull provides a spelling check for CM 1307 alone. Keep the Sixmile Creek material separate."
+ },
+ "CMI-ccf013e0b25576f48eaa": {
+  "op": "CMVP-B007-O1127",
+  "name": "Insectivora",
+  "count": 12,
+  "issue": "Identification limit",
+  "check": "Check whether the proposed milk teeth CM 15630 and 15633 show replacement wear. Separate loose teeth from the block material in CM 68126. Retain the question on the broad identification."
+ },
+ "CMI-a230d87738c22c2363e8": {
+  "op": "CMVP-B002-O0157",
+  "name": "Ischyromyidae",
+  "count": 11,
+  "issue": "Name conflict",
+  "check": "The scientific name gives a family while the hierarchy says UINTAMYS. Trace the original determination for this qualifier. Check loose third molars against the level and jaw independently."
+ },
+ "CMI-048dd43a06f42d92550f": {
+  "op": "CMVP-B006-O0029",
+  "name": "Leptomeryx elegans",
+  "count": 9,
+  "issue": "Name history",
+  "check": "Trace elegans through the White Butte register. Use tooth rows for a species comparison. Keep the endocast entry CM 1951 independent of the dental sample."
+ },
+ "CMI-46483e9fa56ffaad3864": {
+  "op": "CMVP-B002-O0158",
+  "name": "Ischyromyidae",
+  "count": 9,
+  "issue": "Name conflict",
+  "check": "Trace the sp. designation under UINTAMYS separately from the other qualifier. Check whether the jaw and m3 in CM 71059 are demonstrably associated before comparing isolated material."
+ },
+ "CMI-789179d454389de34f24": {
+  "op": "CMVP-B008-O0044",
+  "name": "Rodentia",
+  "count": 9,
+  "issue": "Identification limit",
+  "check": "Verify rodent affinity using the original teeth or their source records. Keep Chinese replicas distinct from the Wagon Bed material."
+ },
+ "CMI-ed1987c752efa4f7a559": {
+  "op": "CMVP-B004-O0054",
+  "name": "Colodon cingulatus",
+  "count": 9,
+  "issue": "Referral limit",
+  "check": "Separate Diamond O Ranch localities 1, 2 and Big Tapir from McCartys Mountain. Use the milk tooth in CM 12002 to control for age. Do not transfer the type claims on CM 722 or 9561."
+ },
+ "CMI-f65ac1ff946768ab4abf": {
+  "op": "CMVP-B005-O1163",
+  "name": "Hipparion minus",
+  "count": 8,
+  "issue": "Name history",
+  "check": "Compare the Samos minus and gracile exchange labels, matching skeletal part and age. Check for a quarry or horizon on the packing list before interpreting size."
+ },
+ "CMI-40ef82aee42ccd877c5f": {
+  "op": "CMVP-B003-O1059",
+  "name": "Sciuravidae",
+  "count": 7,
+  "issue": "Identification limit",
+  "check": "Check the Powder Wash fourth premolars by generation and jaw. Review the other localities independently because even the family was queried."
+ },
+ "CMI-6212ebc29c69c5a665c5": {
+  "op": "CMVP-B002-O1042",
+  "name": "Miacidae",
+  "count": 7,
+  "issue": "Historical grouping",
+  "check": "Distinguish the numbered Badwater material from the Utah and other Wyoming specimens. Seek evidence for the family in associated tooth rows at each locality."
+ },
+ "CMI-66aed2023f9dc5181bfb": {
+  "op": "CMVP-B002-O1072",
+  "name": "Didymictis",
+  "count": 7,
+  "issue": "Identification limit",
+  "check": "Compare only overlapping teeth with the Dell Creek material CM 8875. A partial cusp region such as CM 47065 needs its tooth position established first."
+ },
+ "CMI-b87a488bffc41d36c72a": {
+  "op": "CMVP-B003-O0094",
+  "name": "Microtus",
+  "count": 7,
+  "issue": "Identification limit",
+  "check": "Keep every New Paris letter suffix. Check jaw counts and first molar patterns in each packet separately. A publication citing the bare number cannot allocate a lettered portion."
+ },
+ "CMI-f6a810fd7751aa7c862d": {
+  "op": "CMVP-B002-O1023",
+  "name": "Miacis",
+  "count": 7,
+  "issue": "Historical grouping",
+  "check": "Compare the LC-1 teeth with CM 35835 before attempting a referral. The Tuscahoma record requires an independent comparison with its local fauna."
+ },
+ "CMI-1db65778601b843b2346": {
+  "op": "CMVP-B008-O2052",
+  "name": "Democricetodon romieui",
+  "count": 6,
+  "issue": "Name history",
+  "check": "Trace romieui on the La Romieu exchange sheet. The two right upper M1s and the right lower m1 represent different comparisons. Do not expand the epithet from the place name."
+ },
+ "CMI-2e191988c018f63faaae": {
+  "op": "CMVP-B007-O1087",
+  "name": "Limnoecus infectus",
+  "count": 6,
+  "issue": "Provisional name",
+  "check": "Look up the original six Chalk Cliffs labels for the source of infectus. The queried genus also needs a dental comparison before a species spelling can be evaluated."
+ },
+ "CMI-5925ede07ed1a3668358": {
+  "op": "CMVP-B005-O0165",
+  "name": "Cynodictis compressidens",
+  "count": 6,
+  "issue": "Name history",
+  "check": "Compare jaw and tooth positions separately with the original compressidens description. The loose upper teeth in CM 2583 cannot establish a single tooth row."
+ },
+ "CMI-5b7c02f4bc682049a3c7": {
+  "op": "CMVP-B003-O2088",
+  "name": "Eomyidae",
+  "count": 6,
+  "issue": "Identification limit",
+  "check": "Compare the four Wagon Bed records by quarry. Check Renova and Hepburn Mesa separately for diagnostic premolar structure before narrowing the family."
+ },
+ "CMI-8842c28e17e3b8c4ca55": {
+  "op": "CMVP-B001-O0067",
+  "name": "Mictomys kansasensis/meltoni",
+  "count": 6,
+  "issue": "Alternative names",
+  "check": "Compare lower first molars by Pit level, preserving the two alternatives. The upper M3 requires its own evidence and cannot inherit a level from a numbered lower tooth."
+ },
+ "CMI-9d4c820ef1c9094c80b1": {
+  "op": "CMVP-B002-O2039",
+  "name": "Protoreodon",
+  "count": 6,
+  "issue": "Identification limit",
+  "check": "Inventory CM 40613 by individual before associating any skull, jaw and limb elements. Separate Uinta B and C before testing limb identifications against dental material."
+ },
+ "CMI-b0087b4264f882ce23f9": {
+  "op": "CMVP-B006-O0126",
+  "name": "Amphimeryx secundarium",
+  "count": 6,
+  "issue": "Name history",
+  "check": "Trace the exact secundarium spelling in the Escamps acquisition list and original description. Verify the teeth against a figured series before linking a different epithet."
+ },
+ "CMI-b23658344038a95205c6": {
+  "op": "CMVP-B005-O0177",
+  "name": "Hesperocyon paterculus",
+  "count": 6,
+  "issue": "Name history",
+  "check": "Seek a named reference for paterculus in the Pipestone Springs material. Check the Chadron entry independently of the five Renova records."
+ },
+ "CMI-cbbd8cc8a7a4862e0cbf": {
+  "op": "CMVP-B006-O1051",
+  "name": "Peratherium huntii",
+  "count": 6,
+  "issue": "Referral limit",
+  "check": "Compare the two jaw fragments of CM 427 with the original description separately from the ten fragments of CM 8685. Verify the Pipestone and Prairie Dog Creek referrals individually."
+ },
+ "CMI-da034f24be0dac9336d0": {
+  "op": "CMVP-B004-O0067",
+  "name": "Colodon cingulatus",
+  "count": 6,
+  "issue": "Identification limit",
+  "check": "Verify tooth position in the Toston material before considering Colodon. Keep this questioned genus separate from the other cingulatus group and the two historical type claims."
+ },
+ "CMI-ee1739af7a6288444bef": {
+  "op": "CMVP-B006-O3156",
+  "name": "Cainotherium elongatum",
+  "count": 6,
+  "issue": "Name history",
+  "check": "Check the Mouillac numbers 2629–2634 against the exchange ledger. Compare premolar spacing and molar wear in each jaw before interpreting elongatum."
+ },
+ "CMI-ef88cd4464409e8fc901": {
+  "op": "CMVP-B008-O2039",
+  "name": "Cricetodon decadens",
+  "count": 6,
+  "issue": "Name history",
+  "check": "Check the Montredon acquisition list for the original spelling and author of decadens. Match each tooth to the same position in the published comparison."
+ },
+ "CMI-f539079af309661bcbf4": {
+  "op": "CMVP-B006-O1099",
+  "name": "Marsupialia",
+  "count": 6,
+  "issue": "Identification limit",
+  "check": "Check the Eagle Coal Mine material against its own associated fauna. Verify marsupial affinity separately in the younger deposits using tooth replacement or complete rows where available."
+ },
+ "CMI-0d65865cc718c5098111": {
+  "op": "CMVP-B006-O0124",
+  "name": "Palaeomeryx",
+  "count": 5,
+  "issue": "Historical grouping",
+  "check": "Check the original tag on the skull and purported shell in CM 826. Separate Flint Creek, Smith River and Lower Madison material before comparing skulls or feet."
+ },
+ "CMI-1104180e28d0d85dcd12": {
+  "op": "CMVP-B002-O0159",
+  "name": "Ischyromyidae",
+  "count": 5,
+  "issue": "Identification limit",
+  "check": "Use the Lysite cheek teeth for a family comparison. Record incisors independently and check the non-Wind River entries against their own faunas."
+ },
+ "CMI-17180733ce33c5da8bbd": {
+  "op": "CMVP-B005-O1090",
+  "name": "Hyracotherium 'cuniculum'",
+  "count": 5,
+  "issue": "Name history",
+  "check": "Trace the quoted cuniculum spelling on the Wyoming labels. Check whether adjacent maxillary fragments physically join before comparing positions with material from Kyson."
+ },
+ "CMI-7330974892f75ffaed02": {
+  "op": "CMVP-B002-O0034",
+  "name": "Acritoparamys atavus",
+  "count": 5,
+  "issue": "Referral limit",
+  "check": "Check incisor cross sections, enamel and source horizons against documented incisor material. None of these five records supplies a cheek tooth for the existing species comparison."
+ },
+ "CMI-7fee46104d6ecc7240af": {
+  "op": "CMVP-B001-O3062",
+  "name": "Anemorhysis tenuiculus",
+  "count": 5,
+  "issue": "Name history",
+  "check": "Compare upper rows CM 15766–15767 separately from lower premolars in the 32700 series. Verify whether the same species concept was used before applying a generic transfer."
+ },
+ "CMI-c92ba6c34c06e51bf059": {
+  "op": "CMVP-B002-O2108",
+  "name": "Camelidae",
+  "count": 5,
+  "issue": "Identification limit",
+  "check": "Check the teeth and pelvis in CM 1302 for association before comparison with CM 1508. The two Warbonnet Creek descriptions differ. Check Myton Pocket material separately."
+ },
+ "CMI-cc3f9c25770ea5a11998": {
+  "op": "CMVP-B003-O0206",
+  "name": "Peromyscus maniculatus/leucopus",
+  "count": 5,
+  "issue": "Alternative names",
+  "check": "Check the four Clark’s Cave packets and the printed range against the register. The catalogue totals 113 jaw halves with m1 and 272 without teeth. Keep both species alternatives and the Natural Chimneys skulls separate."
+ },
+ "CMI-0b15920ec2caf25c9c20": {
+  "op": "CMVP-B004-O1134",
+  "name": "Sciuridae",
+  "count": 4,
+  "issue": "Identification limit",
+  "check": "Separate the two fragments CM 63472 and 63797 from the other Chalk Cliffs material. Establish tooth position and preserved cusps before testing squirrel affinity."
+ },
+ "CMI-23bd30740fffed893438": {
+  "op": "CMVP-B007-O2075",
+  "name": "Condylarthra",
+  "count": 4,
+  "issue": "Historical grouping",
+  "check": "Verify the queried premolar position of CM 18049. Score lower molars separately from upper teeth and exclude the isolated incisor from a cheek tooth comparison."
+ },
+ "CMI-37cfbe283fc501d787a4": {
+  "op": "CMVP-B002-O1083",
+  "name": "Viverravus",
+  "count": 4,
+  "issue": "Identification limit",
+  "check": "Use the first lower molar in CM 67558 to check overlap with the trigonid of CM 11530. A tentative upper tooth referral at Sand Wash cannot resolve the other sites."
+ },
+ "CMI-561386865a1e7210b975": {
+  "op": "CMVP-B002-O0123",
+  "name": "Pseudotomus sp nov",
+  "count": 4,
+  "issue": "Name conflict",
+  "check": "The heading says Pseudotomus and the hierarchy says Ischyrotomus. Three records are Pitchfork upper teeth. The fourth is a lower jaw from Utah. Seek separate numbered referrals."
+ },
+ "CMI-580f4ff09f24dee75144": {
+  "op": "CMVP-B006-O2155",
+  "name": "Eoryctes",
+  "count": 4,
+  "issue": "Name conflict",
+  "check": "Check the three jaw entries CM 13758–13760 separately from the upper molar CM 13761. Seek an explicit numbered referral before expanding the manuscript name."
+ },
+ "CMI-62c473e59c390f3ef973": {
+  "op": "CMVP-B004-O0164",
+  "name": "Diceratherium croijeti",
+  "count": 4,
+  "issue": "Name history",
+  "check": "Consult the Ulm exchange register for croijeti and the original genus. Preserve 2703, 2703 A and 2703 B separately. The ankle bones need an association check before any dental referral."
+ },
+ "CMI-7ec05a58c6c44f27a0ba": {
+  "op": "CMVP-B006-O1155",
+  "name": "Mesodma",
+  "count": 4,
+  "issue": "Referral limit",
+  "check": "The published comparison concerns a left P4. Independently evaluate the three upper M2s by cusp pattern and locality. Keep the comparison qualifier."
+ },
+ "CMI-9fe4c4bb85da228ff353": {
+  "op": "CMVP-B003-O0107",
+  "name": "Microtus epiratticeps",
+  "count": 4,
+  "issue": "Name history",
+  "check": "Propose recording epiratticeps as a historical synonym under Alexandromys oeconomus with the competing sample interpretation alongside it. Retain the original specimen name and verify the teeth and source number before any reassignment."
+ },
+ "CMI-e5ebcbf64dcbec8b15a7": {
+  "op": "CMVP-B002-O3065",
+  "name": "Microsyopidae",
+  "count": 4,
+  "issue": "Identification limit",
+  "check": "The family is queried despite the generic qualifier. Compare the overlapping first and second molars of CM 20903 and 67938. Check the posterior row of CM 19869 separately."
+ },
+ "CMI-f208e8ba05f8282d014f": {
+  "op": "CMVP-B003-O0102",
+  "name": "Microtus brandtioides",
+  "count": 4,
+  "issue": "Name history",
+  "check": "Record the original name and the competing interpretations separately. Seek the original locality and donor numbers and compare the teeth before considering a reassignment to fortis or another species."
+ },
+ "CMI-15d0d42d35293fe5174d": {
+  "op": "CMVP-B002-O2102",
+  "name": "Pliauchenia",
+  "count": 3,
+  "issue": "Identification limit",
+  "check": "Identify milk teeth and permanent teeth separately in the Verdigre maxillae. The isolated premolar position in CM 19627 needs checking before comparison."
+ },
+ "CMI-16c7a722f1fee14fd2ac": {
+  "op": "CMVP-B003-O1028",
+  "name": "Cylindrodontidae",
+  "count": 3,
+  "issue": "Identification limit",
+  "check": "Retain the question on the family. Compare the upper and lower fourth premolars separately and verify the third molar against its own illustration."
+ },
+ "CMI-2ebef02d83eed12f7429": {
+  "op": "CMVP-B002-O1055",
+  "name": "Vulpavus",
+  "count": 3,
+  "issue": "Identification limit",
+  "check": "Compare the LC-1 upper and lower teeth independently. Check the possible third molar in CM 68760 before relying on its position for a generic assignment."
+ },
+ "CMI-5862f04147ae46bd54d9": {
+  "op": "CMVP-B006-O2054",
+  "name": "Adapisoricidae",
+  "count": 3,
+  "issue": "Historical grouping",
+  "check": "Resolve first versus second molar for CM 17942 and 18052 before comparing cusp patterns. The third premolar of CM 18166 needs a separate reference."
+ },
+ "CMI-6c38d6d8dba55f218317": {
+  "op": "CMVP-B005-O0231",
+  "name": "Herpestes lemanensis",
+  "count": 3,
+  "issue": "Name history",
+  "check": "Trace the two 2740 entries separately in the Saint Gérand exchange notes. Establish limb and jaw association before comparing the upper teeth in CM 36014."
+ },
+ "CMI-adcc6a1b273f716613fc": {
+  "op": "CMVP-B005-O1095",
+  "name": "Hyracotherium borealis",
+  "count": 3,
+  "issue": "Name history",
+  "check": "Verify the positions of the isolated teeth against the maxillary and lower material of CM 3471. Trace borealis to its original description while keeping the species question."
+ },
+ "CMI-ae18f22b5afeb346c618": {
+  "op": "CMVP-B002-O2088",
+  "name": "Poebrotherium",
+  "count": 3,
+  "issue": "Identification limit",
+  "check": "Compare the Pipestone Springs posterior lower molars independently from the Badland Creek skull fragments. Verify locality and tooth position for each proposed camel referral."
+ },
+ "CMI-c997c2050b533f4ad738": {
+  "op": "CMVP-B003-O0183",
+  "name": "Neotoma",
+  "count": 3,
+  "issue": "Identification limit",
+  "check": "Check jaw sockets and the loose molar separately. The two left humeri of CM 12874 represent at least two individuals and need independent skeletal evidence."
+ },
+ "CMI-f82e4a9ddbfd0629401b": {
+  "op": "CMVP-B002-O0037",
+  "name": "Paramys atavus",
+  "count": 3,
+  "issue": "Name history",
+  "check": "Check the two replica labels for original numbers before comparing them with Acritoparamys. The Eagle Coal Mine incisor alone cannot establish identity with a cheek tooth sample."
+ },
+ "CMI-f99a7cc22a8375f7dc3f": {
+  "op": "CMVP-B007-O1130",
+  "name": "Insectivora",
+  "count": 3,
+  "issue": "Historical grouping",
+  "check": "Preserve the quotation marks. Establish upper versus lower position and tooth generation before comparing either isolated tooth to the right upper premolar CM 17292."
+ },
+ "CMI-0257c7e7798f6f57dc0f": {
+  "op": "CMVP-B007-O0295",
+  "name": "Pholidota",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Verify the identity of the possible canine separately from the partial brain endocast. Neither item establishes the link between the questioned label and the recorded order."
+ },
+ "CMI-03cee74838f928d251f8": {
+  "op": "CMVP-B007-O3128",
+  "name": "Halitherium schinzi",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Reconcile the Wavre skull’s locality and age independently of the Niel skeleton. Check the historical schinzi spelling against the original diagnosis before any species proposal."
+ },
+ "CMI-09dc3836ae6493215be9": {
+  "op": "CMVP-B005-O0204",
+  "name": "Procyon ursanus",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Identify both molds and look for a donor number before expanding ursanus. The left molar and right cheek teeth lack usable collecting localities."
+ },
+ "CMI-0c3d69f3d10f76e27918": {
+  "op": "CMVP-B004-O3014",
+  "name": "Desmatolagus dicei",
+  "count": 2,
+  "issue": "Referral limit",
+  "check": "Compare each Hadcock Ranch left jaw with the overlapping teeth of the Pipestone type CM 814. Neither shares its number or locality. Test the referral independently in both."
+ },
+ "CMI-12c68e8f8d65b1641ffd": {
+  "op": "CMVP-B006-O1041",
+  "name": "Peratherium",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Check molar structure in the Sage Creek jaw independently of the isolated right premolar. Verify tooth position before evaluating the latter against Peratherium."
+ },
+ "CMI-194568cd467a36cd4126": {
+  "op": "CMVP-B002-O2075",
+  "name": "Oxydactylus",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Establish which of the other bones belong to the Agate skull and jaw. The separately numbered heel bone needs its own comparison with identified skeletons."
+ },
+ "CMI-2f41f9fa04c3a8ca59df": {
+  "op": "CMVP-B002-O3007",
+  "name": "Picrodus sp nov",
+  "count": 2,
+  "issue": "Provisional name",
+  "check": "Test the upper and lower right first molars against separate published rows. The same collecting locality and consecutive numbers cannot establish association or a new species."
+ },
+ "CMI-3a4fcddc8e55e6fec766": {
+  "op": "CMVP-B002-O2013",
+  "name": "Diplobunops",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Compare Leota Ranch skeletal material with the original description. Establish tooth position at Badwater 20 before evaluating a separate generic referral."
+ },
+ "CMI-3c315f98333e1c9e6172": {
+  "op": "CMVP-B003-O2045",
+  "name": "Paradjidaumo sp nov",
+  "count": 2,
+  "issue": "Provisional name",
+  "check": "Compare the milk premolar with known juvenile material and the last molar with an adult series. Neither is interchangeable with a permanent p4 in a diagnosis."
+ },
+ "CMI-47875b986d46f6bd857c": {
+  "op": "CMVP-B005-O2091",
+  "name": "Proteutheria",
+  "count": 2,
+  "issue": "Historical grouping",
+  "check": "Compare the Stein Ranch molar separately from the Lance Creek accessory cusp description. Check the spelling Proteutheria on the original slips and guard against confusion with Prototheria."
+ },
+ "CMI-505b5ff5cd29d7fcc143": {
+  "op": "CMVP-B005-O0130",
+  "name": "Proailurus robusta",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Request the AMNH model numbers for both Nebraska jaw entries. Each says two casts. Check whether all four copies reproduce distinct jaws before tracing robusta."
+ },
+ "CMI-5585df571921f1703665": {
+  "op": "CMVP-B007-O3126",
+  "name": "Anthracobune subathuensis",
+  "count": 2,
+  "issue": "Name conflict",
+  "check": "Check the two Sahni and Kumar casts for molded numbers. The original Ishatherium comparison requires upper crown anatomy. Trace the conflicting Anthracobune label separately."
+ },
+ "CMI-5af0a489fc912cf18272": {
+  "op": "CMVP-B003-O0054",
+  "name": "Copemys",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Assign jaw and position to the two Chalk Cliffs teeth independently. The shared word TOOTH does not establish comparable anatomy or a genus."
+ },
+ "CMI-6007ac4d8ad9aafbc5b1": {
+  "op": "CMVP-B004-O0193",
+  "name": "Subhyracodon tridactylus",
+  "count": 2,
+  "issue": "Name conflict",
+  "check": "Use the White Butte sandstone descriptions to separate the two skulls. Verify jaw allocation before linking the published Aceratherium usage to either stored generic label."
+ },
+ "CMI-70d06fb4096e3c95fe4a": {
+  "op": "CMVP-B001-O1029",
+  "name": "Canis priscolatrans cf",
+  "count": 2,
+  "issue": "Referral limit",
+  "check": "Keep cave-side and quarry material separate. Match the lower teeth with the relevant part of the original diagnosis and seek associated uppers for the isolated M2 comparison."
+ },
+ "CMI-710134bbeb35cd881453": {
+  "op": "CMVP-B005-O3099",
+  "name": "Creodonta",
+  "count": 2,
+  "issue": "Historical grouping",
+  "check": "Keep K-13 level C separate from K-15 West. Confirm the unknown lower tooth position before comparing the pair for shearing structures."
+ },
+ "CMI-78c8f83bba9659fe513f": {
+  "op": "CMVP-B006-O3145",
+  "name": "Cebochoerus lautricense",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Trace the two California exchange casts to Lautrec originals. Compare the milk premolar and the permanent palate separately before validating lautricense."
+ },
+ "CMI-8375d90b6192ba74d81e": {
+  "op": "CMVP-B007-O3047",
+  "name": "Menodus proutii",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Resolve the Ward series model number independently of the isolated Badlands molar. Check the original jaw position and the historical proutii spelling before a species comparison."
+ },
+ "CMI-868d58e6423a463601ab": {
+  "op": "CMVP-B007-O3066",
+  "name": "Lambdotherium posticus",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Trace posticus on both LC-1 slips. Compare the upper first molar with described uppers and establish the position of the lower tooth before linking the two usages."
+ },
+ "CMI-875ea98cecd6dcba5f3c": {
+  "op": "CMVP-B008-O3047",
+  "name": "Dryomys braillon",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Check the Bouzigue catalogue for the complete genus and epithet. Match the positions of the upper and lower teeth separately before testing brailloni."
+ },
+ "CMI-8a557554cd6395ebd7b7": {
+  "op": "CMVP-B008-O3074",
+  "name": "Adelomys",
+  "count": 2,
+  "issue": "Historical grouping",
+  "check": "Trace the Éclépens molds for upper and lower rows. Use their overlapping premolar to molar range to compare the proposed genera independently."
+ },
+ "CMI-8ac96f27acb8a218c9ea": {
+  "op": "CMVP-B007-O1064",
+  "name": "Chiroptera",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "One preparation suggests an insectivore and the other says tibiotarsus. Verify the physical elements and the class on both original labels before any bat referral."
+ },
+ "CMI-9563cb9f22c4c5fb77da": {
+  "op": "CMVP-B005-O1091",
+  "name": "Hyracotherium 'leporinum'",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Trace each Bighorn jaw cast to its UCM original. Check how the quoted leporinum was used for the Wyoming material before linking a European species."
+ },
+ "CMI-9a8c55192e74415f37b4": {
+  "op": "CMVP-B004-O2115",
+  "name": "Heteromyidae",
+  "count": 2,
+  "issue": "Name conflict",
+  "check": "Look for HALTIKOSOMYS on the Arizona exchange list. Compare the common right p4–m2 span of both casts for matching breaks or cast numbers before counting originals."
+ },
+ "CMI-9bbd3eba5e44ef6565e4": {
+  "op": "CMVP-B006-O3108",
+  "name": "Bothriodon priscidens",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Establish tooth positions and side in each Cheyenne River jaw. Trace the old priscidens combination in the acquisition record before applying a revised genus."
+ },
+ "CMI-9ee8d2ecbb71ae40e9bb": {
+  "op": "CMVP-B007-O1075",
+  "name": "Domnina pentadonta",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Check the original pentadonta spelling on the Pipestone labels. Compare the three opposed molar positions while distinguishing actual premolars from sockets."
+ },
+ "CMI-a299425d4823d988888a": {
+  "op": "CMVP-B003-O1023",
+  "name": "Cylindrodon",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Check the left jaw for the recorded incisor fragment despite the term edentulous. The separate upper incisor cannot fill those sockets. Seek independently associated cheek teeth."
+ },
+ "CMI-a6f1cd21e5d71fa054b0": {
+  "op": "CMVP-B004-O0139",
+  "name": "Hyrachyus stehlini",
+  "count": 2,
+  "issue": "Name conflict",
+  "check": "Check the University of California exchange numbers against the Lemoine fauna. Distinguish the certain left M3 from the possible right M2 before choosing between the two genera."
+ },
+ "CMI-ad686a1bc8fac4bf08d9": {
+  "op": "CMVP-B007-O2183",
+  "name": "Metachriacus provocator",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Trace the original provocator description to a numbered jaw. Establish the position of the single right molar before comparing it to the left p4–m1 row."
+ },
+ "CMI-aeba7730de9f3d8951d0": {
+  "op": "CMVP-B002-O0106",
+  "name": "Microparamys sp d",
+  "count": 2,
+  "issue": "Provisional name",
+  "check": "Verify the letter D independently for CIT 180 and 127. Both teeth are upper. A diagnosis using lower teeth will require an associated specimen."
+ },
+ "CMI-c6df77b90d892d94647e": {
+  "op": "CMVP-B006-O2035",
+  "name": "Nyctitherium robinsoni",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Check robinsoni against the determination slips. Compare the upper fourth premolar and first molar separately. A shared epithet in another genus cannot join the two records."
+ },
+ "CMI-cb72e34c06fe296a7697": {
+  "op": "CMVP-B004-O0205",
+  "name": "Tapirus",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Check whether TAPIR denotes a broad comparison on the labels. Compare the LC-1 lower third molar and the isolated upper tooth independently with early tapiroids."
+ },
+ "CMI-ccb263989c4706946939": {
+  "op": "CMVP-B007-O3046",
+  "name": "Menodus avus",
+  "count": 2,
+  "issue": "Name conflict",
+  "check": "Trace both Hatcher casts to individual mold records. Look for the altered front teeth in the Yale comparison and document whether each replica reproduces them."
+ },
+ "CMI-ce47dfe19629540d12bb": {
+  "op": "CMVP-B004-O1133",
+  "name": "Sciuridae",
+  "count": 2,
+  "issue": "Name conflict",
+  "check": "Recover the history of RECTIANGULUS on the Chalk Cliffs labels. Compare the overlapping lower first and second molars against the longer jaw before proposing any genus."
+ },
+ "CMI-d5b233ab907504413673": {
+  "op": "CMVP-B004-O0102",
+  "name": "Hyrachyus crassidens",
+  "count": 2,
+  "issue": "Name history",
+  "check": "CM 3003 A records three jaws and CM 9247 records three casts of a jaw. Check the Princeton inventory and physical duplicates before interpreting crassidens."
+ },
+ "CMI-d60e1d4673cd5c678ff7": {
+  "op": "CMVP-B002-O1021",
+  "name": "Miacis",
+  "count": 2,
+  "issue": "Name conflict",
+  "check": "Trace Prodaphaenus and Miacis on the original determinations. A Wiggins lower tooth replica and the Myton upper fragments require separate comparisons."
+ },
+ "CMI-d8735699377566205ff7": {
+  "op": "CMVP-B001-O1083",
+  "name": "Amphicyonidae",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Separate the two Pipestone pockets. Compare the canine with known canines and the partial milk premolar with juvenile dentitions before deciding even the family."
+ },
+ "CMI-e1266cade4a5d971dcfb": {
+  "op": "CMVP-B001-O1071",
+  "name": "Daphoenus felinus",
+  "count": 2,
+  "issue": "Referral limit",
+  "check": "Verify the published skeleton number separately from the source of the Mills model. Look for a preparation register identifying which mount was copied."
+ },
+ "CMI-e6eadad23f6122d3ad9d": {
+  "op": "CMVP-B004-O0081",
+  "name": "Forstercooperia jigniensis",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Check the donor list for source numbers on the lower and upper casts. Document which teeth survive before comparing them with the published Indian material."
+ },
+ "CMI-e74d5888f7a7be74f10a": {
+  "op": "CMVP-B006-O1148",
+  "name": "Cimexomys",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Compare the two Bug Creek upper first molars by side and cusp row extent. Check for separate field numbers before counting individuals."
+ },
+ "CMI-e7ef7354f2fab2b4743a": {
+  "op": "CMVP-B006-O0186",
+  "name": "Sangamona furtiva",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Preserve the illustrated cf. usage as written. Compare milk and permanent teeth separately and seek an explicit correction before changing furtiva to fugitiva."
+ },
+ "CMI-edb7140b9499c3835953": {
+  "op": "CMVP-B005-O1148",
+  "name": "Protohippus",
+  "count": 2,
+  "issue": "Mixed material",
+  "check": "Inventory each object under its original lot. Separate the many individuals of CM 824 from the explicitly mixed description of CM 896. A single species cannot safely cover either lot."
+ },
+ "CMI-f0ab9f5bd00604cef73d": {
+  "op": "CMVP-B006-O1043",
+  "name": "Peratherium",
+  "count": 2,
+  "issue": "Referral limit",
+  "check": "Compare the four Pipestone teeth with the local size series. Establish the separate K-6 premolar comparison from Wind River material and preserve cf."
+ },
+ "CMI-f945fb7d97517a2c93e9": {
+  "op": "CMVP-B003-O0029",
+  "name": "Eumys",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Identify the surviving jaw teeth in CM 47616. The Dry Hollow fragments need an independent check for overlapping anatomy before a shared Eumys referral."
+ },
+ "CMI-fce4820d01757132a94e": {
+  "op": "CMVP-B003-O1079",
+  "name": "Sciuravus parvus",
+  "count": 2,
+  "issue": "Name history",
+  "check": "Check the two Lonetree labels for parvus versus parvidens. Compare right M1 and M2 independently with the published tooth positions before linking either species history."
+ },
+ "CMI-fcfba65113d4e5125427": {
+  "op": "CMVP-B002-O3094",
+  "name": "Plesiadapidae",
+  "count": 2,
+  "issue": "Identification limit",
+  "check": "Determine whether the fragments retain any dental characters and identify the isolated tooth position. Keep the question at family level until that can be done."
+ },
+ "CMI-01ed7fc4dc1ea95e5131": {
+  "op": "CMVP-B002-O3050",
+  "name": "Microsyops lanqustidens",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Trace the Yale cast of p3–m1 to the donor entry under both Microsyops and Cynodontomys. Verify the initial letters of lanqustidens from the original tag."
+ },
+ "CMI-028f796cfbddc432a0de": {
+  "op": "CMVP-B001-O2125",
+  "name": "Merycoidodon bairdi",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Seek a field association between the Badland Creek foot bones and diagnostic skull material. Check the source of bairdi independently of the skeletal assignment."
+ },
+ "CMI-0401648b4d425192552b": {
+  "op": "CMVP-B001-O1084",
+  "name": "Amphicyon confertus",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Look for a mold number or distinctive skull damage to identify the unlocalized replica. Confirm confertus on that original before applying a synonym."
+ },
+ "CMI-043433cf0df14b89800e": {
+  "op": "CMVP-B001-O2126",
+  "name": "Phenacocoelus brachypodus",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Recover the original label for the Warbonnet Creek jaws. Match tooth positions to figured material under the recorded spelling before testing another species."
+ },
+ "CMI-077b4e2232cf16caf20c": {
+  "op": "CMVP-B001-O2121",
+  "name": "Brachycrus brachyramum",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Check brachyramum against the specimen tag. Document surviving tooth positions and breaks on the left jaw before comparing the revised species."
+ },
+ "CMI-07c19789a3a7fe7dccb4": {
+  "op": "CMVP-B008-O2017",
+  "name": "Cricetidae",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Check the Flats ledger for ELIMYS and a possible spelling expansion. Record the sockets in the toothless jaw separately from tooth characters that cannot be scored."
+ },
+ "CMI-0d62093d783cec887d11": {
+  "op": "CMVP-B002-O1050",
+  "name": "Uintacyon",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Resolve first versus second upper molar by crown outline and roots. Then compare cusp alignment with like-positioned teeth in the LC-1 series."
+ },
+ "CMI-1004adbab463fd53fc8d": {
+  "op": "CMVP-B002-O1107",
+  "name": "Parictis",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Confirm side and whether the Mill Point tooth is an upper first molar. Compare outline and cusps with the corresponding tooth in both proposed genera."
+ },
+ "CMI-169f3dd643eecdc6cefc": {
+  "op": "CMVP-B001-O1085",
+  "name": "Amphicyon crucianus",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Reconcile the Quercy object list and tooth positions with the printed number. Verify whether any jaw was separated before tracing the two spellings."
+ },
+ "CMI-209726937c4a6905c2f6": {
+  "op": "CMVP-B001-O3097",
+  "name": "Shoshonius insignis",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Check both names on the LC-1 slip and compare the right lower first and second molars as a pair. Seek an explicit numbered determination for the combination."
+ },
+ "CMI-20f42336ac7c43aa2216": {
+  "op": "CMVP-B002-O2101",
+  "name": "Pliauchenia",
+  "count": 1,
+  "issue": "Referral limit",
+  "check": "Inspect the Verdigre skull’s snout and preserved premolars. Compare with the separately queried juvenile material only after establishing equivalent tooth generations."
+ },
+ "CMI-2f6b663ad39f6acb463f": {
+  "op": "CMVP-B002-O3070",
+  "name": "Plesiadapis",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Confirm that the Eagle Coal Mine object is an upper tooth. Establish incisor or cheek tooth position before testing the Plesiadapis comparison."
+ },
+ "CMI-3277cd0083b3fb671f52": {
+  "op": "CMVP-B002-O2057",
+  "name": "Agriochoerus latifrons",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Check the painted model for a maker’s mark. Compare breaks and restored surfaces with Leidy’s illustration before linking an original skull or species."
+ },
+ "CMI-49fc6447e2a4654f5f45": {
+  "op": "CMVP-B001-O1089",
+  "name": "Amphicyon palaeolycos",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Recover the source number from the Quercy right jaw mold. Compare the preserved cheek teeth with the historical diagnosis before considering Brachycyon."
+ },
+ "CMI-4bf4ea45a864cdcd1f1a": {
+  "op": "CMVP-B001-O2124",
+  "name": "Merycoides editus",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Photograph the Canyon Ferry skull in side and palate views. Trace editus through the original register and compare the dental series to named material."
+ },
+ "CMI-5146c767c585dc5d7bb2": {
+  "op": "CMVP-B001-O1079",
+  "name": "Protemnocyon",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Verify association between the Sand Creek jaw and limb pieces. Record the surviving tooth positions before comparing the tentative genus."
+ },
+ "CMI-522a0d2641b4fca2fcd9": {
+  "op": "CMVP-B002-O1036",
+  "name": "Tapocyon",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Identify what fraction of the WU-26 upper crown survives. Only score continuity of the inner ridge if its full course is preserved."
+ },
+ "CMI-5329aa4148f3e217d6ea": {
+  "op": "CMVP-B002-O3125",
+  "name": "Phenacolemur sp nov",
+  "count": 1,
+  "issue": "Provisional name",
+  "check": "Seek the actual right third molar number in a Big Multi referred list. Compare distal crown shape with both named species before interpreting the provisional label."
+ },
+ "CMI-595456529ac541b35f8f": {
+  "op": "CMVP-B001-O3060",
+  "name": "Tetonius sp nov",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Trace the Yale mold number under both Tetonius and Pseudotetonius. Compare the anterior sockets and complete right row to a figured jaw before expanding sp. nov."
+ },
+ "CMI-5a96c0930d7f06027f10": {
+  "op": "CMVP-B008-O2019",
+  "name": "Cricetidae",
+  "count": 1,
+  "issue": "Provisional name",
+  "check": "Look for an original determination using the quoted PREORYZOMYS. Record which teeth remain in the New Mexico upper jaw before a narrower comparison."
+ },
+ "CMI-725baee69281fa4de731": {
+  "op": "CMVP-B002-O1032",
+  "name": "Simidectes",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Check limb and foot pieces individually against Peterson’s account. A dental diagnosis cannot establish the genus from isolated foot bones."
+ },
+ "CMI-7c33fb8af32c6dfe9b91": {
+  "op": "CMVP-B008-O2018",
+  "name": "Cricetidae",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Trace HUAMYS in the El Golfo collecting notes. Establish tooth position and crown pattern before treating the label as a named genus."
+ },
+ "CMI-7c7ee5499e8adf2b589a": {
+  "op": "CMVP-B002-O2041",
+  "name": "Protoreodon sp cf",
+  "count": 1,
+  "issue": "Referral limit",
+  "check": "Check that the femoral head and ankle bone came from the same WU-60 packet. Recover the intended comparison after cf. before proposing a species."
+ },
+ "CMI-85b9c784ef8c899ad87f": {
+  "op": "CMVP-B008-O2021",
+  "name": "Cricetidae",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Clarify why the qualifier points to a genus when only a queried family is given. Identify the tooth position before comparing the Chalk Cliffs sample."
+ },
+ "CMI-8bb17cc172149c88e6e8": {
+  "op": "CMVP-B002-O3024",
+  "name": "Tinimomys sp nov",
+  "count": 1,
+  "issue": "Provisional name",
+  "check": "Compare the right upper second molar with illustrated Big Multi upper rows. Require a numbered reference or matching diagnostic features before proposing tribos."
+ },
+ "CMI-9a8fd5ee7f46c169dbc7": {
+  "op": "CMVP-B001-O1069",
+  "name": "Daphoenus sp indet",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Measure the left p4 relative to m1 in the Goshen jaw. Verify width and preservation against the published alternatives while keeping both uncertainty labels."
+ },
+ "CMI-9e4ffb1815a931a9235a": {
+  "op": "CMVP-B001-O2134",
+  "name": "Merycoidodon affinis",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Check the skull against the original affinis illustration. Test the queried family and genus independently before transferring a species combination."
+ },
+ "CMI-9eba2fdbd94162280685": {
+  "op": "CMVP-B001-O1004",
+  "name": "Canis anceps",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Trace the Nebraska mold to an original ramus. Match breaks and surviving p4–m2 positions to Scott’s description before linking anceps to another genus."
+ },
+ "CMI-a5dad181a57960720fba": {
+  "op": "CMVP-B001-O1054",
+  "name": "Phlaocyon",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Determine whether the two Browns Park jaw fragments join. Trace the source of BASSARISCOPS? separately from the Phlaocyon determination."
+ },
+ "CMI-a9ff1f4c6f6cf9964b79": {
+  "op": "CMVP-B001-O2072",
+  "name": "Mycterus",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Compare the three upper premolars with an identified oreodont row. Verify the question on CYCLOPIDIUS in the Warbonnet register before following any name match."
+ },
+ "CMI-bda0add343cddba4c086": {
+  "op": "CMVP-B001-O1037",
+  "name": "Vulpes",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Resolve upper versus lower tooth position from the preserved cusps and drawing. Keep both fox alternatives open until the milk tooth is checked."
+ },
+ "CMI-bfa6c1cfe071063e967b": {
+  "op": "CMVP-B001-O1003",
+  "name": "Canis",
+  "count": 1,
+  "issue": "Identification limit",
+  "check": "Check the Lower Madison field horizon and preserved lower teeth. Compare with local Miocene canids before interpreting the question on Canis."
+ },
+ "CMI-c3bcfeda44ad7d02ce87": {
+  "op": "CMVP-B002-O1097",
+  "name": "Viverravus minutus",
+  "count": 1,
+  "issue": "Referral limit",
+  "check": "Seek a published upper tooth row associated with the lower dentition of minutus. The Powder Wash upper molars cannot be directly compared with the type jaw."
+ },
+ "CMI-cab0e7d7d79f70ed5273": {
+  "op": "CMVP-B001-O2073",
+  "name": "Mycterus merychyus",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Verify skull and skeleton association at Running Water. Trace merychyus as an epithet on the tag and inspect the competing generic labels independently."
+ },
+ "CMI-dff0add22f93ead0f930": {
+  "op": "CMVP-B001-O2122",
+  "name": "Merychyus proprious",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Verify proprious letter by letter and seek associated cranial material for the Running Water limb and foot fragments. Similar spelling alone cannot identify these bones."
+ },
+ "CMI-e0fcd8fbf968fc990c44": {
+  "op": "CMVP-B004-O0028",
+  "name": "Hyracodon",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Test the physical join of the two fragments first. Reconcile the premolar and front jaw comparisons individually before selecting a genus."
+ },
+ "CMI-e2e058d98e7ca7f51c73": {
+  "op": "CMVP-B002-O2024",
+  "name": "Protoreodon primus",
+  "count": 1,
+  "issue": "Referral limit",
+  "check": "Check the WU-185 packet for associated teeth or a field link to a skull. Juvenile postcranial material alone cannot support the cited premolar comparison."
+ },
+ "CMI-f6788c425084e28a45fa": {
+  "op": "CMVP-B001-O2123",
+  "name": "Merycochoerus gracilis",
+  "count": 1,
+  "issue": "Name history",
+  "check": "Trace gracilis through the Running Water field list. Check whether the vertebrae, rib and limb pieces belonged to one animal before comparing named skeletons."
+ },
+ "CMI-fe568cd22b13dd778eff": {
+  "op": "CMVP-B001-O3077",
+  "name": "Anemorhysis minutus",
+  "count": 1,
+  "issue": "Name conflict",
+  "check": "Recover the mold number and original locality for this left p4–m1. Verify whether the Mongolia and Cretaceous wording belongs with this cast before interpreting minutus."
+ }
+}

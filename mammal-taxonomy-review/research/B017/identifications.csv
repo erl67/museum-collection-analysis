@@ -1,0 +1,157 @@
+﻿scope,identification_id,opinion_id,original_name,records,numbered,context,catalogue_only
+Account,CMI-8842c28e17e3b8c4ca55,CMVP-B001-O0067,Mictomys kansasensis/meltoni,2,0,0,0
+Account,CMI-cc3f9c25770ea5a11998,CMVP-B003-O0206,Peromyscus maniculatus/leucopus,2,0,0,0
+Account,CMI-03cee74838f928d251f8,CMVP-B007-O3128,Halitherium schinzi,1,0,0,0
+Account,CMI-169f3dd643eecdc6cefc,CMVP-B001-O1085,Amphicyon crucianus,1,0,0,0
+Account,CMI-2ebef02d83eed12f7429,CMVP-B002-O1055,Vulpavus,1,0,0,0
+Account,CMI-6007ac4d8ad9aafbc5b1,CMVP-B004-O0193,Subhyracodon tridactylus,1,0,0,0
+Account,CMI-bda0add343cddba4c086,CMVP-B001-O1037,Vulpes,1,0,0,0
+Account,CMI-e0fcd8fbf968fc990c44,CMVP-B004-O0028,Hyracodon,1,0,0,0
+Age,CMI-85943bf332315a06cbed,CMVP-B006-O0103,Merycodus furcatus,37,0,0,0
+Age,CMI-1418b9f76554a5e2c1f1,CMVP-B005-O1146,Protohippus,21,0,0,0
+Age,CMI-2449934f5f3c7ab24527,CMVP-B008-O3017,Megasminthus tiheni,20,0,0,0
+Age,CMI-6e927a16fa3f7119aecb,CMVP-B003-O3116,Eucastor,8,0,0,0
+Age,CMI-2be091deb002afd172e2,CMVP-B005-O0181,Leptocyon,5,0,0,0
+Age,CMI-15d0d42d35293fe5174d,CMVP-B002-O2102,Pliauchenia,3,0,0,0
+Age,CMI-9a1bb82290fad08a94ae,CMVP-B003-O3086,Mylagaulus,3,0,0,0
+Age,CMI-d11491853203a5687602,CMVP-B005-O0151,Aelurodon,3,0,0,0
+Age,CMI-10b4b2730915856bc31b,CMVP-B003-O0195,Peromyscus,2,0,0,0
+Age,CMI-55c2c401f9db05033179,CMVP-B002-O2067,Procamelus,2,0,0,0
+Age,CMI-9f2ca24c9e66916b1b63,CMVP-B005-O1080,Merychippus,2,0,0,0
+Age,CMI-b734255c1d7f43a379b5,CMVP-B006-O0121,Cranioceras skinneri cf,2,0,0,0
+Age,CMI-c35b3aba30b44cb50a5a,CMVP-B004-O2116,Heteromyidae,2,0,0,0
+Age,CMI-d8f17a7e61e5ad9c31d8,CMVP-B004-O3130,Hypolagus,2,0,0,0
+Age,CMI-e5b4d2b7de6a71f744d4,CMVP-B005-O0190,Tomarctus,2,0,0,0
+Age,CMI-07db709c70837d4d4ec3,CMVP-B005-O0032,Brachypsalis,1,0,0,0
+Age,CMI-20f42336ac7c43aa2216,CMVP-B002-O2101,Pliauchenia,1,0,0,0
+Age,CMI-3684d03cdfc5d519d75a,CMVP-B005-O0196,Cynarctus crucidens cf,1,0,0,0
+Age,CMI-4f78d653d93f54326102,CMVP-B002-O2066,Procamelus,1,0,0,0
+Age,CMI-6dc30d527f626d401a9f,CMVP-B005-O1062,Hypohippus,1,0,0,0
+Age,CMI-7162205096dc68af9e40,CMVP-B007-O1165,Scalopoides,1,0,0,0
+Age,CMI-716879ba31ffe00f4858,CMVP-B007-O1153,Talpidae,1,0,0,0
+Age,CMI-7b1441a5eba7a696a219,CMVP-B007-O1155,Domninoides,1,0,0,0
+Age,CMI-840c9ab930031fbb6bac,CMVP-B006-O2150,Plesiosorex,1,0,0,0
+Age,CMI-90b6344cdb537b52d553,CMVP-B004-O2088,Geomyidae,1,0,0,0
+Age,CMI-9ba22f8ce6aebafad7a0,CMVP-B006-O3166,Artiodactyla,1,0,0,0
+Age,CMI-aab3673f37607448277d,CMVP-B005-O1147,Protohippus,1,0,0,0
+Age,CMI-b4a35cd8b3af820865ba,CMVP-B008-O3015,Megasminthus,1,0,0,0
+Age,CMI-d5aa358482f7677f4274,CMVP-B006-O0118,Cranioceras,1,0,0,0
+Age,CMI-f4350340ca70035f31f5,CMVP-B005-O1145,Callippus,1,0,0,0
+Age,CMI-fd4bd8f39e60a6aaa715,CMVP-B007-O1158,Domninoides mimicus cf,1,0,0,0
+Comparison,CMI-ef7b437c2ecac988ef01,CMVP-B005-O3102,Creodonta,58,0,52,6
+Comparison,CMI-5aabeee3593be03cf977,CMVP-B006-O1016,Didelphidae,29,0,27,2
+Comparison,CMI-4abc44ce789f7cb4ef34,CMVP-B003-O1054,Sciuravus,28,0,23,5
+Comparison,CMI-c350c26b47ec8d3d657e,CMVP-B007-O2074,Condylarthra,18,0,17,1
+Comparison,CMI-e590ebac8307fc249377,CMVP-B001-O2074,Mycterus simus,15,13,2,0
+Comparison,CMI-b0f9132e14ad4363b458,CMVP-B007-O2040,Hyopsodontidae,13,0,9,4
+Comparison,CMI-7d9ca6c412f05d51937d,CMVP-B001-O2071,Mycterus,11,0,6,5
+Comparison,CMI-ccf013e0b25576f48eaa,CMVP-B007-O1127,Insectivora,11,0,11,0
+Comparison,CMI-048dd43a06f42d92550f,CMVP-B006-O0029,Leptomeryx elegans,9,0,9,0
+Comparison,CMI-789179d454389de34f24,CMVP-B008-O0044,Rodentia,9,0,6,3
+Comparison,CMI-ed1987c752efa4f7a559,CMVP-B004-O0054,Colodon cingulatus,9,0,9,0
+Comparison,CMI-66aed2023f9dc5181bfb,CMVP-B002-O1072,Didymictis,7,0,5,2
+Comparison,CMI-b87a488bffc41d36c72a,CMVP-B003-O0094,Microtus,7,0,7,0
+Comparison,CMI-1db65778601b843b2346,CMVP-B008-O2052,Democricetodon romieui,6,0,6,0
+Comparison,CMI-2e191988c018f63faaae,CMVP-B007-O1087,Limnoecus infectus,6,0,6,0
+Comparison,CMI-5925ede07ed1a3668358,CMVP-B005-O0165,Cynodictis compressidens,6,0,6,0
+Comparison,CMI-5b7c02f4bc682049a3c7,CMVP-B003-O2088,Eomyidae,6,0,6,0
+Comparison,CMI-b0087b4264f882ce23f9,CMVP-B006-O0126,Amphimeryx secundarium,6,0,6,0
+Comparison,CMI-b23658344038a95205c6,CMVP-B005-O0177,Hesperocyon paterculus,6,0,6,0
+Comparison,CMI-cbbd8cc8a7a4862e0cbf,CMVP-B006-O1051,Peratherium huntii,6,0,5,1
+Comparison,CMI-da034f24be0dac9336d0,CMVP-B004-O0067,Colodon cingulatus,6,0,5,1
+Comparison,CMI-ee1739af7a6288444bef,CMVP-B006-O3156,Cainotherium elongatum,6,0,6,0
+Comparison,CMI-ef88cd4464409e8fc901,CMVP-B008-O2039,Cricetodon decadens,6,0,6,0
+Comparison,CMI-1104180e28d0d85dcd12,CMVP-B002-O0159,Ischyromyidae,5,0,5,0
+Comparison,CMI-17180733ce33c5da8bbd,CMVP-B005-O1090,Hyracotherium 'cuniculum',5,0,5,0
+Comparison,CMI-7fee46104d6ecc7240af,CMVP-B001-O3062,Anemorhysis tenuiculus,5,0,5,0
+Comparison,CMI-c92ba6c34c06e51bf059,CMVP-B002-O2108,Camelidae,5,0,2,3
+Comparison,CMI-0b15920ec2caf25c9c20,CMVP-B004-O1134,Sciuridae,4,0,4,0
+Comparison,CMI-23bd30740fffed893438,CMVP-B007-O2075,Condylarthra,4,0,4,0
+Comparison,CMI-62c473e59c390f3ef973,CMVP-B004-O0164,Diceratherium croijeti,4,0,4,0
+Comparison,CMI-e5ebcbf64dcbec8b15a7,CMVP-B002-O3065,Microsyopidae,4,0,4,0
+Comparison,CMI-f539079af309661bcbf4,CMVP-B006-O1099,Marsupialia,4,0,3,1
+Comparison,CMI-f6a810fd7751aa7c862d,CMVP-B002-O1023,Miacis,4,0,3,1
+Comparison,CMI-15d0d42d35293fe5174d,CMVP-B002-O2102,Pliauchenia,3,0,3,0
+Comparison,CMI-1f02d128f9016d6671a0,CMVP-B002-O3102,Ignacius sp nov,3,0,0,3
+Comparison,CMI-37cfbe283fc501d787a4,CMVP-B002-O1083,Viverravus,3,0,2,1
+Comparison,CMI-40ef82aee42ccd877c5f,CMVP-B003-O1059,Sciuravidae,3,0,3,0
+Comparison,CMI-561386865a1e7210b975,CMVP-B002-O0123,Pseudotomus sp nov,3,0,3,0
+Comparison,CMI-5862f04147ae46bd54d9,CMVP-B006-O2054,Adapisoricidae,3,0,3,0
+Comparison,CMI-6212ebc29c69c5a665c5,CMVP-B002-O1042,Miacidae,3,0,2,1
+Comparison,CMI-6c38d6d8dba55f218317,CMVP-B005-O0231,Herpestes lemanensis,3,0,3,0
+Comparison,CMI-7ec05a58c6c44f27a0ba,CMVP-B006-O1155,Mesodma,3,0,3,0
+Comparison,CMI-adcc6a1b273f716613fc,CMVP-B005-O1095,Hyracotherium borealis,3,0,3,0
+Comparison,CMI-ae18f22b5afeb346c618,CMVP-B002-O2088,Poebrotherium,3,0,1,2
+Comparison,CMI-c997c2050b533f4ad738,CMVP-B003-O0183,Neotoma,3,1,2,0
+Comparison,CMI-0257c7e7798f6f57dc0f,CMVP-B007-O0295,Pholidota,2,0,2,0
+Comparison,CMI-09dc3836ae6493215be9,CMVP-B005-O0204,Procyon ursanus,2,0,0,2
+Comparison,CMI-0c3d69f3d10f76e27918,CMVP-B004-O3014,Desmatolagus dicei,2,0,2,0
+Comparison,CMI-12c68e8f8d65b1641ffd,CMVP-B006-O1041,Peratherium,2,0,2,0
+Comparison,CMI-194568cd467a36cd4126,CMVP-B002-O2075,Oxydactylus,2,0,2,0
+Comparison,CMI-2f41f9fa04c3a8ca59df,CMVP-B002-O3007,Picrodus sp nov,2,0,2,0
+Comparison,CMI-3c315f98333e1c9e6172,CMVP-B003-O2045,Paradjidaumo sp nov,2,0,2,0
+Comparison,CMI-47875b986d46f6bd857c,CMVP-B005-O2091,Proteutheria,2,0,1,1
+Comparison,CMI-505b5ff5cd29d7fcc143,CMVP-B005-O0130,Proailurus robusta,2,0,2,0
+Comparison,CMI-5af0a489fc912cf18272,CMVP-B003-O0054,Copemys,2,0,2,0
+Comparison,CMI-70d06fb4096e3c95fe4a,CMVP-B001-O1029,Canis priscolatrans cf,2,0,2,0
+Comparison,CMI-710134bbeb35cd881453,CMVP-B005-O3099,Creodonta,2,0,2,0
+Comparison,CMI-78c8f83bba9659fe513f,CMVP-B006-O3145,Cebochoerus lautricense,2,0,2,0
+Comparison,CMI-8375d90b6192ba74d81e,CMVP-B007-O3047,Menodus proutii,2,0,2,0
+Comparison,CMI-875ea98cecd6dcba5f3c,CMVP-B008-O3047,Dryomys braillon,2,0,2,0
+Comparison,CMI-8a557554cd6395ebd7b7,CMVP-B008-O3074,Adelomys,2,0,2,0
+Comparison,CMI-8ac96f27acb8a218c9ea,CMVP-B007-O1064,Chiroptera,2,0,2,0
+Comparison,CMI-9563cb9f22c4c5fb77da,CMVP-B005-O1091,Hyracotherium 'leporinum',2,0,2,0
+Comparison,CMI-9a8c55192e74415f37b4,CMVP-B004-O2115,Heteromyidae,2,0,0,2
+Comparison,CMI-9bbd3eba5e44ef6565e4,CMVP-B006-O3108,Bothriodon priscidens,2,0,0,2
+Comparison,CMI-9ee8d2ecbb71ae40e9bb,CMVP-B007-O1075,Domnina pentadonta,2,0,2,0
+Comparison,CMI-a299425d4823d988888a,CMVP-B003-O1023,Cylindrodon,2,0,2,0
+Comparison,CMI-a6f1cd21e5d71fa054b0,CMVP-B004-O0139,Hyrachyus stehlini,2,0,2,0
+Comparison,CMI-ad686a1bc8fac4bf08d9,CMVP-B007-O2183,Metachriacus provocator,2,1,1,0
+Comparison,CMI-aeba7730de9f3d8951d0,CMVP-B002-O0106,Microparamys sp d,2,0,2,0
+Comparison,CMI-c6df77b90d892d94647e,CMVP-B006-O2035,Nyctitherium robinsoni,2,0,2,0
+Comparison,CMI-ce47dfe19629540d12bb,CMVP-B004-O1133,Sciuridae,2,0,2,0
+Comparison,CMI-d5b233ab907504413673,CMVP-B004-O0102,Hyrachyus crassidens,2,0,2,0
+Comparison,CMI-d60e1d4673cd5c678ff7,CMVP-B002-O1021,Miacis,2,0,1,1
+Comparison,CMI-d8735699377566205ff7,CMVP-B001-O1083,Amphicyonidae,2,0,2,0
+Comparison,CMI-e74d5888f7a7be74f10a,CMVP-B006-O1148,Cimexomys,2,0,2,0
+Comparison,CMI-edb7140b9499c3835953,CMVP-B005-O1148,Protohippus,2,0,0,2
+Comparison,CMI-f0ab9f5bd00604cef73d,CMVP-B006-O1043,Peratherium,2,0,2,0
+Comparison,CMI-f945fb7d97517a2c93e9,CMVP-B003-O0029,Eumys,2,0,1,1
+Comparison,CMI-fce4820d01757132a94e,CMVP-B003-O1079,Sciuravus parvus,2,0,2,0
+Comparison,CMI-fcfba65113d4e5125427,CMVP-B002-O3094,Plesiadapidae,2,0,2,0
+Comparison,CMI-01ed7fc4dc1ea95e5131,CMVP-B002-O3050,Microsyops lanqustidens,1,0,1,0
+Comparison,CMI-028f796cfbddc432a0de,CMVP-B001-O2125,Merycoidodon bairdi,1,0,0,1
+Comparison,CMI-03cee74838f928d251f8,CMVP-B007-O3128,Halitherium schinzi,1,0,1,0
+Comparison,CMI-0401648b4d425192552b,CMVP-B001-O1084,Amphicyon confertus,1,0,0,1
+Comparison,CMI-043433cf0df14b89800e,CMVP-B001-O2126,Phenacocoelus brachypodus,1,0,0,1
+Comparison,CMI-077b4e2232cf16caf20c,CMVP-B001-O2121,Brachycrus brachyramum,1,0,0,1
+Comparison,CMI-07c19789a3a7fe7dccb4,CMVP-B008-O2017,Cricetidae,1,0,0,1
+Comparison,CMI-0d65865cc718c5098111,CMVP-B006-O0124,Palaeomeryx,1,0,0,1
+Comparison,CMI-1004adbab463fd53fc8d,CMVP-B002-O1107,Parictis,1,0,0,1
+Comparison,CMI-20f42336ac7c43aa2216,CMVP-B002-O2101,Pliauchenia,1,0,1,0
+Comparison,CMI-2ebef02d83eed12f7429,CMVP-B002-O1055,Vulpavus,1,0,1,0
+Comparison,CMI-2f6b663ad39f6acb463f,CMVP-B002-O3070,Plesiadapis,1,0,1,0
+Comparison,CMI-3277cd0083b3fb671f52,CMVP-B002-O2057,Agriochoerus latifrons,1,0,0,1
+Comparison,CMI-3a4fcddc8e55e6fec766,CMVP-B002-O2013,Diplobunops,1,0,1,0
+Comparison,CMI-49fc6447e2a4654f5f45,CMVP-B001-O1089,Amphicyon palaeolycos,1,0,1,0
+Comparison,CMI-4bf4ea45a864cdcd1f1a,CMVP-B001-O2124,Merycoides editus,1,0,1,0
+Comparison,CMI-5146c767c585dc5d7bb2,CMVP-B001-O1079,Protemnocyon,1,0,1,0
+Comparison,CMI-522a0d2641b4fca2fcd9,CMVP-B002-O1036,Tapocyon,1,0,1,0
+Comparison,CMI-595456529ac541b35f8f,CMVP-B001-O3060,Tetonius sp nov,1,0,1,0
+Comparison,CMI-5a96c0930d7f06027f10,CMVP-B008-O2019,Cricetidae,1,0,0,1
+Comparison,CMI-7c33fb8af32c6dfe9b91,CMVP-B008-O2018,Cricetidae,1,0,0,1
+Comparison,CMI-7c7ee5499e8adf2b589a,CMVP-B002-O2041,Protoreodon sp cf,1,0,0,1
+Comparison,CMI-85b9c784ef8c899ad87f,CMVP-B008-O2021,Cricetidae,1,0,1,0
+Comparison,CMI-9a8fd5ee7f46c169dbc7,CMVP-B001-O1069,Daphoenus sp indet,1,0,0,1
+Comparison,CMI-9d4c820ef1c9094c80b1,CMVP-B002-O2039,Protoreodon,1,0,1,0
+Comparison,CMI-9e4ffb1815a931a9235a,CMVP-B001-O2134,Merycoidodon affinis,1,0,0,1
+Comparison,CMI-9eba2fdbd94162280685,CMVP-B001-O1004,Canis anceps,1,0,1,0
+Comparison,CMI-a5dad181a57960720fba,CMVP-B001-O1054,Phlaocyon,1,1,0,0
+Comparison,CMI-a9ff1f4c6f6cf9964b79,CMVP-B001-O2072,Mycterus,1,0,0,1
+Comparison,CMI-bfa6c1cfe071063e967b,CMVP-B001-O1003,Canis,1,0,0,1
+Comparison,CMI-cab0e7d7d79f70ed5273,CMVP-B001-O2073,Mycterus merychyus,1,0,0,1
+Comparison,CMI-cb72e34c06fe296a7697,CMVP-B004-O0205,Tapirus,1,0,1,0
+Comparison,CMI-dff0add22f93ead0f930,CMVP-B001-O2122,Merychyus proprious,1,0,0,1
+Comparison,CMI-f6788c425084e28a45fa,CMVP-B001-O2123,Merycochoerus gracilis,1,0,0,1
+Comparison,CMI-fe568cd22b13dd778eff,CMVP-B001-O3077,Anemorhysis minutus,1,0,1,0
+Vole,CMI-9fe4c4bb85da228ff353,CMVP-B003-O0107,Microtus epiratticeps,4,0,0,0

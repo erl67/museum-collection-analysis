@@ -1,0 +1,163 @@
+[
+ [
+  93795,
+  "Likely",
+  "Which original does this cast represent?",
+  "CM 54093 is the likely source of the bat cast. Its left jaw, Montana site, year and Texas Tech connection agree with TTU-P 4093. The other Carnegie bat entry is this cast. Its South Dakota site and Oligocene age match the rodent CM 54090 instead. Texas Tech retained a mold and casts, and Oklahoma made further copies. None of those accounts identifies this particular copy.",
+  "Check the molding or transfer register for CM 93795. Propose a cross-reference to TTU-P 4093 and CM 54093 only. Keep the cast separate. Leave the locality, age and present whereabouts of the original open.",
+  "Cast register",
+  [
+   54093,
+   54090,
+   54094
+  ],
+  [
+   "bat",
+   "ttu",
+   "g54093"
+  ]
+ ],
+ [
+  54090,
+  "Supported",
+  "Does this number belong to the Anceney bat?",
+  "The original bat designation is TTU-P 4093. The transfer inventory gives CM 54093. Korth lists CM 54090 as a Blue Ash rodent and places its 1.51 × 1.88 mm measurements in the upper molar columns. CM 54088 is in the same columns. The catalogue places CM 54090 in the lower jaw. The cast reference and the tooth position are separate problems.",
+  "Keep CM 54090 with the South Dakota rodent. Flag the bat cross-reference as inconsistent. Examine the crown before changing upper versus lower or first versus second molar.",
+  "Tooth position",
+  [
+   54088,
+   93795,
+   54093
+  ],
+  [
+   "blue",
+   "bluet",
+   "ttu"
+  ]
+ ],
+ [
+  17190,
+  "Supported",
+  "Which jaw does the rabbit study illustrate?",
+  "Figure 3 assigns the reversed right p3–m3 to CM 17190 under Chadrolagus emryi. That number belongs to field series 26/65, Cameron Springs, July 1965. CM 27652 also records a right p3–m3 and is listed separately. A matching tooth row alone would not pick the pictured jaw. The caption supplies the number.",
+  "Add the illustrated usage as a separate published identification for CM 17190. Flag 18190 in the list as a likely printing error. Preserve Palaeolagus temnodon and the identification of CM 27652.",
+  "Publication note",
+  [
+   18190,
+   27652,
+   17186
+  ],
+  [
+   "lagfig",
+   "lag",
+   "g17190"
+  ]
+ ],
+ [
+  18190,
+  "Supported",
+  "Can the printed rabbit referral be applied to this record?",
+  "CM 18190 is a single right deciduous fourth premolar from Badwater 5A in the Wagon Bed Formation, collected in 1963. The illustrated rabbit is a lower jaw with permanent teeth from the Chadron Formation. Both lots name Black and Dawson, so the collectors alone would give a false match.",
+  "Exclude this number from any proposed rabbit reassignment. Retain its printed mention with a warning. Check the 1963 horse label if the catalogue number itself is questioned.",
+  "Publication note",
+  [
+   17190,
+   27652
+  ],
+  [
+   "lag",
+   "lagfig",
+   "g18190"
+  ]
+ ],
+ [
+  21241,
+  "Partial",
+  "Which of the two jaw lists fits this record?",
+  "The left upper P3–M2 fits the maxilla list. The four rabbit records in field series 12/68 include upper rows CM 21240, 21241 and 21243 and a lower row CM 21242. The paper already lists that lower jaw. No missing number follows from the duplicate entry.",
+  "Associate the upper-jaw citation provisionally. Check the 14 July 1968 field sheet and all fragments in the lot for a lower jaw. Do not create a second specimen or substitute CM 21242.",
+  "Field register",
+  [
+   21240,
+   21242,
+   21243
+  ],
+  [
+   "lag",
+   "g21241",
+   "g21242"
+  ]
+ ],
+ [
+  76173,
+  "Supported",
+  "Can the Blue Ash caption identify this Kansas specimen?",
+  "The number in figure 1C leads to a vertebral centrum from Mumm Quarry, Kansas, field 053-03. CM 76174–76178 are also Teleoceras from this quarry. The figured object is a lower premolar from South Dakota. A collector in common with the paper cannot bridge that difference.",
+  "Keep this record out of the rodent series. Annotate the published figure number as conflicting and compare the separately listed CM 76713.",
+  "Publication note",
+  [
+   76713,
+   76174
+  ],
+  [
+   "blue",
+   "bluet",
+   "g76173"
+  ]
+ ],
+ [
+  76713,
+  "Supported",
+  "Which number best fits the lower premolar in figure 1C?",
+  "The specimen list and table 1 both give CM 76713. The lower p4 measures 1.47 × 1.47 mm. It is the only left lower p4 among 12 Blue Ash records named Prosciurus clausulus. The adjacent teeth CM 76711 and 76712 are separately illustrated in panels A and E.",
+  "Propose a citation note identifying 76713 as the likely intended caption number and preserve the printed 76173. Confirm against the tooth or figure register before claiming a physical match.",
+  "Publication note",
+  [
+   76173,
+   76711,
+   76712
+  ],
+  [
+   "blue",
+   "bluet",
+   "g76713"
+  ]
+ ],
+ [
+  86717,
+  "Likely",
+  "Which of the two printed left molars fits this number?",
+  "The catalogue gives left M2, field WMU VP 10348. Of 18 records described exactly as isolated left M1 teeth collected before 2012, only CM 86718 is absent from the list. It was collected on the same day, 2 September 2010, under WMU VP 10345. Another M1 entry, CM 86710, is also catalogued as M2.",
+  "Retain the M2 association provisionally. Check field slips 10348 and 10345 and the separate conflict for CM 86710. Record 86718 as a candidate for the M1 mention only.",
+  "Field register",
+  [
+   86718,
+   86710,
+   86784
+  ],
+  [
+   "wal",
+   "g86717",
+   "g86718"
+  ]
+ ],
+ [
+  86784,
+  "Likely",
+  "Does the second mention describe the same jaw?",
+  "WMU VP 10265 is the right upper jaw collected on 31 August 2010. The isolated left M2 entry falls between CM 86747 and CM 86749. Of 22 records with the exact isolated left M2 wording collected before 2012, only CM 86748 is unlisted. Its field number is WMU VP 10351, collected on 2 September with the two adjacent teeth.",
+  "Keep the right jaw association. Compare WMU VP 10265 and 10351 before attributing the isolated tooth to CM 86748. Keep the printed duplicate visible.",
+  "Field register",
+  [
+   86748,
+   86747,
+   86749,
+   86717
+  ],
+  [
+   "wal",
+   "g86784",
+   "g86748"
+  ]
+ ]
+]

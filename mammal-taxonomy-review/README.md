@@ -1,8 +1,150 @@
 # Carnegie Museum vertebrate paleontology mammal review
 
-**Phase 1 covers dataset preparation.** [Open the Excel workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review.xlsx) or [read the handoff](RESEARCH_HANDOFF.md). All original determinations are intact. No accepted names, synonymies, confidence judgments or other research outcomes have been entered.
+**[Open the mammal specimen review](review/index.html)** · 66,463 catalogue records in 4,128 identification groups. The page works offline as a single file in modern browsers. The **Review guide** explains the findings and how to use the filters. The small globe at the bottom of an expanded record opens the Paleo Atlas. The 18 records without a matching Atlas link retain their GBIF links.
 
-The two local ZIP files in `transfer/` serve different purposes. Send `CM_Mammal_Research_Handoff.zip` to the research conversation for the identification list, compact specimen context, ambiguous records and return templates. `CM_Mammal_Phase_1.zip` also carries the full specimen CSV, workbook, database and reproducible build. Both include hashes of their contents. The original input file stays outside both packages.
+**B021 · 27 December 2026 UTC** · [Current workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B021.xlsx) · [Research and next checks](research/B021/README.md) · [SQLite supplement](research/B021/CMVP-B021-evidence.sqlite) · [Validation](validation_B021.json)
+
+The [ten follow-up records](review/index.html#evidencecheck) now have individual evidence notes. [CM 11748](review/index.html#CMVP-1271940558) has a possible model in the American Museum of Natural History, AMNH 18253. Its record includes all three views from the 1924 publication. A match remains unconfirmed. Check the cast before deciding between the family interpretations.
+
+The complete text of [chapter 9 on Procamelus](research/B021/README.md#procamelus-and-chapter-9) remains unverified. The six Barstovian comparisons indexed for that chapter come from other counties. Two Carnegie entries list a right upper third premolar. Keep the rows separate. [The two jaw discrepancies](review/index.html#beavers) persist even after testing for a systematic reversal of sides. The [five catalogue records](review/index.html#untraced) still need direct evidence.
+
+Use **Specimen Tests** and Summary rows 293–314. The [six possible cast sources](review/index.html#castmodels) now include CM 11748. The other four records from the five-record follow-up remain catalogue comparisons. Each decision in D applies only to the proposed evidence note in I. E is for notes. All ten decisions are pending and the earlier decisions and original catalogue are unchanged.
+
+### B020 history
+
+**B020 · 27 December 2026 UTC** · [B020 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B020.xlsx) · [Evidence and next checks](research/B020/README.md) · [SQLite supplement](research/B020/CMVP-B020-evidence.sqlite) · [Validation](validation_B020.json)
+
+[Evidence follow-up](review/index.html#evidencecheck) covers ten of the previous 50 specimens in seven identification groups. Table 1 on p. 15 of [Welsh and Prothero (2026)](https://www.researchgate.net/publication/417572178_A_synopsis_of_North_American_camel_research_from_1847_to_present) documents the treatment of *Procamelus grandis* as *P. occidentalis*. The full text of chapter 9 remains unverified. All three Verdigre records describe upper teeth. The newer name is a site comparison only.
+
+[Both jaws](review/index.html#beavers) still need a physical side check. No assignment of the four lower tooth rows reconciles all details. The [five catalogue records](review/index.html#untraced) have more precise comparisons and still lack an independent specimen match.
+
+Review **Evidence Follow-up** and Summary rows 278–292. Use D for the decision on I and E for notes. All ten actions are pending. The previous findings, age decisions, original identifications and type flags are preserved.
+
+### B019 history
+
+**B019 · 26 December 2026 UTC** · [B019 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B019.xlsx) · [Evidence and next checks](research/B019/README.md) · [SQLite supplement](research/B019/CMVP-B019-evidence.sqlite) · [Validation](validation_B019.json)
+
+[Detailed review](review/index.html#detailed) covers 50 records in 10 identification groups. The [37 pronghorn records](review/index.html#pronghorn) have support for the name *Cosoryx furcatus*. That proposal concerns the name alone. [Three Cranioceras records](review/index.html#skinneri) and [three camel records](review/index.html#procamelus) retain their original uncertainty.
+
+[Two beaver jaws](review/index.html#beavers) disagree with a published account. Swapping numbers leaves both tooth sequences wrong. [Five catalogue records](review/index.html#untraced) still lack independent matches. The review gives specific measurements and label checks for follow-up.
+
+Use **Detailed Review** columns D and E for decisions and notes. Column I states the proposed action. See Summary rows 260–277. Columns AP–BI compare the published records and two name lists with the original illustrations and other references. All 50 decisions are pending and remain separate from prior age proposals. Original data and previous decisions are preserved.
+
+### B018 history
+
+**B018 · 26 December 2026 UTC** · [B018 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B018.xlsx) · [Evidence and next checks](research/B018/README.md) · [SQLite supplement](research/B018/CMVP-B018-evidence.sqlite) · [Validation](validation_B018.json)
+
+The [two open conflicts](review/index.html#openaccounts) still require a check of the original objects. Of the [71 catalogue follow-ups](review/index.html#reexamined), 63 have published comparisons and three have possible originals for casts. [Five](review/index.html#catalogue) still rely on the catalogue. Across 753 unresolved records, the current totals are 50 numbered accounts, 693 published comparisons, five possible cast sources and five catalogue comparisons.
+
+[Verdigre Quarry](review/index.html#verdigre) has [nine published numbers](review/index.html#quarrynumbers), including [two jaw discrepancies](review/index.html#quarryjaws), plus 121 records from the same field series. The Middle Miocene proposal concerns age alone. A separate [comparison of index names](review/index.html#quarrynames) highlights three differences affecting 43 of these records. All 130 show the same age mismatch across six Carnegie releases going back to 2016.
+
+**Specimen Rechecks** and **Verdigre Evidence** contain 203 pending decisions for 203 distinct specimens in 75 identification groups. Use D for decisions and E for notes. See Summary rows 235–259. These update existing cases. Original names, inventory, type flags, ages and all previous decisions remain unchanged.
+
+### B017 history
+
+**B017 · 26 December 2026 UTC** · [B017 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B017.xlsx) · [Evidence and next checks](research/B017/README.md) · [SQLite supplement](research/B017/CMVP-B017-evidence.sqlite) · [Validation](validation_B017.json)
+
+[Ten conflicting accounts](review/index.html#disagreements) now have two supported details, five narrower questions, one likely explanation and two open conflicts. For the [four vole specimens](review/index.html#synonyms), the historical synonym proposal remains separate from the identity of each fossil.
+
+Of the [471 rechecked specimens](review/index.html#continued), [16 have newly located numbered accounts](review/index.html#newnumbers), 384 have contextual comparisons and [71 remained catalogue-only at that point](review/index.html#reexamined). The evidence classes across the full 753 now total 50, 632 and 71. Earlier findings remain accessible within each record.
+
+**Further Evidence** has 485 decisions. **Verdigre Age** adds [130 independent age proposals](review/index.html#verdigre) for field 30/66. Four specimens are on both worksheets. All 615 decisions are pending across 611 distinct specimens. Use D for each decision and E for notes. Summary rows 212–234 reconcile these totals. No name, anatomy, age, source field or earlier decision has changed.
+
+### B016 history
+
+**B016 · 26 December 2026 UTC** · [B016 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B016.xlsx) · [Priority records](review/index.html#priority) · [Unresolved names](review/index.html#unresolvednames) · [Evidence and remaining questions](research/B016/README.md) · [SQLite supplement](research/B016/CMVP-B016-evidence.sqlite) · [Validation](validation_B016.json)
+
+The nine priority records have five supported answers, three likely explanations and one partial answer. Each answer concerns the specific question on the record. The original catalogue, all earlier findings and all decisions remain intact.
+
+The **Unresolved names** tab adds 753 records in 148 groups. The original review counted 34 numbered accounts, 248 records with published context and [471 catalogue comparisons](review/index.html#continued). Start with the [ten conflicting accounts](review/index.html#disagreements) and [four records sharing a proposed historical synonym](review/index.html#synonyms). All proposals are pending.
+
+Excel keeps these findings on **Priority Records** and **Unresolved Names**. Use columns D and E for decisions and notes. Summary rows 191–211 reconcile both sheets. The review page is self-contained, including the mammoth tab icon and Bird Projects footer. Only the local project files have changed.
+
+### B015 history
+
+**B015 · 26 December 2026 UTC** · [B015 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B015.xlsx) · [Publication checks](review/index.html#publications) · [Research notes and sources](research/B015/README.md) · [Other specimens](research/B015/OTHER_SPECIMENS.md) · [Validation](validation_B015.json)
+
+The original [95 type questions](review/index.html#followup) now have **82 supported answers, 12 partial answers and one match based on an index**. Two full papers confirm five of the six outstanding numbers. The numbered type account for CM 89403 is still needed. Support applies to the question printed with each record. All proposals await approval.
+
+**Other checks → [Priority records](review/index.html#priority)** opens nine records with possible cross-references or number problems. Of 66,127 records without a type flag, 55 already had type questions. This review screened the other 66,072 and added [726 specimen notes](review/index.html#otherchecks), including 578 records with a number found in a published list. The [Badwater comparison](review/index.html#badwater) separates 27 published numbers from 41 specimens still carrying a tentative identification. [Identification priorities](research/B015/identification_priorities.csv) covers every group with an unmarked record.
+
+In Excel, use **Publication Checks** for the 22 follow-ups and **Other Specimens** for the 726 new checks. Columns D and E hold each decision and note. Summary rows 158–190 reconcile both sets. Neither the workbook nor the page writes changes back to the catalogue.
+
+### B014 history
+
+**B014 · 26 December 2026 UTC** · [B014 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B014.xlsx) · [Source review](review/index.html#sources) · [Research notes and access limits](research/B014/README.md) · [Evidence database](research/B014/CMVP-B014-evidence.sqlite) · [Validation](validation_B014.json)
+
+The 28 reassessments covered 27 identification groups. At that stage 73 of the original 95 questions had support, six relied on an index, 15 had partial answers and one was open. Source Review columns AB and AC in the next workbook point to the later findings.
+
+### B013 history
+
+**B013 · 26 December 2026 UTC** · [B013 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B013.xlsx) · [Evidence review](review/index.html#evidence) · [Research notes](research/B013/README.md) · [Evidence database](research/B013/CMVP-B013-evidence.sqlite) · [Validation](validation_B013.json)
+
+The 41 reassessments covered 40 original identification groups. At that stage 67 of the 95 questions had support, seven relied on a secondary index, 17 had partial answers and four were open. The B013 workbook records decisions in **Evidence Review** and results in Summary rows 127–141. The page retains earlier assessments under each later finding.
+
+### B012 history
+
+**B012 · 26 December 2026 UTC** · [B012 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B012.xlsx) · [Literature review](review/index.html#literature) · [Research notes](research/B012/README.md) · [Evidence database](research/B012/CMVP-B012-evidence.sqlite) · [Validation](validation_B012.json)
+
+This review covered 64 holotype records in 63 original identification groups. It traced all 22 index matches to eight papers. At this stage original descriptions supported 14 of the matches. The totals were 23 supported answers, eight index matches, 28 partial answers and five open cases.
+
+The original 95 questions then included 54 supported answers, eight index matches, 28 partial answers and five open cases. The seven additional paratypes were counted separately. The 64 reassessed records are included in the 95.
+
+In Excel, **Literature Review** columns D and E hold decisions and notes. Summary rows 112–126 show the results. **Type Follow-up** keeps the previous results and adds the latest finding and its ID in AA–AB. No decision changes a catalogue record or another assessment. Use the stable finding and specimen IDs to reconcile decisions. Excel and the read-only page do not write to SQLite.
+
+### B011 history
+
+**B011 · 26 December 2026 UTC** · [B011 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B011.xlsx) · [Research notes](research/B011/README.md) · [Evidence database](research/B011/CMVP-B011-evidence.sqlite) · [Validation](validation_B011.json)
+
+[Type follow-up](review/index.html#followup) covers [56 discrepancies](review/index.html#issues), [35 holotypes needing evidence](review/index.html#unresolved) and [four possible paratypes](review/index.html#paratypes). At that stage, 31 had supported answers, 22 had a matching type number in a secondary index, 33 had partial answers and nine remained open. Original descriptions support all four paratype proposals. A separate set of [seven additional paratypes](review/index.html#moretypes) includes six supported matches and one jaw with conflicting sides.
+
+The B011 workbook contains 102 separate decisions on **Type Follow-up**. The summary starts at row 96. The current page presents the latest evidence first and lets readers expand the earlier assessments underneath.
+
+### B010 history
+
+**B010 · 26 December 2026 UTC** · [B010 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B010.xlsx) · [Research notes](research/B010/README.md) · [Validation](validation_B010.json)
+
+All [336 recorded holotypes](review/index.html#types) now have comparisons, including the [additional 157](review/index.html#new) whose names already had recommendations. The original comparisons include 173 agreements, 72 partial matches, [56 discrepancies](review/index.html#issues) and 35 with insufficient evidence. [Ten related records](review/index.html#links) have no catalogue type label and are counted separately.
+
+For the [95 original age conflicts](review/index.html#ages), the Carnegie export gives Turolian for 90 and two possible ages for [five from Caravaca](review/index.html#caravaca). The download gives Turonian throughout. The proposals preserve regional wording without assigning a formal stage. [Another 235 checks](review/index.html#moreages) include [CM 92180](review/index.html#identity), a mammal entry with a Permian age. Hold any change for this specimen pending a check of the label and field lot.
+
+In **Holotype Review**, **Age Review** and **Related Records**, column D records a decision for that finding and E holds notes. The decision for a name in **Decisions** is separate. All findings start pending. Original data and previous opinions are preserved. The [B010 database](research/B010/CMVP-B010-evidence.sqlite) adds the publisher ages, evidence, references and links to related specimens.
+
+### B009 history
+
+**B009 holotype comparisons complete · 26 December 2026 UTC.** [Browse the findings](review/index.html#review) or [open the B009 Excel workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B009.xlsx). All 179 flagged records across the 175 selected identification groups have findings. There are 71 agreements, 47 partial matches, 33 discrepancies and 28 records needing more evidence. All proposals remain pending. [Research notes](research/B009/README.md) describe sources, unresolved questions and stable keys. [Validation](validation_B009.json) covers the new workbook.
+
+In the B009 workbook, **Holotype Review** presents one finding per selected record. Click the catalogue number to open the Paleo Atlas and the reference IDs in H–I for sources. Record a decision in D and notes in E for that finding alone. Summary rows 70–77 count these separately. The [B009 evidence database](research/B009/CMVP-B009-evidence.sqlite) links to the [B008 research database](CM_Mammal_Research.sqlite) by specimen, identification and opinion IDs. Both original taxonomy and prior opinions remain intact. Continue research in the existing Collection Analysis Codex thread.
+
+### Specimen viewer
+
+The main filters are **Type**, **Name review**, **Material category**, **Finding** and **Geologic age**. Open **More filters** for order, family, original identification group, rock group, formation and record checks. The collection map classifies holotypes separately. The Finding menu on All specimens distinguishes the 336 original comparisons from the 102 type follow-ups, including seven additional paratypes. Search by specimen ID to distinguish records that share a catalogue number. Selecting a new starting set clears the previous filters.
+
+The slider follows the dual handles, bars and drop-down controls of the [birds research page](https://ericlaslo.com/birds/research-use/). The default scale runs from oldest to youngest in named intervals, with equal spacing rather than elapsed duration. Ordering follows the [International Chronostratigraphic Chart](https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf). The viewer uses the recorded epoch first, then period and era. It keeps 4,512 Quaternary-only and 164 Cenozoic-only records when their entire span fits the selection. The 233 records with no geologic age in the GBIF download and the 10,325 with no collection year are available under **All time** and **Undated** on the respective scales. Choose **Age conflicts** to see the original 95, the two subsets or the other 235 checks. Under **More filters → Record checks**, choose all 330 age checks to search across both sets. The slider still uses GBIF values. The age menu also searches the museum’s original epoch and age wording.
+
+From this directory, run `python scripts/specimen_review.py` with Python 3.11 or newer to rebuild just the standalone page. It reads the B008 through B014 SQLite files in read-only mode, embeds the data in [the template](scripts/specimen_review.html) and verifies the decoded records against source values. Use `python scripts/specimen_review.py --verify` to check without writing. The browser test `node scripts/check_specimen_review.mjs` uses Playwright with Chromium or Edge. The single output is [review/index.html](review/index.html). Keep this path for future updates. The historical copy under research/B009 is frozen. The reader needs no companion data files. External links require internet access.
+
+The B009 ZIP retains the historical holotype-only report. Its validation checks the archived report separately. Rebuilding the standalone viewer leaves the original HTML, ZIP, workbooks and databases untouched.
+
+The local `transfer/` directory holds the original research return `CMVP-B008-results.zip`, the original transfer `CM_Mammal_Research_Handoff.zip` and the sealed preparation backup `CM_Mammal_Phase_1.zip`. The last archive includes the unpopulated database and [original workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review.xlsx). The [initial handoff](RESEARCH_HANDOFF.md) documents the original exchange format. Keep these files as historical inputs.
+
+## Reviewing the B008 opinions in the updated workbook
+
+Open **Decisions**. The first 2,629 entries follow the research team's priority order. The first 175 concern unresolved or uncertain groups with recorded holotypes. The next 86 concern proposed changes in groups with holotypes. Column G preserves queue order after sorting. The remaining group assessments, alternatives and specimen-specific opinions follow the queue.
+
+| Research assessment | Groups | Catalogue records represented |
+| --- | ---: | ---: |
+| Proposed change | 605 | 5,678 |
+| Needs review | 1,636 | 22,635 |
+| Unresolved | 388 | 1,073 |
+| No change | 1,499 | 37,077 |
+| Total | 4,128 | 66,463 |
+
+Filter column C for **Proposed change**. Record the decision in D and notes in E. Check the scope in F, the original qualifier in I and the scope and evidence in S–T. P and W list the catalogue numbers and specimen IDs for restricted opinions. U holds the opinion ID and V the group ID. X lists competing opinion IDs. A blank proposed name can reflect uncertainty. Group counts in N–O repeat for related opinions. Sum only rows with Group in F.
+
+**Pending** is the initial state for each opinion, including assessments of no change. Approved, Declined and Deferred apply to that opinion alone. Summary rows 55–61 recalculate as you edit. Excel does not write to SQLite automatically. Retain the edited workbook and use the opinion ID and identification ID to reconcile explicit decisions in this thread. Neither a research status nor a decision edits a museum record.
+
+The first assessment covered every group. The researchers documented individual comparisons for 5,084 catalogue records. The review covers recorded information and literature. It does not establish that an object was physically examined. The [B008 validation report](validation_B008.json) checks the import and relationships. Scientific verification remains separate.
 
 ## Coverage
 
@@ -43,22 +185,29 @@ All 65,921 GBIF Mammalia records are accounted for, with 65,860 included and 61 
 
 | File | Contents |
 | --- | --- |
-| [Workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review.xlsx) | Specimens, Taxonomy Review, Ambiguous Records and Summary. The first three sheets have filters, a frozen header and two frozen columns. |
+| [Standalone review](review/index.html) | All mammal specimens, catalogue evidence, filters and links to the publications. |
+| [B014 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B014.xlsx) | Current workbook with 28 source checks and all previous worksheets. |
+| [B013 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B013.xlsx) | The 41 earlier evidence assessments with independent decisions. |
+| [B012 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B012.xlsx) | The 64 literature assessments and all earlier worksheets. |
+| [B011 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B011.xlsx) | The 102 follow-ups, separate decisions and all earlier comparisons. |
+| [B010 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B010.xlsx) | All 336 recorded holotypes, 330 age checks and 10 related records have separate decision fields. |
+| [B009 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B009.xlsx) | First 179 holotype comparisons and B008 decisions. |
+| [B008 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B008.xlsx) | Earlier workbook with the four original sheets and a decision sheet. All record sheets have filters, a frozen header and two frozen columns. |
 | [Specimens](CM_Mammal_Specimens.csv) and [ambiguous records](CM_Mammal_Ambiguous.csv) | Every original field in original order, followed by keys, source row, scope or reason, layer and link. Read identifiers as text. |
 | [Identifications](CM_Mammal_Identifications.csv) | One row per original identification with counts, source classification, GBIF context, search terms and 15 empty research columns. |
-| [Research database](CM_Mammal_Research.sqlite) | Source data, screening ledger, relationships and empty evidence tables. |
+| [Research database](CM_Mammal_Research.sqlite) | Original data, screening ledger, B008 opinions, references, conflicts, individual checks, queue and separate decisions. |
 | [Source column inventory](source_columns.csv) | All 231 headers in source order with missing counts for both sets and distinct nonblank counts for the included records. A literal question mark counts as present. |
-| [Workbook column map](workbook_columns.json) | Left-to-right field keys for all three data worksheets. The workbook moves the most useful columns forward. |
+| [Phase 1 column map](workbook_columns.json) | Original column order. The B008 extensions are described below. |
 | [Screening ledger](screening.csv) | One disposition and reason for every source occurrence. |
 | [Atlas exceptions](atlas_exceptions.csv) | The 18 included occurrences without a matching Atlas card. |
-| [Summary](summary.json) and [validation](validation.json) | Counts, missingness, checksums, relationship tests and link checks. |
+| [Summary](summary.json) and [validation](validation.json) | Phase 1 counts, missingness and checksums. The database hash describes the pre-import backup. |
 | [Research handoff](RESEARCH_HANDOFF.md) and [templates](return_templates/) | Transfer instructions, evidence fields and normalized CSV headers. |
 
 ### Reading the workbook
 
-The [AviList Types workbook](../AviList%20Taxonomy%20Review/AviList_Types_taxonomic_review.xlsx) supplied the Arial typography, navy headers, two frozen columns, catalogue links and source-row convention. The new workbook keeps the requested four sheets. In **Specimens**, column A is clickable and the original text `catalogNumber` is also present. Column B is the verbatim scientific name. The following fields split uncomplicated name strings and reproduce museum family and order slots. The unmodified GBIF `genus`, `specificEpithet`, `infraspecificEpithet`, `family`, `order`, `class`, `taxonRank`, `scientificName` and `acceptedScientificName` remain source fields. They do not represent review decisions.
+The [AviList Types workbook](../AviList%20Taxonomy%20Review/AviList_Types_taxonomic_review.xlsx) supplied the Arial typography, navy headers, two frozen columns, catalogue links and source-row convention. In **Specimens**, column A is clickable and the original text `catalogNumber` is also present. Column B is the verbatim scientific name. The following fields split uncomplicated name strings and reproduce museum family and order slots. The unmodified GBIF `genus`, `specificEpithet`, `infraspecificEpithet`, `family`, `order`, `class`, `taxonRank`, `scientificName` and `acceptedScientificName` remain source fields. They do not represent review decisions.
 
-**Taxonomy Review** uses columns A–F for the name, count, original classification, qualifier, Wikipedia search and ID. G–U are blank research fields. V onward supplies name form, type count, museum components and GBIF fields. **Ambiguous Records** puts the reason beside each link. **Summary** gives two different breakdowns. GBIF rank comes from `taxonRank`. The form describes the text as supplied. For example, 27,051 occurrences have binomial or trinomial forms but no GBIF species or subspecies rank. The name-form rules preserve qualified and alternative strings in full. Simple third epithets appear separately. Punctuation, alternatives, descriptive terms and uncertain combinations can lead to a broader search. No parsed field establishes rank or validity.
+**Taxonomy Review** uses columns A–F for the name, count, original classification, qualifier, Wikipedia search and ID. B008 fills G–U by exact group ID, including unknowns as blanks. G–J label all suggested names and classifications as proposed. V–AP retain the original context. AQ–AU give the group opinion ID, scope, queue position, individual checks and count of records with restricted opinions. **Ambiguous Records** puts the reason beside each link. **Summary** gives two different breakdowns. GBIF rank comes from `taxonRank`. The form describes the text as supplied. For example, 27,051 occurrences have binomial or trinomial forms but no GBIF species or subspecies rank. The name-form rules preserve qualified and alternative strings in full. Simple third epithets appear separately. Punctuation, alternatives, descriptive terms and uncertain combinations can lead to a broader search. No parsed field establishes rank or validity.
 
 ### Keys and joins
 
@@ -92,7 +241,31 @@ ORDER BY e.source_row
 
 The `opinion_specimens` and `conflicts` tables use composite foreign keys to keep their links within the correct identification. The [handoff](RESEARCH_HANDOFF.md) describes how to link multiple opinions, references, synonyms and specimen-specific exceptions. The return checker reads CSVs into an in-memory database. It cannot apply a taxonomic change.
 
-## Reproduce and validate
+The [B008 migration](scripts/b008.sql) adds the views below. The imported `opinions.accepted_*` columns retain the exchange format and hold proposals only. No preference follows from their names. The separate `curator_decisions` table starts empty. A missing decision appears as Pending. Explicit decisions require the exact opinion ID, reviewer and date. No trigger applies decisions to source records.
+
+| View | Scope |
+| --- | --- |
+| `group_review` | One original identification with its B008 assessment, proposed fields, supporting references, counts and decision. |
+| `curator_queue` | The 2,629 prioritized groups, ordered by the returned queue position. |
+| `proposal_review` | All 5,099 opinions, including 723 alternatives and 248 specimen-specific opinions. |
+| `specimen_exceptions` | Only the 681 explicit links between restricted opinions and 670 distinct specimens. |
+
+The seven normalized tables retain all 738 conflict pairs, 1,256 publications and resources, 1,711 historical name entries and their links. Use `individual_checks`, `independent_checks` and `type_checks` for recorded comparisons. The last distinguishes 336 flagged holotypes, 32 unflagged candidates and eight cast annotations. The research team's additional working notes remain in the original ZIP. The import manifest and checksums are in `research_imports`.
+
+## Reproduce and validate B008
+
+Use the unmodified cumulative archive in `transfer/`. The importer reads only the manifest and data files. It validates all archive checksums, the Phase 1 inputs and the seven relational tables. It matches each Excel record by identification ID and each group opinion by the explicit mapping in `notes/progress.csv`. A new build uses the sealed Phase 1 database after the original database has been populated.
+
+```powershell
+python scripts/integrate_b008.py
+node --max-old-space-size=5000 scripts/workbook.mjs b008
+python scripts/verify_b008.py
+& 'C:\Program Files\LibreOffice\program\python.exe' -B scripts/check_office.py --b008
+```
+
+These steps create a staged copy in `.work/B008/`. The script `python scripts/verify_b008.py --install` installs only against the exact original database and backup, with no existing B008 workbook or report. It refuses a repeat import. Use `python scripts/verify_b008.py --verify` to verify the untouched installed pair against [the B008 report](validation_B008.json). Later edits will change those hashes. Preserve such edits independently before preparing any future revision.
+
+## Reproduce Phase 1 separately
 
 Run in a fresh copy of this folder with the original CSV and the sibling `museum-atlas` checkout. Python 3.11 or newer uses only its standard library for the data build. Workbook generation needs Node with `@oai/artifact-tool` available under `node_modules`. This build used the bundled Codex runtime 26.1218.11356. The optional Atlas browser test uses Playwright and Edge on Windows. The optional independent reader test uses LibreOffice's bundled Python.
 
