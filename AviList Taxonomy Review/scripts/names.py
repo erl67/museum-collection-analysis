@@ -12,6 +12,22 @@ def formula(n):return bool(re.search(r'\s(?:[x×X]|><|hybrid|intergrade)(?:\s|$)
 def short(n):return n.split()[0] if n else ''
 def seq(n):return tuple(map(stem,n.lower().split()[1:]))
 
+def proposed_levels(g,av):
+    """Ranks that would change in either ORNIS field set. Only accepted proposals qualify."""
+    if g['status']!='Update':
+        return []
+    target=av[g['t']]
+    after=[target[2],target[3],*g['t'].split()]
+    # Keep a multiword historical annotation such as "subsp. nov." in one field.
+    recorded=[g['o'],g['f'],*g['n'].split(maxsplit=2)]
+    structured=[g['o'],g['f'],*g['s']]
+    assert len(after) in (4,5) and len(recorded) in (4,5) and len(structured)==5
+    levels=[key for key,a,b,c in zip(('Order','Family','Genus','Species','Subspecies'),
+            recorded+[''],structured,after+['']) if a!=c or b!=c]
+    assert levels, g['n']
+    return levels
+
+
 class Checklist:
     def __init__(self):
         self.av=bird_names()

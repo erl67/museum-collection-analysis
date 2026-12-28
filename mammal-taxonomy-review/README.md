@@ -1,8 +1,52 @@
 # Carnegie Museum vertebrate paleontology mammal review
 
-**[Open the mammal specimen review](review/index.html)** · 66,463 catalogue records in 4,128 identification groups. The page works offline as a single file in modern browsers. The **Review guide** explains the findings and how to use the filters. The small globe at the bottom of an expanded record opens the Paleo Atlas. The 18 records without a matching Atlas link retain their GBIF links.
+**[Open the mammal specimen review](review/index.html)** · 66,463 catalogue records in 4,128 identification groups. The page works offline as a single file in modern browsers. The **Review guide** explains the findings and how to use the filters. The small globe at the bottom of an expanded record opens the Paleo Atlas. All 66,463 records have a direct card link, including the 18 restored cards. The reader sends the GBIF occurrence ID for every number shared anywhere in the Paleo Atlas. The small literature link appears only for occurrences indexed in the companion review.
 
-**B021 · 27 December 2026 UTC** · [Current workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B021.xlsx) · [Research and next checks](research/B021/README.md) · [SQLite supplement](research/B021/CMVP-B021-evidence.sqlite) · [Validation](validation_B021.json)
+**B026 · 27 December 2026 UTC** · [Current workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B026.xlsx) · [Findings and sources](research/B026/README.md) · [SQLite supplement](research/B026/CMVP-B026-evidence.sqlite) · [Validation](validation_B026.json)
+
+[Teeth and casts](review/index.html#teethcasts) contains seven pending evidence notes. Four address teeth, two trace possible cast originals and one explains the holotype comparison for [CM 12005](review/index.html#CMVP-1271940756). Accession 4985 does not give the original numbers of the casts. On CM 12005 the type description matches the jaw, but the measurements in table 2 need checking. The proposed transfer from Ischyromyidae to Eutypomyidae is a separate decision. No names, type flags, numbers or preparations were changed.
+
+The reader defaults to **Consolidate records**. Its 7,374 comparisons cover all 66,463 specimens. Choose a number inside a comparison for its individual record and links. Turn off consolidation for one row per specimen. Counts in parentheses reflect the other filters, search and time range. They always count specimens. The **Finding** column distinguishes type agreement from the separate **Proposed change** column. The workbook keeps one row per specimen. Its new **Teeth and Casts** tab uses column D for the evidence decision and E for notes. See **Summary** rows 386–401.
+
+### B025 history
+
+**B025 · 27 December 2026 UTC** · [B025 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B025.xlsx) · [Findings and sources](research/B025/README.md) · [SQLite supplement](research/B025/CMVP-B025-evidence.sqlite) · [Validation](validation_B025.json)
+
+[Conflict review](review/index.html#conflictreview) follows eight disputed identifications and two casts from the 784 records in [Family review](review/index.html#familyreview). CM 29005 and CM 15799 have new specimen-only proposals for *Walshina mcgrewi* and *Walshina shifrae*. Both retain Omomyidae. The tooth position of CM 15799 remains open. CM 9580, 38682 and 91654 have stronger evidence for earlier proposals. CM 38674 needs a number check. CM 91674 and 91677 need separate checks of the teeth. Neither cast source is confirmed.
+
+**Conflict Review** rows 2–11 hold ten pending decisions. Column D is the decision and E is for notes. F describes its scope. Only rows 2 and 3 contain a new proposal in H. M shows an earlier name when one exists. Use Y to find its opinion ID in **Decisions** column U. The remaining eight decisions here cover evidence only. See **Summary** rows 370–385.
+
+Under **Family review**, the **Name proposal** filter now returns all five specimen-level proposals. Under **Conflict review** it returns the two new teeth. The full Change level filter covers 5,683 records. Earlier group decisions, the 66,463 source rows and all earlier evidence sheets are preserved.
+
+### B024 history
+
+**B024 · 27 December 2026 UTC** · [B024 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B024.xlsx) · [Research and next checks](research/B024/README.md) · [SQLite supplement](research/B024/CMVP-B024-evidence.sqlite) · [Validation](validation_B024.json)
+
+[Family review](review/index.html#familyreview) covers all 66 groups and 784 records where the earlier review repeated a family the catalogue already gives. No group has a new name proposal. CM 26, 30 and 12017 remain Rhinocerotidae, with separate reasons to leave a more specific identification open.
+
+The first family comparison proposed changes to three individual heel bones. CM 34803 has a proposed genus and CM 34804 and 34805 each have a proposed genus and species. In Excel see **Family Specimens** rows 272–274. D is the decision, E is for notes and F says what the decision covers. All three proposals and 847 evidence notes are pending. **Family Review** holds one evidence note per group. See **Summary** rows 346–369. Previous decisions and the original specimen sheet are unchanged.
+
+**Atlas Links** gives direct links for all 19 mammal records with shared catalogue numbers, including both occurrences of CM 1159. Use these or the globe on the review page in place of the historical links for those records.
+
+### B023 history
+
+**B023 · 27 December 2026 UTC** · [B023 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B023.xlsx) · [Research and next checks](research/B023/README.md) · [SQLite supplement](research/B023/CMVP-B023-evidence.sqlite) · [Validation](validation_B023.json)
+
+The [six cast comparisons](review/index.html#castmodels) link four strong leads and two possible leads to earlier findings. No original is confirmed. The **Cast Sources** sheet records a separate pending decision for each note. The [review guide](review/index.html) explains how to read the current evidence. Summary rows 333–345 cover the results and the distinction between a supported family and a proposal to change a name. CM 26, 30 and 12017 are marked **Needs review**. Their family was already recorded as Rhinocerotidae.
+
+Open a record to get a shareable link such as `?record=26`. A duplicate catalogue number opens a choice of records. The selected link includes the GBIF ID, so a shared link opens the correct specimen. Earlier specimen links still work.
+
+### B022 history
+
+**B022 · 27 December 2026 UTC** · [B022 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B022.xlsx) · [Research and next checks](research/B022/README.md) · [SQLite supplement](research/B022/CMVP-B022-evidence.sqlite) · [Validation](validation_B022.json)
+
+The [seven earlier checks](review/index.html#specimenevidence) cover seven specimens in five identification groups. [CM 11748](review/index.html#CMVP-1271940558) could copy AMNH 18253. No source number or transfer entry was found. The two Verdigre jaw discrepancies and the four catalogue-only records remain open. All seven evidence notes are pending. The original names, type flags, ages and earlier decisions are unchanged.
+
+Use **Change level** to filter and sort the proposed changes on the page. **Change Levels** in Excel shows the recorded and proposed values together for all 605 primary group proposals covering 5,678 records. A proposal affecting multiple ranks is listed once per relevant filter. **Specimen Evidence** holds the seven individual notes, with independent decisions in D and comments in E. See Summary rows 315–332. The **Decisions** sheet remains the place for name decisions.
+
+### B021 history
+
+**B021 · 27 December 2026 UTC** · [B021 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B021.xlsx) · [Research and next checks](research/B021/README.md) · [SQLite supplement](research/B021/CMVP-B021-evidence.sqlite) · [Validation](validation_B021.json)
 
 The [ten follow-up records](review/index.html#evidencecheck) now have individual evidence notes. [CM 11748](review/index.html#CMVP-1271940558) has a possible model in the American Museum of Natural History, AMNH 18253. Its record includes all three views from the 1924 publication. A match remains unconfirmed. Check the cast before deciding between the family interpretations.
 
@@ -120,9 +164,9 @@ In the B009 workbook, **Holotype Review** presents one finding per selected reco
 
 The main filters are **Type**, **Name review**, **Material category**, **Finding** and **Geologic age**. Open **More filters** for order, family, original identification group, rock group, formation and record checks. The collection map classifies holotypes separately. The Finding menu on All specimens distinguishes the 336 original comparisons from the 102 type follow-ups, including seven additional paratypes. Search by specimen ID to distinguish records that share a catalogue number. Selecting a new starting set clears the previous filters.
 
-The slider follows the dual handles, bars and drop-down controls of the [birds research page](https://ericlaslo.com/birds/research-use/). The default scale runs from oldest to youngest in named intervals, with equal spacing rather than elapsed duration. Ordering follows the [International Chronostratigraphic Chart](https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf). The viewer uses the recorded epoch first, then period and era. It keeps 4,512 Quaternary-only and 164 Cenozoic-only records when their entire span fits the selection. The 233 records with no geologic age in the GBIF download and the 10,325 with no collection year are available under **All time** and **Undated** on the respective scales. Choose **Age conflicts** to see the original 95, the two subsets or the other 235 checks. Under **More filters → Record checks**, choose all 330 age checks to search across both sets. The slider still uses GBIF values. The age menu also searches the museum’s original epoch and age wording.
+The slider follows the dual handles, bars and drop-down controls of the [birds research page](https://ericlaslo.com/birds/research/literature/). The default scale runs from oldest to youngest in named intervals, with equal spacing rather than elapsed duration. Ordering follows the [International Chronostratigraphic Chart](https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf). The viewer uses the recorded epoch first, then period and era. It keeps 4,512 Quaternary-only and 164 Cenozoic-only records when their entire span fits the selection. The 233 records with no geologic age in the GBIF download and the 10,325 with no collection year are available under **All time** and **Undated** on the respective scales. Choose **Age conflicts** to see the original 95, the two subsets or the other 235 checks. Under **More filters → Record checks**, choose all 330 age checks to search across both sets. The slider still uses GBIF values. The age menu also searches the museum’s original epoch and age wording.
 
-From this directory, run `python scripts/specimen_review.py` with Python 3.11 or newer to rebuild just the standalone page. It reads the B008 through B014 SQLite files in read-only mode, embeds the data in [the template](scripts/specimen_review.html) and verifies the decoded records against source values. Use `python scripts/specimen_review.py --verify` to check without writing. The browser test `node scripts/check_specimen_review.mjs` uses Playwright with Chromium or Edge. The single output is [review/index.html](review/index.html). Keep this path for future updates. The historical copy under research/B009 is frozen. The reader needs no companion data files. External links require internet access.
+The reader embeds the [shared review layout](../review-style/README.md) at build time. From this directory, run `python scripts/specimen_review.py` with Python 3.11 or newer to rebuild just the standalone page. It reads the B008 through B014 SQLite files in read-only mode, embeds the data in [the template](scripts/specimen_review.html) and verifies the decoded records against source values. Use `python scripts/specimen_review.py --verify` to check without writing. The browser test `node scripts/check_specimen_review.mjs` uses Playwright with Chromium or Edge. The single output is [review/index.html](review/index.html). Keep this path for future updates. The historical copy under research/B009 is frozen. The reader needs no companion data files. External links require internet access.
 
 The B009 ZIP retains the historical holotype-only report. Its validation checks the archived report separately. Rebuilding the standalone viewer leaves the original HTML, ZIP, workbooks and databases untouched.
 
@@ -199,7 +243,7 @@ All 65,921 GBIF Mammalia records are accounted for, with 65,860 included and 61 
 | [Source column inventory](source_columns.csv) | All 231 headers in source order with missing counts for both sets and distinct nonblank counts for the included records. A literal question mark counts as present. |
 | [Phase 1 column map](workbook_columns.json) | Original column order. The B008 extensions are described below. |
 | [Screening ledger](screening.csv) | One disposition and reason for every source occurrence. |
-| [Atlas exceptions](atlas_exceptions.csv) | The 18 included occurrences without a matching Atlas card. |
+| [Atlas exceptions](atlas_exceptions.csv) | Historical list of 18 records restored to the Atlas. Used for regression checks. |
 | [Summary](summary.json) and [validation](validation.json) | Phase 1 counts, missingness and checksums. The database hash describes the pre-import backup. |
 | [Research handoff](RESEARCH_HANDOFF.md) and [templates](return_templates/) | Transfer instructions, evidence fields and normalized CSV headers. |
 
@@ -220,9 +264,9 @@ There are 4,128 original identification groups, 3,448 distinct nonblank verbatim
 
 ### Links
 
-The Atlas reader builds `layer` and `record` parameters in [site/app.js](https://github.com/erl67/museum-atlas/blob/main/site/app.js). [site/chunks.js](https://github.com/erl67/museum-atlas/blob/main/site/chunks.js) constructs each layer from the collection and preparation group. The build reads the local Atlas manifests and compressed chunks, checks their hashes and joins by GBIF ID with an exact catalogue-number check. Both local editions agreed on 84,284 cards. An example is [CM 181](https://cmbirds.org/atlas/paleo?layer=paleontology-skull&record=181). All 126 ambiguous records and 66,445 included records have card links.
+The [current link builder](scripts/atlas_links.py) reads the active local Atlas manifest and verifies its compressed chunks. It joins both the exact catalogue number and the GBIF ID across 84,309 VP cards. Of the 66,463 mammal records, 19 entries across 12 catalogue numbers share a number with another VP occurrence. The [teeth](https://cmbirds.org/atlas/paleo?layer=paleontology-teeth&record=1159&gbif=1271929670) and [holotype](https://cmbirds.org/atlas/paleo?layer=paleontology-types&record=1159&gbif=1271968507) under CM 1159 illustrate why both keys matter. The website uses relative paths on both domains. A downloaded copy opens cards on cmbirds.org.
 
-The Atlas importer omits 25 occurrences across 13 duplicate numbers. Of the included records, 18 use the exact [GBIF occurrence](https://www.gbif.org/occurrence/1271929670) pattern instead. The Atlas retains only the [holotype under CM 1159](https://cmbirds.org/atlas/paleo?layer=paleontology-types&record=1159). A blank `atlas_layer` and the label **GBIF fallback** distinguish these cases. The workbook uses `HYPERLINK` formulas to accommodate more records than the [Excel worksheet hyperlink limit](https://support.microsoft.com/en-us/excel/excel-specifications-and-limits).
+The original extraction documented 66,445 map links, 18 GBIF fallbacks and 126 ambiguous records with card links. Earlier databases, exports, workbooks and validation reports retain the routes available when they were made. The current standalone refreshes the presentation from the Atlas on each build, checks all 18 historical exceptions and rejects missing or mismatched cards. After local preparation, run `python scripts/check_mammal_links.py --report` to refresh the [current validation report](review_links_validation.json), then run the local browser regression with `node scripts/check_atlas_roundtrip.mjs`. It serves the website and Atlas from their respective public output directories only and blocks outside requests.
 
 Following the AviList convention, [Wikipedia searches](https://en.wikipedia.org/wiki/Help:Searching) use 2,717 species-level queries, 1,064 genus queries, 339 higher-name queries and five full-name queries. The three unnamed groups have no link. These are encoded searches. They do not imply a particular article exists or supply taxonomic evidence.
 
@@ -267,7 +311,7 @@ These steps create a staged copy in `.work/B008/`. The script `python scripts/ve
 
 ## Reproduce Phase 1 separately
 
-Run in a fresh copy of this folder with the original CSV and the sibling `museum-atlas` checkout. Python 3.11 or newer uses only its standard library for the data build. Workbook generation needs Node with `@oai/artifact-tool` available under `node_modules`. This build used the bundled Codex runtime 26.1218.11356. The optional Atlas browser test uses Playwright and Edge on Windows. The optional independent reader test uses LibreOffice's bundled Python.
+Run in a fresh copy of this folder with the original CSV and an archived copy of the 84,284-card Paleo Atlas used at extraction. The historical checks expect that snapshot. Use the [current workflow](research/B024/README.md) to rebuild the reader with restored cards. Python 3.11 or newer uses only its standard library for the data build. Workbook generation needs Node with `@oai/artifact-tool` available under `node_modules`. This build used the bundled Codex runtime 26.1218.11356. The optional Atlas browser test uses Playwright and Edge on Windows. The optional independent reader test uses LibreOffice's bundled Python.
 
 On a Windows machine with the bundled runtime, set up the Node dependency folder once if it is missing. The junction points to the runtime's packages. Keep the runtime itself outside the project and archives.
 

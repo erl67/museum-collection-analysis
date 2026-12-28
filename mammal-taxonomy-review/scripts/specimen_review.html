@@ -8,376 +8,10 @@
 <meta name="referrer" content="no-referrer">
 <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KIDxyZWN0IHg9Ii41IiB5PSIuNSIgd2lkdGg9IjMxIiBoZWlnaHQ9IjMxIiByeD0iNi41IiBmaWxsPSIjODczYjIzIi8+CiA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYwZDYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogIDxwYXRoIGQ9Ik0zIDE4LjRRMy44IDEwIDExIDguN1ExNSA2IDE4LjIgOS4zUTE5LjcgNi4xIDIyLjcgNy42UTI1LjIgOC43IDI1IDE0LjVMMjQuNyAxOS42UTI0LjkgMjQuNyAyOC43IDIyLjMiLz4KICA8cGF0aCBkPSJNNS4zIDEzLjIgNSAyMC4xIDYuNCAxOC45IDYuNyAyNC42SDEwTDExLjMgMTkgMTIuOCAyMC40IDE0IDE4LjkgMTUuNCAyMC4xIDE2LjIgMTguOSAxNy4xIDI0LjZIMjBMMjAuNSAxNi4yIi8+CiAgPHBhdGggZD0iTTIxLjQgMTUuNlEyOC42IDIwLjcgMjkuMSAxMy40Ii8+CiAgPHBhdGggc3Ryb2tlLXdpZHRoPSIxLjM1IiBkPSJNMTguMyAxMC42UTE0LjYgOS43IDE2LjQgMTQuNEwxOC4yIDE1LjgiLz4KIDwvZz4KIDxjaXJjbGUgZmlsbD0iI2ZmZjBkNiIgY3g9IjIxLjYiIGN5PSIxMi40IiByPSIxLjEiLz4KPC9zdmc+">
 <title>Mammal specimen review · Carnegie Museum</title>
-<style>
-:root{--ink:#1d3531;--teal:#145e51;--forest:#123c37;--paper:#f7f6f0;--muted:#516660;--line:#ccd8d1;--sand:#ffdfa3;--warm:#a06218;--serif:Georgia,'Times New Roman',serif}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
-button,input,select{font:inherit;color:inherit;border:1px solid #b9c9c2;border-radius:6px;background:white;padding:8px 10px;min-width:0}
-button,select,summary{cursor:pointer}
-button:disabled{cursor:default;opacity:.44}
-button:hover:not(:disabled){border-color:#799d90;background:#edf4ec}
-a{color:var(--teal);text-underline-offset:3px}
-:focus-visible{outline:3px solid #ca8a31;outline-offset:2px}
-[hidden]{display:none!important}
-h1,h2,h3,p{margin:0}
-.mast{background:var(--forest);color:#fffcf4}
-.wrap{width:min(1180px,100%);margin:auto;padding:0 24px}
-.top,.between,.tabs,.tools,.nav,.pager,.ends,.mode,.key,.rowfoot,.heading,.morebtn,.dialog-head,.limit{display:flex;align-items:center;gap:12px}
-.between,.top,.tools,.nav,.rowfoot,.dialog-head{justify-content:space-between}
-.top{padding:25px 0 20px}
-.brand{font-size:12px;letter-spacing:.15em;font-weight:600;color:#c9e1d7;text-transform:uppercase}
-h1{font:normal clamp(34px,4vw,46px)/1.12 var(--serif);margin-top:8px;letter-spacing:-.025em}
-#guide-open{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid #adccc069;color:#fffce9;padding:9px 14px;min-height:40px;font-size:14px;font-weight:600;white-space:nowrap}
-#guide-open:hover{background:#25534c;border-color:#bdd5cc}
-.qmark{display:inline-grid;place-items:center;border:1.5px solid;border-radius:50%;width:17px;height:17px;font-size:13px;line-height:1}
-.tabs{gap:32px;border-top:1px solid #ffffff2b}
-.tabs button{display:flex;align-items:center;gap:9px;background:transparent;border:none;border-radius:0;color:#cbdfd7;padding:13px 0 14px;position:relative;font-size:14px;font-weight:500}
-.tabs button:after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:transparent}
-.tabs button:hover:not(:disabled){background:transparent;color:white}
-.tabs button[aria-pressed=true]{color:var(--sand)}
-.tabs button[aria-pressed=true]:after{background:var(--sand)}
-.tabs button b{font:normal 22px/1.1 var(--serif);color:inherit}
-.tabs button:not([aria-pressed=true]) b{color:#fffaf0}
-.tabs .dot{height:5px;width:5px;background:#f5ae8d;border-radius:50%}
-.time{display:grid;grid-template-columns:246px 1fr auto;align-items:center;gap:34px;padding:20px 0;border-bottom:1px solid var(--line)}
-.mode{gap:14px;margin:0 0 10px}
-.mode button,.plain,.nav .textbtn{font-size:13px;font-weight:600;color:var(--muted);border:0;background:transparent;padding:3px 0;border-radius:0}
-.mode button{border-bottom:2px solid transparent}
-.mode button[aria-pressed=true]{border-color:var(--teal);color:var(--teal)}
-.ends{gap:6px}
-.ends select{width:calc(50% - 12px);padding:6px 3px;font-size:14px;font-weight:550}
-.axis{min-width:0;position:relative}
-#histogram{display:flex;height:52px;align-items:stretch;justify-content:space-between;padding:0 11px;margin:0;position:relative}
-#histogram button{position:absolute;display:flex;align-items:end;justify-content:center;border:0;padding:0;background:none;min-width:0;border-radius:0;width:var(--bar);height:100%;transform:translateX(-50%)}
-#histogram button i{position:absolute;bottom:0;width:100%;padding:0 var(--pad,3px);display:flex;align-items:flex-end;justify-content:center;height:100%}
-#histogram button i:after{content:"";display:block;width:100%;max-width:53px;background:#287d6b;height:var(--size);border-radius:3px 3px 0 0}
-#histogram button.out i:after{background:#c7d6cf}
-#histogram button:hover i:after,#histogram button:focus-visible i:after{background:#bb7929}
-#histogram button:focus-visible{outline:0}
-#histogram button:focus-visible i{outline:2px solid #b17324;outline-offset:2px}
-#histogram button i:before{content:attr(data-n);position:absolute;bottom:calc(var(--size) + 1px);color:var(--muted);font:11px/1.1 "Segoe UI",sans-serif;font-style:normal}
-#histogram button.out i:before{color:#677973}
-#barTip{position:absolute;bottom:100%;background:var(--forest);font-size:12px;white-space:nowrap;padding:4px 9px;color:white;z-index:3;border-radius:4px;pointer-events:none}
-#rail{position:relative;cursor:pointer;touch-action:pan-y;height:24px}
-.track,#activeRange{position:absolute;background:#c4d3ca;height:4px;border-radius:3px}
-.track{top:10px;left:11px;right:11px}
-#activeRange{background:var(--teal)}
-#rail input{appearance:none;-webkit-appearance:none;padding:0;border:0;position:absolute;top:-5px;height:34px;width:100%;background:transparent;margin:0;pointer-events:none;outline:none;left:0}
-#rail input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;cursor:grab;pointer-events:all;width:22px;height:22px;background:white;border:3px solid var(--teal);border-radius:50%;box-shadow:0 1px 3px #1a332e33}
-#rail input::-moz-range-thumb{cursor:grab;pointer-events:all;width:16px;height:16px;background:white;border:3px solid var(--teal);border-radius:50%}
-#rail input:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px #c98529}
-#rail input:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px #c98529}
-#rail input:focus-visible{z-index:4!important}
-#ticks{display:flex;padding:0 11px;justify-content:space-between;position:relative;height:15px;color:var(--muted);font-size:11px}
-#ticks span{position:absolute;white-space:nowrap;transform:translateX(-50%)}
-#ticks span:first-child{transform:translateX(-24%)}
-#ticks span:last-child{transform:translateX(-76%)}
-#ticks .short{display:none}
-#ticks b{font-weight:500}
-.timeActions{display:flex;gap:6px;flex-direction:column}
-.timeActions button,.light{padding:6px 10px;font-size:13px;font-weight:550;color:var(--teal)}
-.timeActions button[aria-pressed=true],.light[aria-expanded=true]{background:var(--teal);color:white;border-color:var(--teal)}
-.timeActions button[aria-pressed=true]:hover,.light[aria-expanded=true]:hover{background:#184e45;color:white}
-.tools{padding:16px 0 12px;gap:10px}
-.search{display:flex;flex:1;align-items:center;gap:10px;background:#fff;border:1px solid #b5c5be;padding:0 13px;border-radius:6px;min-width:0}
-.search svg{flex:none;color:#526960}
-.search:focus-within{border-color:var(--teal);box-shadow:0 0 0 2px #2c846522}
-.search input{border:0;width:100%;padding:10px 0;outline:none}
-::placeholder{color:#647870;opacity:1}
-select{width:100%;text-overflow:ellipsis}
-.filters,.extras{display:grid;grid-template-columns:.85fr 1.1fr 1.08fr 1.25fr 1.1fr;gap:12px}
-.filters label,.extras label,.field{min-width:0;font-size:12px;color:#455e55;font-weight:600}
-.filters select,.extras select,#group{margin-top:4px;height:40px;display:block;font-weight:400;font-size:14px;color:var(--ink)}
-select.used,#group.used{background:#e3f2e9;border-color:#498777;color:#124b40}
-#group{width:100%;display:flex;align-items:center;justify-content:space-between;gap:5px}
-#group span:first-child{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
-.extras{grid-template-columns:repeat(3,minmax(0,1fr))}
-#extra{padding-top:12px}
-.morebtn{gap:8px;padding:10px 14px;font-size:14px}
-#clear{font-size:14px;white-space:nowrap;padding:10px 6px;color:var(--teal)}
-#clear:hover,.plain:hover,.nav .textbtn:hover{background:transparent;text-decoration:underline}
-.nav{margin:16px 0 5px;font-size:14px;min-height:38px;flex-wrap:wrap}
-#count{font-size:15px}
-#count b{font-weight:650}
-#count span,.nav small,.hint{font-size:13px;color:var(--muted)}
-#timeNote{padding-top:9px;color:var(--warm);font-size:13px}
-.pager{gap:6px}
-.pager button,.pager select{font-size:13px;padding:5px 9px;width:auto;min-height:32px;font-weight:550}
-.pager .range{font-size:13px;color:#415d55;padding:0 6px}
-.head,.record>summary{display:grid;align-items:center;gap:12px;grid-template-columns:120px minmax(170px,1.54fr) minmax(115px,1fr) minmax(103px,.93fr) minmax(94px,.81fr) 143px 16px}
-.head{padding:6px 16px 6px 18px;font-size:12px;color:#49605a}
-.head button{text-align:left;font-weight:600;border:0;padding:3px 0;background:none}
-.head button:hover:not(:disabled){background:transparent;color:#073f37;text-decoration:underline}
-.head button[aria-pressed=true]{color:#074e42}
-.record{margin-bottom:5px;background:white;border:1px solid #d7ded6;border-left:3px solid var(--accent,#c1d0c6);border-radius:5px}
-summary::-webkit-details-marker{display:none}
-.record>summary{padding:12px 14px 12px 15px;list-style:none;line-height:1.36;overflow-wrap:anywhere}
-.record>summary:hover{background:#fbfcf6}
-.record>summary:after{content:"+";color:#61796d;font-size:21px;font-weight:400;text-align:center;line-height:1}
-.record[open]>summary{background:#fbfcf8;border-bottom:1px solid #dae2db}
-.record[open]>summary:after{content:"−"}
-.cat{font-size:14px;font-weight:650}
-.cat em{display:block;font-size:11px;letter-spacing:.035em;text-transform:uppercase;color:#825113;font-weight:650;font-style:normal;margin-top:2px}
-.taxon{font:normal 19px/1.25 var(--serif);color:#173e35}
-.taxon small{font:12px/1.2 "Segoe UI",sans-serif;color:var(--muted)}
-.family,.order,.age{color:var(--muted);font-size:14px}
-.red{--accent:#a3442d;--wash:#fcebe4}
-.green{--accent:#11644a;--wash:#e6f3e9}
-.amber{--accent:#84500c;--wash:#fff1d4}
-.blue{--accent:#315883;--wash:#e7effb}
-.gray{--accent:#526761;--wash:#edf1ee}
-.chip{display:inline-block;border-radius:4px;background:var(--wash);color:var(--accent);padding:4px 8px;font:600 13px/1.33 "Segoe UI",system-ui,sans-serif;justify-self:start}
-.badges{display:flex;align-items:flex-start;gap:5px;flex-wrap:wrap}
-.pair{display:grid;grid-template-columns:35% minmax(0,1fr);gap:26px;padding:17px 20px 20px;overflow-wrap:anywhere}
-.entry h3,.report h3,.info h3{font-size:14px;color:#194f43;margin:0 0 9px;font-weight:650}
-.entry{padding-right:22px;border-right:1px solid #dce5df}
-dl{display:grid;grid-template-columns:minmax(85px,31%) minmax(0,1fr);gap:6px 13px;margin:5px 0 13px;font-size:14px}
-dt{font-weight:600;color:#39584e}
-dd{margin:0;color:#40534e}
-.report p,.entry p{margin:5px 0 12px}
-.report h3 .chip{margin-left:6px}
-.report .label,.entry .label{font-size:12px;color:#587166;text-transform:uppercase;letter-spacing:.065em;font-weight:600}
-.report h4{font-size:14px;font-weight:650;margin:10px 0 5px}
-.report .box{padding:14px 16px;background:#f4f7f3;border-radius:5px;margin:12px 0 14px;border-left:3px solid #b1c6ba}
-.report .box:first-child{margin-top:0}
-.report .box.specific{background:#fdf7ea;border-left-color:#c88f39}
-.report .box p:last-child,.report .box dl:last-child{margin-bottom:0}
-.report>div+div:not(.box){margin-top:16px}
-.fold{margin:10px 0;border-top:1px solid #e0e6e1;padding-top:9px;font-size:14px}
-.fold summary{font-weight:600;color:#245e50;display:block;list-style:none}
-.fold summary:before{content:"+ ";margin-right:4px}
-.fold[open]>summary:before{content:"− "}
-.report ol,.report ul{padding-left:20px;margin:10px 0;font-size:14px}
-li+li{margin-top:8px}
-.report small{font-size:13px;color:#50695d;display:block;margin:3px 0}
-.rowfoot{padding:12px 20px;border-top:1px solid #e0e6de;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:#65756f;overflow-wrap:anywhere}
-.rowfoot a{font-size:12px;color:#63736e;text-decoration:underline;text-decoration-color:#bec8c3;font-weight:400;white-space:nowrap}
-.rowfoot a:hover{color:var(--teal)}
-.rowfoot .outlink{margin-left:auto}
-.rowfoot .globe{display:grid;place-items:center;min-width:30px;min-height:30px;opacity:.60}
-.rowfoot .globe:is(:hover,:focus-visible){opacity:1}
-.globe svg{width:20px;height:20px;display:block}
-.subsets{padding:14px 0 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.subsets button{font-size:13px;border:1px solid #ccd8d1;padding:6px 10px;border-radius:5px;background:transparent;color:var(--teal)}
-.report .box.detail-study{margin-top:0;background:#eef5f2;border-left-color:#3e7867}
-:is(.detail-study,.focus-study,.test-study) .proposal{padding:10px 12px;margin:12px 0;background:#fff8e8;border-radius:4px}
-:is(.detail-study,.focus-study,.test-study) .proposal h4{color:#76511e;margin:0 0 5px}
-:is(.detail-study,.focus-study,.test-study) .proposal p:last-child{margin:0}
-.report .box:is(.focus-study,.test-study){margin-top:0;background:#edf5f2;border-left-color:#397462}
-:is(.focus-study,.test-study) .evidence-label{color:#3e6559;font-size:12px;font-weight:650;letter-spacing:.065em;text-transform:uppercase;margin:0 0 7px}
-:is(.focus-study,.test-study) table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;background:#ffffffb0;line-height:1.38}
-:is(.focus-study,.test-study) caption{text-align:left;font-weight:600;color:#214b40;padding:4px 0 6px}
-:is(.focus-study,.test-study) th,:is(.focus-study,.test-study) td{padding:7px 9px;border-bottom:1px solid #d3e1da;text-align:left;vertical-align:top;overflow-wrap:anywhere}
-:is(.focus-study,.test-study) th{font-weight:600;color:#1e5143}:is(.focus-study,.test-study) thead{background:#dfece6}
-:is(.focus-study,.test-study) th:first-child{width:27%}:is(.focus-study,.test-study) .here{background:#fff5dd}
-:is(.focus-study,.test-study) .table-note{font-size:13px;color:#485f55}
-@media(max-width:520px){:is(.focus-study,.test-study) table{font-size:13px}:is(.focus-study,.test-study) th,:is(.focus-study,.test-study) td{padding:6px 4px}.report .box:is(.focus-study,.test-study){padding:12px 10px}}
-.skull-plate{margin:14px 0;border:1px solid #ccdcd5;background:#fffdf9;border-radius:6px;overflow:hidden}
-.skull-plate summary{cursor:pointer;display:flex;gap:14px;align-items:center;padding:10px 14px;color:#214b40;list-style:none}
-.skull-plate summary:hover{background:#f5f8ef}
-.skull-plate summary img{width:62px;height:auto;border:1px solid #d8ded9}
-.skull-plate summary strong,.skull-plate summary small{display:block}
-.skull-plate summary small{font-size:13px;margin-top:4px;color:#4a5f54}
-.skull-plate summary b{display:block;font-size:14px;text-decoration:underline;text-underline-offset:3px;margin-top:6px}
-.skull-plate:not([open]) summary b span+span,.skull-plate[open] summary b span:first-child{display:none}
-.skull-plate[open] summary img{display:none}
-.skull-plate figure{margin:0;background:white;border-top:1px solid #dae3de}
-.skull-plate figure img{display:block;width:100%;height:auto}
-.skull-plate figcaption{font-size:13px;color:#455d52;padding:10px 14px 14px}
-@media(max-width:480px){.skull-plate summary{flex-wrap:wrap;gap:7px;padding:9px}.skull-plate summary img{width:72px}}
-.public-check ul{padding-left:1.25em}.public-check li+li{margin-top:7px}
-:is(.detail-study,.focus-study,.test-study) .limit-note{color:#4d6259;font-size:14px}
-#detailSets .caption{font-weight:600;color:#375b51;font-size:13px;margin-right:2px}
-.subsets button[aria-pressed=true],.subsets button:hover{color:#103a32;background:#e0ede6;border-color:#88ad9f}
-#outcome,#earlier,#need{width:auto;max-width:100%;padding:6px 9px;font-weight:600;font-size:14px;color:#154e41}
-#outcome.used,#earlier.used,#need.used{background:#e0ede6;border-color:#659080}
-.assessment-bar{display:flex;align-items:center;gap:14px;justify-content:space-between}
-.assessment-menus{display:flex;flex-shrink:0;flex-wrap:wrap;gap:8px;max-width:100%;padding-top:10px}
-@media(max-width:1140px){.assessment-bar{display:block}.assessment-menus{flex-wrap:wrap}}
-#followSets [data-view="publications"]{font-weight:700}
-.taxon small.question{display:block;margin-top:4px;color:#425d53;line-height:1.4}
-.report .box.follow-report{background:#eef6f2;border-left-color:var(--accent)}
-.report .follow-report h3{color:#183f37;font-size:15px}
-.report .follow-report h4{margin-top:14px}
-.report .follow-report a,.report .crosslinks a{white-space:normal;overflow-wrap:anywhere}
-.report .crosslinks{margin:10px 0;font-size:14px}
-@media(max-width:680px){.assessment-menus,#outcome,#earlier,#need{margin-left:0;width:100%}#followSets{gap:6px}#followSets button{font-size:12px;padding:6px 8px}}
-#explain{font-size:14px;line-height:1.48;color:#355749;margin:10px 0 0;max-width:90ch}
-.reviewflag{color:#77501d;font-weight:600;background:#f7ecd7;padding:3px 6px;border-radius:4px;font-size:12px;white-space:normal}
-#empty{padding:35px 5px;text-align:center;border-block:1px solid var(--line)}
-#empty button{margin-top:14px}
-.record-footer{font-size:13px;color:#546961;padding:12px 0 36px;border-top:1px solid var(--line);margin-top:16px}
-dialog{width:min(635px,94vw);color:var(--ink);border:1px solid #b2c1b8;border-radius:12px;background:#fffcf6;max-height:86vh;max-height:86dvh;padding:0;box-shadow:0 25px 90px #071d1c52}
-dialog::backdrop{background:#0e302ec4}
-body:has(dialog[open]){overflow:hidden}
-.dialog-head{padding:16px 24px;border-bottom:1px solid #dbe2db;position:sticky;top:0;z-index:3;background:#fffcf6}
-.dialog-head h2{font:normal 28px/1.2 var(--serif)}
-.close{font-size:23px;width:36px;height:36px;line-height:1;padding:0;border-color:transparent;background:transparent}
-.info{padding:19px 24px 24px}
-.info h3{font-size:16px;margin:18px 0 5px}
-.info p+p{margin-top:9px}
-.info dl{grid-template-columns:130px minmax(0,1fr);margin:12px 0;font-size:15px;row-gap:10px}
-.info .sample{background:#eef3e9;padding:13px 15px;margin-top:12px;border-radius:6px}
-.info li{margin-top:6px}
-#chooser{background:white}
-#groupSearch{width:100%;font-size:16px}
-.choosehead{padding:13px 19px 8px;background:#fffcf6;border-bottom:1px solid #dbe2db}
-#groupTotal{display:block;padding:8px 0 0;color:var(--muted);font-size:13px}
-#choices{max-height:54vh;max-height:54dvh;overflow:auto;padding:5px 15px 12px}
-#choices button{width:100%;padding:10px 8px;text-align:left;border-radius:0;border:0;border-bottom:1px solid #e0e6df;overflow-wrap:anywhere}
-#choices button[aria-pressed=true]{background:#e3f1e6}
-#choices small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
-#choices b{float:right;font-size:14px;padding-left:12px}
-#loading{margin:35px 0 0;color:var(--muted)}
-@media(max-width:1150px){
- .time{gap:24px;grid-template-columns:220px 1fr auto}
- #ticks .long{display:none}#ticks .short{display:inline}
- .record>summary,.head{grid-template-columns:100px minmax(144px,1.5fr) 1fr .9fr .8fr 130px 15px;gap:8px}
- .tabs{gap:24px}
- .tabs button b{font-size:20px}
-}
-@media(max-width:910px){
- .wrap{padding:0 16px}.tabs{gap:16px;justify-content:space-between}.tabs button{flex-direction:column-reverse;align-items:start;gap:4px}
- .time{grid-template-columns:1fr auto;gap:12px 16px;padding:14px 0}
- .timeIntro{display:flex;align-items:center;gap:16px}.mode{margin:0}.ends{width:224px}
- .axis{grid-column:1/-1;grid-row:2;margin:0 14px}
- .timeActions{flex-direction:row}
- .record>summary,.head{grid-template-columns:100px minmax(150px,1.45fr) 1fr .84fr 134px 15px}
- .order,#sortOrder{display:none}
- .filters{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
- .filters>*{grid-column:span 2}.filters>:nth-child(4),.filters>*:last-child{grid-column:span 3}
- .pair{grid-template-columns:minmax(0,1fr);gap:12px;padding:15px}
- .entry{border-right:none;border-bottom:1px solid var(--line);padding:0 0 12px}
-}
-@media(max-width:680px){
- .wrap{padding:0 12px}.top{position:relative;padding:18px 0 14px;display:block}
- h1{font-size:clamp(27px,7.35vw,36px);margin-top:13px}
- .brand{font-size:10px;letter-spacing:.09em;max-width:calc(100% - 106px);line-height:1.5}
- #guide-open{font-size:12px;min-height:32px;padding:6px 8px;gap:5px;position:absolute;right:0;top:15px}
- .tabs{gap:2px;align-items:stretch}
- .tabs button{gap:4px;padding:11px 2px 10px;max-width:25%;font-size:12px;line-height:1.2;text-align:left;justify-content:end}
- .tabs button b{font-size:19px}.tabs .dot{display:none}
- .time{gap:6px 10px;padding:10px 0}
- .timeIntro{display:contents}.mode{gap:10px;grid-column:1/-1;grid-row:1}
- .mode button{font-size:13px}
- .ends{grid-column:1;grid-row:3;width:100%;gap:3px}.ends select{font-size:13px;width:calc(50% - 9px);height:35px}
- .timeActions{grid-area:3/2;gap:4px}
- .timeActions button{padding:6px 7px;font-size:12px;min-height:35px}
- #histogram button i:before{display:none}#histogram{height:41px}#ticks{font-size:10px}
- .axis{margin:0 7px 4px}#ticks .long{display:none}#ticks .short{display:inline}
- .tools{gap:8px;flex-wrap:wrap;padding:12px 0 9px}
- .search{flex-basis:100%;min-width:100%;padding:0 10px;gap:7px}
- .search input{font-size:16px;padding:9px 0}
- .search input::placeholder{font-size:14px}
- .filters,.extras{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
- .filters>*,.filters>:nth-child(4){grid-column:span 1}
- .filters>*:last-child,.extras .field,.extras>*:last-child{grid-column:1/-1}
- .filters select,.extras select,#group{font-size:14px;margin-top:2px;padding:7px 6px;min-height:38px}
- .tools{display:grid;grid-template-columns:1fr auto auto}
- .tools .search{grid-column:1/-1}
- .tools .morebtn{grid-column:1;justify-self:start}.morebtn,#clear{font-size:13px;padding:5px 8px}
- .nav{gap:7px;margin:12px 0 10px}.pager{width:100%;justify-content:flex-end;gap:5px}
- .pager .range{margin-right:auto;padding:0}
- .nav .textbtn{font-size:13px}.nav small{font-size:12px}
- .head{display:none}
- .record>summary{grid-template-columns:auto minmax(0,1fr) auto 14px;gap:5px 8px;padding:10px}
- .record>summary:after{grid-area:1/4}
- .cat{grid-area:1/1/2/3;font-size:14px;display:flex;align-items:center;gap:7px}
- .cat em{font-size:10px;margin:0}
- .taxon{grid-area:2/1/3/-1}.badges{grid-area:1/3;justify-self:end}
- .family,.age{font-size:13px;grid-row:3}.family{grid-column:1/3}.age{grid-column:3/5;text-align:right}
- .chip{font-size:12px;padding:3px 7px}.rowfoot{padding:11px 14px}
- .info{padding:15px 17px}.dialog-head{padding:12px 15px}.info dl{grid-template-columns:1fr;gap:4px}
- .info dd{margin-bottom:6px}.pair{font-size:14px;gap:14px}.report .box{padding:12px}
- dl{font-size:13px;grid-template-columns:33% minmax(0,1fr);gap:5px 9px}
-}
-@media(max-width:460px){
- .tabs button{font-size:11px}.tabs button b{font-size:18px}
- .tabs button:last-child{max-width:27%}.timeActions button{padding:5px}
- .ends select{font-size:12px}
-}
-@media(max-width:370px){
- .time{gap:6px}.timeActions button{font-size:11px;padding:4px}
- #ticks{font-size:9px}#ticks span:last-child{transform:translateX(-50%)}
- .tabs button{font-size:10px;padding-inline:0;max-width:28%}h1{font-size:clamp(23px,7.2vw,27px)}
-}
-@media print{
- .tools,.time,.filters,#extra,.nav,.tabs,#guide-open,.head,footer,.rowfoot .outlink{display:none!important}
- .mast{background:white;color:#123c37}.brand{color:#123c37}.record{break-inside:avoid}.pair{display:block}
-}
-#otherSets{flex-wrap:wrap}
-#otherSets [data-view="priority"]{font-weight:700}
-#followSets,#otherSets{gap:6px}
-#followSets button,#otherSets button{padding:6px 8px}
-@media(min-width:1050px){#followSets button,#otherSets button{font-size:12.5px}}
-.record .check-entry{border-left-color:var(--accent);background:var(--wash)}
-.check-entry .chip{background:#fff}
-.check-entry .provenance{font-size:14px}
-.check-entry h3{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.check-entry .provenance{border-left:2px solid #b9d2cb;padding-left:12px;margin:10px 0}
-@media(max-width:990px){.tabs{gap:11px;justify-content:space-between}.tabs button{flex-direction:column-reverse;align-items:flex-start;gap:4px}}
-@media(max-width:600px){.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.tabs button,.tabs button:last-child{max-width:none;align-items:center;justify-content:flex-end;text-align:center;font-size:11px;padding-inline:0}.tabs button b{font-size:17px}.tabs button:after{height:2px}.subsets button{font-size:12px;padding:6px 8px}}
-@media(max-width:600px){.tabs button{display:grid;grid-template-rows:auto 2.4em;align-items:start;justify-content:center;justify-items:center}.tabs button b{grid-row:1}.tabs button span{max-width:65px;text-wrap:balance}}
-@media(max-width:364px){.tabs button{font-size:10px}.tabs button b{font-size:15px}}
-@media print{.tabs{display:none}}
-
-#about{padding:2.35rem 0 2.8rem;background:#eef1e9;color:#50605b;font:1rem/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
-#about .guide-wrap{width:min(75rem,91%);margin-inline:auto;display:grid;grid-template-columns:minmax(16rem,1fr) 1.8fr;gap:2.4rem}
-#about strong{color:#193f36;font-weight:610}
-#about .guide-contact p{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .7rem}
-#about .guide-contact p+p{gap:.8rem 1.4rem;margin-top:.87rem;font-size:.96rem}
-#about .independence{max-width:76ch;font-size:.96rem;line-height:1.56;text-wrap:pretty}
-#about a{color:#145147;text-underline-offset:.2em;text-decoration-color:color-mix(in srgb,currentColor 58%,transparent)}
-#about a:hover{color:#8a3a22;text-decoration-color:currentColor}
-#about .projects-home{display:inline-flex;align-items:center;gap:.35em}
-#nameSets{flex-wrap:wrap;gap:6px}
-#nameSets button{padding:6px 8px;font-size:13px}
-.nameFocus{flex:1 0 100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.catalogue-history{overflow-wrap:anywhere}
-.focus-label{color:var(--muted);font-size:12px;padding-right:3px;font-weight:600}
-@media(max-width:990px){#nameSets .focus-label{display:none}}
-@media(max-width:640px){
- .nameFocus{display:contents}
- #nameSets button[data-view="unresolvednames"]{grid-column:1/-1}
- #nameSets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
- #nameSets button{font-size:12px;line-height:1.28;padding:5px 3px;height:100%;text-wrap:balance}
-}
-.record .box.quarry-age,.record .box.revisit{border-left-color:var(--accent);background:var(--wash)}
-.record .box.revisit .chip{background:white}
-.quarry-age h3,.revisit h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.print-match{margin:10px 0 14px;border-left:3px solid #799aab;padding:9px 14px;background:#f1f6f9;color:#244358}
-.specific .print-match h4{margin:0 0 6px;color:#315974}
-.specific .print-match p{font-size:14px;line-height:1.42;margin:3px 0}
-.specific .print-match p:last-child{font-size:13px;color:#485e6c}
-.quarry-age .provenance,.revisit .provenance{font-size:14px;margin:7px 0 9px}
-@media(max-width:62rem){
- #about .guide-wrap{grid-template-columns:1fr;gap:1.45rem}
- #about .guide-contact{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem}
- #about .guide-contact p+p{margin-top:0}
- #about .independence{max-width:none}
-}
-@media(max-width:48rem){
- #about .guide-wrap{width:calc(100% - 2.2rem)}
- #about .guide-contact p+p{gap:.5rem 1.15rem}
-}
-@media(max-width:24rem){#about .guide-wrap{width:calc(100% - 1.75rem)}}
-@media(min-width:991px){.tabs{gap:clamp(12px,2.1vw,31px);justify-content:space-between}}
-@media(max-width:710px){
- .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px}
- .tabs button,.tabs button:last-child{display:flex;flex-direction:column-reverse;align-items:center;justify-content:flex-end;max-width:100%;padding:8px 0;font-size:11.5px;gap:3px}
- .tabs button span{max-width:none}.tabs button b{font-size:17px}
-}
-@media print{.record-footer,.tabs{display:none!important}}
-</style>
+<style>%STYLE%</style>
 </head>
 <body>
-<header class="mast"><div class="wrap">
- <div class="top">
-  <div><div class="brand">Carnegie Museum &nbsp;·&nbsp; Vertebrate Paleontology</div>
-  <h1>Mammal specimen review</h1></div>
-  <button id="guide-open" aria-haspopup="dialog" aria-controls="guide"><span class="qmark" aria-hidden="true">?</span>Review guide</button>
- </div>
- <nav class="tabs" aria-label="Browse specimens">
+%HEADER%<nav class="tabs" aria-label="Browse specimens">
   <button data-view="all" aria-pressed="true">All specimens <b>66,463</b></button>
   <button data-view="types" aria-pressed="false">Holotypes <b>336</b></button>
   <button data-view="followup" aria-pressed="false"><span>Type follow-up</span> <b>95</b></button>
@@ -385,15 +19,19 @@ body:has(dialog[open]){overflow:hidden}
   <button data-view="otherchecks" aria-pressed="false">Other checks <b>726</b></button>
   <button data-view="unresolvednames" aria-pressed="false"><span>Unresolved names</span> <b>753</b></button>
  </nav>
-</div></header>
+%ENDHEADER%
 <main class="wrap">
 <p id="loading" role="status">Opening the specimen catalogue…</p>
 <noscript>Open this file in a browser with JavaScript enabled to search the collection.</noscript>
 <div id="reader" hidden>
  <div class="subsets" id="detailSets" aria-label="Detailed specimen reviews" role="group" hidden>
   <span class="caption">Detailed review</span>
-  <button data-view="detailed">All 50</button>
+  <button data-view="teethcasts">Teeth and casts</button>
+  <button data-view="conflictreview">Conflict review 10</button>
+  <button data-view="familyreview">Family review 784</button>
+  <button data-view="detailed">Earlier 50</button>
   <button data-view="evidencecheck">Evidence follow-up 10</button>
+  <button data-view="specimenevidence">Specimen checks 7</button>
   <button data-view="pronghorn">Pronghorn 37</button>
   <button data-view="skinneri">Cranioceras 3</button>
   <button data-view="procamelus">Procamelus 3</button>
@@ -492,6 +130,7 @@ body:has(dialog[open]){overflow:hidden}
  <div class="filters">
   <label>Type<select id="type"></select></label>
   <label>Name review<select id="status"></select></label>
+  <label>Change level<select id="changeLevel" aria-label="Change level"></select></label>
   <label>Material category<select id="material"></select></label>
   <label>Finding<select id="filter"></select></label>
   <label>Geologic age<select id="age"></select></label>
@@ -506,13 +145,14 @@ body:has(dialog[open]){overflow:hidden}
  </div>
  <div class="nav" id="results">
   <output id="count" aria-live="polite" aria-atomic="true"></output>
+  <label class="consolidate"><input id="consolidate" type="checkbox" checked>Consolidate records</label>
   <button id="expand" class="textbtn">Expand page</button>
   <div class="pager" id="navTop"></div>
  </div>
  <div class="head" aria-label="Sort results">
   <button data-sort="catalogue">Catalogue</button><button data-sort="name">Original identification</button>
   <button data-sort="family">Family</button><button id="sortOrder" data-sort="ord">Order</button>
-  <button data-sort="age">Geologic age</button><button data-sort="result">Review</button>
+  <button data-sort="age">Geologic age</button><button data-sort="result">Finding</button><button data-sort="change" title="Sort by proposed change level">Proposed change</button>
  </div>
  <div id="list"></div>
  <div id="empty" hidden><p>No records match this combination. Try a wider time range or clear a filter.</p><button id="emptyReset">Reset all</button></div>
@@ -520,67 +160,46 @@ body:has(dialog[open]){overflow:hidden}
  <div class="record-footer">Carnegie Museum of Natural History · Vertebrate Paleontology · Mammal records · Read only</div>
 </div>
 </main>
-<footer id="about">
-    <div class="guide-wrap">
-      <div class="guide-contact">
-        <p id="contact"><strong>Contact</strong> <bird-contact><noscript>ERL67 [at] pitt [dot] edu</noscript></bird-contact></p>
-        <p>
-          <a class="projects-home" href="https://cmbirds.org/"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8dGl0bGU+RGlwcHnigJlzIFdvcmxkPC90aXRsZT4KICA8cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHJ4PSI3IiBmaWxsPSIjMjE0NzNmIi8+CiAgPHBhdGggZmlsbD0iIzg3M2IyMyIgZD0iTTAgMjIuMTVRMS4zIDIxIDIuNTUgMjAuMkM2LjggMTcuMzUgOS44IDE4LjY1IDEzLjEgMTkuNDVDMjIuOSAyMS44NSAyMiAxMC42NSAyNi44IDguNTVRMjguNSA3Ljc1IDMyIDguNTVWMjVBNyA3IDAgMCAxIDI1IDMySDdBNyA3IDAgMCAxIDAgMjVaIi8+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIHN0cm9rZT0iI2VkYmU3NCIgc3Ryb2tlLXdpZHRoPSIxLjU1IiBkPSJNNC4zIDE1LjcxQTguMTIgOC4xMiAwIDEgMSAxOC45NyAxNC42NkwzLjgxIDguODRNNy42NyAxNS4xOEM3LjY3IDExLjMzIDExLjAxIDMuMzQgMTQuMyA0LjE3QzE3LjI5IDQuOTMgMTYuMTQgMTIuMjEgMTMuMjQgMTYuNTUiLz4KICAgIDxjaXJjbGUgY3g9IjE0LjMiIGN5PSI0LjE3IiByPSIyLjExIiBmaWxsPSIjZWRiZTc0IiBzdHJva2U9IiMyMTQ3M2YiIHN0cm9rZS13aWR0aD0iLjk2Ii8+CiAgICA8cGF0aCBzdHJva2U9IiNmZmYwZDYiIHN0cm9rZS13aWR0aD0iMi4xMiIgZD0iTTIuNTUgMjAuMkM2LjggMTcuMzUgOS44IDE4LjY1IDEzLjEgMTkuNDVDMjIuOSAyMS44NSAyMiAxMC42NSAyNi44IDguNTVNMTEuNTUgMTkuMyAxMCAyMy40NSAxMC41IDI3SDguNU0xOC42IDE5LjEgMjAuMzUgMjMuMjUgMjAuMDUgMjdIMjIuMSIvPgogICAgPHBhdGggc3Ryb2tlPSIjZmZmMGQ2IiBzdHJva2Utd2lkdGg9IjEuNTQiIGQ9Ik0xMy44IDE5LjY1UTEzLjQ1IDIyLjU1IDE0Ljk1IDI0LjI1TTE2LjE1IDE5LjhRMTYuMjUgMjEuOSAxNy4yNSAyMy40Ii8+CiAgPC9nPgogIDxwYXRoIGZpbGw9IiNmZmYwZDYiIGQ9Ik0yNC42NSA5LjJDMjUuMDggNi44NCAyNi42IDYuMiAyOS43NSA3LjQzTDI5LjU1IDkuNjVRMjcuMSAxMC4zIDI1LjEgMTAuMzVaIi8+Cjwvc3ZnPgo=" width="14" height="14" alt="">Bird Projects Home</a>
-          <a id="licensing-link" href="https://cmbirds.org/licensing/" target="_blank" rel="noopener">Licensing &amp; Attribution</a>
-        </p>
-      </div>
-      <p class="independence">This is an unofficial, independently created and maintained website.
-        It is not owned, operated, sponsored, or endorsed by Carnegie Museums of Pittsburgh
-        or Carnegie Museum of Natural History (CMNH).
-        The content presented here is independently maintained and does not represent official
-        museum communications or institutional positions.</p>
-    </div>
-  </footer>
-<script>
-window.addEventListener('DOMContentLoaded',()=>{
-  if(customElements.get('bird-contact'))return;
-const contactMailbox = {"user":"ERL67","domain":["pitt","edu"]};
-
-customElements.define("bird-contact", class extends HTMLElement {
-  connectedCallback() {
-    if (this.querySelector("a")) return;
-    const {user, domain} = contactMailbox;
-    const link = document.createElement("a");
-    const fallback = "https://cmbirds.org/#contact";
-    link.href = fallback;
-    link.append(user, document.createElement("wbr"), "@", domain.join("."));
-
-    // A native link handles Enter and clicks alike. Only expose its mail
-    // destination for the duration of the browser's default link action.
-    const activate = event => {
-      if (event.type === "auxclick" && event.button !== 1) return;
-      link.href = ["mailto", link.textContent].join(":");
-      setTimeout(() => { link.href = fallback; }, 0);
-    };
-    link.addEventListener("click", activate);
-    link.addEventListener("auxclick", activate);
-    link.addEventListener("contextmenu", activate);
-    this.replaceChildren(link);
-  }
-});
-});
-</script>
+%FOOTER%
 <dialog id="guide" aria-labelledby="guide-title">
  <div class="dialog-head"><h2 id="guide-title">Review guide</h2><button class="close" aria-label="Close review guide" autofocus>×</button></div>
  <div class="info">
-  <p><strong>What am I looking at?</strong> Each row is one museum catalogue record. It might describe a single tooth, a skeleton, a cast or several pieces stored together. Open a row to see what the museum recorded and what the research found.</p>
+  <p><strong>What am I looking at?</strong> Each museum record can describe a tooth, a skeleton, a cast or several pieces. By default, <strong>Consolidate records</strong> shows one comparison when the recorded identification and review agree. Holotypes, possible types and specimens with separate findings stay on their own rows.</p>
+  <p>Open a comparison and choose a catalogue number to see that specimen’s age, locality, preparation and links. You can search a long list of numbers or copy the whole list. Clear the checkbox for one row per record.</p>
+  <p>The numbers in parentheses count specimens. Each menu shows how many would match each choice with your other filters in place. One specimen can appear under more than one finding. Switching sets keeps the main filters and search. <strong>Reset all</strong> returns to the whole collection.</p>
+  <h3>Which teeth and casts were checked again?</h3>
+  <p><a href="#teethcasts">Teeth and casts</a> compares four teeth and two possible originals for rhinoceros casts. CM 15799 has a name proposal separate from its tooth position. CM 38674 needs a number check. For CM 91674 and 91677 the published lower teeth conflict with the catalogue’s upper teeth.</p>
+  <p>Accession 4985 is one museum entry for casts from three institutions. It gives no list of individual numbers. The possible original jaws and skull for CM 3000 and CM 3001 remain unconfirmed. A seventh note on CM 12005 checks a number printed in a table. Each note leaves earlier decisions open.</p>
   <h3>What did the review do?</h3>
   <p>The review started with the names in the museum catalogue. It grouped records with the same original identification, including the classification and any words that show uncertainty. That made 4,128 groups. It compared those names with published research to see where a name might need updating.</p>
   <p>Some specimens also have individual notes. A finding about one jaw or tooth only applies to that record. The work used catalogue entries and publications. No fossils were physically examined.</p>
   <div class="sample"><strong>The catalogue is unchanged.</strong> The original names and type labels are preserved. This page shows the evidence for each proposal. Every change still needs approval.</div>
+  <h3>Can the type agree if the family changes?</h3>
+  <p>Yes. The <strong>Finding</strong> column can report a type comparison, a specimen check or a name review. <strong>Type comparison · Agreement</strong> means the type description matches the specimen details checked. <strong>Proposed change</strong> shows which part of the classification would change. A dash means there is no proposal in that index.</p>
+  <p>For <a href="#CMVP-1271940756">CM 12005</a>, the right jaw from Myton Pocket matches the description of the holotype. The proposal would move <em>Janimus rhinophilus</em> from Ischyromyidae to Eutypomyidae. The genus, species, order and type designation stay the same. A different number in the measurement table still needs checking.</p>
+  <h3>Which part of the name would change?</h3>
+  <p>Use <strong>Change level</strong> to find a proposal at a particular rank. The right-hand column lists every affected rank. Select its heading to sort the records, or use the Proposed change button above the list on a phone. Open a record to see the catalogue value on the left of the arrow and the proposed value on the right. Most proposals apply to a group. Three heel bones and two teeth each have a proposal for one specimen only.</p>
+  <p>For example, <em>Merycodus furcatus</em> would become <em>Cosoryx furcatus</em>. Only the first word changes, so this appears under <strong>Genus</strong>. <strong>Species</strong> tracks the second word, including a spelling correction. A move to a different family can leave both words intact. <strong>Leave open</strong> means the proposal would withhold a placement. A comparison marked “cf.” stays tentative.</p>
+  <p>There are 605 group proposals covering 5,678 records. The 151 groups with <strong>Multiple ranks</strong> appear under each affected rank and count once in the total. Other proposals concern uncertainty, broader placement or a trace fossil. Five individual proposals add five records under Genus and four under both Species and Multiple ranks. The change filter covers 5,683 records. The Name review menu still describes the group. A dash means no change is listed in this index. Earlier individual opinions remain in the expanded details.</p>
+  <h3>Why does the review repeat a family name?</h3>
+  <p><a href="#familyreview">Family review</a> covers 784 records in 66 identification groups. A family is a broad category. The catalogue can already give the right family while the more specific name remains uncertain. There are no new proposals to rename a whole group.</p>
+  <p><a href="#CMVP-1271928559">CM 26</a> is a lower molar, <a href="#CMVP-1271928573">CM 30</a> an upper molar, and <a href="#CMVP-1271940810">CM 12017</a> a skull missing its snout. All three already say Rhinocerotidae. The history of the old name points to <em>Subhyracodon occidentalis</em>, but the descriptions lack the front teeth needed for one important comparison.</p>
+  <p>Under <strong>Finding</strong>, choose <strong>Name proposal</strong> to see three heel bones and two teeth. One study lists <a href="#CMVP-1271962260">CM 34803</a> under <em>Omomys</em> without identifying a species. Another lists <a href="#CMVP-1271962296">CM 34804</a> and <a href="#CMVP-1271962295">CM 34805</a> as <em>Hemiacodon gracilis</em>. The three heel bones have separate decisions in <strong>Family Specimens</strong>. The teeth have their own decisions in <strong>Conflict Review</strong>. The remaining 29 records in that group keep their original identifications.</p>
+  <p>We traced 27 individual catalogue numbers and a printed range of 17 bat records. The first comparison found three name proposals, 33 other numbered records and eight conflicts. The eight conflicts and two additional rhinoceros casts have now been checked again. <strong>Group evidence</strong> means the finding concerns the shared identification. It does not claim the individual fossil was mentioned in a paper.</p>
+  <h3>How can a name be clearer while the tooth is still in doubt?</h3>
+  <p><a href="#conflictreview">Conflict review</a> covers ten records already in Family review. Two have new proposals for genus and species. Both stay in the family Omomyidae. A proposal on one tooth applies only to that tooth.</p>
+  <p><a href="#CMVP-1271956566">CM 29005</a> is a Wyoming tooth. A later table used the initials of the University of Colorado, whose specimen with the same number comes from Colorado. The original paper and the later picture both point to Carnegie. They support <em>Walshina mcgrewi</em>.</p>
+  <p>For <a href="#CMVP-1271944429">CM 15799</a>, two papers agree on the species, now called <em>Walshina shifrae</em>. They disagree on whether this was the first or second upper molar. Only the name is proposed. The recorded tooth position stays as it is.</p>
+  <p><strong>Published referral</strong> means a paper clearly assigns a specimen to a species. Three earlier proposals have stronger support. One number and two tooth positions still need a physical check. The two <strong>Cast lead</strong> records show drawings of the possible originals. Neither cast has a confirmed source.</p>
+  <p>In Excel, <strong>Conflict Review</strong> column F tells you what a decision covers. Only the two names in H are new. The other eight decisions concern evidence notes. Earlier proposals keep their own decisions. All are pending approval.</p>
   <h3>What did the detailed review find?</h3>
-  <p>Open <a href="#detailed">all 50 records</a> or choose the <a href="#evidencecheck">10 with follow-up evidence</a>. These ten are part of the same 50. Each proposed action still needs approval. The newest evidence is on the <strong>Specimen Tests</strong> sheet in Excel. A decision there applies only to the proposed note. Earlier findings, names and age proposals have separate decisions.</p>
+  <p>Open <a href="#detailed">all 50 records</a> or choose the <a href="#evidencecheck">10 with follow-up evidence</a>. These ten are part of the same 50. Each proposed action still needs approval. The <a href="#specimenevidence">seven specimen checks</a> cover two conflicting jaws, a possible skull model and four records still known only from the catalogue. See <strong>Specimen Evidence</strong> in Excel. A decision there applies only to the proposed note. Earlier findings, names and age proposals have separate decisions.</p>
   <p><a href="#pronghorn">37 pronghorn records</a> use <em>Merycodus furcatus</em>. The same species was originally described as <em>Cosoryx furcatus</em>. The evidence supports using that name again. A name can be traced through books even when the individual bone is hard to identify. For example, <a href="#CMVP-1271947511">CM 19657</a> has a skull with both horn cores, while other entries may have only foot bones.</p>
   <p><a href="#skinneri">Three records under Cranioceras</a> involve a group now often treated as a separate genus, <em>Procranioceras</em>. Two have “cf.” in the name, meaning the identification is tentative. The third may be a milk tooth.</p>
   <h3>What can we tell from those ten records?</h3>
-  <p><a href="#CMVP-1271940558">CM 11748</a> is a copy of a skull. A 1924 paper shows a skull with the same species ending, <em>confertus</em>, under a different genus. If it was the model, this could be a dog relative instead of a bear dog. Open the 1924 plate on the record to see the skull. The proposed check is to compare the broken edges and teeth and look for a matching number on the cast.</p>
+  <p><a href="#CMVP-1271940558">CM 11748</a> is a copy of a skull. A 1924 paper shows a skull with the same species ending, <em>confertus</em>, under a different genus. If it was the model, this could be a dog relative instead of a bear dog. Open the 1924 plate on the record to see the skull. The 1928 donor entry and 27 issues of <em>Carnegie Magazine</em> did not establish a match. Look for a mould number and compare the broken edges and teeth with AMNH 18253. The original type, AMNH 17203, is a lower jaw.</p>
   <p><a href="#procamelus">Three camel records</a> contain upper teeth. A 2026 book treats <em>Procamelus grandis</em> and <em>P. occidentalis</em> as names for the same species. That can change the name shown for a quarry even if nobody has reidentified its fossils. The book’s summary credits chapter 9. Its complete text could not be checked. All six comparisons indexed for the same time interval come from other counties.</p>
-  <p><a href="#beavers">Two beaver jaws</a> have opposite sides in print and in the catalogue. Two other entries in the same paper agree. Flipping every left and right would break those agreements. CM 18877 also has two different accounts of which teeth are present.</p>
+  <p><a href="#beavers">Two beaver jaws</a> have opposite sides in print and in the catalogue. Two other entries in the same paper agree. Flipping every left and right would break those agreements. CM 18877 also has two different accounts of which teeth are present. The published measurements for CM 18878 check out, but the table gives no side.</p>
   <p><a href="#untraced">Three casts and two jaws</a> still lack a confirmed match. Open a record for the latest comparison and the specific label, tooth or part of the jaw that could settle the question. Earlier findings are below it.</p>
   <p><strong>Reading the tooth labels</strong> · P means premolar and M means molar. In the findings, capital letters mean upper teeth and lowercase letters mean lower teeth. For example, m1 is the first lower molar. A number after a slash in the original catalogue also indicates a lower tooth.</p>
   <p>Search for <strong>PBDB 1030817</strong> to find the three records linked to the published camel opinion. A number on its own searches the catalogue.</p>
@@ -599,7 +218,10 @@ customElements.define("bird-contact", class extends HTMLElement {
   <p>Sometimes a label uses an old name, a tentative comparison or a question mark. <a href="#unresolvednames">Unresolved names</a> brings together 753 additional specimens in 148 groups. A group shares an original identification. Its members may come from different places and do not necessarily belong to one species.</p>
   <p><a href="#numbered">Numbered accounts</a> link 50 records to descriptions using the catalogue number. Check the body part and locality too. For example, a paper can tell us which cave layer a tooth came from while leaving the species uncertain.</p>
   <p><a href="#context">Published context</a> covers 693 records. It can tell us which animals lived at a site or which teeth to compare. The Paleobiology Database (PBDB) indexes published sites and fossil occurrences. Its numbers can identify a locality or a report about an animal, so a match there alone does not identify a particular Carnegie specimen.</p>
-  <p><a href="#castmodels">Six casts</a> may copy fossils described in print. A cast is a replica. A matching donor, place and tooth pattern can help us find its original, but we still need to check the model. <a href="#catalogue">Four more records</a> still rely on the catalogue for their identification. The <a href="#untraced">five casts and jaws checked together</a> include those four plus CM 11748, which has a new lead.</p>
+  <h3>Which fossils were copied?</h3>
+  <p>A cast is a replica. In the earlier comparison of <a href="#castmodels">six casts</a>, four have a <strong>strong lead</strong> because of a distinctive tooth pattern or a close match in the collecting records. Two have a <strong>possible lead</strong> because several skulls could fit. A number on the cast or a transfer record could establish which individual fossil was copied. None of the six has that direct link yet.</p>
+  <p>The two French casts came through the same exchange. The jaw matches the teeth listed for Berkeley 63025. The palate has unequal rows like the skull in the published drawing. Each needs its own check. For the skull casts, open CM 25747 and CM 11748 to see the original illustrations offline.</p>
+  <p><a href="#catalogue">Four more records</a> still rely on the catalogue for their identification. The <a href="#untraced">five casts and jaws checked together</a> include those four plus CM 11748, which has a new lead.</p>
   <p><strong>Which records were checked again?</strong> The <a href="#continued">471 comparisons</a> include <a href="#newnumbers">16 catalogue numbers found in print</a>. The <a href="#reexamined">last 71</a> now include four possible sources for casts and 63 other published comparisons. Four remain catalogue comparisons. These lists overlap with the counts above. Expand <strong>Earlier finding</strong> to see how the evidence changed.</p>
   <p>Of <a href="#disagreements">ten conflicting accounts</a>, <a href="#openaccounts">two remain open</a>. A paper describes <a href="#CMVP-1271928986">CM 408</a> as a jaw. The catalogue lists a tooth and a heel bone. For <a href="#CMVP-1271963304">CM 35839</a>, the two possible identifications are a rodent and a meat-eating mammal. A photo of the tooth beside a millimetre scale could distinguish them.</p>
   <p>Open <strong>Catalogue history</strong> on the two conflicts, the 71 follow-ups or the Verdigre records to compare public museum exports from 2016 to 2024. The first export matches 199 of these 203 specimens. The other four appear from 2022. Repeated entries tell us how long a label has been in use. They do not confirm the identification independently. You can paste either the earlier or the current occurrence ID into the search box to find one of these records.</p>
@@ -650,9 +272,9 @@ customElements.define("bird-contact", class extends HTMLElement {
   <p>A rock group is a set of rock formations. <strong>Material category</strong> uses the categories on the collection map. Holotypes have their own map category. The preparation field tells you what parts were recorded.</p>
   <h3>Using the time slider</h3>
   <p>Choose <strong>Geologic time</strong> for the age of the fossil or <strong>Year collected</strong> for when it was found. Drag either circle, use the two menus, or select a bar to see one interval. <strong>All time</strong> includes records with no date. <strong>Undated</strong> finds just those missing the selected kind of date.</p>
-  <p>Bars count records after the other filters. The geologic labels run from oldest to youngest. Each step has the same width even though the intervals lasted different lengths of time. A record dated only to the Quaternary or Cenozoic appears when the range covers that whole interval. It is never counted in one narrower bar.</p>
+  <p>Bars and the numbers beside the time labels count records within each interval after the other filters. The geologic labels run from oldest to youngest. Each step has the same width even though the intervals lasted different lengths of time. A record dated only to the Quaternary or Cenozoic appears when the range covers that whole interval. It is never counted in one narrower bar.</p>
   <p>The slider and the first four sections of the age menu use the original GBIF download. Where an epoch and stage disagree, the slider uses the epoch. The last two menu sections search the museum’s own wording, including regional ages. The <a href="https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf" target="_blank" rel="noopener noreferrer">international geologic time chart</a> gives the order of the intervals.</p>
-  <p>The small globe at the foot of a record opens the Paleo Atlas. Eighteen records have only a GBIF link because a direct Atlas match was unavailable.</p>
+  <p>The small globe at the foot of a record opens the Paleo Atlas. All 66,463 records have Atlas cards. When a number is shared, the globe uses the GBIF occurrence ID to open the exact specimen. The review works offline. Opening the map or a linked paper requires internet access.</p>
   <p>Catalogue details and notes work offline. Publication and external record links need an internet connection.</p>
  </div>
 </dialog>
@@ -717,6 +339,123 @@ const label=v=>'<p class="label">'+html(v)+'</p>';
 const unique=arr=>[...new Set(arr.filter(Boolean))];
 function start(D){
  const {rows,groups,strings:S,individual,cases,opinions,intervals,ages,companions,followups:previous,updates,evidence,rechecks,publications,other:screen,revisit,further,verdigre:previousQuarry,reinvestigated,quarry:verdigre,detailed,focused,tests,testTables,comparisons,publicNames,printed,catalogueHistory,exportIds,siteContext,ageCaveat,quarrySources}=D;
+ const {changes,changeLevels,investigations,castSources,familyStudy,conflictReview,traceReview}=D;
+ const currentFamily={...familyStudy.records,...conflictReview};
+ const conflictMode=()=>view==='conflictreview'||vals.filter?.startsWith('conflict:');
+ const conflictLabels=['Name proposal','Published referral','Number check','Tooth position','Cast lead'];
+ const familyRows=new Map();
+ const specimenRanks=['Genus','Species'],genusOnly=['Genus'];
+ const ranksFor=(g,sid)=>currentFamily[sid]?.level==='Genus'?genusOnly:currentFamily[sid]?.proposed?specimenRanks:g.affected;
+ const familyMode=()=>conflictMode()||view==='familyreview'||vals.filter?.startsWith('family:');
+ function traceNote(sid,cat){
+   const x=traceReview[sid];
+   if(!x)return '';
+   const [head,...lines]=x.comparison;
+   return '<section class="box specific focus-study trace-study"><p class="evidence-label">Teeth and casts · '+html(x.result)+'</p>'+
+    '<h3>'+html(x.title)+'</h3><p class="proposal"><strong>Evidence only · Pending approval</strong></p>'+
+    '<p>'+html(x.evidence)+'</p><table><caption>Comparison for CM '+html(cat)+'</caption><thead><tr>'+
+    head.map(z=>'<th scope="col">'+html(z)+'</th>').join('')+'</tr></thead><tbody>'+
+    lines.map(([key,...cells])=>'<tr><th scope="row">'+html(key)+'</th>'+cells.map(z=>'<td>'+html(z)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+
+    '<p>'+html(x.limitation)+'</p><p><strong>Confidence</strong> · '+html(x.confidence)+'</p>'+
+    '<p><strong>Next check</strong> · '+html(x.need)+'</p>'+
+    fold('Sources and page references ('+x.refs.length+')','<ol>'+x.refs.map(([label,url,loc])=>'<li>'+exactLink(url,label)+'<br>'+html(loc)+'</li>').join('')+'</ol>')+'</section>';
+ }
+ function conflictNote(g,sid,cat){
+   const x=conflictReview[sid];
+   if(!x)return '';
+   const [columns,...values]=x.comparison;
+   const table='<table><caption>Evidence for CM '+html(cat)+'</caption><thead><tr>'+
+     columns.map(v=>'<th scope="col">'+html(v)+'</th>').join('')+'</tr></thead><tbody>'+
+     values.map(([key,...cells])=>'<tr'+(key==='CM '+cat?' class="here"':'')+'><th scope="row">'+html(key)+'</th>'+
+       cells.map(v=>'<td>'+html(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+   const refs=x.refs.map(([label,url,loc])=>'<li>'+exactLink(url,label)+'<br>'+html(loc)+'</li>').join('');
+   const proposal=x.proposed?'<div class="proposal"><strong>Genus and species for CM '+html(cat)+' only · Pending approval</strong>'+
+     '<p>'+html(name(g))+' → <i>'+html(x.proposed)+'</i> '+html(x.authority)+'</p>'+
+     '<p>Family stays '+html(title(g.family))+'. The 1978 paper used <i>'+html(x.historic)+'</i>.</p></div>':
+     '<p class="proposal"><strong>Evidence note only · Pending approval</strong>'+
+     (x.prior_name?'<br>Earlier proposal · <i>'+html(x.prior_name)+'</i> · Separate decision':'')+'</p>';
+   let plate='';
+   if(x.plate){
+     const src='data:image/jpeg;base64,'+x.plate;
+     plate='<details class="skull-plate"><summary><img alt="" src="'+src+'"><span><strong>Possible original · '+html(x.model)+'</strong>'+
+       '<small>Unconfirmed · Published in 1920</small><b><span>View the illustration</span><span>Close the illustration</span></b></span></summary>'+
+       '<figure><img src="'+src+'" alt="'+html(x.caption)+'"><figcaption>'+html(x.caption)+' The illustration is scaled to the screen.</figcaption></figure></details>';
+   }
+   return '<section class="box specific focus-study conflict-study"><p class="evidence-label">Conflict review · '+html(x.result)+'</p>'+
+     '<h3>'+html(x.title)+'</h3>'+proposal+'<p>'+html(x.evidence)+'</p>'+plate+table+
+     '<p>'+html(x.limitation)+'</p><p><strong>Confidence</strong> · '+html(x.confidence)+'</p>'+
+     '<p><strong>Next check</strong> · '+html(x.need)+'</p>'+
+     fold('Sources and page references ('+x.refs.length+')','<ol>'+refs+'</ol>')+'</section>';
+ }
+ function familyNote(g,sid){
+   const a=familyStudy.groups[g.id],x=familyStudy.records[sid];
+   if(!a)return '';
+   const result=x?.result||'Group evidence';
+   const refs=a.refs.map(([label,url,loc],i)=>'<li>'+exactLink(url,label)+(x?.position===i+1?' · Main comparison':'')+'<br>'+html(loc)+'</li>').join('');
+   const proposed=x?.proposed?'<p class="proposal"><strong>'+(x.level==='Genus'?'Genus':'Genus and species')+' for this specimen only</strong><br>'+
+       html(name(g))+' → <i>'+html(x.proposed)+'</i><br>Family stays '+html(title(g.family))+'. Pending approval.</p>':'';
+   const context=x?fold('Group evidence · '+many(a.n,'record'),'<p>'+html(a.reason)+'</p><p><strong>Next group check</strong> · '+html(a.need)+'</p>'):'<p>'+html(a.reason)+'</p>';
+   return '<div class="box specific family-study"><p class="evidence-label">Family review · '+html(a.category)+'</p>'+
+     '<h3>'+html(a.title)+'</h3><p><span class="chip">'+html(result)+'</span> '+html(x?.basis||'Shared identification')+'</p>'+
+     proposed+(x?.model?'<p><strong>Possible original</strong> · '+html(x.model)+' · Unconfirmed</p>':'')+
+     (x?'<p>'+html(x.detail)+'</p>':'')+(!x?context:'')+
+     '<p><strong>Next check</strong> · '+html(x?.need||a.need)+'</p>'+
+     (x?context:'')+fold('Sources and page references ('+a.refs.length+')','<ol>'+refs+'</ol>')+
+     '<small>'+(x?.proposed?'No change to the group.':'Evidence note only · Pending approval. No new name proposed here.')+'</small></div>';
+ }
+ const rankList=g=>g.affected;
+ for(const g of groups){
+   g.affected=changes[g.id]?changeLevels.filter(k=>Object.hasOwn(changes[g.id],k)):[];
+   g.rankLabel=g.affected.join(' · ');
+ }
+ function changeCell(g,sid){
+   const x=currentFamily[sid];
+   if(x?.proposed)return '<span class="change-level" title="Individual proposal · '+html(x.proposed)+'"><b>Change level</b><span>'+ranksFor(g,sid).join(' · ')+'</span><small style="display:block">Specimen only</small></span>';
+   if(!g.rankLabel)return '<span class="change-level empty" aria-label="No proposed group change" title="No group change proposed">—</span>';
+   const hint=rankList(g).map(k=>k+' · '+changes[g.id][k].join(' → ')).join('\n');
+   return '<span class="change-level" title="'+html(hint)+'"><b>Change level</b><span>'+html(g.rankLabel)+'</span></span>';
+ }
+ function changeNote(g,notes){
+   if(!g.rankLabel)return '';
+   const rows=rankList(g).map(key=>{
+     const [before,after]=changes[g.id][key];
+     return '<dt>'+html(key)+'</dt><dd>'+html(before)+' <span class="arrow">→</span> <strong>'+html(after)+'</strong></dd>';
+   }).join('');
+   const exception=notes.limited?' This specimen also has a separate proposal below.':'';
+   return '<section class="change-note"><h3>Proposed group change · Pending approval</h3>'+
+    '<small>Recorded → Proposed</small><dl>'+rows+'</dl>'+
+    '<p>'+html(opinions[g.opinion].change||'')+html(exception)+'</p></section>';
+ }
+ function newEvidenceNote(x){
+   const links=x.refs.map(([label,url,loc])=>'<li>'+exactLink(url,label)+' · '+html(loc)+'</li>').join('');
+   return '<div class="box new-note evidence-note '+newTone(x)+'" data-evidence="'+html(x.id)+'">'+
+     '<p class="evidence-label">'+(castSources[x.sid]?'Previous specimen findings':'Latest specimen findings')+'</p><h3>'+html(x.topic)+' <span class="chip">'+html(x.result)+'</span></h3>'+
+     para(x.finding)+para(x.context)+'<div class="proposal"><h4>Proposed note · Pending approval</h4>'+para(x.follow)+'</div>'+
+     '<p><strong>Next check</strong> · '+html(x.need)+'</p><p class="limit-note">'+html(x.limit)+'</p>'+
+     '<p class="compare">Compare with '+x.related.map(specimenLink).join(' · ')+'</p>'+
+     fold('Sources ('+x.refs.length+')','<ol>'+links+'</ol>')+'</div>';
+ }
+ function castNote(x){
+   const links=x.refs.map(([label,url,where])=>'<li>'+exactLink(url,label)+' · '+html(where)+'</li>').join('');
+   const comparisons=D.castComparisons[x.case].map(([name,detail,description])=>[name+(detail?' · '+detail:''),description]);
+   let illustration='';
+   if(x.case==='palate')illustration='<p>'+exactLink(x.refs[0][1],'View the published drawing')+' · Compare the tooth rows in the lower view.</p>';
+   if(x.case==='hayden'){
+     const src='data:image/webp;base64,'+D.leidyPlate;
+     illustration='<details class="skull-plate"><summary><img alt="" width="1497" height="1086" src="'+src+'">'+
+      '<span><strong>Hayden’s skull · ANSP 10656</strong><small>The large drawing shows the left side. The Carnegie record describes a right jaw.</small>'+
+      '<b><span>View the 1869 plate</span><span>Close the 1869 plate</span></b></span></summary>'+
+      '<figure><img width="1497" height="1086" src="'+src+'" alt="Leidy’s left view of the damaged skull, showing the broken face, absent cheek arch and exposed tooth rows.">'+
+      '<figcaption>Joseph Leidy (1869), '+exactLink(x.refs[1][1],'plate XIII')+', figures 1–3. The other figures show different specimens. Internet Archive scan. The image scales to the screen.</figcaption></figure></details>';
+   }
+   return '<div class="box new-note cast-source '+newTone(x)+'" data-evidence="'+html(x.id)+'">'+
+    '<p class="evidence-label">Cast source · Unconfirmed</p><h3>'+html(x.topic)+' <span class="chip">'+html(x.result)+'</span></h3>'+
+    para(x.finding)+illustration+para(x.context)+fold('Compare the evidence ('+comparisons.length+')',dl(comparisons))+
+    '<p class="limit-note">'+html(x.limit)+'</p><div class="proposal"><h4>Proposed note · Pending approval</h4>'+para(x.follow)+'</div>'+
+    '<p><strong>Next check</strong> · '+html(x.need)+'</p>'+
+    (x.related.length?'<p class="compare">Compare with '+x.related.map(specimenLink).join(' · ')+'</p>':'')+
+    fold('Sources ('+x.refs.length+')','<ol>'+links+'</ol>')+'</div>';
+ }
  const currentNames={...revisit,...further,...reinvestigated};
  // Each question keeps its original set and its complete, chronological evidence trail.
  const followups=Object.fromEntries(Object.entries(previous).map(([sid,x])=>{
@@ -729,6 +468,9 @@ function start(D){
  const atlasSymbol='<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">   <rect width="48" height="48" rx="11" fill="#21473f"/>   <g stroke="#f3edda" stroke-width="1.4">     <circle cx="24" cy="24" r="15"/>     <ellipse cx="24" cy="24" rx="7" ry="15" transform="rotate(24 24 24)"/>     <path d="M10 18c7 2 16 5 27 11M11 32c6-8 17-12 27-12M17 39 31 9"/>   </g>   <circle cx="31" cy="12" r="2.6" fill="#e0b775" stroke="#21473f" stroke-width="1"/></svg>';
  const mapLink=url=>'<a class="outlink globe" href="'+html(url)+'" target="_blank" rel="noopener noreferrer" aria-label="Open this specimen in the Paleo Atlas" title="Paleo Atlas">'+atlasSymbol+'</a>';
  const describe={
+   teethcasts:'Four teeth, two rhinoceros casts and a type citation. All seven notes await approval. The earlier name decisions are separate.',
+   conflictreview:'Eight identifications and two possible cast sources were checked again. Two teeth have new name proposals. Three earlier proposals have stronger published evidence. One number, two tooth positions and both cast sources still need checks.',
+   familyreview:'These 66 groups already list the family. Use Finding to see the five individual name proposals, or open Conflict review for the ten records checked again. No proposal applies to a whole group.',
    types:'Each of the 336 recorded holotypes has a comparison. The list shows the latest assessment. Open a row to see the original comparison and the evidence.',
    review:'These 179 holotypes had outstanding questions about their names. The list shows the original specimen comparisons. Open a record for later findings.',
    new:'These 157 holotypes already had name recommendations. The list shows the initial comparisons of specimen numbers, anatomy and collecting places.',
@@ -749,10 +491,11 @@ function start(D){
    continued:'Of 471 records, 16 are cited by number, 445 have published context and six have possible cast sources. Four remain catalogue comparisons.',
    openaccounts:'A jaw or a loose tooth and heel bone for CM 408. A rodent or a carnivore for CM 35839. Both numbers appear in print. The original objects still need checking.',
    reexamined:'These 71 records previously had only catalogue comparisons. Four casts have possible published models, 63 other records have published context and four remain catalogue comparisons.',
-   castmodels:'These six replicas have possible published models. Open CM 11748 for the 1924 skull plate. Two other casts may copy the same Paris fossil. All six links need confirmation.',
+   castmodels:'Four casts have a strong lead and two have a possible lead. None has a confirmed original. Use Finding to filter by evidence. Open CM 25747 or CM 11748 to compare the published skull drawings.',
    verdigre:'The proposed Middle Miocene age covers field 30/66. Papers cite nine of these numbers. Two of the nine disagree on jaw anatomy. The other 121 share the field information. The slider uses the original age.',
    quarrynumbers:'Five beavers and four canids appear by number in two studies. Two of the beaver jaws disagree on anatomy. The proposal is for age only.',
    quarrynames:'Three site names differ. The pronghorn name has support for a change of genus. The other six records still need tooth comparisons. Age proposals are separate.',
+   specimenevidence:'The skull model is still unconfirmed. The two jaws have conflicting descriptions, and the other four records still lack independent matches. Open a record for the evidence and the next check.',
    evidencecheck:'Ten records have new comparisons. CM 11748 has a possible match to a published skull. Each proposed note still needs approval. Open a record to see what would confirm it.',
    detailed:'These 50 records raise separate questions about names, anatomy or the source of a specimen. Open a row to see the evidence, a proposed action and the next check. All decisions are pending.',
    pronghorn:'Cosoryx furcatus and Merycodus furcatus refer to the same named species. Only the name is proposed for review. Start with the paired horns of CM 19657 or the articulated jaws of CM 19661.',
@@ -795,12 +538,10 @@ function start(D){
  };
  const studies={literature:updates,evidence,sources:rechecks,publications};
  const hasNextCheck=()=>['sources','evidence','publications'].includes(view);
- const detailedSets={detailed:'',evidencecheck:'',pronghorn:'Pronghorn',skinneri:'Cranioceras',procamelus:'Procamelus',beavers:'Beaver jaws',untraced:'Catalogue only'};
+ const detailedSets={detailed:'',evidencecheck:'',specimenevidence:'',pronghorn:'Pronghorn',skinneri:'Cranioceras',procamelus:'Procamelus',beavers:'Beaver jaws',untraced:'Catalogue only'};
  const detailedView=()=>Object.hasOwn(detailedSets,view);
- const inDetailed=x=>!!x&&(view==='evidencecheck'?!!focused[x.sid]:!detailedSets[view]||x.level===detailedSets[view]);
- const focusedView=()=>['evidencecheck','procamelus','beavers','untraced'].includes(view);
+ const focusedView=()=>['evidencecheck','specimenevidence','procamelus','beavers','untraced'].includes(view);
  const quarryView=()=>['verdigre','quarrynumbers','quarryjaws','quarrynames'].includes(view);
- const inQuarry=x=>x&&(view==='quarrynames'?!!siteContext[x.sid]?.[3]:view==='quarryjaws'?x.result==='Anatomy conflict':view==='quarrynumbers'?x.result!=='Field series':true);
  const ageView=()=>quarryView()||['ages','turolian','caravaca','moreages','identity'].includes(view);
  const watch=new Set(Object.keys(revisit).filter(k=>revisit[k].prior));
  const nameLevels={unresolvednames:'',continued:'',castmodels:'Possible cast source',openaccounts:'',reexamined:'',newnumbers:'Numbered account',numbered:'Numbered account',context:'Published context',catalogue:'Catalogue comparison',disagreements:'Numbered account',synonyms:'Published context'};
@@ -808,7 +549,7 @@ function start(D){
  const focusByName={synonyms:'Synonym proposal',disagreements:'Conflicting accounts'};
  // A possible model changes the evidence filter, never the underlying opinion or decision.
  const latestCast=sid=>tests[sid]?.result==='Possible cast source'&&currentNames[sid]?.result==='No external match';
- const nameFinding=sid=>latestCast(sid)?tests[sid]:currentNames[sid];
+ const nameFinding=sid=>latestCast(sid)?(investigations[sid]||tests[sid]):currentNames[sid];
  const evidenceLevel=x=>nameFinding(x.sid).result==='Possible cast source'?'Possible cast source':
    currentNames[x.sid].scope==='Comparison'?currentNames[x.sid].level:x.level;
  const inNames=(x,v=view)=>x&&!x.prior&&(!nameLevels[v]||evidenceLevel(x)===nameLevels[v])&&
@@ -816,18 +557,10 @@ function start(D){
     (v!=='reexamined'||reinvestigated[x.sid]?.scope==='Comparison')&&
     (!['continued','newnumbers'].includes(v)||further[x.sid]?.scope==='Comparison')&&
     (!focusByName[v]||focusByName[v]===x.result);
- const nameCounts={};
- for(const v of [...Object.keys(nameLevels),'priority']){
-   const counts=nameCounts[v]={};
-   for(const x of Object.values(revisit))if(v==='priority'?x.prior:inNames(x,v)){
-     const label=nameFinding(x.sid).result;
-     counts[label]=(counts[label]||0)+1;
-   }
- }
  const newTone=x=>resultTone[x.result]||(['Conflicting accounts','Label discrepancy','Name conflict','Still open','Anatomy conflict','Locality discrepancy','Class needs review','Number discrepancy'].includes(x.result)?'red':
-   x.level==='Numbered account'||['Likely','Supported detail','Numbered specimen','Name proposal','Family supported','Published synonymy'].includes(x.result)?'blue':x.level==='Published context'?'gray':'amber');
+   x.level==='Numbered account'||['Likely','Supported detail','Numbered specimen','Name proposal','Family supported','Published synonymy','Strong lead'].includes(x.result)?'blue':x.level==='Published context'?'gray':'amber');
  const comparedBy=new Map();
- for(const study of [screen.matches,revisit,further,reinvestigated,detailed,focused,tests])for(const check of Object.values(study))for(const k of check.related){
+ for(const study of [screen.matches,revisit,further,reinvestigated,detailed,focused,tests,investigations,castSources])for(const check of Object.values(study))for(const k of check.related){
    if(!comparedBy.has(k))comparedBy.set(k,new Set());
    comparedBy.get(k).add(check.sid);
  }
@@ -843,33 +576,16 @@ function start(D){
  const otherView=()=>Object.hasOwn(otherSets,view);
  const followSets={followup:'',literature:'',evidence:'',sources:'',publications:'',issues:'Discrepancy',unresolved:'Needs review',paratypes:'Possible paratype',moretypes:'Additional paratype'};
  const followView=()=>Object.hasOwn(followSets,view);
- const inStudy=x=>{
-   const entry=studies[view][x.sid];
-   return !!entry&&(!$('earlier').value||entry.scope===$('earlier').value);
- };
- const inSet=x=>!!x&&(hasNextCheck()?inStudy(x)&&(!$('need').value||x.need===$('need').value):
-   view==='literature'?inStudy(x):view==='followup'?x.scope!=='Additional paratype':x.scope===followSets[view]);
  const resultTone={'Supported':'green','Index match':'blue','Partial':'amber','Still open':'red'};
  const followChip=x=>'<span class="chip '+resultTone[x.result]+'" title="Type follow-up">'+html(x.result)+'</span>';
- function priorMenu(){
-   const items=Object.values(studies[view]);
-   options([['','All previous findings · '+items.length],
-     ...[['Index match','Earlier index matches'],['Partial','Earlier partial answers'],['Still open','Earlier open questions']]
-       .map(([key,name])=>[key,name+' · '+items.filter(x=>x.scope===key).length])],$('earlier'));
- }
- function followMenu(resetNeed=true){
-   if(hasNextCheck()&&resetNeed){
-     const items=Object.values(followups).filter(inStudy);
-     const needs=[...new Set(items.map(x=>x.need))].sort();
-     options([['','Next check · All '+items.length],...needs.map(k=>[k,k+' · '+items.filter(x=>x.need===k).length])],$('need'));
-   }
-   const items=Object.values(followups).filter(inSet);
-   const results=Object.keys(resultTone).map(label=>[label,items.filter(x=>x.result===label).length]).filter(([,n])=>n);
-   options([['','All current findings · '+items.length],...results.map(([k,n])=>[k,k+' · '+n])],$('outcome'));
- }
  function otherResult(sid){
+   if(view==='teethcasts'||vals.filter.startsWith('trace:'))return traceReview[sid];
+   if(familyMode()||view==='all'&&!vals.filter&&!vals.checked&&(conflictReview[sid]||currentFamily[sid]?.proposed))
+     return familyRows.get(sid);
+   if(castSources[sid]&&(view==='castmodels'||vals.filter.startsWith('cast:')||
+     vals.filter==='recent:Possible cast source'||view==='all'&&!vals.filter&&!vals.checked))return castSources[sid];
    if(vals.filter.startsWith('study:'))return focused[sid];
-   if(focusedView()||vals.filter.startsWith('test:')||view==='all'&&tests[sid]&&!vals.filter&&!vals.checked)return tests[sid];
+   if(focusedView()||vals.filter.startsWith('test:')||view==='all'&&tests[sid]&&!vals.filter&&!vals.checked)return investigations[sid]||tests[sid];
    if(detailedView()||vals.filter.startsWith('focus:')||view==='all'&&detailed[sid]&&!vals.filter&&!vals.checked)return detailed[sid];
    if(quarryView()||vals.filter.startsWith('verd:')||view==='all'&&vals.checked==='verdigre')return verdigre[sid];
    if(revisit[sid]&&(nameView()||vals.filter.startsWith('recent:')||
@@ -883,7 +599,7 @@ function start(D){
  }
  const K=Object.fromEntries(D.keys.map((k,i)=>[k,i]));
  const str=(r,k)=>S[r[K[k]]], G=r=>groups[r[K.gid]],name=g=>g.name||g.label||'Name not recorded';
- const fields=['type','order','family','age','rock','formation','material','status','filter','checked'];
+ const fields=['type','order','family','age','rock','formation','material','status','changeLevel','filter','checked'];
  const vals={},ids=new Map(),findIds=new Map(),byGroup=new Map();
  const isLatest=()=>vals.filter?.startsWith('current:');
  const extraFields=[...$('extra').querySelectorAll('select')].map(el=>el.id);
@@ -919,14 +635,31 @@ function start(D){
      const label=screen.matches[sid].result;
      priorityCounts[label]=(priorityCounts[label]||0)+1;
    }
-   for(const item of [c,ages[sid],companions[sid],previous[sid],updates[sid],evidence[sid],rechecks[sid],publications[sid],screen.matches[sid],revisit[sid],further[sid],previousQuarry[sid],reinvestigated[sid],verdigre[sid],detailed[sid],focused[sid],tests[sid]])if(item)findIds.set(item.id.toLowerCase(),i);
+   for(const item of [c,ages[sid],companions[sid],previous[sid],updates[sid],evidence[sid],rechecks[sid],publications[sid],screen.matches[sid],revisit[sid],further[sid],previousQuarry[sid],reinvestigated[sid],verdigre[sid],detailed[sid],focused[sid],tests[sid],investigations[sid],castSources[sid]])if(item)findIds.set(item.id.toLowerCase(),i);
    if(c||info)notes[sid]=norm([c?.id,c?.finding,c?.follow,c?.refs.flat().join(' '),info?.basis,info?.check?.comparison,
     info?.check?.usages,info?.check?.locators,info?.limited?.map(k=>opinions[k].evidence+' '+k).join(' ')].join(' '));
+   if(traceReview[sid]){
+     const x=traceReview[sid];findIds.set('tr-'+sid.slice(5),i);
+     notes[sid]=(notes[sid]||'')+' '+norm([x.title,x.evidence,x.limitation,x.need,x.refs.flat().join(' ')].join(' '));
+   }
+   const study=familyStudy.groups[G(r).id],one=familyStudy.records[sid];
+   if(study){
+     const updated=conflictReview[sid];
+     const result=updated?.result||one?.result||'Group evidence';
+     if(updated){
+       findIds.set('cr-'+sid.slice(5),i);
+       notes[sid]=(notes[sid]||'')+' '+norm([updated.title,updated.proposed,updated.authority,updated.historic,
+          updated.evidence,updated.limitation,updated.need,updated.model,updated.refs.flat().join(' ')].join(' '));
+     }
+     familyRows.set(sid,{result});
+     notes[sid]=(notes[sid]||'')+' '+norm([study.title,study.reason,study.need,study.category,
+        one?.model,one?.proposed,one?.detail,one?.need].join(' '));
+   }
    if(publicNames[sid]){
      const p=publicNames[sid];
      notes[sid]=(notes[sid]||'')+' '+norm([p.parsed,p.backbone,p.col,p.note,p.links.flat().join(' ')].join(' '));
    }
-   for(const other of [ages[sid],companions[sid],previous[sid],updates[sid],evidence[sid],rechecks[sid],publications[sid],screen.matches[sid],revisit[sid],further[sid],previousQuarry[sid],reinvestigated[sid],verdigre[sid],detailed[sid],focused[sid],tests[sid]])if(other)
+   for(const other of [ages[sid],companions[sid],previous[sid],updates[sid],evidence[sid],rechecks[sid],publications[sid],screen.matches[sid],revisit[sid],further[sid],previousQuarry[sid],reinvestigated[sid],verdigre[sid],detailed[sid],focused[sid],tests[sid],investigations[sid],castSources[sid]])if(other)
      notes[sid]=(notes[sid]||'')+' '+norm([other.scope==='Age'?siteContext[sid]?.slice(0,4).join(' '):'',other.level,other.topic,other.need,other.context,other.material,other.limit,other.opinions?.join(' '),printed[other.id]?.join(" "),findingText(other.finding),other.follow,other.result,other.method,
        other.published,other.part,(other.topic||other.published!==undefined)?other.refs.flat().join(' '):''].join(' '));
  }
@@ -941,70 +674,41 @@ function start(D){
    options([['',all],...list.map(x=>Array.isArray(x)?x:[x,x])],$(id));vals[id]='';
  }
  const selectNames=(list,convert=x=>x)=>[...new Set(list.filter(Boolean))].sort(cmp).map(k=>[k,convert(k)]).concat(list.some(v=>!v)?[[no,no]]:[]);
- menu('type','All types',[['yes','Holotype'],['no','No type label']]);
+ menu('type','All',[['yes','Holotype'],['no','No type label']]);
  menu('order','All orders',selectNames(groups.map(g=>g.ord),title));
- function families(){
-   const subset=groups.filter(g=>!vals.order||(g.ord||no)===vals.order);
-   const prior=vals.family;
-   menu('family','All families',selectNames(subset.map(g=>g.family),title));
-   if(prior&&subset.some(g=>(g.family||no)===prior))$('family').value=vals.family=prior;
- }
- families();
+ menu('family','All families',selectNames(groups.map(g=>g.family),title));
  menu('rock','All rock groups',selectNames(rows.map(r=>str(r,'rock')),title));
  menu('formation','All formations',selectNames(rows.map(r=>str(r,'formation')),title));
- menu('material','All categories',[...new Set(rows.map(mat))].sort(cmp));
- menu('status','All name reviews',['Proposed change','Needs review','Unresolved','No change']);
- const latestResults=document.createElement('optgroup'),firstResults=document.createElement('optgroup');
- latestResults.label='Latest type follow-up';
- firstResults.label='Original holotype finding';
- options(Object.keys(resultTone).filter(k=>Object.values(followups).some(x=>x.result===k)).map(k=>['current:'+k,k]),latestResults);
- options([['reviewed','All 336 comparisons'],...['Discrepancy','Partial match','Agreement','Needs review'].map(k=>[k,k]),['none','No holotype flag']],firstResults);
- function findingMenu(){
-   menu('filter','All findings',[]);
-   if(focusedView()||view==='all'){
-     for(const [prefix,title,source] of [['test:','Latest specimen findings',tests],['study:','Previous evidence',focused]]){
-       const og=document.createElement('optgroup');
-       og.label=title;
-       const labels=Object.values(source).filter(x=>inDetailed(detailed[x.sid])).map(x=>x.result);
-       options([...new Set(labels)].map(k=>[prefix+k,k+' · '+labels.filter(x=>x===k).length]),og);
-       $('filter').append(og);
-     }
-   }
-   if(view==='detailed'||view==='all'||(detailedView()&&!focusedView())){
-     const og=document.createElement('optgroup');
-     og.label='Detailed review';
-     const labels=Object.values(detailed).filter(inDetailed).map(x=>x.result);
-     options([...new Set(labels)].map(k=>['focus:'+k,k+' · '+labels.filter(x=>x===k).length]),og);
-     $('filter').append(og);
-   }
-   if(['all','types'].includes(view))$('filter').append(latestResults);
-   if(nameView()||['all','priority','unmarked'].includes(view)){
-     for(const set of nameView()?[view]:view==='priority'?['priority']:['priority','unresolvednames']){
-       const og=document.createElement('optgroup');
-       og.label=set==='priority'?'Priority findings':'Unresolved name findings';
-       options(Object.entries(nameCounts[set]).sort(([a],[b])=>cmp(a,b)).map(([k,n])=>['recent:'+k,k+' · '+n]),og);
-       $('filter').append(og);
-     }
-   }
-   if(otherView()||view==='all'){
-     const og=document.createElement('optgroup');
-     og.label='Other specimen checks';
-     const list=otherView()?otherSets[view]:screen.order;
-     options(list.map(k=>['check:'+k,k+' · '+(view==='priority'?priorityCounts:view==='badwater'?badwaterCounts:screen.counts)[k]]),og);
-     if(list.length)$('filter').append(og);
-   }
-   if(view==='all'||quarryView()){
-     const og=document.createElement('optgroup');
-     og.label='Verdigre Quarry age review';
-     const labels=Object.values(verdigre).filter(inQuarry).map(x=>x.result);
-     options([...new Set(labels)].map(k=>['verd:'+k,k+' · '+labels.filter(x=>x===k).length]),og);
-     $('filter').append(og);
-   }
-   if(!otherView()&&!nameView()&&!quarryView()&&!detailedView())$('filter').append(firstResults);
-   $('filter').disabled=view==='priorcases';
+ menu('material','All materials',[...new Set(rows.map(mat))].sort(cmp));
+ menu('changeLevel','All levels',[['any','Any proposal'],...changeLevels,'Multiple ranks']);
+ menu('status','All reviews',['Proposed change','Needs review','Unresolved','No change']);
+ menu('filter','All findings',[]);
+ function findingGroup(label,prefix,keys,all=''){
+   const og=document.createElement('optgroup');og.label=label;
+   const choices=keys.map(k=>[prefix+k,k]);
+   if(all)choices.unshift([prefix+'all',all]);
+   options(choices,og);$('filter').append(og);
  }
-
- menu('checked','All records',[['individual','Earlier individual check'],['screened','Other checks · 726'],['nameset','Unresolved names · 753'],['screenonly','General screen only'],['exception','Specimen-specific opinion'],['candidate','Possible type, unflagged'],['cast','Cast annotation'],['age','Original 95 age conflicts'],['other','Other 235 age checks'],['extra','10 related records'],['interval','Check age interval'],['period','Keep period'],['mixed','Keep alternatives'],['geo','Earlier 330 age checks'],['verdigre','Verdigre age · 130'],['broad','Broad dates only'],['noYear','No collection year']]);
+ const results=source=>unique(Object.values(source).map(x=>x.result));
+ findingGroup('Teeth and casts','trace:',results(traceReview),'All teeth and cast checks');
+ findingGroup('Conflict review','conflict:',conflictLabels,'All conflict comparisons');
+ findingGroup('Family review','family:',[...conflictLabels,'Numbered evidence','Follow-up','Group evidence'],'All family checks');
+ findingGroup('Latest specimen findings','test:',results(tests));
+ findingGroup('Previous evidence','study:',results(focused));
+ findingGroup('Detailed review','focus:',results(detailed));
+ findingGroup('Latest type follow-up','current:',results(followups));
+ findingGroup('Cast sources · unconfirmed','cast:',results(castSources));
+ findingGroup('Priority and unresolved names','recent:',unique(Object.keys(revisit).map(sid=>nameFinding(sid).result)).sort(cmp));
+ findingGroup('Other specimen checks','check:',screen.order);
+ findingGroup('Verdigre Quarry age review','verd:',results(verdigre));
+ const originalFindings=document.createElement('optgroup');
+ originalFindings.label='Original holotype finding';
+ options([['reviewed','All holotype comparisons'],...['Discrepancy','Partial match','Agreement','Needs review'].map(k=>[k,k]),['none','No holotype flag']],originalFindings);
+ $('filter').append(originalFindings);
+ menu('checked','All records',[['individual','Earlier individual check'],['screened','Other checks'],['nameset','Unresolved names'],['screenonly','General screen only'],['exception','Specimen-specific opinion'],['candidate','Possible type, unflagged'],['cast','Cast annotation'],['age','Original age conflicts'],['other','Other age checks'],['extra','Related records'],['interval','Check age interval'],['period','Keep period'],['mixed','Keep alternatives'],['geo','Earlier age checks'],['verdigre','Verdigre age'],['broad','Broad dates only'],['noYear','No collection year']]);
+ menu('earlier','All previous findings',[['Index match','Earlier index matches'],['Partial','Earlier partial answers'],['Still open','Earlier open questions']]);
+ menu('need','All next checks',unique(Object.values(followups).map(x=>x.need)).sort(cmp));
+ menu('outcome','All current findings',Object.keys(resultTone));
  menu('age','All ages',[[no,'Age not recorded']]);
  for(const [k,lab] of [['era','Era'],['period','Period'],['epoch','Epoch'],['stage','Stage']]){
    const opt=document.createElement('optgroup');opt.label='GBIF '+lab.toLowerCase();
@@ -1022,7 +726,6 @@ function start(D){
    $('age').appendChild(opt);
  }
  let view='all',group=-1,mode='geo',time=intervals,lo=0,hi=intervals.length-1,undated=false;
- findingMenu();
  let query='',matches=[],hist=[],page=0,limit=50,sortBy='catalogue',direction=1,groupCounts=new Map(),allGroups=[],groupCap=60;
  const last=()=>time.length-1, full=()=>!undated&&lo===0&&hi===last();
  const short=['Perm','Tri','Jur','Cret','Pal','Eoc','Olig','Mio','Plio','Pleist','Holo'];
@@ -1051,7 +754,7 @@ function start(D){
     $('histogram').appendChild(bar);
     if(geo||i%step===0||i===last()){
       const el=document.createElement('span');
-      el.style.left=left;
+      el.style.left=left;el.title=time[i];
       el.innerHTML=geo?'<b class="long">'+time[i]+'</b><b class="short">'+short[i]+'</b>':time[i];
       $('ticks').appendChild(el);
     }
@@ -1061,6 +764,7 @@ function start(D){
  }
  function fitBars(){
    const px=($('histogram').clientWidth-22)/last();
+   $('ticks').classList.toggle('compact',mode==='geo'&&px<79);
    $('histogram').style.setProperty('--bar','clamp(1px,calc((100% - 22px) / '+last()+'),54px)');
    $('histogram').style.setProperty('--pad',mode==='geo'?'2px':(px>3?'0.35px':'0px'));
  }
@@ -1092,8 +796,8 @@ function start(D){
    if(mode==='year')return undated?!r[K.year]:r[K.year]>=time[lo]&&r[K.year]<=time[hi];
    return undated?r[K.lo]<0:r[K.lo]>=lo&&r[K.hi]<=hi;
  }
- function checked(r,sid){
-  switch(vals.checked){
+ function checked(r,sid,key){
+  switch(key){
    case 'screened':return !!screen.matches[sid];
    case 'nameset':return !!inNames(revisit[sid],'unresolvednames');
    case 'screenonly':return !r[K.type]&&!screen.matches[sid]&&!screen.held[sid]&&!revisit[sid];
@@ -1154,49 +858,177 @@ function start(D){
  $('geotime').onclick=()=>{if(mode!=='geo'){setupTime('geo');refresh()}};
  $('calendar').onclick=()=>{if(mode!=='year'){setupTime('year');refresh()}};
  window.addEventListener('resize',fitBars);
+ // Give each option a code. A specimen can belong to several ranks and
+ // findings, but contributes just once to the total for each menu.
+ const facets=[...fields,'earlier','need','outcome'];
+ const menus={},entries=[],tabs=[...document.querySelectorAll('[data-view]')];
+ const bits={},groupBit=1<<facets.length;
+ for(const [index,key] of facets.entries()){
+   const byKey=menus[key]=new Map();
+   bits[key]=1<<index;
+   for(const option of [...$(key).options]){
+     if(byKey.has(option.value)){option.remove();continue}
+     byKey.set(option.value,entries.length);
+     entries.push({option,bit:bits[key],label:option.textContent});
+   }
+ }
+ const viewKeys=[...new Set(tabs.map(button=>button.dataset.view))];
+ const viewIndex=Object.fromEntries(viewKeys.map((v,i)=>[v,i]));
+ for(const b of tabs){
+   const v=b.dataset.view;
+   if(!b.querySelector('b')){
+     if(v!=='identity')b.textContent=b.textContent.replace(/\s[\d,]+$/,'');
+     b.append(' ',document.createElement('b'));
+   }
+ }
+ const memberships=rows.map((r,i)=>{
+   const codes=[],views=[viewIndex.all],g=G(r),sid=r[K.sid],c=cases[sid],f=followups[sid];
+   function add(k,v){
+     const code=menus[k].get(v);
+     if(v&&code!==undefined)codes.push(code);
+   }
+   function finding(prefix,item){if(item)add('filter',prefix+item.result)}
+   function tab(key){views.push(viewIndex[key])}
+   add('type',r[K.type]?'yes':'no');add('order',g.ord||no);add('family',g.family||no);
+   add('material',mat(r));add('status',g.status);
+   for(const k of ['rock','formation'])add(k,str(r,k)||no);
+   for(const k of ['era','period','epoch','stage'])if(str(r,k))add('age',k+'|'+str(r,k));
+   for(const j of [2,3])if(museum(i)[j])add('age','museum'+j+'|'+museum(i)[j]);
+   if(r[K.lo]===-1)add('age',no);
+   const levels=ranksFor(g,sid);
+   if(levels.length)add('changeLevel','any');
+   if(levels.length>1)add('changeLevel','Multiple ranks');
+   for(const level of levels)add('changeLevel',level);
+   for(const k of menus.checked.keys())if(k&&checked(r,sid,k))add('checked',k);
+   if(c){
+     tab('types');tab(c.id.startsWith('CMVP-B009-')?'review':'new');
+     add('filter','reviewed');add('filter',c.result);
+   }else add('filter','none');
+   if(traceReview[sid]){
+     tab('teethcasts');add('filter','trace:all');finding('trace:',traceReview[sid]);
+   }
+   if(conflictReview[sid]){
+     tab('conflictreview');add('filter','conflict:all');finding('conflict:',conflictReview[sid]);
+   }
+   if(familyRows.has(sid)){
+     tab('familyreview');add('filter','family:all');finding('family:',familyRows.get(sid));
+   }
+   if(f){
+     finding('current:',f);add('outcome',f.result);add('need',f.need);
+     for(const [v,key] of Object.entries(followSets)){
+       if(studies[v]?studies[v][sid]:v==='followup'?f.scope!=='Additional paratype':f.scope===key)tab(v);
+     }
+   }
+   finding('cast:',castSources[sid]);finding('test:',tests[sid]);finding('study:',focused[sid]);
+   finding('focus:',detailed[sid]);finding('verd:',verdigre[sid]);finding('recent:',nameFinding(sid));
+   finding('check:',screen.matches[sid]);
+   if(detailed[sid])for(const [v,k] of Object.entries(detailedSets)){
+     if(v==='specimenevidence'?investigations[sid]:v==='evidencecheck'?focused[sid]:!k||detailed[sid].level===k)tab(v);
+   }
+   if(revisit[sid])for(const key of Object.keys(nameLevels))if(inNames(revisit[sid],key))tab(key);
+   if(!r[K.type]){
+     tab('unmarked');
+     if(screen.held[sid])tab('priorcases');
+     if(screen.matches[sid])for(const v of ['otherchecks','priority','badwater','conflicts','names','series','identifiers']){
+       if(v==='priority'&&!watch.has(sid)||v==='badwater'&&!Object.hasOwn(screen.badwater,sid))continue;
+       if(otherSets[v].includes(screen.matches[sid].result))tab(v);
+     }
+   }
+   if(companions[sid])tab('links');
+   if(r[K.warning]){tab('ages');if(ages[sid]?.result==='Keep alternatives')tab('caravaca')}
+   if(ages[sid]?.scope==='Other checks')tab('moreages');
+   if(ages[sid]?.result==='Restore wording')tab('turolian');
+   if(r[K.cat]==='92180')tab('identity');
+   if(verdigre[sid]){
+     tab('verdigre');
+     if(siteContext[sid]?.[3])tab('quarrynames');
+     if(verdigre[sid].result==='Anatomy conflict')tab('quarryjaws');
+     if(verdigre[sid].result!=='Field series')tab('quarrynumbers');
+   }
+   return {codes,views};
+ });
+ const countLabel=(label,n)=>label+' ('+num(n)+')';
+ function updateOptions(counts,tabCounts){
+   for(const [j,{option,label}] of entries.entries()){
+     const text=countLabel(label,counts[j]);
+     if(option.textContent!==text)option.textContent=text;
+     const hidden=!!option.value&&!counts[j]&&!option.selected;
+     if(option.hidden!==hidden)option.hidden=option.disabled=hidden;
+   }
+   for(const k of facets)$(k).title=$(k).selectedOptions[0]?.textContent||'';
+   for(const og of document.querySelectorAll('optgroup'))og.hidden=![...og.children].some(o=>!o.hidden);
+   for(const b of tabs){
+     const n=tabCounts[viewIndex[b.dataset.view]];
+     b.querySelector('b').textContent='('+num(n)+')';
+     b.hidden=!n&&b.dataset.view!==view&&!b.closest('.tabs');
+     b.disabled=!n&&b.dataset.view!==view&&b.dataset.view!=='all';
+   }
+ }
  function refresh(){
    page=0;
    hist=Array(time.length).fill(0);matches=[];groupCounts=new Map();
-   const queryMatches=searchFor(query);
-   const checking=followView(),outcome=$('outcome').value;
-   const [ageKey,ageValue]=vals.age.split('|');
-   let missing=0,broad=0;
+   const queryMatches=searchFor(query),checking=followView(),outcome=$('outcome').value;
+   const counts=new Uint32Array(entries.length),wanted=new Uint8Array(entries.length);
+   const tabCounts=new Uint32Array(viewKeys.length),v=viewIndex[view];
+   const earlier=studies[view],base=facets.map(k=>menus[k].get(''));
+   const selections={...vals,earlier:earlier?$('earlier').value:'',need:hasNextCheck()?$('need').value:'',outcome:checking?outcome:''};
+   let active=group===-1?0:groupBit;
+   for(const key of facets)if(selections[key]){
+     active|=bits[key];wanted[menus[key].get(selections[key])]=1;
+   }
+   const followBits=bits.earlier|bits.need|bits.outcome;
+   let missing=0,broad=0,totalTime=0,allGroupsCount=0;
    for(let i=0;i<rows.length;i++){
-     const r=rows[i],sid=r[K.sid],c=cases[sid],gi=r[K.gid],g=groups[gi];
-     if(detailedView()&&!inDetailed(detailed[sid]))continue;
-     if(nameView()&&!inNames(revisit[sid])||quarryView()&&!inQuarry(verdigre[sid]))continue;
-     if(otherView()){
-       if(view==='priority'&&!watch.has(sid)||view==='badwater'&&!Object.hasOwn(screen.badwater,sid))continue;
-       if(r[K.type]|| (view==='priorcases'?!screen.held[sid]:view!=='unmarked'&&!otherSets[view].includes(screen.matches[sid]?.result)))continue;
-     }
-     if(checking&&(!inSet(followups[sid])||outcome&&outcome!==followups[sid].result))continue;
-     if(view==='types'&&!c||view==='review'&&!c?.id.startsWith('CMVP-B009-')||view==='new'&&!c?.id.startsWith('CMVP-B010-'))continue;
-     if(view==='links'&&!companions[sid]||view==='ages'&&!r[K.warning]||view==='moreages'&&ages[sid]?.scope!=='Other checks'||
-       view==='identity'&&r[K.cat]!=='92180'||view==='turolian'&&ages[sid]?.result!=='Restore wording'||
-       view==='caravaca'&&(!r[K.warning]||ages[sid]?.result!=='Keep alternatives'))continue;
-     if(vals.type&&(vals.type==='yes')!==!!r[K.type])continue;
-     if(vals.order&&(g.ord||no)!==vals.order||vals.family&&(g.family||no)!==vals.family)continue;
-     if(vals.status&&vals.status!==g.status||vals.rock&&(str(r,'rock')||no)!==vals.rock||
-        vals.formation&&(str(r,'formation')||no)!==vals.formation||vals.material&&mat(r)!==vals.material)continue;
-     if(vals.filter.startsWith('test:')?tests[sid]?.result!==vals.filter.slice(5):vals.filter.startsWith('study:')?focused[sid]?.result!==vals.filter.slice(6):vals.filter.startsWith('focus:')?detailed[sid]?.result!==vals.filter.slice(6):vals.filter.startsWith('verd:')?verdigre[sid]?.result!==vals.filter.slice(5):vals.filter.startsWith('recent:')?nameFinding(sid)?.result!==vals.filter.slice(7):vals.filter.startsWith('check:')?screen.matches[sid]?.result!==vals.filter.slice(6):isLatest()?followups[sid]?.result!==vals.filter.slice(8):
-        vals.filter&&(vals.filter==='reviewed'?!c:vals.filter==='none'?!!c:vals.filter!==c?.result))continue;
-     if(vals.age&&(vals.age===no?r[K.lo]!==-1:(ageKey.startsWith('museum')?museum(i)[+ageKey.at(-1)]:str(r,ageKey))!==ageValue))continue;
-     if(!checked(r,sid)||!queryMatches(r,i))continue;
+     const r=rows[i],gi=r[K.gid],{codes,views}=memberships[i];
+     let miss=active;
+     if(gi===group)miss&=~groupBit;
+     if(active)for(const code of codes)if(wanted[code])miss&=~entries[code].bit;
+     // Only the follow-up sets have earlier assessments. Their scope can differ by study.
+     const priorCode=earlier?menus.earlier.get(earlier[r[K.sid]]?.scope):undefined;
+     if(wanted[priorCode])miss&=~bits.earlier;
+     const common=miss&~followBits;
+     if(common&&(common&(common-1)))continue;
+     if(!queryMatches(r,i))continue;
      const isIn=inRange(r);
-     if(isIn)groupCounts.set(gi,(groupCounts.get(gi)||0)+1);
-     if(group!==-1&&gi!==group)continue;
-     const a=mode==='geo'?r[K.lo]:r[K.year]-minYear;
-     if(a<0)missing++;else if(mode==='geo'&&a!==r[K.hi])broad++;else hist[a]++;
+     if(isIn&&!common)for(const tab of views)if(tab!==v||!miss)tabCounts[tab]++;
+     if(!views.includes(v)||(miss&(miss-1)))continue;
+     if(isIn){
+       if(!miss||miss===groupBit){
+         allGroupsCount++;groupCounts.set(gi,(groupCounts.get(gi)||0)+1);
+       }
+       if(!miss){
+         for(const code of base)counts[code]++;
+       }else if(miss!==groupBit)counts[base[31-Math.clz32(miss)]]++;
+       for(const code of codes)if(!miss||miss===entries[code].bit)counts[code]++;
+       if(priorCode!==undefined&&(!miss||miss===bits.earlier))counts[priorCode]++;
+     }
+     if(miss)continue;
+     const a=mode==='geo'?r[K.lo]:r[K.year]-minYear,b=mode==='geo'?r[K.hi]:a;
+     totalTime++;
+     if(a<0)missing++;
+     else{
+       if(a!==b)broad++;else hist[a]++;
+     }
      if(isIn)matches.push(i);
    }
+   updateOptions(counts,tabCounts);
+   for(const k of ['from','to']){
+     for(let i=0;i<time.length;i++)$(k).options[i].textContent=countLabel(time[i],hist[i]);
+     $(k).title='Each number counts records in that time interval. Broader dates appear only in the full range they span.';
+   }
+   $('allTime').textContent=countLabel('All time',totalTime);
+   $('unknown').textContent=countLabel('Undated',missing);
+   groupTotal=allGroupsCount;
    const extras=extraFields.filter(k=>vals[k]).length+Number(group!==-1);
    $('more').querySelector('span').textContent='More filters'+(extras?' ('+extras+')':'');
    for(const k of fields)$(k).classList.toggle('used',!!vals[k]);
    $('group').classList.toggle('used',group!==-1);
-   $('group').firstChild.textContent=group===-1?'All groups':original(groups[group]);
+   $('groupValue').textContent=group===-1?countLabel('All groups',groupTotal):countLabel(original(groups[group]),groupCounts.get(group)||0);
    $('group').title=group===-1?'Choose an identification group':groups[group].id;
-   $('detailSets').hidden=!(detailedView()||['all','quarrynames','quarryjaws','catalogue'].includes(view));
-   const selected=detailedView()?'all':nameView()?'unresolvednames':otherView()?'otherchecks':checking?'followup':ageView()?'ages':['review','new','links'].includes(view)?'types':view;
+   $('detailSets').hidden=!(detailedView()||['all','teethcasts','conflictreview','familyreview','quarrynames','quarryjaws','catalogue'].includes(view));
+   if(!$('detailSets').querySelector('button:not([hidden])'))$('detailSets').hidden=true;
+   document.querySelector('.nameFocus').hidden=!document.querySelector('.nameFocus button:not([hidden])');
+   const selected=detailedView()||view==='familyreview'||view==='conflictreview'||view==='teethcasts'?'all':nameView()?'unresolvednames':otherView()?'otherchecks':checking?'followup':ageView()?'ages':['review','new','links'].includes(view)?'types':view;
    for(const tab of document.querySelectorAll('[data-view]'))chosen(tab,tab.dataset.view===(tab.closest('.subsets')?view:selected));
    $('otherSets').hidden=!otherView();
    $('nameSets').hidden=!nameView();
@@ -1217,12 +1049,12 @@ function start(D){
     (mode==='geo'?'Geologic time':'Year collected')+' · '+time[lo]+(lo===hi?'':' – '+time[hi])+
       (mode==='geo'&&broad?'  ·  Broader dates count only when the full interval fits.':'');
    $('unknown').title=many(missing,'record')+' without '+(mode==='geo'?'a geologic age':'a collection year');
-   $('count').innerHTML='<b>'+many(matches.length,'record')+'</b> <span>· '+many(group===-1?groupCounts.size:Number(matches.length>0),'identification group')+'</span>';
-   drawTime();sortMatches();render();
+   drawTime();sortMatches();groupResults();
  }
  function sortMatches(){
    function order(r){
      const g=G(r);
+     if(sortBy==='change')return ranksFor(g,r[K.sid]).join(' · ');
      if(sortBy==='age')return r[K.lo]<0?999:r[K.lo];
      if(sortBy==='result')return otherResult(r[K.sid])?.result||cases[r[K.sid]]?.result||g.status;
      if(sortBy==='queue')return g.position||9999;
@@ -1234,6 +1066,7 @@ function start(D){
      const keys=new Map(matches.map(i=>[i,order(rows[i])]));
      matches.sort((a,b)=>{
        const x=keys.get(a),y=keys.get(b);
+       if(sortBy==='change'&&(!x||!y))return Number(!x)-Number(!y)||a-b;
        return direction*(typeof x==='number'?x-y:cmp(x,y))||
         (sortBy==='queue'?cmp(cases[rows[a][K.sid]]?.id||'',cases[rows[b][K.sid]]?.id||''):0)||a-b;
      });
@@ -1253,33 +1086,23 @@ function start(D){
  function reset(next='all',run=true){
    clearTimeout(debounce);
    view=next;group=-1;query=$('search').value='';
-   if(Object.hasOwn(studies,view))priorMenu();
-   $('earlier').value='';$('need').value='';
-   if(followView())followMenu();
-   $('outcome').value='';
+   $('earlier').value=$('need').value=$('outcome').value='';
    for(const k of fields)vals[k]=$(k).value='';
-   families();findingMenu();
    sortBy=['review','issues'].includes(view)?'queue':'catalogue';direction=1;
    setupTime('geo');showMore(false);
    if(run){clearHash();refresh();window.scrollTo(0,0)}
  }
- for(const tab of document.querySelectorAll('[data-view]'))tab.onclick=()=>reset(tab.dataset.view);
- $('outcome').onchange=()=>{clearHash();refresh()};
- $('earlier').onchange=()=>{clearHash();followMenu();refresh()};
- $('need').onchange=()=>{clearHash();followMenu(false);refresh()};
+ for(const tab of tabs)tab.onclick=()=>{
+   clearTimeout(debounce);clearHash();
+   if(view!==tab.dataset.view)$('earlier').value=$('need').value=$('outcome').value='';
+   view=tab.dataset.view;
+   sortBy=['review','issues'].includes(view)?'queue':'catalogue';direction=1;
+   refresh();window.scrollTo(0,0);
+ };
+ for(const k of ['outcome','earlier','need'])$(k).onchange=()=>{clearHash();refresh()};
  $('emptyReset').onclick=$('clear').onclick=()=>reset();
  for(const k of fields)$(k).onchange=()=>{
    vals[k]=$(k).value;
-   if(k==='order')families();
-   if((otherView()||nameView()||quarryView()||detailedView())&&k==='type'&&vals.type==='yes'){
-     view='all';sortBy='catalogue';vals.filter='';findingMenu();
-   }
-   if(['types','review','new'].includes(view)&&((k==='type'&&vals.type==='no')||(k==='filter'&&vals.filter==='none'))){
-     view='all';sortBy='catalogue';
-     const prior=vals.filter;
-     findingMenu();
-     $('filter').value=vals.filter=prior;
-   }
    clearHash();refresh();
  };
  let debounce;
@@ -1287,18 +1110,20 @@ function start(D){
    clearTimeout(debounce);query=$('search').value;
    debounce=setTimeout(()=>{
     clearHash();refresh();
-    if(matches.length===1&&(ids.has(norm(query))||findIds.has(norm(query))))openRow(matches[0]);
+    if(matches.length===1&&(ids.has(norm(query))||findIds.has(norm(query))||/^(?:cm[\s-]*)?\d+\s*[a-z]?$/i.test(query.trim()))){
+      openRow(matches[0]);specimenNav.select(rows[matches[0]],null,false);
+    }
    },115);
  };
  function groupsList(){
    const words=norm($('groupSearch').value).split(' ');
    allGroups=orderedGroups.filter(i=>groupCounts.has(i)&&words.every(w=>groupTerms[i].includes(w)));
    $('groupTotal').textContent=many(allGroups.length,'group')+' matching your other filters';
-   $('choices').innerHTML='<button data-group="-1" aria-pressed="'+(group===-1)+'">All groups</button>'+
+   $('choices').innerHTML='<button data-group="-1" aria-pressed="'+(group===-1)+'">'+countLabel('All groups',groupTotal)+'</button>'+
      allGroups.slice(0,groupCap).map(i=>{
        const g=groups[i];
-       return '<button data-group="'+i+'" aria-pressed="'+(group===i)+'"><b>'+num(groupCounts.get(i))+'</b>'+
-        html(original(g))+'<small>'+html([g.classification,g.wording,g.rank,g.id].filter(Boolean).join(' · '))+'</small></button>';
+       return '<button data-group="'+i+'" aria-pressed="'+(group===i)+'">'+
+        html(countLabel(original(g),groupCounts.get(i)))+'<small>'+html([g.classification,g.wording,g.rank,g.id].filter(Boolean).join(' · '))+'</small></button>';
      }).join('')+(allGroups.length>groupCap?'<button id="nextGroups">Show more groups</button>':'');
  }
  $('group').addEventListener('click',()=>{$('groupSearch').value='';groupCap=60;groupsList();$('choices').scrollTop=0});
@@ -1315,6 +1140,9 @@ function start(D){
    }
  };
  function publication(ref,role,url,loc,citation,doi){
+   // The archive replaced this chapter's old file URL. Keep the original research record intact.
+   if(ref==='CMVP-B004-R0009'&&url==='https://www.rhinoresourcecenter.com/pdf_files/133/1337506105.pdf')
+      url='https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/';
    const linkLabel=/^CMVP-|^[a-z\d_]+$/.test(ref)?'View source':ref;
    const src=exactLink(url||(doi?'https://doi.org/'+doi:''),linkLabel);
    const extra=doi&&url&&!url.includes('doi.org/')?' · '+exactLink('https://doi.org/'+doi,'DOI'):'';
@@ -1330,11 +1158,21 @@ function start(D){
      return '<li>'+exactLink(url,author||'Source')+' · '+html(findingText(parts[2]))+'</li>';
    }).join('')+'</ul>';
  }
- function assessment(o){
+ function assessment(o,g=null){
     const sources=o.refs.map(([k,role,loc])=>{const p=D.pubs[k];return publication(k,role,p.url,loc,p.citation,p.doi)}).join('');
-    return dl([['Proposed name',o.name],['Proposed genus',o.genus],['Proposed family',o.family],['Proposed order',o.ord],
-     ['Assessment',o.standing],['Change',o.change],['Authority',o.authority],['Confidence',o.confidence]])+
-     para(o.evidence)+fold('Scope and sources ('+o.refs.length+')',para(o.limits)+'<ol>'+sources+'</ol><small>Pending approval</small>');
+    const proposal=!g||g.status==='Proposed change';
+    const sameFamily=g&&['Needs review','Unresolved'].includes(g.status)&&g.family&&o.name?.toUpperCase()===g.family.toUpperCase();
+    const ranks=proposal?[['Proposed name',o.name],['Proposed genus',o.genus],['Proposed family',o.family],['Proposed order',o.ord]]:
+      [[sameFamily?'Family already recorded':'Reviewed name',o.name],['Genus in review',o.genus],
+       ['Family in review',sameFamily&&o.family?.toUpperCase()===g.family.toUpperCase()?'':o.family],['Order in review',o.ord]];
+    let explanation=sameFamily?'<p class="family-context"><strong>No group name change proposed.</strong> This family is already in the catalogue.</p>':'';
+    if(sameFamily&&g.id==='CMI-f7e52270e1e71404bafc'){
+      explanation+='<p class="rhino-context">The genus and species still need review. The historical name may refer to <i>Subhyracodon occidentalis</i>. '+
+        exactLink(D.pubs['CMVP-B004-R0034'].url+'#page=4','Schultz’s study')+' used front teeth to distinguish <i>Subhyracodon</i> from <i>Trigonias</i>. CM 26 and 30 are molars. The skull of CM 12017 is missing the snout. These descriptions do not establish a replacement name.</p>';
+    }
+    return explanation+dl([...ranks,['Assessment',o.standing],[proposal?'Change':'Review guidance',o.change],['Authority',o.authority],['Confidence',o.confidence]])+
+     (sameFamily?fold('Earlier group assessment',para(o.evidence)):para(o.evidence))+
+     fold('Scope and sources ('+o.refs.length+')',para(o.limits)+'<ol>'+sources+'</ol><small>Pending approval</small>');
  }
  function specimenLink(id){
    const r=rows[ids.get(id.toLowerCase())];
@@ -1413,7 +1251,7 @@ function start(D){
      values.map(([name,...cells])=>'<tr'+(name===cat||name==='CM '+cat?' class="here"':'')+'><th scope="row">'+html(name)+'</th>'+
        cells.map(v=>'<td>'+html(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
    const role=latest?'test-study':'focus-study';
-   const heading=latest?'Latest specimen findings':'Previous evidence';
+   const heading=latest?(investigations[x.sid]?'Earlier comparison':'Latest specimen findings'):'Previous evidence';
    return '<div class="box '+role+' '+newTone(x)+'" data-study="'+html(x.id)+'">'+
      '<p class="evidence-label">'+heading+'</p><h3>'+html(x.topic)+' <span class="chip">'+html(x.result)+'</span></h3>'+
      '<p><strong>'+html(x.material)+'</strong></p>'+para(x.finding)+(latest&&x.case==='frick'?skullComparison(x):'')+compare+'<p class="table-note">'+html(note)+'</p>'+para(x.context)+
@@ -1460,7 +1298,7 @@ function start(D){
    const topic=x.scope||x.prior||x.result==='Synonym proposal'?x.topic:x.level==='Numbered account'?'Published as '+x.topic:'Group issue · '+x.topic;
    const kind=earlier?'previous-record':x.scope==='Age'?'quarry-age':'revisit';
    return '<div class="box specific '+kind+' '+newTone(x)+'" data-new="'+html(x.id)+'">'+
-     '<h3>'+html(latestCast(x.sid)&&x.id===currentNames[x.sid]?.id?'Earlier catalogue search':context)+' <span class="chip">'+html(x.result)+'</span></h3>'+
+     '<h3>'+html(latestCast(x.sid)&&x.id===currentNames[x.sid]?.id?'Earlier catalogue search':castSources[x.sid]&&!earlier?'Earlier cast comparison':context)+' <span class="chip">'+html(x.result)+'</span></h3>'+
      '<p class="provenance"><strong>'+html(topic)+'</strong></p>'+evidenceNote+para(x.finding)+
      '<h4>Proposed action · Pending approval</h4>'+para(x.follow)+
      (history&&x.need?'<p><strong>Next check</strong> · '+html(x.need)+'</p>':'')+
@@ -1477,11 +1315,131 @@ function start(D){
      (compare?'<p class="compare">Compare with '+compare+'</p>':'')+
      fold('Sources ('+x.refs.length+')','<ol>'+links+'</ol>')+'</div>';
  }
- function detail(i){
-   const r=rows[i],g=G(r),sid=r[K.sid],c=cases[sid],notes=individual[sid]||{},t=notes.check;
+ // Only share the name comparison. Individual evidence, type records,
+ // cross-references and independently scoped decisions keep their own rows.
+ const comparisonKeys=rows.map(r=>{
+   const sid=r[K.sid],x=individual[sid];
+   if(r[K.type]||cases[sid]||r[K.warning]||x?.check||x?.limited||screen.held[sid]||
+      screen.matches[sid]||ages[sid]||companions[sid]||followups[sid]||revisit[sid]||
+      verdigre[sid]||detailed[sid]||castSources[sid]||currentFamily[sid]||
+      mentions.has(sid)||comparedBy.has(sid))return null;
+   return x?r[K.gid]+'|'+JSON.stringify(x):r[K.gid];
+ });
+ let displayed=[],members=new Map(),groupTotal=0;
+ function groupResults(anchor){
+   const grouped=$('consolidate').checked;
+   members=new Map();displayed=[];
+   const first=new Map();
+   for(const i of matches){
+     const key=grouped?comparisonKeys[i]:null;
+     if(key===null){displayed.push(i);continue}
+     const lead=first.get(key);
+     if(lead===undefined){first.set(key,i);displayed.push(i)}
+     else{
+       if(!members.has(lead))members.set(lead,[lead]);
+       members.get(lead).push(i);
+     }
+   }
+   if(anchor!=null)page=Math.max(0,Math.floor(displayed.indexOf(first.get(comparisonKeys[anchor])??anchor)/limit));
+   $('count').innerHTML='<b>'+many(matches.length,'record')+'</b>'+
+     (grouped?' · <strong>'+many(displayed.length,'comparison')+'</strong>':'')+
+     ' <span>· '+many(group===-1?groupCounts.size:Number(matches.length>0),'identification group')+'</span>';
+   render();
+ }
+ $('consolidate').onchange=()=>groupResults(selectedMember??displayed[page*limit]);
+ const tally=(list,field)=>{
+   const counts=new Map();
+   for(const i of list){
+     const key=field(rows[i]);counts.set(key,(counts.get(key)||0)+1);
+   }
+   return [...counts].sort((a,b)=>b[1]-a[1]||cmp(a[0],b[0]));
+ };
+ const summaryAge=list=>{
+   const ages=tally(list,recordedAge);
+   return ages.length===1?ages[0][0]:many(ages.length,'age');
+ };
+ function memberList(list){
+   const links=list.map(i=>{
+     const r=rows[i],url=specimenNav.href(r),caption='CM '+r[K.cat]+' · '+r[K.sid];
+     return '<a data-member="'+i+'" href="'+html(url)+'" title="'+html(caption)+'" aria-label="'+html(caption)+'">'+
+       html(r[K.cat])+(url.includes('gbif=')?'<small>'+html(r[K.sid].slice(5))+'</small>':'')+'</a>';
+   }).join('');
+   const breakdown=field=>tally(list,field).map(([k,n])=>html(countLabel(k,n))).join(' · ');
+   return '<div class="entry member-entry"><div class="number-head"><h3>Catalogue numbers <span class="member-count">('+num(list.length)+')</span></h3>'+
+    '<button type="button" class="plain" data-copy-numbers>Copy all numbers</button></div>'+
+    '<p class="breakdown">'+breakdown(recordedAge)+'<br>'+breakdown(mat)+'</p>'+
+    (list.length>16?'<input class="find-number" type="search" autocomplete="off" spellcheck="false" placeholder="Find a number" aria-label="Find a catalogue number in this comparison">':'')+
+    '<div class="numbers">'+links+'</div><p role="status" class="member-hint">Choose a number for specimen details and links.</p>'+
+    '<div class="member-detail" hidden></div></div>';
+ }
+ let selectedMember=null;
+ function hideMember(entry){
+   if(!entry)return;
+   const panel=entry.querySelector('.member-detail');
+   panel.hidden=true;panel.replaceChildren();
+   const link=entry.querySelector('a[aria-current]');
+   if(link&&selectedMember===+link.dataset.member){selectedMember=null;specimenNav.clear()}
+   link?.removeAttribute('aria-current');
+   entry.querySelector('.member-hint').textContent='Choose a number for specimen details and links.';
+ }
+ function showMember(link){
+   const entry=link.closest('.member-entry'),panel=entry.querySelector('.member-detail');
+   const i=+link.dataset.member,r=rows[i],sid=r[K.sid];
+   entry.querySelector('a[aria-current]')?.removeAttribute('aria-current');
+   link.setAttribute('aria-current','true');
+   selectedMember=i;
+   entry.querySelector('.member-hint').textContent='Showing CM '+r[K.cat]+' below.';
+   panel.innerHTML='<div class="member-actions"><strong>CM '+html(r[K.cat])+'</strong><button class="plain" data-close-member>Close record</button></div>'+
+     museumEntry(i)+recordLinks(i);
+   panel.hidden=false;
+   specimenNav.select(r);
+   if(panel.getBoundingClientRect().top>window.innerHeight-120)panel.scrollIntoView({block:'nearest'});
+ }
+ $('list').addEventListener('input',e=>{
+   if(!e.target.matches('.find-number'))return;
+   const entry=e.target.closest('.member-entry'),q=norm(e.target.value).replace(/^cm\s*/,'').replace(/\s/g,'');
+   let n=0;
+   for(const link of entry.querySelectorAll('[data-member]')){
+     const r=rows[+link.dataset.member];
+     link.hidden=!safeName(r).replace(/\s/g,'').includes(q)&&!r[K.sid].slice(5).includes(q);
+     if(!link.hidden)n++;
+   }
+   if(entry.querySelector('[aria-current][hidden]'))hideMember(entry);
+   entry.querySelector('.numbers').scrollTop=0;
+   entry.querySelector('.member-hint').textContent=n?many(n,'number')+' shown. Choose a number for details.':'No matching catalogue numbers.';
+ });
+ $('list').addEventListener('click',async e=>{
+   const entry=e.target.closest('.member-entry');if(!entry)return;
+   const a=e.target.closest('[data-member]');
+   if(a){
+     if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||e.button!==0)return;
+     e.preventDefault();showMember(a);
+   }else if(e.target.closest('[data-close-member]')){
+     entry.querySelector('[aria-current]')?.focus();hideMember(entry);
+   }else if(e.target.closest('[data-copy-numbers]')){
+     const list=members.get(+entry.closest('.record').dataset.i);
+     const numbers=list.map(i=>'CM '+rows[i][K.cat]).join('\n');
+     const hint=entry.querySelector('.member-hint');
+     try{
+       await navigator.clipboard.writeText(numbers);
+       hint.textContent='Copied '+many(list.length,'catalogue number')+'.';
+     }catch{
+       const area=document.createElement('textarea');
+       area.value=numbers;area.setAttribute('aria-label','Catalogue numbers to copy');
+       hint.replaceChildren('Select and copy the numbers below.',area);area.select();
+     }
+   }
+ });
+ function recordLinks(i){
+   const r=rows[i],g=G(r),sid=r[K.sid];
+   const url=location.protocol==='file:'?r[K.url]:r[K.url].replace('https://cmbirds.org/atlas/','../../../atlas/');
+   return '<div class="rowfoot"><span>'+html(sid)+' · '+html(g.id)+'</span><a href="'+html(specimenNav.href(r))+'">Link to record</a>'+
+     mapLink(url)+'</div>'+specimenNav.related(r);
+ }
+ function museumEntry(i){
+   const r=rows[i],g=G(r);
    const geo=[str(r,'era'),str(r,'period'),str(r,'epoch'),str(r,'stage')].filter(Boolean).join(' · ');
-   const url=r[K.url],atlas=!!r[K.layer];
-   const left='<div class="entry"><h3>Museum record</h3>'+dl([
+   return '<h3>Museum record</h3>'+dl([
      ['Original name',g.name||no],['Qualifier',g.qualifier],['Classification',g.classification],['Identification',g.wording],['Rank',g.rank],
      ['Type label',str(r,'type')||no],['Preparation',prep(r)],['Locality',place(r)],['GBIF age',geo||no],
      ['Museum epoch',museum(i)[2]],['Museum age or stage',museum(i)[3]],
@@ -1489,7 +1447,11 @@ function start(D){
      ['Field number',str(r,'field')],['Collector',str(r,'person')],['Collected',str(r,'date')||str(r,'event')||r[K.year]||''],
      ['Identified by',str(r,'identified')],['Identified on',str(r,'dateId')],['Identification notes',str(r,'idNote')],['Record notes',str(r,'note')],['Scope',str(r,'scope')]])+
      (r[K.warning]?'<p class="hint">The slider uses the epoch in the GBIF download. The museum’s own age wording is shown above.</p>':'')+
-     '<button type="button" class="light relatives" data-gi="'+r[K.gid]+'">View group · '+many(g.n,'record')+'</button></div>';
+     '<button type="button" class="light relatives" data-gi="'+r[K.gid]+'">View group · '+many(g.n,'record')+'</button>';
+ }
+ function detail(i){
+   const r=rows[i],g=G(r),sid=r[K.sid],c=cases[sid],notes=individual[sid]||{},t=notes.check,list=members.get(i);
+   const left=list?memberList(list):'<div class="entry">'+museumEntry(i)+'</div>';
    const f=followups[sid];
    let body=detailed[sid]?detailedEvidence(detailed[sid]):f?typeFollow(f):'';
    if(focused[sid]){
@@ -1499,7 +1461,7 @@ function start(D){
      const priorLabel=old.case==='frick'?'Earlier family comparison · New cast lead above':'Previous evidence · '+old.result;
      const previousEvidence=fold(priorLabel,focusedEvidence(old,r[K.cat]));
      const previousSelected=vals.filter.startsWith('study:')||[location.hash.slice(1),$('search').value.trim()].some(k=>k.toLowerCase()===old.id.toLowerCase());
-     body=focusedEvidence(latest,r[K.cat],true)+(previousSelected?previousEvidence.replace('<details ','<details open '):previousEvidence)+
+     body=(investigations[sid]?newEvidenceNote(investigations[sid]):'')+focusedEvidence(latest,r[K.cat],true)+(previousSelected?previousEvidence.replace('<details ','<details open '):previousEvidence)+
         (showPrevious?earlier.replace('<details ','<details open '):earlier);
    }
    const ageNotes=verdigre[sid]?newEvidence(verdigre[sid])+fold('Earlier age finding · '+html(previousQuarry[sid].result),newEvidence(previousQuarry[sid],true)):'';
@@ -1509,48 +1471,55 @@ function start(D){
    if(further[sid])body+=fold('Earlier finding · '+html(revisit[sid].result),newEvidence(revisit[sid],true));
    if(!quarryView())body+=ageNotes;
    if(screen.matches[sid])body+=otherEvidence(screen.matches[sid]);
-   const compared=[...(comparedBy.get(sid)||[])].filter(k=>!tests[sid]?.related.includes(k)&&!focused[sid]?.related.includes(k)&&!detailed[sid]?.related.includes(k)&&!screen.matches[sid]?.related.includes(k)&&!revisit[sid]?.related.includes(k)&&!further[sid]?.related.includes(k)&&!reinvestigated[sid]?.related.includes(k)&&!verdigre[sid]?.related.includes(k));
+   const compared=[...(comparedBy.get(sid)||[])].filter(k=>!investigations[sid]?.related.includes(k)&&!tests[sid]?.related.includes(k)&&!focused[sid]?.related.includes(k)&&!detailed[sid]?.related.includes(k)&&!screen.matches[sid]?.related.includes(k)&&!revisit[sid]?.related.includes(k)&&!further[sid]?.related.includes(k)&&!reinvestigated[sid]?.related.includes(k)&&!verdigre[sid]?.related.includes(k));
    if(compared.length)body+='<p class="crosslinks">Compared in other specimen checks for '+compared.map(specimenLink).join(' · ')+'</p>';
+   if(castSources[sid])body=castNote(castSources[sid])+body;
    if(mentions.has(sid))body+='<p class="crosslinks">Also mentioned in the follow-up for '+
      mentions.get(sid).map(x=>specimenLink(x.sid)).join(' · ')+'</p>';
    body+=(ages[sid]?additional(ages[sid]):'')+(companions[sid]?additional(companions[sid]):'')+(c?holotype(c,g,!!f):'');
-   if(notes.limited)for(const op of notes.limited)body+='<div class="box specific"><h3>Separate proposal for this specimen</h3>'+assessment(opinions[op])+'</div>';
+   if(notes.limited)for(const op of notes.limited){
+     const card='<div class="box specific"><h3>Separate proposal for this specimen</h3>'+assessment(opinions[op])+'</div>';
+     body+=conflictReview[sid]?fold('Earlier specimen opinion · Separate decision',card):card;
+   }
    if(t)body+='<div><h3>'+(c?'Earlier specimen evidence':t.kind==='Flagged holotype'?'Type evidence':html(t.kind))+'</h3>'+
     para(t.comparison)+fold('Name history and references',para(t.usages)+para(t.limits)+locations(t.locators))+'</div>';
    if(notes.basis&&notes.basis!==t?.comparison)body+=fold('Individual record check',para(notes.basis));
    body+='<div><h3>Name review '+chip(g.status)+'</h3><small>Applies to the group of '+many(g.n,'record')+' · Pending approval</small>'+
-    assessment(opinions[g.opinion])+fold('Historical names and conflicting views',para(g.history)+para(g.conflicts));
+    assessment(opinions[g.opinion],g)+fold('Historical names and conflicting views',para(g.history)+para(g.conflicts));
    for(const [j,op] of g.alt.entries())body+=fold('Alternative '+(j+1)+' · '+(opinions[op].name||opinions[op].change||'Other interpretation'),assessment(opinions[op]));
    body+='</div>';
-   return '<div class="pair">'+left+'<div class="report">'+body+'</div></div>'+
-    '<div class="rowfoot"><span>'+html(sid)+' · '+html(g.id)+'</span><a href="#'+html(sid)+'">Link to record</a>'+
-     (atlas?mapLink(url):exactLink(url,'GBIF record','outlink'))+'</div>';
+   const family=familyNote(g,sid);
+   const findings=conflictReview[sid]?conflictNote(g,sid,r[K.cat])+fold('Earlier family review · '+familyStudy.records[sid].result,family):family;
+   return '<div class="pair">'+left+'<div class="report">'+traceNote(sid,r[K.cat])+findings+changeNote(g,notes)+body+'</div></div>'+
+      (list?'':recordLinks(i));
  }
  function card(i){
    const r=rows[i],g=G(r),c=cases[r[K.sid]],state=c?.result||g.status;
-   const extra=otherResult(r[K.sid]);
+   const extra=otherResult(r[K.sid]),list=members.get(i);
    const color=extra?.level?newTone(extra):extra?.published!==undefined?checkTone(extra.result):extra?(resultTone[extra.result]||'amber'):{'Agreement':'green','Discrepancy':'red','Partial match':'amber','Needs review':'blue'}[c?.result]||'';
-   return '<details class="record '+color+'" data-i="'+i+'" id="'+html(c?.id||r[K.sid])+'" data-specimen="'+html(r[K.sid])+'"><summary>'+
-     '<span class="cat">CM '+html(r[K.cat])+(r[K.type]?'<em>Holotype</em>':'')+'</span>'+
+   return '<details class="record '+color+'" data-i="'+i+'" '+(list?'data-comparison="'+html(g.id)+'"':'id="'+html(c?.id||r[K.sid])+'" data-specimen="'+html(r[K.sid])+'"')+'><summary>'+
+     '<span class="cat">'+(list?'<strong>'+many(list.length,'record')+'</strong><small>CM '+html(r[K.cat])+
+       (list.length===2?' · '+html(rows[list[1]][K.cat]):' …')+'</small>':'CM '+html(r[K.cat])+(r[K.type]?'<em>Holotype</em>':''))+'</span>'+
      '<span class="taxon">'+html(name(g))+(g.qualifier?'<small> · '+html(g.qualifier)+'</small>':'')+
      (extra?.topic?'<small class="question">'+html(extra.level&&!extra.scope&&!extra.prior?(extra.level==='Numbered account'?'Published as '+extra.topic:extra.result==='Synonym proposal'?extra.topic:extra.level):extra.topic)+'</small>':
        extra?.published&&extra.published!==g.name?'<small class="question">Listed under '+html(extra.published)+'</small>':'')+'</span>'+
      '<span class="family">'+html(title(g.family)||'—')+'</span><span class="order">'+html(title(g.ord)||'—')+'</span>'+
-     '<span class="age">'+html(recordedAge(r))+((ages[r[K.sid]]||verdigre[r[K.sid]])?' <span title="Age review available" aria-label="Age review available">※</span>':'')+'</span>'+
-     '<span class="badges">'+(extra?.level?'<span class="chip '+newTone(extra)+'" title="'+html(extra.level)+'">'+html(extra.result)+'</span>':extra?.topic?followChip(extra):extra?.published!==undefined?'<span class="chip">'+html(extra.result)+'</span>':extra?'<span class="reviewflag">'+html(extra.result)+'</span>':chip(state,!!c))+'</span></summary><div class="details"></div></details>';
+     '<span class="age">'+html(list?summaryAge(list):recordedAge(r))+((ages[r[K.sid]]||verdigre[r[K.sid]])?' <span title="Age review available" aria-label="Age review available">※</span>':'')+'</span>'+
+     '<span class="badges">'+(c&&!extra?'<small class="check-scope">Type comparison</small>':'')+(extra?.level?'<span class="chip '+newTone(extra)+'" title="'+html(extra.level)+'">'+html(extra.result)+'</span>':extra?.topic?followChip(extra):extra?.published!==undefined?'<span class="chip">'+html(extra.result)+'</span>':extra?'<span class="reviewflag">'+html(extra.result)+'</span>':chip(state,!!c))+'</span>'+changeCell(g,r[K.sid])+'</summary><div class="details"></div></details>';
  }
  function pager(){
-   const size=matches.length,pages=Math.ceil(size/limit),a=page*limit;
+   const size=displayed.length,pages=Math.ceil(size/limit),a=page*limit;
    return '<span class="range">'+num(a+1)+'–'+num(Math.min(a+limit,size))+' of '+num(size)+'</span>'+
     '<button data-go="-1" aria-label="Previous page" '+(!page?'disabled':'')+'>‹</button>'+
     '<select aria-label="Results page" class="pagePick"></select>'+
     '<button data-go="1" aria-label="Next page" '+(page+1>=pages?'disabled':'')+'>›</button>';
  }
  function render(){
-   const size=matches.length;
+   selectedMember=null;specimenNav.clear();
+   const size=displayed.length;
    $('empty').hidden=!!size;
    $('expand').hidden=!size;$('expand').textContent='Expand page';
-   $('list').innerHTML=matches.slice(page*limit,(page+1)*limit).map(card).join('');
+   $('list').innerHTML=displayed.slice(page*limit,(page+1)*limit).map(card).join('');
    for(const el of document.querySelectorAll('.pager')){
      el.hidden=!size;if(!size)continue;
      el.innerHTML=pager();
@@ -1568,7 +1537,7 @@ function start(D){
    }
  }
  function turn(i){
-   if(i<0||i>=Math.ceil(matches.length/limit))return;
+   if(i<0||i>=Math.ceil(displayed.length/limit))return;
    page=i;clearHash();render();$('results').scrollIntoView({block:'start'});
  }
  for(const el of document.querySelectorAll('.pager'))el.onclick=e=>{const b=e.target.closest('[data-go]');if(b)turn(page+Number(b.dataset.go))};
@@ -1578,7 +1547,7 @@ function start(D){
  }
  $('list').addEventListener('toggle',e=>{
   const d=e.target;if(!d.classList.contains('record'))return;
-  if(d.open)populate(d);
+  if(d.open)populate(d);else hideMember(d.querySelector('.member-entry'));
   $('expand').textContent=$('list').querySelector('.record:not([open])')?'Expand page':'Collapse page';
  },true);
  $('list').onclick=e=>{
@@ -1603,9 +1572,26 @@ function start(D){
    const d=openRow(i);
    if(d)requestAnimationFrame(()=>d.scrollIntoView({block:'start'}));
  }
+ const specimenNav=specimenLinks({
+   keys:rows,number:r=>r[K.cat],identity:r=>r[K.sid].replace(/^CMVP-/,''),
+   describe:r=>original(G(r))+' · '+r[K.sid],
+   show:r=>{
+     reset('all',false);
+     query=$('search').value=r[K.sid];
+     refresh();
+     const d=openRow(ids.get(r[K.sid].toLowerCase()));
+     if(d)requestAnimationFrame(()=>d.scrollIntoView({block:'start'}));
+   },
+   reset:()=>reset('all')
+ });
+ bindSpecimenRows($('list'),el=>{
+   const link=el.querySelector('[data-member][aria-current]');
+   return link?rows[+link.dataset.member]:el.hasAttribute('data-comparison')?null:rows[+el.dataset.i];
+ },{select:(row,...args)=>row?specimenNav.select(row,...args):specimenNav.clear(),clear:specimenNav.clear});
  window.addEventListener('hashchange',jump);
  $('reader').hidden=false;$('loading').hidden=true;
  setupTime('geo');refresh();jump();
+ if(!location.hash||location.hash.startsWith('#specimen='))specimenNav.read();
 }
 load().then(start).catch(e=>{$('loading').hidden=false;$('loading').textContent='Unable to open the catalogue. '+e.message;console.error(e)});
 </script>

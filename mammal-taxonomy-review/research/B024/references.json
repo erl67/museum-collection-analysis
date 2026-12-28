@@ -1,0 +1,575 @@
+{
+  "sch": {
+    "label": "Schultz (2009)",
+    "url": "https://rhinoresourcecenter.com/wp-content/uploads/2011/03/1299745873.pdf#page=37",
+    "locator": "PDF pp. 4 and 37. Anterior teeth and the history of the name Subhyracodon."
+  },
+  "san": {
+    "label": "Santos et al. (2023)",
+    "url": "https://rhinoresourcecenter.com/wp-content/uploads/2023/10/1696769616.pdf#page=2",
+    "locator": "Bulletin 94, pp. 617–620. Distinguishing D. tridactylum and S. occidentalis, and the synonymy of D. gregorii on p. 620."
+  },
+  "occ": {
+    "label": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Subhyracodon%20occidentalis&show=full&vocab=pbdb",
+    "locator": "Indexed name and opinions for Subhyracodon occidentalis. Name history only. Checked 27 Dec 2026."
+  },
+  "per": {
+    "label": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/opinions.json?name=Pipistrellus%20subflavus&show=full&vocab=pbdb",
+    "locator": "Indexed name and opinions for Pipistrellus subflavus. Name history only. Checked 27 Dec 2026."
+  },
+  "mor": {
+    "label": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/opinions.json?name=Chalicotherium%20elatum&show=full&vocab=pbdb",
+    "locator": "Indexed name and opinions for Chalicotherium elatum. Name history only. Checked 27 Dec 2026."
+  },
+  "tri": {
+    "label": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Caenopus%20tridactylus&show=full&vocab=pbdb",
+    "locator": "Indexed name and opinions for Caenopus tridactylus. Name history only. Checked 27 Dec 2026."
+  },
+  "pipestone": {
+    "label": "Tabrum & Métais (2007)",
+    "url": "https://www.researchgate.net/publication/232677706_Pipestoneia_douglassi_A_New_Genus_and_Species_of_Selenodont_Artiodactyl_from_the_Pipestone_Springs_Area_Jefferson_County_Montana",
+    "locator": "Pipestoneia douglassi. Type CM 72589, referred material and figures 2–4."
+  },
+  "bat": {
+    "label": "Guilday et al. (1969)",
+    "url": "https://palaeovertebrata.com/articles/send-file-article/31/published_article#page=24",
+    "locator": "Robinson Cave, p. 48, Plecotus, material, remarks and table 10. CM 8355–8371."
+  },
+  "arm": {
+    "label": "Geisler (2004)",
+    "url": "https://bioone.org/journalArticle/Download?urlid=10.1206%2F0003-0090%282004%29285%3C0166%3AC%3E2.0.CO%3B2#page=2",
+    "locator": "Humeri of Oligoscalops, chapter 13. Introduction and comparisons of arm bones."
+  },
+  "spain": {
+    "label": "Cerdeño (1989–90)",
+    "url": "https://rhinoresourcecenter.com/library/references/los-rinocerotidos-del-mioceno-superior-de-espana/",
+    "locator": "Los rinocerótidos del Mioceno superior de España, pp. 47–53, Nombrevilla dental material."
+  },
+  "china": {
+    "label": "Chilotherium revision (2025)",
+    "url": "https://doi.org/10.1371/journal.pone.0336590",
+    "locator": "PLOS ONE, Chilotherium habereri. Lectotype and Schlosser (1903) plates 5 and 7."
+  },
+  "ulm": {
+    "label": "Osborn (1900)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Phylogeny_of_the_rhinoceroses_of_Europe_%28IA_bulletin-american-museum-natural-history-13-229-267%29.pdf#page=9",
+    "locator": "Phylogeny of the rhinoceroses of Europe. Munich and Stuttgart material from Eselsberg and Eckingen."
+  },
+  "tru": {
+    "label": "Peterson (1920)",
+    "url": "https://zenodo.org/api/records/16682250/files/bhlpart234838.pdf/content#page=14",
+    "locator": "The American diceratheres, pp. 412–413, figure 8, AMNH 7333. Cope’s use of canine for the lateral incisor. DOI 10.5962/p.234838."
+  },
+  "greg": {
+    "label": "Peterson (1920)",
+    "url": "https://zenodo.org/api/records/16682250/files/bhlpart234838.pdf/content#page=23",
+    "locator": "The American diceratheres, pp. 421–424, figure 12 and plate LIX. AMNH 12933, Gregory and the Lower Rosebud beds. DOI 10.5962/p.234838."
+  },
+  "type": {
+    "label": "Peterson (1934)",
+    "url": "https://archive.org/details/annalsofcarnegi231934carn",
+    "locator": "pp. 374–375, Protictops alticuspidens, holotype"
+  },
+  "rice": {
+    "label": "Repenning & May",
+    "url": "https://nmgs.nmt.edu/publications/guidebooks/downloads/37/37_p0257_p0260.pdf#page=4",
+    "locator": "New Mexico Geological Society Guidebook 37 (1986), pp. 257–258, figure 1. Upper molars of USNM 264303 from the Truth or Consequences fauna, USGS site M-1481. The scale bar is 1 mm."
+  },
+  "gebo": {
+    "label": "Gebo et al. (2012)",
+    "url": "https://doi.org/10.1016/j.jhevol.2012.03.010",
+    "locator": "Journal of Human Evolution 63, 205–218. Appendix, Fossil sample. Hemiacodon gracilis, calcanei CM 34804 and 34805."
+  },
+  "west": {
+    "label": "West (1972)",
+    "url": "https://file.iflora.cn/fastdfs/group3/M00/00/EE/wKhnrV3GtuGAOXLpAMQOBlhmY8o183.pdf#page=41",
+    "locator": "CM 9580, figure 1. Upper deciduous dentition, tooth eruption and position."
+  },
+  "pf": {
+    "label": "Pfaff (1990)",
+    "url": "https://file.iflora.cn/fastdfs/group4/M00/00/68/wKhnsF2_Em-AdXcEATpbchIjbfg461.pdf#page=113",
+    "locator": "Annals of Carnegie Museum 59, pp. 105–134. Abstract, methods, notation and accounts based on first lower molars."
+  },
+  "pmin": {
+    "label": "Korth (2017), p. 59",
+    "url": "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=9",
+    "locator": "Pilgrim Creek, pp. 59–60, figure 4A–C and table 7. Adjidaumo minimus."
+  },
+  "pmet": {
+    "label": "Korth (2017), p. 64",
+    "url": "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=14",
+    "locator": "Pilgrim Creek, pp. 64–66, table 10 and referred list. Metanoiamys korthi."
+  },
+  "pvex": {
+    "label": "Korth (2017), p. 64",
+    "url": "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=14",
+    "locator": "Pilgrim Creek, pp. 64–65, list, dimensions and figure 7C. Aulolithomys vexilliames."
+  },
+  "par": {
+    "label": "Korth (2017), p. 63",
+    "url": "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=13",
+    "locator": "Pilgrim Creek, pp. 62–64, figure 5M–O, table 9 and lower teeth of Paradjidaumo sp."
+  },
+  "pbou": {
+    "label": "Korth (2017), p. 65",
+    "url": "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=15",
+    "locator": "Pilgrim Creek, pp. 64–65, measurements and figure 7B. Aulolithomys bounites."
+  },
+  "anc": {
+    "label": "Sutton & Korth (1995)",
+    "url": "https://zenodo.org/api/records/13677849/files/bhlpart215130.pdf/content",
+    "locator": "Anceney local fauna, pp. 267–314. Check CM versus KU in the lists, especially pp. 269 and 290. DOI 10.5962/p.215130."
+  },
+  "museum": {
+    "label": "Carnegie catalogue",
+    "url": "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.5",
+    "locator": "VP release 4.5. Compare original label, recorded locality, material and qualifier."
+  },
+  "c3_0": {
+    "label": "Kostopoulos (2009)",
+    "url": "https://opac.geologie.ac.at/ais312/dokumente/Beitr-Palaeontologie_31_0345-0389.pdf",
+    "locator": "Abstract, p. 355, Protoryx and Palaeoryx sections, distribution fig. 14 and comparative lists. Revisions of Samos names, no CM material inferred.",
+    "source_id": "CMVP-B006-R0060"
+  },
+  "c5_0": {
+    "label": "Tabrum (2007)",
+    "url": "https://doi.org/10.2992/0145-9058(2007)39[83:PDANGA]2.0.CO;2",
+    "locator": "Systematics, type and referred specimens, figs 2–4. Earlier applications of Leptomeryx reviewed in introduction.",
+    "source_id": "CMVP-B006-R0009"
+  },
+  "c5_1": {
+    "label": "Shreero (2023)",
+    "url": "https://cdn.wildapricot.com/468844/resources/Documents/Proceedings/2023%20Proceedings/Sheero%20full%20paper.pdf",
+    "locator": "Generic and species inventory, fig. 3, systematic account p. 66 and comparisons. Scope of recognized taxa only.",
+    "source_id": "CMVP-B006-R0011"
+  },
+  "c6_0": {
+    "label": "Tabrum (2007)",
+    "url": "https://doi.org/10.2992/0145-9058(2007)39[83:PDANGA]2.0.CO;2",
+    "locator": "Systematics, type and referred specimens, figs 2–4. Earlier applications of Leptomeryx reviewed in introduction.",
+    "source_id": "CMVP-B006-R0009"
+  },
+  "c6_1": {
+    "label": "Shreero (2023)",
+    "url": "https://cdn.wildapricot.com/468844/resources/Documents/Proceedings/2023%20Proceedings/Sheero%20full%20paper.pdf",
+    "locator": "Generic and species inventory, fig. 3, systematic account p. 66 and comparisons. Scope of recognized taxa only.",
+    "source_id": "CMVP-B006-R0011"
+  },
+  "c7_1": {
+    "label": "Shreero (2023)",
+    "url": "https://cdn.wildapricot.com/468844/resources/Documents/Proceedings/2023%20Proceedings/Sheero%20full%20paper.pdf",
+    "locator": "Generic and species inventory, fig. 3, systematic account p. 66 and comparisons. Scope of recognized taxa only.",
+    "source_id": "CMVP-B006-R0011"
+  },
+  "c8_1": {
+    "label": "Luo (1999)",
+    "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/48633/ID499.pdf?sequence=2",
+    "locator": "Specimen table, Xenorophus sp., CMNH 72655 and 72670. Comparative discussion and illustrations of 72655.",
+    "source_id": "CMVP-B007-R3051"
+  },
+  "c9_0": {
+    "label": "Wołoszyn (1987)",
+    "url": "https://www.app.pan.pl/archive/published/app32/app32-207.pdf",
+    "locator": "Systematic descriptions of Rhinolophus including kowalskii, comparative framework only.",
+    "source_id": "CMVP-B007-R1021"
+  },
+  "c11_0": {
+    "label": "Mammal Diversity Database",
+    "url": "https://zenodo.org/records/21654811",
+    "locator": "Pipistrellus pipistrellus, MDD taxon 1005632, https://www.mammaldiversity.org/taxon/1005632/ consulted 2026-12-24. Classification, authorship and original name Vespertilio pipistrellus. No fossil referral. | Perimyotis subflavus, MDD taxon 1005596, https://www.mammaldiversity.org/taxon/1005596/ consulted 2026-12-24. Classification, authorship and original name Vespertilio subflavus. No fossil referral.",
+    "source_id": "CMVP-B001-R0015"
+  },
+  "c12_1": {
+    "label": "Mammal Diversity Database",
+    "url": "https://zenodo.org/records/21654811",
+    "locator": "Corynorhinus townsendii, MDD taxon 1005657, https://www.mammaldiversity.org/taxon/1005657/ consulted 2026-12-24. Classification, authorship and original name Plecotus Townsendii. No fossil referral. | Corynorhinus rafinesquii, MDD taxon 1005656, https://www.mammaldiversity.org/taxon/1005656/ consulted 2026-12-24. Classification, authorship and original name Plecotus Rafinesquii. No fossil referral.",
+    "source_id": "CMVP-B001-R0015"
+  },
+  "c13_0": {
+    "label": "Thewissen (1990)",
+    "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/48629/ID493.pdf?sequence=2",
+    "locator": "Systematic accounts, Tetraclaenodon, Ectocion, Phenacodus and Copecion. Species comparisons and synonymies.",
+    "source_id": "CMVP-B007-R2024"
+  },
+  "c13_1": {
+    "label": "Halliday (2017)",
+    "url": "https://doi.org/10.1111/brv.12242",
+    "locator": "Discussion, Paleocene “condylarths” and family analyses. Evidence against retaining the order as a natural group.",
+    "source_id": "CMVP-B005-R3040"
+  },
+  "c14_0": {
+    "label": "Gunnell (2008)",
+    "url": "https://doi.org/10.1017/CBO9780511541438.008",
+    "locator": "Chapter 7, Indeterminate geolabidids, CP7C, citing Lillegraven et al. 1981.",
+    "source_id": "CMVP-B006-R2005"
+  },
+  "c15_0": {
+    "label": "Manz (2015)",
+    "url": "https://doi.org/10.1007/s10914-014-9284-3",
+    "locator": "Taxon sampling, diagnostic comparisons and phylogenetic discussion of Nyctitheriidae. Ordinal position qualified.",
+    "source_id": "CMVP-B006-R2014"
+  },
+  "c16_0": {
+    "label": "Gunnell (2008)",
+    "url": "https://doi.org/10.1017/CBO9780511541438.008",
+    "locator": "Chapter 7, Pontifactor and Wyonycteris, comments.",
+    "source_id": "CMVP-B006-R2005"
+  },
+  "c16_1": {
+    "label": "Manz (2015)",
+    "url": "https://doi.org/10.1007/s10914-014-9284-3",
+    "locator": "Taxon sampling, diagnostic comparisons and phylogenetic discussion of Nyctitheriidae. Ordinal position qualified.",
+    "source_id": "CMVP-B006-R2014"
+  },
+  "c17_0": {
+    "label": "Gunnell (2008)",
+    "url": "https://doi.org/10.1017/CBO9780511541438.008",
+    "locator": "Proscalopidae accounts. Oligoscalops and Proscalops both include part of Arctoryctes. Mesoscalops type species and range. Discussion of fossorial adaptations.",
+    "source_id": "CMVP-B006-R2005"
+  },
+  "c18_0": {
+    "label": "Gunnell (2008)",
+    "url": "https://doi.org/10.1017/CBO9780511541438.008",
+    "locator": "Proscalopidae accounts. Oligoscalops and Proscalops both include part of Arctoryctes. Mesoscalops type species and range. Discussion of fossorial adaptations.",
+    "source_id": "CMVP-B006-R2005"
+  },
+  "c19_0": {
+    "label": "Gunnell (2008)",
+    "url": "https://doi.org/10.1017/CBO9780511541438.008",
+    "locator": "Proscalopidae accounts. Oligoscalops and Proscalops both include part of Arctoryctes. Mesoscalops type species and range. Discussion of fossorial adaptations.",
+    "source_id": "CMVP-B006-R2005"
+  },
+  "c20_1": {
+    "label": "Repenning (1967)",
+    "url": "https://doi.org/10.3133/pp565",
+    "locator": "Limnoecinae and heterosoricine treatment, premolar morphology and dental patterns. Diagnostic framework only.",
+    "source_id": "CMVP-B001-R0033"
+  },
+  "c21_0": {
+    "label": "Hutchison (1968)",
+    "url": "https://scholarsbank.uoregon.edu/items/79c41dd9-4197-4538-a8cf-2c060251175f",
+    "locator": "Talpid historical review and systematic comparisons, including humeral material, Mystipterus, Domninoides and Scalopoides.",
+    "source_id": "CMVP-B007-R1013"
+  },
+  "c21_1": {
+    "label": "Gunnell (2008)",
+    "url": "https://doi.org/10.1017/CBO9780511541438.008",
+    "locator": "p. 104, Domninoides, included species and original combination platybrachys.",
+    "source_id": "CMVP-B006-R2005"
+  },
+  "c22_0": {
+    "label": "Mihlbachler (2021)",
+    "url": "https://palaeo-electronica.org/content/pdfs/944.pdf",
+    "locator": "Introduction, diagnostic horns versus historical genera. pp. 20–21, status of Menodus bakeri and Teleodus avus. Appendix 2, Figs A1 and A4, Nanotitanops instability.",
+    "source_id": "CMVP-B001-R0010"
+  },
+  "c23_1": {
+    "label": "Coombs (2009)",
+    "url": "https://doi.org/10.1007/s12542-009-0004-x",
+    "locator": "Table 8, astragali, M. hollandi CM 1424 holotype at Nebraska–Wyoming border, M. elatus comparative series.",
+    "source_id": "CMVP-B007-R3001"
+  },
+  "c24_1": {
+    "label": "Osborn (1918)",
+    "url": "https://www.biodiversitylibrary.org/bibliography/88103",
+    "locator": "Historical type accounts by named species. Limits of 1918 generic assignments apply.",
+    "source_id": "CMVP-B005-R1013"
+  },
+  "c24_2": {
+    "label": "Janis (2019)",
+    "url": "https://doi.org/10.3389/fevo.2019.00119",
+    "locator": "Discussion of Equinae tribes and basal gunteri, insignis affinity and the two uses of Hipparion.",
+    "source_id": "CMVP-B005-R1033"
+  },
+  "c25_1": {
+    "label": "Osborn (1918)",
+    "url": "https://www.biodiversitylibrary.org/bibliography/88103",
+    "locator": "Historical type accounts by named species. Limits of 1918 generic assignments apply.",
+    "source_id": "CMVP-B005-R1013"
+  },
+  "c25_2": {
+    "label": "Janis (2019)",
+    "url": "https://doi.org/10.3389/fevo.2019.00119",
+    "locator": "Discussion of Equinae tribes and basal gunteri, insignis affinity and the two uses of Hipparion.",
+    "source_id": "CMVP-B005-R1033"
+  },
+  "c26_0": {
+    "label": "Radinsky (1967)",
+    "url": "https://rhinoresourcecenter.com/wp-content/uploads/2011/02/1487346232.pdf",
+    "locator": "Triplopus discussion of Wood’s transfer of Prothyracodon uintense and comparison with Epitriplopus, including CM 2990 and 3242.",
+    "source_id": "CMVP-B004-R0007"
+  },
+  "c26_1": {
+    "label": "Bai (2020)",
+    "url": "https://doi.org/10.1038/s42003-020-01205-8",
+    "locator": "Figs. 7–8 and phylogeny discussion. Compare parsimony and Bayesian results. No CM determinations implied.",
+    "source_id": "CMVP-B004-R0012"
+  },
+  "c27_0": {
+    "label": "Gingerich (1991)",
+    "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/48544/ID398.pdf",
+    "locator": "Homogalax account and synonymy of H. protapirinus, including Wortman 1896, and discussion of Systemodon.",
+    "source_id": "CMVP-B004-R0023"
+  },
+  "c28_0": {
+    "label": "Prothero (1989)",
+    "url": "https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/",
+    "locator": "Chapter 16, fig. 16 genus comparisons and text on early rhinocerotines, Diceratherium, aceratheres and teleoceratines.",
+    "source_id": "CMVP-B004-R0009"
+  },
+  "c28_1": {
+    "label": "Kottkamp (2020)",
+    "url": "https://doi.org/10.36967/nrr-2278685",
+    "locator": "Fossil taxa named from specimens found within AGFO, table entries CMNH 1271 and 1572. Quarry A comparison.",
+    "source_id": "CMVP-B004-R0030"
+  },
+  "c29_0": {
+    "label": "Prothero (1989)",
+    "url": "https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/",
+    "locator": "Chapter 16, fig. 16 genus comparisons and text on early rhinocerotines, Diceratherium, aceratheres and teleoceratines.",
+    "source_id": "CMVP-B004-R0009"
+  },
+  "c29_1": {
+    "label": "Kottkamp (2020)",
+    "url": "https://doi.org/10.36967/nrr-2278685",
+    "locator": "Fossil taxa named from specimens found within AGFO, table entries CMNH 1271 and 1572. Quarry A comparison.",
+    "source_id": "CMVP-B004-R0030"
+  },
+  "c31_0": {
+    "label": "Prothero (1989)",
+    "url": "https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/",
+    "locator": "Chapter 16, fig. 16 genus comparisons and text on early rhinocerotines, Diceratherium, aceratheres and teleoceratines.",
+    "source_id": "CMVP-B004-R0009"
+  },
+  "c31_1": {
+    "label": "Kottkamp (2020)",
+    "url": "https://doi.org/10.36967/nrr-2278685",
+    "locator": "Fossil taxa named from specimens found within AGFO, table entries CMNH 1271 and 1572. Quarry A comparison.",
+    "source_id": "CMVP-B004-R0030"
+  },
+  "c35_0": {
+    "label": "Prothero (1989)",
+    "url": "https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/",
+    "locator": "Chapter 16, fig. 16 genus comparisons and text on early rhinocerotines, Diceratherium, aceratheres and teleoceratines.",
+    "source_id": "CMVP-B004-R0009"
+  },
+  "c39_0": {
+    "label": "Prothero (1989)",
+    "url": "https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/",
+    "locator": "Chapter 16, fig. 16 genus comparisons and text on early rhinocerotines, Diceratherium, aceratheres and teleoceratines.",
+    "source_id": "CMVP-B004-R0009"
+  },
+  "c39_1": {
+    "label": "Kottkamp (2020)",
+    "url": "https://doi.org/10.36967/nrr-2278685",
+    "locator": "Fossil taxa named from specimens found within AGFO, table entries CMNH 1271 and 1572. Quarry A comparison.",
+    "source_id": "CMVP-B004-R0030"
+  },
+  "c41_0": {
+    "label": "Hulbert (2010)",
+    "url": "https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/41/2017/04/bulletin-vol49no3.pdf",
+    "locator": "Abstract and review of Florida tapirs, distinction of haysii, veroensis and lundeliusi.",
+    "source_id": "CMVP-B004-R0042"
+  },
+  "c41_1": {
+    "label": "Bai (2020)",
+    "url": "https://doi.org/10.1038/s42003-020-01205-8",
+    "locator": "Figs. 7–8 and phylogeny discussion. Compare parsimony and Bayesian results. No CM determinations implied.",
+    "source_id": "CMVP-B004-R0012"
+  },
+  "c42_0": {
+    "label": "Silcox (2008)",
+    "url": "https://doi.org/10.1017/CBO9780511541438.015",
+    "locator": "Microsyopidae family diagnosis, Uintasoricinae and Microsyopinae accounts.",
+    "source_id": "CMVP-B002-R3001"
+  },
+  "c42_1": {
+    "label": "Rose (2012)",
+    "url": "https://deepblue.lib.umich.edu/handle/2027.42/89881",
+    "locator": "pp. 53–54, figs. 30–31. Comparison with Niptomomys and reservations about generic separation.",
+    "source_id": "CMVP-B002-R1026"
+  },
+  "c43_0": {
+    "label": "López-Torres (2018)",
+    "url": "https://doi.org/10.26879/756",
+    "locator": "Systematics of Walshina, fig. 5, appendix tables 1–2",
+    "source_id": "CMVP-B001-R3002"
+  },
+  "c44_0": {
+    "label": "Palkopoulou (2018)",
+    "url": "https://doi.org/10.1073/pnas.1720554115",
+    "locator": "Introduction and sampled elephantids, including woolly and Columbian mammoths. Genomic relationships, no CM assignments.",
+    "source_id": "CMVP-B007-R3037"
+  },
+  "c45_0": {
+    "label": "Mothé (2017)",
+    "url": "https://doi.org/10.1016/j.quaint.2016.08.028",
+    "locator": "Taxonomic history of the CM 11033 series and South American generic limits. Reports doubts over waringi. Recognizes Notiomastodon platensis and Cuvieronius hyodon.",
+    "source_id": "CMVP-B007-R3011"
+  },
+  "c45_1": {
+    "label": "Lucas (2008)",
+    "url": "https://www.researchgate.net/publication/281863518_Taxonomic_nomenclature_of_Cuvieronius_and_Haplomastodon_Proboscideans_from_the_Plio-Pleistocene_of_the_New_World",
+    "locator": "pp. 412–413, figs 4–6. CM 11033 extant fragments in 2007 versus historic records. Maxilla and mandible reported missing.",
+    "source_id": "CMVP-B007-R3008"
+  },
+  "c46_0": {
+    "label": "Mothé (2017)",
+    "url": "https://doi.org/10.1016/j.quaint.2016.08.028",
+    "locator": "Taxonomic history of the CM 11033 series and South American generic limits. Reports doubts over waringi. Recognizes Notiomastodon platensis and Cuvieronius hyodon.",
+    "source_id": "CMVP-B007-R3011"
+  },
+  "c46_1": {
+    "label": "Lucas (2008)",
+    "url": "https://www.researchgate.net/publication/281863518_Taxonomic_nomenclature_of_Cuvieronius_and_Haplomastodon_Proboscideans_from_the_Plio-Pleistocene_of_the_New_World",
+    "locator": "pp. 412–413, figs 4–6. CM 11033 extant fragments in 2007 versus historic records. Maxilla and mandible reported missing.",
+    "source_id": "CMVP-B007-R3008"
+  },
+  "c47_0": {
+    "label": "Meehan (2012)",
+    "url": "https://doi.org/10.4202/app.2011.0035",
+    "locator": "Skull comparison, unpublished genus Frictops and parasagittal crests.",
+    "source_id": "CMVP-B005-R2010"
+  },
+  "c48_0": {
+    "label": "Mein (1971)",
+    "url": "https://repository.naturalis.nl/pub/317434/SG1971002001.pdf",
+    "locator": "Systematic list, pp. 3–10 and accompanying generic diagnoses. Historical framework, not a global checklist.",
+    "source_id": "CMVP-B008-R2001"
+  },
+  "c49_0": {
+    "label": "Pfaff (1990)",
+    "url": "https://file.iflora.cn/fastdfs/group4/M00/00/68/wKhnsF2_Em-AdXcEATpbchIjbfg461.pdf#page=127",
+    "locator": "Pfaff, title and generic framework for Trout Cave microtines. Supports distinct historical categories in Cricetidae, no attribution of this lot to the paper.",
+    "source_id": "CMVP-B003-R0014"
+  },
+  "c50_0": {
+    "label": "Weksler (2006)",
+    "url": "https://doi.org/10.1206/0003-0082(2006)3537[1:TNGOOR]2.0.CO;2",
+    "locator": "Abstract and introduction on division of the former polyphyletic Oryzomys.",
+    "source_id": "CMVP-B008-R2005"
+  },
+  "c52_0": {
+    "label": "Mein (1971)",
+    "url": "https://repository.naturalis.nl/pub/317434/SG1971002001.pdf",
+    "locator": "Systematic list, pp. 3–10 and accompanying generic diagnoses. Historical framework, not a global checklist.",
+    "source_id": "CMVP-B008-R2001"
+  },
+  "c53_0": {
+    "label": "Mein (1971)",
+    "url": "https://repository.naturalis.nl/pub/317434/SG1971002001.pdf",
+    "locator": "Systematic list, pp. 3–10 and accompanying generic diagnoses. Historical framework, not a global checklist.",
+    "source_id": "CMVP-B008-R2001"
+  },
+  "c54_0": {
+    "label": "Hamidi (2016)",
+    "url": "https://doi.org/10.15560/12.2.1855",
+    "locator": "Title and abstract. Documents comparative spelling Paralactaga for living material only.",
+    "source_id": "CMVP-B008-R3012"
+  },
+  "c54_1": {
+    "label": "Lebedev (2013)",
+    "url": "https://doi.org/10.1111/zsc.12002",
+    "locator": "Abstract and family-level synthesis, p. 231. Three living family lineages. Extrapolation to individual fossil genera requires a separate analysis.",
+    "source_id": "CMVP-B008-R3002"
+  },
+  "c55_1": {
+    "label": "Korth (2017)",
+    "url": "https://doi.org/10.2992/007.084.0404",
+    "locator": "Publisher abstract and citation at BioOne. Taxon list and new species only. Bibliography checked against University of Montana.",
+    "source_id": "CMVP-B003-R2010"
+  },
+  "c56_0": {
+    "label": "Kimura (2020)",
+    "url": "https://doi.org/10.37520/fi.2020.012",
+    "locator": "Table 1, eomyid genera and regional comparisons. No CM determinations.",
+    "source_id": "CMVP-B003-R2029"
+  },
+  "c59_0": {
+    "label": "Connior (2011)",
+    "url": "https://doi.org/10.1644/879.1",
+    "locator": "Nomenclature and Fossil Record, including Welsh Cave, Kentucky. Review of usage rather than an identification of CM material.",
+    "source_id": "CMVP-B004-R2035"
+  },
+  "c59_1": {
+    "label": "Mammal Diversity Database",
+    "url": "https://zenodo.org/records/21654811",
+    "locator": "Species record https://www.mammaldiversity.org/taxon/1001858/ accessed 2026-12-24, accepted and original names. No fossil identification implied.",
+    "source_id": "CMVP-B001-R0015"
+  },
+  "c60_0": {
+    "label": "Álvarez-Castañeda (2025)",
+    "url": "https://www.scielo.org.mx/pdf/therya/v16n1/2007-3364-therya-16-01-41.pdf#page=1",
+    "locator": "Thomomys diagnosis, species list and comments. Megascapheus distinguished at genus level. T. talpoides retained as a complex.",
+    "source_id": "CMVP-B004-R2039"
+  },
+  "c60_2": {
+    "label": "Russell (1968)",
+    "url": "https://www.gutenberg.org/files/40282/40282-h/40282-h.htm",
+    "locator": "Geomyinae, Pleisothomomys, p. 519 and discussion of Cumberland Cave, diagnostic molar outline and composite assemblage.",
+    "source_id": "CMVP-B004-R2021"
+  },
+  "c61_0": {
+    "label": "Samuels (2023)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007967/",
+    "locator": "Tables 1, 3–4. Cupidinimus nebraskensis, including CMNH 10193 and CMNH 10170. Comparative dental and pedal measurements.",
+    "source_id": "CMVP-B004-R2005"
+  },
+  "c61_1": {
+    "label": "Flynn (2008)",
+    "url": "https://www.cambridge.org/core/books/abs/evolution-of-tertiary-mammals-of-north-america/geomorpha/2E4F5F2FD78881D7B50A6F471702C72D",
+    "locator": "Published volume index, names directed to p. 440–441. Index usage only, not proof of synonymy or identification.",
+    "source_id": "CMVP-B004-R2006"
+  },
+  "c62_0": {
+    "label": "Wilson (1936)",
+    "url": "https://thesis.caltech.edu/10496/1/Wilson_RW_1936.pdf",
+    "locator": "Historical fauna lists, agrarius in Valentine discussion and parvus at Thousand Creek. No species referral inferred for unknowns.",
+    "source_id": "CMVP-B004-R2020"
+  },
+  "c62_1": {
+    "label": "Flynn (2008)",
+    "url": "https://www.cambridge.org/core/books/abs/evolution-of-tertiary-mammals-of-north-america/geomorpha/2E4F5F2FD78881D7B50A6F471702C72D",
+    "locator": "Published volume index, names directed to p. 438–439. Index usage only, not proof of synonymy or identification.",
+    "source_id": "CMVP-B004-R2006"
+  },
+  "c64_0": {
+    "label": "Samuels (2023)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007967/",
+    "locator": "Table 1 and figs. 8–9, relationships discussion. Supports a restricted Geomyidae and separate crown Heteromyidae. Does not adjudicate these catalogue referrals.",
+    "source_id": "CMVP-B004-R2005"
+  },
+  "c65_0": {
+    "label": "Korth (2015)",
+    "url": "https://doi.org/10.2992/007.083.0102",
+    "locator": "Mookomys sp., fig. 18 and discussion of p4 characters. Genus cited as Wood 1931.",
+    "source_id": "CMVP-B004-R2033"
+  },
+  "c65_1": {
+    "label": "Lindsay (2008)",
+    "url": "https://doc.eurekamag.com/research/031/684/031684112.php",
+    "locator": "Abstract. Explicit new genus and combination Korthomys formicarum (Wood, 1935), also separates Vedder sulculus from Wilson’s species.",
+    "source_id": "CMVP-B004-R2017"
+  },
+  "c66_0": {
+    "label": "Li (2022)",
+    "url": "https://doi.org/10.3389/feart.2022.1004509",
+    "locator": "Systematic comparisons of Miospermophilus with the Junggar material, including bryanti and wyomingensis.",
+    "source_id": "CMVP-B004-R1029"
+  },
+  "c66_1": {
+    "label": "Helgen (2009)",
+    "url": "https://doi.org/10.1644/07-MAMM-A-309.1",
+    "locator": "Generic revision, diagnosis of eight genera and comparative lists of combinations. Modern species, not a key to unassigned fossils.",
+    "source_id": "CMVP-B004-R1021"
+  },
+  "tornow": {
+    "label": "Tornow (2005)",
+    "url": "https://www.academia.edu/33076255/PHYLOGENETIC_SYSTEMATICS_OF_THE_EOCENE_PRIMATE_SUPERFAMILY_OMOMYOIDEA_AN_INVESTIGATION_USING_DENTAL_AND_POSTCRANIAL_DATA",
+    "locator": "Phylogenetic systematics of the Eocene primate superfamily Omomyoidea. Doctoral dissertation, Southern Illinois University Carbondale. Appendix A, calcanei list, pp. 545–546, CM 34803."
+  }
+}

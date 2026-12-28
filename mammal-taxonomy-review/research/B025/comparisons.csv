@@ -1,0 +1,46 @@
+﻿sid,position,object,first_value,second_value
+CMVP-1271956566,0,Record,Locality,Identification or measurement
+CMVP-1271956566,1,CM 29005,"Badwater 20, Wyoming",Left lower second molar
+CMVP-1271956566,2,1978 list and table,"Badwater Creek, Wyoming","CM 29005, 2.00 × 1.85 mm"
+CMVP-1271956566,3,2018 figure 5,"Badwater Creek, Wyoming","CM 29005, left lower second molar"
+CMVP-1271956566,4,2018 appendix,"Badwater Creek, Wyoming","UCM 29005, 2.00 × 1.85 mm"
+CMVP-1271956566,5,UCM 29005,"Sand Quarry, Colorado","Mammalia, Wasatch Formation"
+CMVP-1271944429,0,Upper molar,1978 position and size (mm),2018 position and size (mm)
+CMVP-1271944429,1,CM 15799,Second · 1.20 × 1.90,First · 1.20 × 1.90
+CMVP-1271944429,2,CM 15798,First · length 1.40,Second · length 1.40
+CMVP-1271944429,3,"CM 15797, holotype",Second · 1.30 × 2.00,First · 1.30 × 2.00
+CMVP-1271944429,4,CM 15103,First · 1.40 × 2.00,Second · 1.40 × 2.00
+CMVP-1271944429,5,CM 14598,Second · 1.30 × 1.90,"Second · 1.24 × 1.81, from Robinson (1968)"
+CMVP-1271938284,0,Record,Reported material,Test
+CMVP-1271938284,1,CM 9580,"Partial skull, DP4/–M3/",Check the parts together
+CMVP-1271938284,2,"West, table 1",Third milk premolar,3.4 × 1.3 mm
+CMVP-1271938284,3,"West, table 1",Fourth milk premolar,3.0 × 2.8 mm
+CMVP-1271938284,4,"West, figure 1",Second molar emerging,Compare the space ahead of it
+CMVP-1271966020,0,Species at Pilgrim Creek,Catalogue,Korth (2017)
+CMVP-1271966020,1,Metanoiamys korthi,13 teeth,Same 13 plus CM 38682
+CMVP-1271966020,2,Adjidaumo minimus,8 teeth,Same set minus CM 38682
+CMVP-4455687229,0,Published comparison,Position,Length × width
+CMVP-4455687229,1,"CM 91654, figure 7B",Right upper first or second molar,1.56 × 1.89 mm
+CMVP-4455687229,2,"CM 38652, page 64",Upper first or second molar,1.70 × 1.89 mm
+CMVP-1271965971,0,Carnegie number,2016,2024
+CMVP-1271965971,1,CM 38674,"Metanoiamys, right milk premolar","Metanoiamys, right milk premolar"
+CMVP-1271965971,2,CM 38647,"Erinaceidae, right upper molar","Aulolithomys vexilliames, right milk premolar"
+CMVP-1271965971,3,CM 38675,"Metanoiamys, right milk premolar","Metanoiamys, right milk premolar"
+CMVP-4455687151,0,Molar,Carnegie,Korth (2017)
+CMVP-4455687151,1,CM 91674,Right upper,"Lower, no individual figure"
+CMVP-4455687151,2,CM 91677,Right upper,"Lower, no individual figure"
+CMVP-4455687151,3,CM 51746,Lower,"Lower, figure 5N"
+CMVP-4455687134,0,Molar,Carnegie,Korth (2017)
+CMVP-4455687134,1,CM 91677,Right upper,"Lower, no individual figure"
+CMVP-4455687134,2,CM 91674,Right upper,"Lower, no individual figure"
+CMVP-4455687134,3,CM 51746,Lower,"Lower, figure 5N"
+CMVP-1271931748,0,AMNH 7333,Published feature,Compare on the cast
+CMVP-1271931748,1,Front of jaw,Four incisors in Peterson’s account,Two central and two enlarged outer teeth
+CMVP-1271931748,2,Left second molar,44 × 28 mm,Check the two pieces separately
+CMVP-1271931748,3,Left third molar,46 × 27 mm,Compare wear and outline as well as size
+CMVP-1271931742,0,AMNH 12933,Published dimension,Where to compare
+CMVP-1271931742,1,Skull length,About 510 mm,Back of skull to tip of restored snout
+CMVP-1271931742,2,Width,258 mm,Across the rear of the cheek arches
+CMVP-1271931742,3,Cheek teeth,217 mm,Premolars and molars together
+CMVP-1271931742,4,Fourth premolar,34 × 48 mm,Upper tooth
+CMVP-1271931742,5,Second molar,45 × 47 mm,Upper tooth

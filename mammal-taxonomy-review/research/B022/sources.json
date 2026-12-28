@@ -1,0 +1,132 @@
+{
+  "beaver": [
+    "Beaver index",
+    "https://paleobiodb.org/data1.2/occs/list.json?base_name=Eucastor&cc=US&show=full&vocab=pbdb&limit=5000",
+    "PBDB occurrence 187278. The indexed redetermination 22589 cites Korth (2008) for Eucastor tortus at Verdigre. This quarry entry supplies no independent left or right determination."
+  ],
+  "cameltooth": [
+    "Odessa molar",
+    "https://www.isez.pan.krakow.pl/system/files/1866/10.pdf#page=6",
+    "Titov & Logvynenko (2006), p. 168, following table III. GIN 1127 preserves a damaged third lobe on the last lower molar."
+  ],
+  "catalogue": [
+    "AMNH collections search",
+    "https://www.amnh.org/research/paleontology/collections-database",
+    "The public search displayed an unavailability notice when checked. No negative inference about holdings is possible."
+  ],
+  "collections": [
+    "Avinoff, 1927",
+    "https://archive.org/download/sim_carnegie_1927-06_1_3/sim_carnegie_1927-06_1_3.pdf#page=3",
+    "Avinoff, The Childs Frick Collections, Carnegie Magazine, June 1927, p. 3. The article discusses African mammals. It supplies no fossil skull number."
+  ],
+  "correction": [
+    "Korth (2006), correction",
+    "https://rivp-paludicola.org/wp-content/uploads/2018/05/6-1-korth-2006a.pdf#page=1",
+    "Paludicola 6(1), p. 1. Korth reassigns the 2005 material from Monosaulax valentinensis to Eucastor tortus. This does not amend either Carnegie number or its side."
+  ],
+  "deer": [
+    "Heckeberg (2020)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034380/pdf/#page=19",
+    "The systematics of the Cervidae, PeerJ 8, e8114, p. 19, lower molar description following fig. 9. Two lobes on m1 and m2, three on m3, with variation in the last lobe."
+  ],
+  "fl": [
+    "Emmert & Short",
+    "https://flmnhbulletin.com/index.php/flmnh/article/download/flmnh-vol55-no8/vol55-no8/66#page=1",
+    "Three new procyonids from the Blancan of Florida, figs. 1–2. Upper P4 and M1 of USNM 73488 and UF 243697, and lower dentition for comparison."
+  ],
+  "florida": [
+    "Florida specimens",
+    "https://flmnhbulletin.com/index.php/flmnh/article/download/flmnh-vol55-no8/vol55-no8/66#page=3",
+    "Emmert & Short, Bulletin of the Florida Museum of Natural History 55(8), pp. 159–161. The holotype UF 243697, paratype UF 312851 and referred jaw UF 243837 are separate individuals or pieces. See the three descriptions under Procyon gipsoni."
+  ],
+  "gravel": [
+    "Michel (1965)",
+    "https://www.persee.fr/doc/quate_0004-5500_1965_num_2_3_1022",
+    "Boutelet gravel pit, Chelles, p. 267, description of the section north of the Paris–Lagny road. This is a separate locality name from the Maurel pit in the catalogue."
+  ],
+  "korth": [
+    "Korth, p. 177",
+    "https://www.app.pan.pl/archive/published/app53/app53-169.pdf#page=9",
+    "Korth (2008), p. 177, Material and Description. Compare the printed sides and positions of CM 18876–18878 and CM 19672. The cranium is listed as FAM 65252 then described as FAM 65257. See also the range on p. 178."
+  ],
+  "korth2010": [
+    "Korth, pp. 118–119",
+    "https://rivp-paludicola.org/wp-content/uploads/2018/05/7-4-korth-2010.pdf#page=2",
+    "Korth (2010), Blue Ash cricetids, Paludicola 7. Review of the position of the mental foramen in the diagnosis of Eumys eliensis and limits of the Blue Ash sample."
+  ],
+  "magazine": [
+    "Carnegie Magazine, 1928",
+    "https://archive.org/download/sim_carnegie_1928-04_2_1/sim_carnegie_1928-04_2_1.pdf#page=18",
+    "April 1928, vol. 2, no. 1, p. 18. The paragraph by the portrait of Childs Frick concerns a $100 gift and a subscribing membership."
+  ],
+  "matthew": [
+    "Matthew, fig. 17",
+    "https://archive.org/download/bulletin-american-museum-natural-history-50-059-210/bulletin-american-museum-natural-history-50-059-210.pdf#page=39",
+    "Matthew (1924), Third contribution to the Snake Creek fauna, pp. 96–97, fig. 17. AMNH 18253 under Tomarctus confertus. No sagittal crest, rudimentary occipital crest, arches absent. The numbers in the table on p. 96 refer to a different skull."
+  ],
+  "mdd": [
+    "Mammal names 2.5",
+    "https://zenodo.org/records/21654811",
+    "Mammal Diversity Database 2.5, Species_Syn_v2.5.csv. The file covers living and recently extinct mammals. The search included original combinations and all text columns."
+  ],
+  "original": [
+    "Matthew, fig. 1",
+    "https://archive.org/download/bulletin-american-museum-natural-history-38-183-229/bulletin-american-museum-natural-history-38-183-229.pdf#page=7",
+    "Matthew (1918), Contributions to the Snake Creek fauna, pp. 188–189. The drawing labels the type of Tephrocyon confertus as lower jaw A.M. 17203."
+  ],
+  "par": [
+    "Titov & Logvynenko (2006)",
+    "https://www.isez.pan.krakow.pl/system/files/1866/10.pdf#page=4",
+    "Early Paracamelus in Eastern Europe, figs. 2–3 and table II. GIN 1127 from Odessa, Ukraine, is a lower jaw with p4–m3 illustrated from several angles."
+  ],
+  "plate": [
+    "Korth, fig. 7",
+    "https://www.app.pan.pl/archive/published/app53/app53-169.pdf#page=10",
+    "Korth (2008), p. 178. A is a right tooth row of F:AM 65262. B is the left row of CM 18876. Both are drawn with the front toward the left."
+  ],
+  "rac": [
+    "Koomen et al. (2026)",
+    "https://doi.org/10.1002/jmor.70142",
+    "Journal of Morphology 287, e70142. Figure 1 compares right upper P4, M1 and M2 with left lower m1 and m2 in Procyon lotor. Figure 2 maps wear."
+  ],
+  "release": [
+    "Museum records",
+    "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.5",
+    "Carnegie vertebrate paleontology release 4.5, occurrence.txt, eventDate, recordedBy, preparations, otherCatalogNumbers, associatedMedia and associatedOccurrences. Compare the preserved catalogue text and higher classification in the review."
+  ],
+  "socket": [
+    "Korth (2005), p. 79",
+    "https://rivp-paludicola.org/wp-content/uploads/2025/09/5-3-korth-2005.pdf#page=1",
+    "The specimen list and locality on pp. 79–80 describe UNSM 50990 and 50991 from Stewart Quarry. Both retain p4–m2 and the socket for m3. Wear differs between them."
+  ],
+  "table": [
+    "Korth, table 2",
+    "https://www.app.pan.pl/archive/published/app53/app53-169.pdf#page=7",
+    "Korth (2008), p. 175, table 2. Eucastor tortus, five entries. The p4–m3 distance is measured along the sockets. Premolar measurements are at or near the base. Empty cells have no measurement."
+  ],
+  "teeth": [
+    "Molar comparisons",
+    "https://doi.org/10.4404/hystrix-27.2-11647",
+    "Rodriguez et al. (2016), Hystrix. Figures 2–3 and table 1, PDF p. 5. Counts sum the two species columns, each with 33 specimens. No study accuracy is assigned to either cast."
+  ],
+  "typecat": [
+    "AMNH type catalogue",
+    "https://research.amnh.org/paleontology/TypeCat/Caniform%20Carnivora.htm",
+    "Caniform Carnivora, Tephrocyon confertus, 17203. A catalogue of types cannot establish which referred skull was cast."
+  ],
+  "wa": [
+    "Wahlert (2004)",
+    "https://www.researchgate.net/publication/232670067_THE_SKULL_AND_DENTITION_OF_EUMYS_ELEGANS_FROM_THE_OLIGOCENE_OF_NORTH_DAKOTA",
+    "Wahlert (2004), Eumys elegans. In side view the front edge of the ascending part covers the back of the second molar. The small mental opening is a little in front of the first molar."
+  ],
+  "wang": [
+    "Wang et al., p. 141",
+    "https://files.core.ac.uk/download/pdf/215159347.pdf#page=142",
+    "Wang, Tedford & Taylor (1999), Bulletin of the American Museum of Natural History 243, pp. 140–141. AMNH 18253 under Microtomarctus conferta. Premaxilla missing, sockets for C1–P2, teeth P3–M2. The type is AMNH 17203."
+  ],
+  "will": [
+    "Willeumys comparison",
+    "https://doi.org/10.1206/582-12.1",
+    "Wahlert (2009), pp. 442–443 and figs. 5–6. In the Wyoming comparison jaw F:AM 97815, the ascending part hides the back of the third molar in side view. Figure 6A is reversed."
+  ]
+}

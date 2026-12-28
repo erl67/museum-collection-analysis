@@ -124,6 +124,9 @@ def compare_book(path,config,report,*,tabs=TABS):
         original=summary(previous)
         saved=summary(book)
         for addr,v in original.items():
+            if 'Atlas Links' in tabs and addr in ('B38','B40','C51'):
+                check(saved[addr][0]=={'B38':'Original links','B40':'Original GBIF links','C51':'Specimens preserves the original links. Atlas Links opens 19 records sharing 12 numbers. All records have cards.'}[addr],addr)
+                continue
             if addr not in ('C3','C52'):
                 check(saved[addr]==v,'Summary source changed '+addr)
         target={'C60':4128,'D60':66463,'D61':5084,'G56':4128,'H56':5099,

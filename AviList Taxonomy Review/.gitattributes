@@ -6,6 +6,21 @@ scripts/subspecies.tsv text eol=lf
 scripts/skins.tsv text eol=lf
 scripts/revisit.tsv text eol=lf
 scripts/deep.tsv text eol=lf
+scripts/round27.tsv text eol=lf
+research/round27.csv text eol=lf linguist-generated=true
+scripts/round29.tsv text eol=lf
+scripts/lake-county.tsv text eol=lf
+research/round29.csv text eol=lf linguist-generated=true
+scripts/round35.tsv text eol=lf
+research/round35.csv text eol=lf linguist-generated=true
+scripts/round39.tsv text eol=lf
+research/round39.csv text eol=lf linguist-generated=true
+scripts/round49.tsv text eol=lf
+research/round49.csv text eol=lf linguist-generated=true
+scripts/round61.tsv text eol=lf
+research/round61.csv text eol=lf linguist-generated=true
+flamingo.svg text eol=lf
+favicon-options/*.svg text eol=lf
 research/deep.csv text eol=lf linguist-generated=true
 research/revisit.csv text eol=lf linguist-generated=true
 research/skins.csv text eol=lf linguist-generated=true

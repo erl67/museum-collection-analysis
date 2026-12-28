@@ -1,0 +1,770 @@
+﻿identification_id,opinion_id,original_name,qualifier,proposed_name,reason,specimen_count,multiple_ranks,level,before_value,proposed_value
+CMI-9a63164695dec6ab2970,CMVP-B001-O0013,Diplacodon elatum,,Diplacodon elatus,Normalize specific ending only,1,0,Species,elatum,elatus
+CMI-c759685b4260e28881b8,CMVP-B001-O0014,Heterotitanops parvus,,Metarhinus,Publish genus only in the proposed interpretation,1,1,Genus,Heterotitanops,Metarhinus
+CMI-c759685b4260e28881b8,CMVP-B001-O0014,Heterotitanops parvus,,Metarhinus,Publish genus only in the proposed interpretation,1,1,Species,parvus,Leave open
+CMI-da1baf754afa79b04b1d,CMVP-B001-O0018,Sthenodectes priscus,,Sthenodectes incisivum,Species synonymy via explicit referral,1,0,Species,priscus,incisivum
+CMI-6d74f69b39dd164aff71,CMVP-B001-O0020,Telmatherium uintensis,,Metatelmatherium ultimum,Generic transfer and species synonymy,1,1,Genus,Telmatherium,Metatelmatherium
+CMI-6d74f69b39dd164aff71,CMVP-B001-O0020,Telmatherium uintensis,,Metatelmatherium ultimum,Generic transfer and species synonymy,1,1,Species,uintensis,ultimum
+CMI-900e430eafa2d46b67da,CMVP-B001-O0021,Telmatherium ultimus,,Metatelmatherium ultimum,Generic reassignment and spelling normalization,1,1,Genus,Telmatherium,Metatelmatherium
+CMI-900e430eafa2d46b67da,CMVP-B001-O0021,Telmatherium ultimus,,Metatelmatherium ultimum,Generic reassignment and spelling normalization,1,1,Species,ultimus,ultimum
+CMI-0d676c1061b47af49a9b,CMVP-B001-O0024,Telmatherium cultridens,,Telmatherium validus,Apply synonym at name level,1,0,Species,cultridens,validus
+CMI-fafa359d05145523e3db,CMVP-B001-O0041,Sphenocoelus heterodon,,Sphenocoelus intermedius,Proposed name for the type skull,1,0,Species,heterodon,intermedius
+CMI-7ef5680bc5ab4d2640f3,CMVP-B001-O0053,Synaptomys borealis,,Mictomys borealis,Recognize Mictomys at genus rank,170,0,Genus,Synaptomys,Mictomys
+CMI-006fc780b1f8459e5ff6,CMVP-B001-O0065,Synaptomys kansasensis,,Mictomys kansasensis,Raise Mictomys to genus,1,0,Genus,Synaptomys,Mictomys
+CMI-746e6f9ca2ad4656e2e5,CMVP-B001-O0071,Sorex frankstounensis,,Sorex cinereus,Follow type-based synonymy at species rank | Insectivora to Eulipotyphla,1,1,Order,Insectivora,Eulipotyphla
+CMI-746e6f9ca2ad4656e2e5,CMVP-B001-O0071,Sorex frankstounensis,,Sorex cinereus,Follow type-based synonymy at species rank | Insectivora to Eulipotyphla,1,1,Species,frankstounensis,cinereus
+CMI-bc8254a643ba0588ad05,CMVP-B001-O0078,Sorex arcticus,,Sorex arcticus,"Retain species, modernize order | Insectivora to Eulipotyphla",49,0,Order,Insectivora,Eulipotyphla
+CMI-877473f5cd02815db268,CMVP-B001-O0080,Sorex fumeus,,Sorex fumeus,Correct author initials relative to GBIF | Insectivora to Eulipotyphla,49,0,Order,Insectivora,Eulipotyphla
+CMI-5b94bc5b4542539efcb9,CMVP-B001-O0082,Sorex gaspensis,,Sorex dispar,Include gaspensis within dispar | Insectivora to Eulipotyphla,9,1,Order,Insectivora,Eulipotyphla
+CMI-5b94bc5b4542539efcb9,CMVP-B001-O0082,Sorex gaspensis,,Sorex dispar,Include gaspensis within dispar | Insectivora to Eulipotyphla,9,1,Species,gaspensis,dispar
+CMI-9ef61ad2faaee2073a69,CMVP-B001-O0083,Sorex dispar,,Sorex dispar,Retain species under broader limits | Insectivora to Eulipotyphla,10,0,Order,Insectivora,Eulipotyphla
+CMI-52fb40577252d7875169,CMVP-B001-O0085,Sorex hoyi,,Sorex hoyi,Reconcile MICROSOREX with Sorex | Insectivora to Eulipotyphla,70,0,Order,Insectivora,Eulipotyphla
+CMI-52b49d027764897fbf62,CMVP-B001-O0087,Sorex,sp.,Sorex,Reconcile MICROSOREX at genus rank | Insectivora to Eulipotyphla,2,0,Order,Insectivora,Eulipotyphla
+CMI-e23a2610a7ddb5a6cc21,CMVP-B001-O0089,Sorex,sp.,Sorex,Retain genus and sp. | Insectivora to Eulipotyphla,34,0,Order,Insectivora,Eulipotyphla
+CMI-e6ea2413d254f22dcb51,CMVP-B001-O0093,Sorex araneus,,Sorex araneus,"Retain name, update order | Insectivora to Eulipotyphla",1,0,Order,Insectivora,Eulipotyphla
+CMI-e1c4b3dac201cac7e006,CMVP-B001-O0094,Sorex minutus,,Sorex minutus,"Retain name, update order | Insectivora to Eulipotyphla",1,0,Order,Insectivora,Eulipotyphla
+CMI-1c5f75166082b35900c8,CMVP-B001-O0095,Sorex savini,,Sorex savini,"Retain name, update order | Insectivora to Eulipotyphla",1,0,Order,Insectivora,Eulipotyphla
+CMI-3d3dfb5dc8b906795d16,CMVP-B001-O0097,Sorex grivensis,,Miosorex grivensis,Recombine and reject GBIF epithet match | Insectivora to Eulipotyphla,1,1,Genus,Sorex,Miosorex
+CMI-3d3dfb5dc8b906795d16,CMVP-B001-O0097,Sorex grivensis,,Miosorex grivensis,Recombine and reject GBIF epithet match | Insectivora to Eulipotyphla,1,1,Order,Insectivora,Eulipotyphla
+CMI-924a0c351665314eed97,CMVP-B001-O0098,Sorex dehmi,,Lartetium dehmi,Apply subsequent genus placement | Insectivora to Eulipotyphla,1,1,Genus,Sorex,Lartetium
+CMI-924a0c351665314eed97,CMVP-B001-O0098,Sorex dehmi,,Lartetium dehmi,Apply subsequent genus placement | Insectivora to Eulipotyphla,1,1,Order,Insectivora,Eulipotyphla
+CMI-fc994f05a2985c67c5a6,CMVP-B001-O1006,Canis dirus,,Aenocyon dirus,Generic recombination of recorded name,37,0,Genus,Canis,Aenocyon
+CMI-46a47602095c54c686f3,CMVP-B001-O1011,Canis indianensis,,Aenocyon dirus,Junior synonym and recombination,1,1,Genus,Canis,Aenocyon
+CMI-46a47602095c54c686f3,CMVP-B001-O1011,Canis indianensis,,Aenocyon dirus,Junior synonym and recombination,1,1,Species,indianensis,dirus
+CMI-558c1d3a018be3231940,CMVP-B001-O1020,Canis lantrans,,Canis latrans,Correct apparent transcription error,1,0,Species,lantrans,latrans
+CMI-78c06060f0338281fb38,CMVP-B001-O1044,Aelurodon brachygnathus,,Euoplocyon brachygnathus,Recombine from Aelurodon,1,0,Genus,Aelurodon,Euoplocyon
+CMI-a3d7a8485233b43a1aad,CMVP-B001-O1046,Canidae,,Delotrochanter petersoni,Recover type species name and correct family,1,1,Family,Canidae,Amphicyonidae
+CMI-a3d7a8485233b43a1aad,CMVP-B001-O1046,Canidae,,Delotrochanter petersoni,Recover type species name and correct family,1,1,Genus,Unspecified,Delotrochanter
+CMI-a3d7a8485233b43a1aad,CMVP-B001-O1046,Canidae,,Delotrochanter petersoni,Recover type species name and correct family,1,1,Species,Unspecified,petersoni
+CMI-a232466a2e723065e8ac,CMVP-B001-O1049,Nothocyon annectens,,Phlaocyon annectens,Transfer Nothocyon to Phlaocyon,1,0,Genus,Nothocyon,Phlaocyon
+CMI-82caede3e2db5c5aedca,CMVP-B001-O1050,Phlaocyon willistoni,,Phlaocyon annectens,Apply subjective synonymy and change family,1,1,Family,Procyonidae,Canidae
+CMI-82caede3e2db5c5aedca,CMVP-B001-O1050,Phlaocyon willistoni,,Phlaocyon annectens,Apply subjective synonymy and change family,1,1,Species,willistoni,annectens
+CMI-5ab1995d80e1c6d5a604,CMVP-B001-O2002,Promerycochoerus vantasselensis,,Promerycochoerus carrikeri,Subjective synonymy,5,0,Species,vantasselensis,carrikeri
+CMI-ec5dff26480001a14b52,CMVP-B001-O2004,Promerycochoerus grandis,,Megoreodon grandis,Genus transfer,2,0,Genus,Promerycochoerus,Megoreodon
+CMI-a119cd1659023c922cbc,CMVP-B001-O2006,Promerycochoerus hatcheri,,Desmatochoerus hatcheri,Genus transfer,1,0,Genus,Promerycochoerus,Desmatochoerus
+CMI-902a5506322456943b18,CMVP-B001-O2008,Promerycochoerus hollandi,,Megoreodon grandis,Subjective synonymy,4,1,Genus,Promerycochoerus,Megoreodon
+CMI-902a5506322456943b18,CMVP-B001-O2008,Promerycochoerus hollandi,,Megoreodon grandis,Subjective synonymy,4,1,Species,hollandi,grandis
+CMI-04f006787b9645239e15,CMVP-B001-O2012,Promerycochoerus minor,,Mesoreodon minor,Genus transfer,1,0,Genus,Promerycochoerus,Mesoreodon
+CMI-69279877f1e1d5456b14,CMVP-B001-O2014,Mesoreodon latidens,,Hypsiops latidens,Genus transfer,2,0,Genus,Mesoreodon,Hypsiops
+CMI-ff6f1789976f8f925d6e,CMVP-B001-O2015,Mesoreodon megalodon,,Desmatochoerus megalodon,Genus transfer,7,0,Genus,Mesoreodon,Desmatochoerus
+CMI-0da829e3d5eb0122fac2,CMVP-B001-O2016,Merychyus harrisonensis,,Paramerychyus harrisonensis,Genus transfer,1,0,Genus,Merychyus,Paramerychyus
+CMI-d160346c63e9a6edd69b,CMVP-B001-O2017,Merychyus arenarum minimus,,Merychyus minimus,Elevation from subspecies,10,1,Species,arenarum,minimus
+CMI-d160346c63e9a6edd69b,CMVP-B001-O2017,Merychyus arenarum minimus,,Merychyus minimus,Elevation from subspecies,10,1,Subspecies,minimus,No separate subspecies
+CMI-d42ae27f7bf2ec7f5289,CMVP-B001-O2019,Brachycrus altiramus,,Brachycrus laticeps,Subjective synonymy,1,0,Species,altiramus,laticeps
+CMI-820b8962c77a024e960c,CMVP-B001-O2021,Merycochoerus elrodi,,Brachycrus laticeps,Subjective synonymy,1,1,Genus,Merycochoerus,Brachycrus
+CMI-820b8962c77a024e960c,CMVP-B001-O2021,Merycochoerus elrodi,,Brachycrus laticeps,Subjective synonymy,1,1,Species,elrodi,laticeps
+CMI-56e3754c2ea3640dd122,CMVP-B001-O2028,Ticholeptus bannackensis,,Submerycochoerus bannackensis,Genus transfer,2,0,Genus,Ticholeptus,Submerycochoerus
+CMI-4dc418e7d6f27a2d4da0,CMVP-B001-O2029,Ticholeptus breviceps,,Hypsiops brachymelis,Subjective synonymy,1,1,Genus,Ticholeptus,Hypsiops
+CMI-4dc418e7d6f27a2d4da0,CMVP-B001-O2029,Ticholeptus breviceps,,Hypsiops brachymelis,Subjective synonymy,1,1,Species,breviceps,brachymelis
+CMI-be7a9ed88f70edc6975a,CMVP-B001-O2031,Ticholeptus paludicola,,Ticholeptus zygomaticus,Subjective synonymy,1,0,Species,paludicola,zygomaticus
+CMI-75f14a2d2fe1a9919198,CMVP-B001-O2033,Ticholeptus smithi,,Ticholeptus zygomaticus,Subjective synonymy,1,0,Species,smithi,zygomaticus
+CMI-a4d1521405326089e929,CMVP-B001-O2043,Oreonetes anceps douglassi,,Oreonetes douglassi,Elevation from subspecies,1,1,Species,anceps,douglassi
+CMI-a4d1521405326089e929,CMVP-B001-O2043,Oreonetes anceps douglassi,,Oreonetes douglassi,Elevation from subspecies,1,1,Subspecies,douglassi,No separate subspecies
+CMI-251e22b74f2814592ef0,CMVP-B001-O2049,Eporeodon montanus,,Mesoreodon chelonyx,Subjective synonymy,2,1,Genus,Eporeodon,Mesoreodon
+CMI-251e22b74f2814592ef0,CMVP-B001-O2049,Eporeodon montanus,,Mesoreodon chelonyx,Subjective synonymy,2,1,Species,montanus,chelonyx
+CMI-29ba9bfc166554e8e6a5,CMVP-B001-O2051,Merycoidodon macrorhinus,,Merycoidodon culbertsoni,Subjective synonymy,1,0,Species,macrorhinus,culbertsoni
+CMI-32be98ea107c8cbcd05c,CMVP-B001-O2060,Merychyus arenarum idahoensis,,Merychyus arenarum,Subspecies synonymy,2,0,Subspecies,idahoensis,No separate subspecies
+CMI-7fda1bbd480e5662bafd,CMVP-B001-O2064,Merychyus medius,,Ustatochoerus medius,Genus transfer,1,0,Genus,Merychyus,Ustatochoerus
+CMI-c89eeb8bbc502ef0584d,CMVP-B001-O2065,Mesoreodon cheeki,,Mesoreodon minor,Subjective synonymy,4,0,Species,cheeki,minor
+CMI-5f77d979408528bb0b16,CMVP-B001-O2079,Leptauchenia nitida,,Sespia nitida,Genus transfer,1,0,Genus,Leptauchenia,Sespia
+CMI-556b47e60a9adb03398c,CMVP-B001-O2116,Merycoidodon gracilis,,Miniochoerus gracilis,Genus transfer,54,0,Genus,Merycoidodon,Miniochoerus
+CMI-9767bead9d673708d852,CMVP-B001-O3013,Teilhardina americana,,Bownomomys americanus,Genus transfer and gender agreement,1,1,Genus,Teilhardina,Bownomomys
+CMI-9767bead9d673708d852,CMVP-B001-O3013,Teilhardina americana,,Bownomomys americanus,Genus transfer and gender agreement,1,1,Species,americana,americanus
+CMI-91e7d97a2fae710015ac,CMVP-B001-O3058,Tetonius ambiguus,,Pseudotetonius ambiguus,Transfer to Pseudotetonius,4,0,Genus,Tetonius,Pseudotetonius
+CMI-dd5ae29c7202be4fa329,CMVP-B001-O3074,Omomys vespertinus,,Steinius vespertinus,Apply generic reassignment,2,0,Genus,Omomys,Steinius
+CMI-efdeb4d8cd97c9b96cb0,CMVP-B001-O3076,Omomys minutus,,Loveina minuta,Generic transfer and gender agreement,1,1,Genus,Omomys,Loveina
+CMI-efdeb4d8cd97c9b96cb0,CMVP-B001-O3076,Omomys minutus,,Loveina minuta,Generic transfer and gender agreement,1,1,Species,minutus,minuta
+CMI-1b608714a945495ddd2c,CMVP-B001-O3081,Anaptomorphus wortmani,,Anaptomorphus aemulus,Apply broader species treatment,2,0,Species,wortmani,aemulus
+CMI-4f0e6ec448c00ef1392b,CMVP-B001-O3083,Phenacolemur mcgrewi,,Walshina mcgrewi,Transfer genus and family,4,1,Family,Paromomyidae,Omomyidae
+CMI-4f0e6ec448c00ef1392b,CMVP-B001-O3083,Phenacolemur mcgrewi,,Walshina mcgrewi,Transfer genus and family,4,1,Genus,Phenacolemur,Walshina
+CMI-ce7a548b78cbacc4d8ab,CMVP-B001-O3085,Phenacolemur shifrae,,Walshina shifrae,"Transfer genus and family, audit preparations",3,1,Family,Paromomyidae,Omomyidae
+CMI-ce7a548b78cbacc4d8ab,CMVP-B001-O3085,Phenacolemur shifrae,,Walshina shifrae,"Transfer genus and family, audit preparations",3,1,Genus,Phenacolemur,Walshina
+CMI-3deebe8d5740c0def53b,CMVP-B001-O3105,Hoanghonius stehlini,,Hoanghonius stehlini,Transfer family,1,0,Family,Omomyidae,Sivaladapidae
+CMI-3dd14a87abc2087215b6,CMVP-B001-O3107,Lushius qinlinensis,,Lushius qinlinensis,Transfer family with cast check,1,0,Family,Omomyidae,Sivaladapidae
+CMI-d39f6bb5876cafb5ba72,CMVP-B001-O3110,Ekmowechashala philotau,,Ekgmowechashala philotau,Correct recorded spelling and revise family,1,1,Family,Omomyidae,Ekgmowechashalidae
+CMI-d39f6bb5876cafb5ba72,CMVP-B001-O3110,Ekmowechashala philotau,,Ekgmowechashala philotau,Correct recorded spelling and revise family,1,1,Genus,Ekmowechashala,Ekgmowechashala
+CMI-54daf7d06950b333d723,CMVP-B002-O0007,Janimus rhinophilus,,Janimus rhinophilus,Transfer to Eutypomyidae,1,0,Family,Ischyromyidae,Eutypomyidae
+CMI-7b30be94b225d930e0ff,CMVP-B002-O0008,Janimus,sp.,Janimus,"Transfer to Eutypomyidae, retain sp.",1,0,Family,Ischyromyidae,Eutypomyidae
+CMI-645348e12d04929bad66,CMVP-B002-O0013,Leptotomus kayi,,Mytonomys robustus,Apply species synonymy and generic revision,3,1,Genus,Leptotomus,Mytonomys
+CMI-645348e12d04929bad66,CMVP-B002-O0013,Leptotomus kayi,,Mytonomys robustus,Apply species synonymy and generic revision,3,1,Species,kayi,robustus
+CMI-53f05f161cdccbaa329d,CMVP-B002-O0015,Microparamys reginensis,,Knightomys reginensis,Transfer genus and family,2,1,Family,Ischyromyidae,Sciuravidae
+CMI-53f05f161cdccbaa329d,CMVP-B002-O0015,Microparamys reginensis,,Knightomys reginensis,Transfer genus and family,2,1,Genus,Microparamys,Knightomys
+CMI-a22e1a3f66a50b36fe8c,CMVP-B002-O0027,Pseudotomus gidleyi,,Reithroparamys sciuroides,Correct genus and flag proposed species synonymy,1,1,Genus,Pseudotomus,Reithroparamys
+CMI-a22e1a3f66a50b36fe8c,CMVP-B002-O0027,Pseudotomus gidleyi,,Reithroparamys sciuroides,Correct genus and flag proposed species synonymy,1,1,Species,gidleyi,sciuroides
+CMI-2459537a743acd31c307,CMVP-B002-O0044,Paramys francesi,,Acritoparamys francesi,Transfer type species to Acritoparamys,4,0,Genus,Paramys,Acritoparamys
+CMI-4df9af57735664172be1,CMVP-B002-O0049,Paramys copei bicuspis,,Paramys copei,Subsume historical subspecies,1,0,Subspecies,bicuspis,No separate subspecies
+CMI-8ab4856fdd984c0a0bc2,CMVP-B002-O0058,Paramys excavatus taurus,,Paramys taurus,Species rank for former subspecies,1,1,Species,excavatus,taurus
+CMI-8ab4856fdd984c0a0bc2,CMVP-B002-O0058,Paramys excavatus taurus,,Paramys taurus,Species rank for former subspecies,1,1,Subspecies,taurus,No separate subspecies
+CMI-075ebdc2ece3d7e02763,CMVP-B002-O0073,Leptotomus bridgerensis,,Uintaparamys bridgerensis,Apply replacement genus to documented combination,6,0,Genus,Leptotomus,Uintaparamys
+CMI-8884cf2eaba6f42ef098,CMVP-B002-O0074,Leptotomus leptodus,,Uintaparamys leptodus,Apply replacement genus to documented combination,26,0,Genus,Leptotomus,Uintaparamys
+CMI-53b383c5d3950b97def0,CMVP-B002-O0075,Leptotomus parvus,,Uintaparamys parvus,Apply replacement genus to documented combination,10,0,Genus,Leptotomus,Uintaparamys
+CMI-fa5b0b6cd3656a66ba68,CMVP-B002-O0078,Leptotomus burkei,,Mytonomys burkei,Revise combination,2,0,Genus,Leptotomus,Mytonomys
+CMI-e6531a9dfd0fbd1ca344,CMVP-B002-O0087,Tapomys leptodus,,Uintaparamys leptodus,Use separate replacement genus consistent with higher label,1,0,Genus,Tapomys,Uintaparamys
+CMI-8bd782c72ac7c4ef75aa,CMVP-B002-O0101,Microparamys hunteri,,Microparamys hunterae,Correct probable misspelling hunteri,1,0,Species,hunteri,hunterae
+CMI-e12a8a5405aa4fba6559,CMVP-B002-O0109,Downsimus,sp.,Downsimus,Transfer to Aplodontidae sensu Korth,5,0,Family,Ischyromyidae,Aplodontidae
+CMI-756eb820f5b6332ccd9a,CMVP-B002-O0111,Downsimus chadwicki,,Downsimus chadwicki,Transfer to Aplodontidae sensu Korth,1,0,Family,Ischyromyidae,Aplodontidae
+CMI-174cc29f6a5c467debf4,CMVP-B002-O0114,Reithrodontomys megalotis,,Reithrodontomys megalotis,Correct family of harvest mouse,1,0,Family,Ischyromyidae,Cricetidae
+CMI-82fc6d8369004bafe50d,CMVP-B002-O0115,Reithrodontomys montanus cf,,Reithrodontomys,"Correct family, retain cf. montanus",1,0,Family,Ischyromyidae,Cricetidae
+CMI-3565a6a7fca8c4e4a4d0,CMVP-B002-O1002,Miacis robustus,,Tapocyon robustus,Move robustus from Miacis to Tapocyon,1,0,Genus,Miacis,Tapocyon
+CMI-1f411e0a57302ac08e29,CMVP-B002-O1019,Miacis scotti,,Miocyon scotti,Apply Miocyon to scotti,2,0,Genus,Miacis,Miocyon
+CMI-1e1b939af97b8a863e7a,CMVP-B002-O1029,Miacis washakius,,Neovulpavus washakius,Restore Neovulpavus,1,0,Genus,Miacis,Neovulpavus
+CMI-1a6a3f520c1e87575d38,CMVP-B002-O1060,Pappictidops orientalis,,Pappictidops orientalis,Transfer from traditional Miacidae to Viverravidae,2,0,Family,Miacidae,Viverravidae
+CMI-cb1b6f880e9db29fac53,CMVP-B002-O1063,Protictis paralus,,Protictis paralus,Place Protictis in Viverravidae,3,0,Family,Miacidae,Viverravidae
+CMI-92423702d0d4b349f3a1,CMVP-B002-O1064,Protictis schaffi,,Viverravus schaffi,Prefer distinct schaffi in Viverravus,3,1,Family,Miacidae,Viverravidae
+CMI-92423702d0d4b349f3a1,CMVP-B002-O1064,Protictis schaffi,,Viverravus schaffi,Prefer distinct schaffi in Viverravus,3,1,Genus,Protictis,Viverravus
+CMI-1498de3801fb547a2f91,CMVP-B002-O1085,Viverravus acutus,,Viverravus acutus,Transfer the named species to Viverravidae,2,0,Family,Miacidae,Viverravidae
+CMI-c7e57ffa7a637f6bd800,CMVP-B002-O1100,Dinictis cyclops,,Dinictis felina,Map cyclops to felina,1,0,Species,cyclops,felina
+CMI-dea83253616b5a6e8585,CMVP-B002-O1108,Parictis dakotensis,,Subparictis dakotensis,Adopt Subparictis in Subparictidae for the name,1,1,Family,Amphicynodontidae,Subparictidae
+CMI-dea83253616b5a6e8585,CMVP-B002-O1108,Parictis dakotensis,,Subparictis dakotensis,Adopt Subparictis in Subparictidae for the name,1,1,Genus,Parictis,Subparictis
+CMI-58aa460a68e031f7948c,CMVP-B002-O2005,Diplobunops uintensis,,Diplobunops matthewi,Follow comparative skull revision,1,0,Species,uintensis,matthewi
+CMI-831a6dfa79323b01ae3f,CMVP-B002-O2007,Diplobunops ultimus,,Diplobunops matthewi,Follow comparative skull revision,1,0,Species,ultimus,matthewi
+CMI-2a2280cc0ff63980a795,CMVP-B002-O2025,Protoreodon tardus,,Protoreodon pumilus,Include tardus in pumilus,1,0,Species,tardus,pumilus
+CMI-c7f4e6226d3779463f7d,CMVP-B002-O2065,Protomeryx cederensis,,Paralabis cedrensis,Correct cederensis to cedrensis and transfer,1,1,Genus,Protomeryx,Paralabis
+CMI-c7f4e6226d3779463f7d,CMVP-B002-O2065,Protomeryx cederensis,,Paralabis cedrensis,Correct cederensis to cedrensis and transfer,1,1,Species,cederensis,cedrensis
+CMI-d6f242ca073cee413b76,CMVP-B002-O2068,Oxydactylus brachyodontus,,Tanymykter brachyodontus,Adopt recombination subject to type verification,1,0,Genus,Oxydactylus,Tanymykter
+CMI-9e3bc31a90617e68994b,CMVP-B002-O2070,Oxydactylus longirostris,,Tanymykter longirostris,Transfer to Tanymykter,1,0,Genus,Oxydactylus,Tanymykter
+CMI-7f15fb575981fe8fe847,CMVP-B002-O2096,Hemiauchenia macrocephalus,,Hemiauchenia macrocephala,Use feminine ending in Hemiauchenia,1,0,Species,macrocephalus,macrocephala
+CMI-57be495c1b3e22a9fb0a,CMVP-B002-O3005,Picrodus,sp.,Picrodus,Withhold traditional order and retain sp.,10,0,Order,Primates,Leave open
+CMI-0b46ebeda4a43f86e964,CMVP-B002-O3026,Carpocristes rosei,,Carpodaptes rosei,Generic transfer,2,0,Genus,Carpocristes,Carpodaptes
+CMI-f92e1d0d9e0b4e86e6d3,CMVP-B002-O3038,Alveojunctus minutus,,Alveojunctus minutus,Family reassignment to Picromomyidae,1,0,Family,Microsyopidae,Picromomyidae
+CMI-f2214d563aff2e4259de,CMVP-B002-O3046,Microsyops alfi,,Microsyops angustidens,Subjective synonymy,65,0,Species,alfi,angustidens
+CMI-4560f94e40ba1fb4bd2c,CMVP-B002-O3052,Microsyops lundeliusi,,Megadelphus lundeliusi,Generic transfer,3,0,Genus,Microsyops,Megadelphus
+CMI-c6ce5080743b85d932d2,CMVP-B002-O3054,Microsyops wilsoni,,Arctodontomys wilsoni,Generic transfer,2,0,Genus,Microsyops,Arctodontomys
+CMI-e215e4d37afa4adf2cd8,CMVP-B002-O3103,Micromomys,sp.,Micromomys,"Transfer to Micromomyidae, retain sp.",1,0,Family,Paromomyidae,Micromomyidae
+CMI-465ee20a150fcf91e403,CMVP-B002-O3106,Navajovius kohlhaasae,,Navajovius kohlhaasae,Transfer to Microsyopidae,2,0,Family,Paromomyidae,Microsyopidae
+CMI-cf8bfc7ccb393a8a212d,CMVP-B002-O3116,Phenacolemur frugivorus,,Ignacius frugivorus,Restore original genus,35,0,Genus,Phenacolemur,Ignacius
+CMI-272345de39337f48ef93,CMVP-B002-O3126,Purgatorius,sp.,Purgatorius,Transfer to Purgatoriidae and preserve sp.,1,0,Family,Paromomyidae,Purgatoriidae
+CMI-5fadbcc502b07b827eb4,CMVP-B003-O0025,Pseudomeriones pythagorasi,,Pseudomeriones pythagorasi,Family placement in Muridae,7,0,Family,Cricetidae,Muridae
+CMI-5a919f8deed816c5440e,CMVP-B003-O0026,Pseudomeriones abbreviatus,,Pseudomeriones abbreviatus,Family placement in Muridae,2,0,Family,Cricetidae,Muridae
+CMI-0db74743493857947779,CMVP-B003-O0037,Eumys exiguus,,Scottimus exiguus,Revise combination,1,0,Genus,Eumys,Scottimus
+CMI-e803938e4411f8eed67d,CMVP-B003-O0045,Scottimus viduus,,Willeumys viduus,Revise combination,32,0,Genus,Scottimus,Willeumys
+CMI-56b0a5aecea1eb5ba4bb,CMVP-B003-O0057,Copemys esmeraldensis,,Honeymys esmeraldensis,Revise combination,1,0,Genus,Copemys,Honeymys
+CMI-7fe62b6d0a90ae3f2c3a,CMVP-B003-O0065,Copemys shotwelli,,Tregomys shotwelli,Revise combination,1,0,Genus,Copemys,Tregomys
+CMI-e8d453cf91ae24de392b,CMVP-B003-O0118,Microtus nivalis,,Chionomys nivalis,Update genus of recorded name,1,0,Genus,Microtus,Chionomys
+CMI-04232b091bf1b722a22d,CMVP-B003-O0122,Microtus oeconomus,,Alexandromys oeconomus,Update genus of recorded name,3,0,Genus,Microtus,Alexandromys
+CMI-311976b90da81efd7fb0,CMVP-B003-O0140,Lagurus curtatus,,Lemmiscus curtatus,Update genus of recorded name,2,0,Genus,Lagurus,Lemmiscus
+CMI-7b2b3f545edf6fb7110b,CMVP-B003-O0152,Myodes,sp.,Clethrionomys,Generic name for red-backed voles,13,0,Genus,Myodes,Clethrionomys
+CMI-0e88d5a63cfb9d57f754,CMVP-B003-O0156,Myodes gapperi cf,,Clethrionomys,"Revise genus, retain cf. gapperi",25,0,Genus,Myodes,Clethrionomys
+CMI-a967d4bb0375dc190df4,CMVP-B003-O0157,Myodes glareolus,,Clethrionomys glareolus,Update genus of recorded name,3,0,Genus,Myodes,Clethrionomys
+CMI-3b928ddf8d742deb6ed5,CMVP-B003-O0193,Neotoma spelaeus,,Neotoma spelaea,Align combination and epithet with specialist usage,2,0,Species,spelaeus,spelaea
+CMI-44ab6e36ea9263db813c,CMVP-B003-O1009,Pseudocylindrodon medius,,Dolocylindrodon medius,Update combination,27,0,Genus,Pseudocylindrodon,Dolocylindrodon
+CMI-5775cedef200f8ab7105,CMVP-B003-O1034,Ardynomys chihi,,Ardynomys olseni,Apply published subjective synonymy,1,0,Species,chihi,olseni
+CMI-7e4af79b5aa1e417fb14,CMVP-B003-O1069,Dawsonomys minor,,Knightomys minor,Transfer species and update family,2,1,Family,Cylindrodontidae,Sciuravidae
+CMI-7e4af79b5aa1e417fb14,CMVP-B003-O1069,Dawsonomys minor,,Knightomys minor,Transfer species and update family,2,1,Genus,Dawsonomys,Knightomys
+CMI-68c17d67c5e529d36750,CMVP-B003-O1070,Dawsonomys woodi,,Dawsonomys woodi,Family placement,1,0,Family,Cylindrodontidae,Sciuravidae
+CMI-59593f4e588e792ceb7a,CMVP-B003-O1080,Paulamys guanajuatoensis,,Floresomys guanajuatoensis,Correct application of homonymous generic name,1,0,Genus,Paulamys,Floresomys
+CMI-4ca92093f86aa2a9f2db,CMVP-B003-O1103,Taxymys cuspidatus,,Knightomys cuspidatus,Update combination,1,0,Genus,Taxymys,Knightomys
+CMI-863fe8145ceebd8037a6,CMVP-B003-O1108,Mysops kalicola,,Mattimys kalicola,Update combination,1,1,Family,Cylindrodontidae,Leave open
+CMI-863fe8145ceebd8037a6,CMVP-B003-O1108,Mysops kalicola,,Mattimys kalicola,Update combination,1,1,Genus,Mysops,Mattimys
+CMI-e7910691eb3abde7610c,CMVP-B003-O2015,Paradjidaumo hypsodus,,Paradjidaumo trilophus,Adopt species synonymy,72,0,Species,hypsodus,trilophus
+CMI-c9e24194ee01e7566e78,CMVP-B003-O2017,Paradjidaumo minor,,Paradjidaumo trilophus,Adopt species synonymy,63,0,Species,minor,trilophus
+CMI-bcb6a2dc607032facd9f,CMVP-B003-O2019,Yoderimys burkei,,Zemiodontomys burkei,Revise combination,1,0,Genus,Yoderimys,Zemiodontomys
+CMI-935d3cfe09a93b1fda72,CMVP-B003-O2025,Adjidaumo douglassi,,Pseudadjidaumo douglassi,Apply narrower generic concept,8,0,Genus,Adjidaumo,Pseudadjidaumo
+CMI-8da0ceaa91f80122647c,CMVP-B003-O2027,Leptodontomys douglassi,,Pseudadjidaumo douglassi,Apply narrower generic concept,16,0,Genus,Leptodontomys,Pseudadjidaumo
+CMI-3eff3a9002b714427058,CMVP-B003-O2029,Leptodontomys douglassi cf,,Pseudadjidaumo,"Revise comparison genus, keep cf.",1,0,Genus,Leptodontomys,Pseudadjidaumo
+CMI-9b102de0411a09c1afa8,CMVP-B003-O2031,Adjidaumo quartzi,,Pseudadjidaumo quartzi,Apply narrower generic concept,5,0,Genus,Adjidaumo,Pseudadjidaumo
+CMI-d487a3e7509f37cc4cc2,CMVP-B003-O2033,Leptodontomys stirtoni,,Pseudadjidaumo stirtoni,Apply narrower generic concept,11,0,Genus,Leptodontomys,Pseudadjidaumo
+CMI-566282849015dbe7a83d,CMVP-B003-O2039,Paradjidaumo cf disjuntus,,Paradjidaumo,Correct disjuntus to disjunctus in comparison only,1,0,Species,cf. disjuntus,cf. disjunctus (comparison only)
+CMI-a7e70757e49dcb15d3c3,CMVP-B003-O2076,Namatomys fantasma,,Metanoiamys fantasma,Revise combination,1,0,Genus,Namatomys,Metanoiamys
+CMI-5300b458026b43a8c9cc,CMVP-B003-O2102,Eomys catalaunicus,,Eomyops catalaunicus,Revise combination,4,0,Genus,Eomys,Eomyops
+CMI-a22edfd8c61b7247a697,CMVP-B003-O3009,Prosciurus clausulus,,Altasciurus clausulus,Revise combination,12,0,Genus,Prosciurus,Altasciurus
+CMI-a8db2e52a08673c4a985,CMVP-B003-O3011,Prosciurus relictus,,Altasciurus relictus,Revise combination,304,0,Genus,Prosciurus,Altasciurus
+CMI-4e0d0ca512e6a4cd811a,CMVP-B003-O3013,Campestrallomys sioxensis,,Campestrallomys siouxensis,Correct recorded spelling,2,0,Species,sioxensis,siouxensis
+CMI-87cc869810739ea003cc,CMVP-B003-O3016,Campestrallomys annectens,,Ninamys annectens,Revise combination,2,0,Genus,Campestrallomys,Ninamys
+CMI-4f4232886fec7c6eb3c7,CMVP-B003-O3024,Spurimus,sp.,Spurimus,Reclassify genus at family rank,14,0,Family,Aplodontidae,Ischyromyidae
+CMI-eec94a45ad8f7ab5b0e2,CMVP-B003-O3027,Spurimus hoffmani,,Spurimus hoffmani,Reclassify genus at family rank,2,0,Family,Aplodontidae,Ischyromyidae
+CMI-0975fcc07fb9787de6ce,CMVP-B003-O3030,Spurimus scottii,,Spurimus scottii,Reclassify genus at family rank,39,0,Family,Aplodontidae,Ischyromyidae
+CMI-a7e7fcdbf1a596a36f30,CMVP-B003-O3033,Spurimus selbyi,,Spurimus selbyi,Reclassify genus at family rank,19,0,Family,Aplodontidae,Ischyromyidae
+CMI-c8021c34d92012f6ad50,CMVP-B003-O3040,Steneofiber complexus,,Neatocastor hesperus,Follow type-based synonymy and recombination,1,1,Genus,Steneofiber,Neatocastor
+CMI-c8021c34d92012f6ad50,CMVP-B003-O3040,Steneofiber complexus,,Neatocastor hesperus,Follow type-based synonymy and recombination,1,1,Species,complexus,hesperus
+CMI-2106314925ebaa6ff955,CMVP-B003-O3041,Castoridae,,Montanacastor,Restore label genus with restricted species referrals,14,0,Genus,Unspecified,Montanacastor
+CMI-219aca43f9d62764232a,CMVP-B003-O3043,Eohaplomys,sp.,Eohaplomys,"Revise family, preserve species uncertainty",3,0,Family,Aplodontidae,Ischyromyidae
+CMI-0e6e6fc1edd1e2172c77,CMVP-B003-O3047,Eohaplomys servus,,Eohaplomys serus,Revise family and correct spelling,14,1,Family,Aplodontidae,Ischyromyidae
+CMI-0e6e6fc1edd1e2172c77,CMVP-B003-O3047,Eohaplomys servus,,Eohaplomys serus,Revise family and correct spelling,14,1,Species,servus,serus
+CMI-47979c0acc1a45327ccd,CMVP-B003-O3073,Trilaccogaulus bettae,,Galbreathia bettae,Revise combination,76,0,Genus,Trilaccogaulus,Galbreathia
+CMI-6c257a9cfa97b2532475,CMVP-B003-O3074,Mesogaulus novellus,,Galbreathia novellus,Revise combination,111,0,Genus,Mesogaulus,Galbreathia
+CMI-2019f67654db9b273c68,CMVP-B003-O3075,Mesogaulus douglassi,,Alphagaulus douglassi,Revise combination,4,0,Genus,Mesogaulus,Alphagaulus
+CMI-78b8303110bdc6efbbfd,CMVP-B003-O3076,Mylagaulus vetus,,Alphagaulus vetus,Revise combination,1,0,Genus,Mylagaulus,Alphagaulus
+CMI-41f3ff917f9e609ce46c,CMVP-B003-O3077,Mylagaulus paniensis,,Mesogaulus paniensis,Revise combination,2,0,Genus,Mylagaulus,Mesogaulus
+CMI-d213e2a3d3683b0f602a,CMVP-B003-O3091,Palaeocastor barbouri,,Pseudopalaeocastor barbouri,Revise combination,1,0,Genus,Palaeocastor,Pseudopalaeocastor
+CMI-f132a2f06c7334b6ecb3,CMVP-B003-O3100,Capacikala gradutus,,Capacikala gradatus,Correct probable catalogue spelling,1,0,Species,gradutus,gradatus
+CMI-935c4b9ab1c170d9377a,CMVP-B003-O3104,Castor accessor,,Castor californicus,Adopt published synonymy,4,0,Species,accessor,californicus
+CMI-166351a6549bcd9a040a,CMVP-B004-O0010,Triplopus uintensis,,Epitriplopus uintensis,Generic transfer and agreement of ending,1,0,Genus,Triplopus,Epitriplopus
+CMI-2d262a79a80f50eda8c7,CMVP-B004-O0026,Amynodon intermedius,,Amynodon advenus,Subjective synonymy with scope retained,2,0,Species,intermedius,advenus
+CMI-1135cca7030f04e9c056,CMVP-B004-O0030,Caenolophus obliquus,,Caenolophus obliquus,Family reassessment,1,0,Family,Hyracodontidae,Amynodontidae
+CMI-472f2a5d93fa2c659738,CMVP-B004-O0032,Caenolophus promissus,,Caenolophus promissus,Family reassessment,1,0,Family,Hyracodontidae,Amynodontidae
+CMI-7d66f8b3c637de3d8eb4,CMVP-B004-O0057,Heteraletes leotanus,,Dilophodon leotanus,Generic synonymy following dental reinterpretation,5,1,Family,Helaletidae,Leave open
+CMI-7d66f8b3c637de3d8eb4,CMVP-B004-O0057,Heteraletes leotanus,,Dilophodon leotanus,Generic synonymy following dental reinterpretation,5,1,Genus,Heteraletes,Dilophodon
+CMI-35263aa88555077769c7,CMVP-B004-O0079,Forstercooperia confluens,,Pappaceras confluens,Generic and family reassignment,1,1,Family,Helaletidae,Forstercooperiidae
+CMI-35263aa88555077769c7,CMVP-B004-O0079,Forstercooperia confluens,,Pappaceras confluens,Generic and family reassignment,1,1,Genus,Forstercooperia,Pappaceras
+CMI-93a81ddc2119d2b0d5d7,CMVP-B004-O0083,Helaletes boops,,Helaletes nanus,Subjective synonymy,2,0,Species,boops,nanus
+CMI-be933b058459a59ba673,CMVP-B004-O0085,Helaletes intermedius,,Desmatotherium intermedius,Reinstate genus,2,0,Genus,Helaletes,Desmatotherium
+CMI-ebb9fbcfe7b4c7b1f7df,CMVP-B004-O0088,Helaletes mongoliensis,,Desmatotherium mongoliense,Restore generic combination and neuter ending,2,1,Genus,Helaletes,Desmatotherium
+CMI-ebb9fbcfe7b4c7b1f7df,CMVP-B004-O0088,Helaletes mongoliensis,,Desmatotherium mongoliense,Restore generic combination and neuter ending,2,1,Species,mongoliensis,mongoliense
+CMI-159148e8a4a26169e131,CMVP-B004-O0121,Homogalax primaevus,,Homogalax protapirinus,Revise name or placement,1,0,Species,primaevus,protapirinus
+CMI-b67e7bb6e0295688ed4a,CMVP-B004-O0150,Diceratherium cooki,,Menoceras arikarense,"Junior subjective synonym, preserve type of original name",1,1,Genus,Diceratherium,Menoceras
+CMI-b67e7bb6e0295688ed4a,CMVP-B004-O0150,Diceratherium cooki,,Menoceras arikarense,"Junior subjective synonym, preserve type of original name",1,1,Species,cooki,arikarense
+CMI-17fd6f65b1718ce00f48,CMVP-B004-O0171,Aceratherium filholi,,Ronzotherium filholi,Generic transfer,1,0,Genus,Aceratherium,Ronzotherium
+CMI-352c053f2d5dad6cee2d,CMVP-B004-O0172,Aceratherium lemanense,,Diaceratherium lemanense,Generic transfer,6,0,Genus,Aceratherium,Diaceratherium
+CMI-86c0035b4ad9ec99fb88,CMVP-B004-O0174,Diceratherium pleuroceros,,Pleuroceros pleuroceros,Generic transfer,1,0,Genus,Diceratherium,Pleuroceros
+CMI-e40f4d2ee03e7a95f076,CMVP-B004-O0175,Aceratherium schlosseri,,Chilotherium schlosseri,Generic transfer,4,0,Genus,Aceratherium,Chilotherium
+CMI-e723f1c09fad4f019d25,CMVP-B004-O0178,Coelodonta antiquitatus,,Coelodonta antiquitatis,Spelling correction,1,0,Species,antiquitatus,antiquitatis
+CMI-edf2bea6e74edecab8e6,CMVP-B004-O0210,Tapirus copei cf,,Tapirus,Update qualified comparison target only,2,0,Species,cf. copei,cf. haysii (comparison only)
+CMI-d61db4463310b99d96f1,CMVP-B004-O1005,Protosciurus jeffersoni,,Douglassciurus jeffersoni,Revise combination,2,0,Genus,Protosciurus,Douglassciurus
+CMI-600272ab05c47a97b689,CMVP-B004-O1009,Hesperopetes blacki,,Sciurion blacki,Revise combination,4,0,Genus,Hesperopetes,Sciurion
+CMI-9f100c4d174583a957cd,CMVP-B004-O1011,Hesperopetes jamesi,,Sciurion jamesi,Revise combination,10,0,Genus,Hesperopetes,Sciurion
+CMI-8c53caf1b89fb1525727,CMVP-B004-O1090,Spermophilus elegans,,Urocitellus elegans,Revise combination,73,0,Genus,Spermophilus,Urocitellus
+CMI-7a149c50c8fa7d7f85bc,CMVP-B004-O1094,Spermophilus lateralis,,Callospermophilus lateralis,Revise combination,20,0,Genus,Spermophilus,Callospermophilus
+CMI-b9dbbe092b733caa65fd,CMVP-B004-O1095,Spermophilus richardsoni,,Urocitellus richardsonii,Revise genus and restore double-i epithet,10,1,Genus,Spermophilus,Urocitellus
+CMI-b9dbbe092b733caa65fd,CMVP-B004-O1095,Spermophilus richardsoni,,Urocitellus richardsonii,Revise genus and restore double-i epithet,10,1,Species,richardsoni,richardsonii
+CMI-6df5c6b857eed903b2f2,CMVP-B004-O1096,Spermophilus tridecemlineatus,,Ictidomys tridecemlineatus,Revise combination,113,0,Genus,Spermophilus,Ictidomys
+CMI-bd7f0671ab45595164ff,CMVP-B004-O1099,Erinaceomorpha crusafonti,,Miopetaurista crusafonti,Reconcile inconsistent export with museum hierarchy and update genus,3,0,Genus,Erinaceomorpha,Miopetaurista
+CMI-9d8d60868c8c95d8bfdf,CMVP-B004-O1100,Erinaceomorpha gaillardi,,Miopetaurista gaillardi,Reconcile inconsistent export with museum hierarchy and update genus,2,0,Genus,Erinaceomorpha,Miopetaurista
+CMI-be1e64ec7bd9c8294b24,CMVP-B004-O1101,Erinaceomorpha lappi,,Miopetaurista lappi,Reconcile inconsistent export with museum hierarchy and update genus,1,0,Genus,Erinaceomorpha,Miopetaurista
+CMI-1500f8bc6ae1c8da7cca,CMVP-B004-O1102,Erinaceomorpha neogrivensis,,Miopetaurista neogrivensis,Reconcile inconsistent export with museum hierarchy and update genus,1,0,Genus,Erinaceomorpha,Miopetaurista
+CMI-cfc2a35d0a8f3d67645a,CMVP-B004-O1103,Erinaceomorpha thaleri,,Miopetaurista thaleri,Reconcile inconsistent export with museum hierarchy and update genus,1,0,Genus,Erinaceomorpha,Miopetaurista
+CMI-a27e612972362fc443b8,CMVP-B004-O1106,Miopetaurista albanensis,,Albanensia albanensis,Revise combination,2,0,Genus,Miopetaurista,Albanensia
+CMI-5dbee90b751b7139f61a,CMVP-B004-O1110,Petauristodon matthewsi,,Petauristodon mathewsi,Correct epithet spelling,2,0,Species,matthewsi,mathewsi
+CMI-21e4a40ce13eebecbf35,CMVP-B004-O1114,Spermophilus howelli,,Ictidomys meadensis,Adopt subjective synonymy and revised genus,1,1,Genus,Spermophilus,Ictidomys
+CMI-21e4a40ce13eebecbf35,CMVP-B004-O1114,Spermophilus howelli,,Ictidomys meadensis,Adopt subjective synonymy and revised genus,1,1,Species,howelli,meadensis
+CMI-f31011797a6300fa7c5a,CMVP-B004-O1116,Spermophilus meadensis,,Ictidomys meadensis,Revise combination,1,0,Genus,Spermophilus,Ictidomys
+CMI-b1f540f2c62d146349ca,CMVP-B004-O1117,Spermophilus rexroadensis,,Otospermophilus rexroadensis,Revise combination,1,0,Genus,Spermophilus,Otospermophilus
+CMI-98adc957ab89f66cee08,CMVP-B004-O1141,Sciurus costatus,,Heteroxerus costatus,Revise combination,7,0,Genus,Sciurus,Heteroxerus
+CMI-04a7a069d2ffa700b4c4,CMVP-B004-O1142,Sciurus bredai,,Csakvaromys bredai,Revise combination,2,0,Genus,Sciurus,Csakvaromys
+CMI-e42ad18ee223f91696d9,CMVP-B004-O1149,Tsinlingomys youngi,,Tsinlingomys youngi,Withhold sciurid family assignment,1,0,Family,Sciuridae?,Leave open
+CMI-9fe81cdf10eb8c241e0d,CMVP-B004-O2026,Mookomys formicarum,,Korthomys formicarum,Generic reassignment of nominal species,3,0,Genus,Mookomys,Korthomys
+CMI-54234977ee85c99fdfc9,CMVP-B004-O2040,Cupidinimus magnus,,Pliosaccomys magnus,Recombination and family reassignment,1,1,Family,Heteromyidae,Geomyidae
+CMI-54234977ee85c99fdfc9,CMVP-B004-O2040,Cupidinimus magnus,,Pliosaccomys magnus,Recombination and family reassignment,1,1,Genus,Cupidinimus,Pliosaccomys
+CMI-fb98230500301b755b38,CMVP-B004-O2043,Heliscomys medius,,Heliscomys medius,Family reassignment only,3,0,Family,Heteromyidae,Heliscomyidae
+CMI-245cf015532a2bf911b7,CMVP-B004-O2044,Heliscomys,sp.,Heliscomys,Family reassignment only,52,0,Family,Heteromyidae,Heliscomyidae
+CMI-7baa6c7ff0dccf9b038c,CMVP-B004-O2049,Heliscomys gregoryi cf,,Heliscomys,Family reassignment only,1,0,Family,Heteromyidae,Heliscomyidae
+CMI-cca9bdfb47027b6aa9fe,CMVP-B004-O2051,Heliscomys ostranderi,,Heliscomys ostranderi,Family reassignment only,1,0,Family,Heteromyidae,Heliscomyidae
+CMI-4a6d983ff2b87f55032a,CMVP-B004-O2052,Heliscomys vetus,,Heliscomys vetus,Family reassignment only,11,0,Family,Heteromyidae,Heliscomyidae
+CMI-c4b23f32bb693306f1a7,CMVP-B004-O2053,Heliscomys vetus cf,,Heliscomys,Family reassignment only,94,0,Family,Heteromyidae,Heliscomyidae
+CMI-dac9030f1eec3041b4e2,CMVP-B004-O2077,Perognathus hispidus,,Chaetodipus hispidus,Generic reassignment and authorship date reconciliation,1,0,Genus,Perognathus,Chaetodipus
+CMI-1bc4cc960e66829ff7b6,CMVP-B004-O2100,Sanctimus,sp.,Sanctimus,Family reassignment only,1,0,Family,Heteromyidae,Florentiamyidae
+CMI-6e0c52b18d2f578247e3,CMVP-B004-O3002,Palaeolagus subhyopsodus,,Palaeolagus subhypsodus,Correct an extra o in the epithet,48,0,Species,subhyopsodus,subhypsodus
+CMI-219991ce0a0b73e5e802,CMVP-B004-O3004,Mytonolagus ascrafti,,Mytonolagus ashcrafti,Correct ascrafti to ashcrafti,3,0,Species,ascrafti,ashcrafti
+CMI-c7be74f7acd3547bba72,CMVP-B004-O3079,Brachylagus coloradensis,,Brachylagus coloradoensis,Correct recorded epithet to coloradoensis,13,0,Species,coloradensis,coloradoensis
+CMI-1973e1269e85641e3040,CMVP-B004-O3105,Amphilagus fontannesi,,Eurolagus fontannesi,Generic transfer and withhold uncertain family,1,1,Family,Ochotonidae,Leave open
+CMI-1973e1269e85641e3040,CMVP-B004-O3105,Amphilagus fontannesi,,Eurolagus fontannesi,Generic transfer and withhold uncertain family,1,1,Genus,Amphilagus,Eurolagus
+CMI-2c46bf6aeab25b1d4ce8,CMVP-B004-O3116,Prolagus sardus,,Prolagus sardus,Revise family and document authority date,5,0,Family,Ochotonidae,Prolagidae
+CMI-623c9ce83903b1a50087,CMVP-B005-O0001,Aelurocyon brevifacies,,Megalictis ferox,Junior subjective synonym of the earlier species,1,1,Genus,Aelurocyon,Megalictis
+CMI-623c9ce83903b1a50087,CMVP-B005-O0001,Aelurocyon brevifacies,,Megalictis ferox,Junior subjective synonym of the earlier species,1,1,Species,brevifacies,ferox
+CMI-75ef82c21b1fff248bf7,CMVP-B005-O0016,Mephitis,sp.,Mephitis,Revise name or placement,4,0,Family,Mustelidae,Mephitidae
+CMI-60c2d7df71c7a3f962fb,CMVP-B005-O0018,Mephitis mephitis,,Mephitis mephitis,Move to Mephitidae,43,0,Family,Mustelidae,Mephitidae
+CMI-39fe94271af370270114,CMVP-B005-O0024,Gulo gidleyi,,Gulo gulo,Subjective synonymy,2,0,Species,gidleyi,gulo
+CMI-5e8fa186ebfea2278b80,CMVP-B005-O0028,Lutra canadensis,,Lontra canadensis,Recombine in Lontra,3,0,Genus,Lutra,Lontra
+CMI-a422796559a2dad4e387,CMVP-B005-O0034,Brachypsalis marshali,,Plesiogulo marshalli,Correct spelling and generic transfer,1,1,Genus,Brachypsalis,Plesiogulo
+CMI-a422796559a2dad4e387,CMVP-B005-O0034,Brachypsalis marshali,,Plesiogulo marshalli,Correct spelling and generic transfer,1,1,Species,marshali,marshalli
+CMI-33bae3ece4d020722276,CMVP-B005-O0039,Martes diluviana,,Pekania diluviana,Recombine fossil fisher,3,0,Genus,Martes,Pekania
+CMI-ca502f4cbccb9fb980ba,CMVP-B005-O0040,Martes parapennanti,,Pekania diluviana,Subjective synonym and transfer,1,1,Genus,Martes,Pekania
+CMI-ca502f4cbccb9fb980ba,CMVP-B005-O0040,Martes parapennanti,,Pekania diluviana,Subjective synonym and transfer,1,1,Species,parapennanti,diluviana
+CMI-c9c2159430f9b0dbaf1f,CMVP-B005-O0042,Martes pennanti,,Pekania pennanti,Recombine fisher name,4,0,Genus,Martes,Pekania
+CMI-7e83a5edc63d70df244e,CMVP-B005-O0043,Martes pennanti cf,,Pekania pennanti,Recombine fisher name,1,0,Genus,Martes,Pekania
+CMI-8ac9ba85a889080eee00,CMVP-B005-O0044,Mustela pennanti,,Pekania pennanti,Recombine fisher name,1,0,Genus,Mustela,Pekania
+CMI-6486c55864e206920505,CMVP-B005-O0060,Mustela frenata,,Neogale frenata,Transfer to Neogale,18,0,Genus,Mustela,Neogale
+CMI-27bc847a9fd4a2683d12,CMVP-B005-O0061,Mustela frenata cf,,Neogale frenata,Transfer to Neogale,2,0,Genus,Mustela,Neogale
+CMI-9bc5e8ae9818d8894e5f,CMVP-B005-O0062,Mustela vison,,Neogale vison,Transfer to Neogale,27,0,Genus,Mustela,Neogale
+CMI-7fe9a5c7a761212c6e6d,CMVP-B005-O0067,Mustela rixosa,,Mustela nivalis,Historical usage under least weasel,4,0,Species,rixosa,nivalis
+CMI-1ec3b002e22ad02fe017,CMVP-B005-O0068,Mustela rixosa cf,,Mustela nivalis,Historical usage under least weasel,2,0,Species,rixosa,nivalis
+CMI-1af69a3fbb5af579a37a,CMVP-B005-O0071,Palaeogale,sp.,Palaeogale,Revise name or placement,1,0,Family,Mustelidae,Palaeogalidae
+CMI-53c501e6e686d8d12b6f,CMVP-B005-O0072,Palaeogale,sp.,Palaeogale,Revise name or placement,2,0,Family,Mustelidae,Palaeogalidae
+CMI-2f39a35a080b73501dbd,CMVP-B005-O0074,Palaeogale sectoria,,Palaeogale sectoria,Revise name or placement,4,0,Family,Mustelidae,Palaeogalidae
+CMI-af7c4c4515145e2af66e,CMVP-B005-O0075,Pennonictis pliocaenica,,Pannonictis pliocaenica,Correct generic spelling,1,0,Genus,Pennonictis,Pannonictis
+CMI-2bbcf73abffbf9c3f632,CMVP-B005-O0077,Spilogale,sp.,Spilogale,Revise name or placement,5,0,Family,Mustelidae,Mephitidae
+CMI-3bbfe377e6f83ba4b742,CMVP-B005-O0084,Taxidea marylandica,,Taxidea taxus,Adopt species-level synonymy,1,0,Species,marylandica,taxus
+CMI-97bbf02315606ac02f35,CMVP-B005-O0097,Adelphailurus kansasensis,,Adelphailurus kansensis,Correct apparent transcription,1,0,Species,kansasensis,kansensis
+CMI-b6a7cdd6c10d195260a8,CMVP-B005-O0100,Felis atrox,,Panthera atrox,Recombine atrox,2,0,Genus,Felis,Panthera
+CMI-8e4db00baa9023843a93,CMVP-B005-O0102,Felis cattus,,Felis catus,Normalize apparent spelling,1,0,Species,cattus,catus
+CMI-6a634a823ac697de334f,CMVP-B005-O0103,Felis concolor,species in question,Puma concolor,Recombine uncertain comparison,2,0,Genus,Felis,Puma
+CMI-4562668f80a245527755,CMVP-B005-O0106,Felis onca cf,,Panthera onca,Transfer comparison to Panthera,1,0,Genus,Felis,Panthera
+CMI-0ffe3566852de13e80de,CMVP-B005-O0109,Hoplophoneus,sp.,Hoplophoneus,Revise name or placement,12,0,Family,Felidae,Nimravidae
+CMI-40ced23ae3874b290630,CMVP-B005-O0111,Hoplophoneus occidentalis,,Hoplophoneus occidentalis,Revise name or placement,3,0,Family,Felidae,Nimravidae
+CMI-168e3044e5cd62128283,CMVP-B005-O0112,Hoplophoneus primaevus,,Hoplophoneus primaevus,Revise name or placement,2,0,Family,Felidae,Nimravidae
+CMI-41965090388af93fe47d,CMVP-B005-O0113,Hoplophoneus robustus,,Hoplophoneus primaevus,Revise name or placement,1,1,Family,Felidae,Nimravidae
+CMI-41965090388af93fe47d,CMVP-B005-O0113,Hoplophoneus robustus,,Hoplophoneus primaevus,Revise name or placement,1,1,Species,robustus,primaevus
+CMI-ef5179d99ac57a729365,CMVP-B005-O0121,Nimravus,sp.,Nimravus,Revise name or placement,1,0,Family,Felidae,Nimravidae
+CMI-5ca1e2193d3964c6b65e,CMVP-B005-O0122,Nimravus intermedia,,Nimravus intermedius,Generic agreement and family,1,1,Family,Felidae,Nimravidae
+CMI-5ca1e2193d3964c6b65e,CMVP-B005-O0122,Nimravus intermedia,,Nimravus intermedius,Generic agreement and family,1,1,Species,intermedia,intermedius
+CMI-dd42cf86b742eb95139f,CMVP-B005-O0161,Cynarctoides arcidens,,Cynarctoides acridens,Check transposition,5,0,Species,arcidens,acridens
+CMI-7865af6ca0bf549f13d9,CMVP-B005-O0162,Cynelos,sp.,Cynelos,Revise name or placement,1,0,Family,Canidae,Amphicyonidae
+CMI-9e8d453016073878d137,CMVP-B005-O0163,Cynodesmus thomsoni,,Desmocyon thomsoni,Generic recombination,1,0,Genus,Cynodesmus,Desmocyon
+CMI-1fda13f813ea20a6c93a,CMVP-B005-O0168,Cynodictis lacustris,,Cynodictis lacustris,Correct family,10,0,Family,Canidae,Amphicyonidae
+CMI-e89cc93352a918b0921a,CMVP-B005-O0169,Cynodictis longirostris,,Cynodictis longirostris,Correct family,1,0,Family,Canidae,Amphicyonidae
+CMI-d021a592e2a126046845,CMVP-B005-O0179,Hesperocyon pavidus,,Archaeocyon pavidus,Generic reassignment,5,0,Genus,Hesperocyon,Archaeocyon
+CMI-1090346dc7486b657f32,CMVP-B005-O0188,Temnocyon,sp.,Temnocyon,Revise name or placement,1,0,Family,Canidae,Amphicyonidae
+CMI-aeb407c2ffe3c8f21b48,CMVP-B005-O0189,Tephrocyon temerarius,,Paratomarctus temerarius,Revise name or placement,1,0,Genus,Tephrocyon,Paratomarctus
+CMI-16fc03be95ca9a7604da,CMVP-B005-O0193,Tomarctus kelloggi,,Paracynarctus kelloggi,Revise name or placement,1,0,Genus,Tomarctus,Paracynarctus
+CMI-867703c57df9c866aa1b,CMVP-B005-O0194,Tomarctus optatus,,Protomarctus optatus,Revise name or placement,1,0,Genus,Tomarctus,Protomarctus
+CMI-f80fbe65967b9b83118d,CMVP-B005-O0195,Tomarctus rurestris cf,,Tephrocyon rurestris,Revise name or placement,1,0,Genus,Tomarctus,Tephrocyon
+CMI-3684d03cdfc5d519d75a,CMVP-B005-O0196,Cynarctus crucidens cf,,Cynarctus crucidens,Revise name or placement,1,0,Family,Procyonidae,Canidae
+CMI-23c2168619ff5822a058,CMVP-B005-O0197,Ysengrinia,sp.,Ysengrinia americana,Published specimen referral and family,1,1,Family,Canidae,Amphicyonidae
+CMI-23c2168619ff5822a058,CMVP-B005-O0197,Ysengrinia,sp.,Ysengrinia americana,Published specimen referral and family,1,1,Species,Unspecified,americana
+CMI-9e9ef31f81ef5909ae4a,CMVP-B005-O0198,Ysengrinia americana,,Ysengrinia americana,Correct family,2,0,Family,Canidae,Amphicyonidae
+CMI-fd7b4530407064d230da,CMVP-B005-O1004,Epihippus intermedius,,Duchesnehippus intermedius,Elevate subgenus pending type verification,1,0,Genus,Epihippus,Duchesnehippus
+CMI-6d12959318f02150b1bd,CMVP-B005-O1025,Epihippus parvus,,Epihippus gracilis,Subjective synonymy,53,0,Species,parvus,gracilis
+CMI-105a0acf6e679bbdaa7d,CMVP-B005-O1104,Hyracotherium index,,Minippus index,Generic transfer,5,0,Genus,Hyracotherium,Minippus
+CMI-0d6f9194a72fac0e800c,CMVP-B005-O1116,Anchilophus depereti,,Metanchilophus depereti,Generic transfer,1,1,Family,Equidae,Palaeotheriidae
+CMI-0d6f9194a72fac0e800c,CMVP-B005-O1116,Anchilophus depereti,,Metanchilophus depereti,Generic transfer,1,1,Genus,Anchilophus,Metanchilophus
+CMI-f011bae212c9dd4cf22a,CMVP-B005-O1118,Anchilophus dumasi,,Metanchilophus dumasi,Generic transfer,1,1,Family,Equidae,Palaeotheriidae
+CMI-f011bae212c9dd4cf22a,CMVP-B005-O1118,Anchilophus dumasi,,Metanchilophus dumasi,Generic transfer,1,1,Genus,Anchilophus,Metanchilophus
+CMI-8bcff940decc276e36ef,CMVP-B005-O1122,Propachynolophus gaudryi,,Propalaeotherium gaudryi,Generic transfer,2,1,Family,Equidae,Palaeotheriidae
+CMI-8bcff940decc276e36ef,CMVP-B005-O1122,Propachynolophus gaudryi,,Propalaeotherium gaudryi,Generic transfer,2,1,Genus,Propachynolophus,Propalaeotherium
+CMI-9e533c71ff029be92fb2,CMVP-B005-O1123,Propachynolophus maldani,,Orolophus maldani,Generic transfer,1,1,Family,Equidae,Palaeotheriidae
+CMI-9e533c71ff029be92fb2,CMVP-B005-O1123,Propachynolophus maldani,,Orolophus maldani,Generic transfer,1,1,Genus,Propachynolophus,Orolophus
+CMI-a6bfd0332502c7076eed,CMVP-B005-O1129,Propalaeotherium parvulum,,Eurohippus parvulus,Generic transfer and agreement,2,1,Family,Equidae,Palaeotheriidae
+CMI-a6bfd0332502c7076eed,CMVP-B005-O1129,Propalaeotherium parvulum,,Eurohippus parvulus,Generic transfer and agreement,2,1,Genus,Propalaeotherium,Eurohippus
+CMI-a6bfd0332502c7076eed,CMVP-B005-O1129,Propalaeotherium parvulum,,Eurohippus parvulus,Generic transfer and agreement,2,1,Species,parvulum,parvulus
+CMI-f387b176c2d27f89789b,CMVP-B005-O1136,Palaeotherium girondicum,,Palaeotherium magnum girondicum,Species to subspecies,1,1,Species,girondicum,magnum
+CMI-f387b176c2d27f89789b,CMVP-B005-O1136,Palaeotherium girondicum,,Palaeotherium magnum girondicum,Species to subspecies,1,1,Subspecies,Unspecified,girondicum
+CMI-7aaeac1d45a70058014d,CMVP-B005-O1142,Paloplotherium minus,,Plagiolophus minor,Recombination and agreement,23,1,Genus,Paloplotherium,Plagiolophus
+CMI-7aaeac1d45a70058014d,CMVP-B005-O1142,Paloplotherium minus,,Plagiolophus minor,Recombination and agreement,23,1,Species,minus,minor
+CMI-24d94d82cf996943d9e7,CMVP-B005-O1159,Hipparion periafricanum,,Cremohipparion periafricanum,Generic transfer,1,0,Genus,Hipparion,Cremohipparion
+CMI-cbf1109d367a53b52a2e,CMVP-B005-O1160,Hipparion mediterraneum,,Cremohipparion mediterraneum,Generic transfer,2,0,Genus,Hipparion,Cremohipparion
+CMI-f8ca965a19cba9eac7bf,CMVP-B005-O2001,Ictops acutidens,,Leptictis acutidens,Revise name or placement,2,1,Genus,Ictops,Leptictis
+CMI-f8ca965a19cba9eac7bf,CMVP-B005-O2001,Ictops acutidens,,Leptictis acutidens,Revise name or placement,2,1,Order,Proteutheria,Leptictida
+CMI-f78563e7084b9ed7daf1,CMVP-B005-O2002,Ictops intermedius,,Leptictis intermedius,Revise name or placement,1,1,Genus,Ictops,Leptictis
+CMI-f78563e7084b9ed7daf1,CMVP-B005-O2002,Ictops intermedius,,Leptictis intermedius,Revise name or placement,1,1,Order,Proteutheria,Leptictida
+CMI-e557739c81604ebec77b,CMVP-B005-O2004,Ictops montanus,,Leptictis montanus,Revise name or placement,1,1,Genus,Ictops,Leptictis
+CMI-e557739c81604ebec77b,CMVP-B005-O2004,Ictops montanus,,Leptictis montanus,Revise name or placement,1,1,Order,Proteutheria,Leptictida
+CMI-0e5d98bdd1efdc72eaba,CMVP-B005-O2006,Ictops major,,Leptictis major,Revise name or placement,1,1,Genus,Ictops,Leptictis
+CMI-0e5d98bdd1efdc72eaba,CMVP-B005-O2006,Ictops major,,Leptictis major,Revise name or placement,1,1,Order,Proteutheria,Leptictida
+CMI-aaa6da7df882460711a8,CMVP-B005-O2018,Gypsonictops,sp.,Gypsonictops,Update family for open determination,14,0,Family,Leptictidae,Gypsonictopidae
+CMI-0c4d26c71558cd405fb4,CMVP-B005-O2019,Gypsonictops hypoconus,,Gypsonictops hypoconus,Update family,1,0,Family,Leptictidae,Gypsonictopidae
+CMI-02e25815844e0dbed61d,CMVP-B005-O2020,Kennalestes gabiensis,,Kennalestes gobiensis,Orthographic repair only,1,1,Family,Leptictidae,Leave open
+CMI-02e25815844e0dbed61d,CMVP-B005-O2020,Kennalestes gabiensis,,Kennalestes gobiensis,Orthographic repair only,1,1,Species,gabiensis,gobiensis
+CMI-c3195afdb3d8977fffcd,CMVP-B005-O2021,Ictops,sp.,Leptictis,Revise name or placement,6,1,Genus,Ictops,Leptictis
+CMI-c3195afdb3d8977fffcd,CMVP-B005-O2021,Ictops,sp.,Leptictis,Revise name or placement,6,1,Order,Proteutheria,Leptictida
+CMI-31def7bb8cd4d75c651d,CMVP-B005-O2027,Leptictis thomsoni,,Stenoleptictis thomsoni,Revise name or placement,2,1,Genus,Leptictis,Stenoleptictis
+CMI-31def7bb8cd4d75c651d,CMVP-B005-O2027,Leptictis thomsoni,,Stenoleptictis thomsoni,Revise name or placement,2,1,Order,Proteutheria,Leptictida
+CMI-3ff49fa2bfd526a2bfb1,CMVP-B005-O2047,Alocodontulum,sp.,Tubulodon,Revise name or placement,1,1,Genus,Alocodontulum,Tubulodon
+CMI-3ff49fa2bfd526a2bfb1,CMVP-B005-O2047,Alocodontulum,sp.,Tubulodon,Revise name or placement,1,1,Order,Pholidota,Palaeanodonta
+CMI-643157cb73331f8bdf83,CMVP-B005-O2067,Palaeosinopa aestuaria,,Palaeosinopa aestuarium,Restore indexed published spelling,13,0,Species,aestuaria,aestuarium
+CMI-b2b24654beeb6ee42d8a,CMVP-B005-O2089,Harpyodus euros,,Harpyodus euros,Update family and order,1,1,Family,Indet,Harpyodidae
+CMI-b2b24654beeb6ee42d8a,CMVP-B005-O2089,Harpyodus euros,,Harpyodus euros,Update family and order,1,1,Order,Proteutheria,Pantodonta
+CMI-ae55988a6e47fb299a37,CMVP-B005-O2090,Hyracolestes ermineus,,Hyracolestes ermineus,Update family,1,0,Family,Indet,Sarcodontidae
+CMI-6ee6db04ad3fe989e671,CMVP-B005-O2103,Acmeodon,sp.,Acmeodon,Revise name or placement,14,0,Family,Palaeoryctidae,Cimolestidae
+CMI-7907d95a1bfc48235c23,CMVP-B005-O2105,Cimolestes,sp.,Cimolestes,Revise name or placement,2,0,Family,Palaeoryctidae,Cimolestidae
+CMI-4cd93628d555dba109cc,CMVP-B005-O2106,Procerberus formicarum,,Procerberus formicarum,Revise name or placement,113,0,Family,Palaeoryctidae,Cimolestidae
+CMI-655d742d4a70369b79a0,CMVP-B005-O2107,Didelphodus,sp.,Didelphodus,Revise name or placement,26,1,Family,Palaeoryctidae,Cimolestidae
+CMI-655d742d4a70369b79a0,CMVP-B005-O2107,Didelphodus,sp.,Didelphodus,Revise name or placement,26,1,Order,Proteutheria,Cimolesta
+CMI-0bf4fbc3e49db2409baf,CMVP-B005-O2109,Didelphodus absarokae,,Didelphodus absarokae,Update family and order,2,1,Family,Palaeoryctidae,Cimolestidae
+CMI-0bf4fbc3e49db2409baf,CMVP-B005-O2109,Didelphodus absarokae,,Didelphodus absarokae,Update family and order,2,1,Order,Proteutheria,Cimolesta
+CMI-b757cd0a43beeab9c498,CMVP-B005-O2112,Didelphodus altidens,,Didelphodus altidens,Update family and order,8,1,Family,Palaeoryctidae,Cimolestidae
+CMI-b757cd0a43beeab9c498,CMVP-B005-O2112,Didelphodus altidens,,Didelphodus altidens,Update family and order,8,1,Order,Proteutheria,Cimolesta
+CMI-2c7f619c65694f8d366f,CMVP-B005-O2136,Niphredil radagasti,,Paleotomus radagasti,Revise name or placement,1,0,Genus,Niphredil,Paleotomus
+CMI-bea7a520ef8c66f6333d,CMVP-B005-O3001,Apataelurus kayi,,Apataelurus kayi,Retain species and move to Oxyaenidae,1,1,Family,Hyaenodontidae,Oxyaenidae
+CMI-bea7a520ef8c66f6333d,CMVP-B005-O3001,Apataelurus kayi,,Apataelurus kayi,Retain species and move to Oxyaenidae,1,1,Order,Creodonta,Oxyaenodonta
+CMI-1051b760d4b69acd1d8e,CMVP-B005-O3002,Machaeroides simpsoni,,Machaeroides simpsoni,Retain species and move to Oxyaenidae,3,1,Family,Hyaenodontidae,Oxyaenidae
+CMI-1051b760d4b69acd1d8e,CMVP-B005-O3002,Machaeroides simpsoni,,Machaeroides simpsoni,Retain species and move to Oxyaenidae,3,1,Order,Creodonta,Oxyaenodonta
+CMI-5289a964911711cc136d,CMVP-B005-O3003,Machaeroides eothen,,Machaeroides eothen,"Family reassignment, cast only",1,1,Family,Hyaenodontidae,Oxyaenidae
+CMI-5289a964911711cc136d,CMVP-B005-O3003,Machaeroides eothen,,Machaeroides eothen,"Family reassignment, cast only",1,1,Order,Creodonta,Oxyaenodonta
+CMI-df2fecd86652a8b0fab9,CMVP-B005-O3005,Creodonta,sp.,Machaeroidinae,Restore published indeterminate subfamily,1,1,Family,Unspecified,Oxyaenidae
+CMI-df2fecd86652a8b0fab9,CMVP-B005-O3005,Creodonta,sp.,Machaeroidinae,Restore published indeterminate subfamily,1,1,Order,Creodonta,Oxyaenodonta
+CMI-df2fecd86652a8b0fab9,CMVP-B005-O3005,Creodonta,sp.,Machaeroidinae,Restore published indeterminate subfamily,1,1,Subfamily,Unspecified,Machaeroidinae
+CMI-9bb4b971c16fa02ed806,CMVP-B005-O3006,Limnocyon douglassi,,Limnocyon potens,Apply junior subjective synonymy,1,1,Order,Creodonta,Hyaenodonta
+CMI-9bb4b971c16fa02ed806,CMVP-B005-O3006,Limnocyon douglassi,,Limnocyon potens,Apply junior subjective synonymy,1,1,Species,douglassi,potens
+CMI-21e01bcd6e07db1440b7,CMVP-B005-O3009,Proviverra longipes,,Sinopa longipes,Generic recombination,1,1,Genus,Proviverra,Sinopa
+CMI-21e01bcd6e07db1440b7,CMVP-B005-O3009,Proviverra longipes,,Sinopa longipes,Generic recombination,1,1,Order,Creodonta,Hyaenodonta
+CMI-d0e84b34904fb52d16b5,CMVP-B005-O3011,Proviverra longipes,,Sinopa longipes,Generic recombination,1,1,Genus,Proviverra,Sinopa
+CMI-d0e84b34904fb52d16b5,CMVP-B005-O3011,Proviverra longipes,,Sinopa longipes,Generic recombination,1,1,Order,Creodonta,Hyaenodonta
+CMI-75367b905753598c2e5b,CMVP-B005-O3013,Hyaenodon minutus,,Hyaenodon crucians,Apply subjective synonymy to the name-bearing tooth,1,1,Order,Creodonta,Hyaenodonta
+CMI-75367b905753598c2e5b,CMVP-B005-O3013,Hyaenodon minutus,,Hyaenodon crucians,Apply subjective synonymy to the name-bearing tooth,1,1,Species,minutus,crucians
+CMI-1c7bfc2c1414481e9dc4,CMVP-B005-O3041,Limnocyonidae,sp.,Limnocyoninae,Subfamily rank under Hyaenodontidae,1,1,Family,Limnocyonidae,Hyaenodontidae
+CMI-1c7bfc2c1414481e9dc4,CMVP-B005-O3041,Limnocyonidae,sp.,Limnocyoninae,Subfamily rank under Hyaenodontidae,1,1,Order,Creodonta,Hyaenodonta
+CMI-1c7bfc2c1414481e9dc4,CMVP-B005-O3041,Limnocyonidae,sp.,Limnocyoninae,Subfamily rank under Hyaenodontidae,1,1,Subfamily,Unspecified,Limnocyoninae
+CMI-3e655652c556bfaa522e,CMVP-B005-O3046,Oxyaenodon dysclerus,,Oxyaenodon dysodus,"Junior subjective synonymy, verify authority separately",1,1,Order,Creodonta,Hyaenodonta
+CMI-3e655652c556bfaa522e,CMVP-B005-O3046,Oxyaenodon dysclerus,,Oxyaenodon dysodus,"Junior subjective synonymy, verify authority separately",1,1,Species,dysclerus,dysodus
+CMI-c17daa667bf1e95bb90b,CMVP-B005-O3055,Prolimnocyon robustus,,Prototomus robustus,Generic recombination,1,1,Genus,Prolimnocyon,Prototomus
+CMI-c17daa667bf1e95bb90b,CMVP-B005-O3055,Prolimnocyon robustus,,Prototomus robustus,Generic recombination,1,1,Order,Creodonta,Hyaenodonta
+CMI-b9b157ef38ed19c5e231,CMVP-B005-O3065,Sinopa grangeri,,Sinopa major,Junior subjective synonymy,1,1,Order,Creodonta,Hyaenodonta
+CMI-b9b157ef38ed19c5e231,CMVP-B005-O3065,Sinopa grangeri,,Sinopa major,Junior subjective synonymy,1,1,Species,grangeri,major
+CMI-55886aa029c5eb90af53,CMVP-B005-O3073,Pterodon dasyuroides,,Pterodon dasyuroides,Family reassignment for nominal species,1,1,Family,Hyaenodontidae,Hyainailouridae
+CMI-55886aa029c5eb90af53,CMVP-B005-O3073,Pterodon dasyuroides,,Pterodon dasyuroides,Family reassignment for nominal species,1,1,Order,Creodonta,Hyaenodonta
+CMI-d3d0f9cb52c22bebd70a,CMVP-B005-O3074,Hemipsalodon grandis,,Hemipsalodon grandis,Family reassignment for nominal species,1,1,Family,Hyaenodontidae,Hyainailouridae
+CMI-d3d0f9cb52c22bebd70a,CMVP-B005-O3074,Hemipsalodon grandis,,Hemipsalodon grandis,Family reassignment for nominal species,1,1,Order,Creodonta,Hyaenodonta
+CMI-c26d23bc5f7d8a33e15e,CMVP-B005-O3088,Hapalodectes,sp.,Hapalodectes,Family reassignment only,7,0,Family,Mesonychidae,Hapalodectidae
+CMI-1e74fe9ca43535425713,CMVP-B005-O3090,Lestes conexus,,Yantanglestes conexus,Replacement of preoccupied genus,1,0,Genus,Lestes,Yantanglestes
+CMI-883550ec7b26d6972c39,CMVP-B005-O3091,Lestes datangensis,,Yantanglestes datangensis,Replacement of preoccupied genus,1,0,Genus,Lestes,Yantanglestes
+CMI-ace878c324bc5dc04219,CMVP-B005-O3121,Deltatheridium,sp.,Deltatheridium,"Correct higher placement, ordinal rank withheld",2,0,Order,Creodonta,Leave open
+CMI-19648a9002d7ce6d18ae,CMVP-B005-O3122,Deltatheridium pretrituberculare,,Deltatheridium pretrituberculare,"Correct higher placement, ordinal rank withheld",2,0,Order,Creodonta,Leave open
+CMI-3a4f6f7de37b50160c07,CMVP-B005-O3123,Gelastops parcus,,Gelastops parcus,"Family revision, order open",2,0,Family,Deltatheridiidae,Cimolestidae
+CMI-00b647dac34b60cdf732,CMVP-B005-O3124,Gelastops parcus cf,,Gelastops,Family revision with qualified comparison,1,0,Family,Deltatheridiidae,Cimolestidae
+CMI-fb3ea42e3d0e6cce1ec6,CMVP-B006-O0002,Leptomeryx minutus,genus in question,Simimeryx minutus,"Recombination and family, same name-bearing type",1,1,Family,Leptomerycidae,Hypertragulidae
+CMI-fb3ea42e3d0e6cce1ec6,CMVP-B006-O0002,Leptomeryx minutus,genus in question,Simimeryx minutus,"Recombination and family, same name-bearing type",1,1,Genus,Leptomeryx,Simimeryx
+CMI-4a4233e0e9aef5d72f20,CMVP-B006-O0006,Pronodens transmontanus,,Pronodens transmontanus,Revised family for the existing combination,3,0,Family,Hypertragulidae,Leptomerycidae
+CMI-9eafbd53220b8fe508a2,CMVP-B006-O0041,Leptomeryx elissae,,Santuccimeryx elissae,Published generic transfer,1,0,Genus,Leptomeryx,Santuccimeryx
+CMI-91205621df92872403ac,CMVP-B006-O0044,Leptomeryx esulcatus,,Hendryomeryx esulcatus,Revise name or placement,5,0,Genus,Leptomeryx,Hendryomeryx
+CMI-dab4001752a2dcea6bd2,CMVP-B006-O0047,Pronodens,sp.,Pronodens,Revise name or placement,5,0,Family,Hypertragulidae,Leptomerycidae
+CMI-926beba17d247ee0efa2,CMVP-B006-O0048,Pronodens transmontanus cf,,Pronodens transmontanus,Revise name or placement,2,0,Family,Hypertragulidae,Leptomerycidae
+CMI-08cecd03f49d3aaa187b,CMVP-B006-O0051,Hypisodus,sp.,Hypisodus,Revise name or placement,32,0,Family,Hypertragulidae,Hypisodontidae
+CMI-351353552f791f6db66d,CMVP-B006-O0053,Hypisodus minimus,,Hypisodus minimus,Revise name or placement,10,0,Family,Hypertragulidae,Hypisodontidae
+CMI-7615fab3a4620793da09,CMVP-B006-O0054,Hypisodus minimus nr,,Hypisodus minimus,Revise name or placement,3,0,Family,Hypertragulidae,Hypisodontidae
+CMI-52b3d876b41d81290288,CMVP-B006-O0098,Pseudoprotoceras longinarus,,Pseudoprotoceras longinaris,Correct recorded spelling longinarus,1,0,Species,longinarus,longinaris
+CMI-85943bf332315a06cbed,CMVP-B006-O0103,Merycodus furcatus,,Cosoryx furcatus,Restore original genus,37,0,Genus,Merycodus,Cosoryx
+CMI-763cf3af16ddf7b3cbdd,CMVP-B006-O0117,Barbouromeryx,sp.,Barbouromeryx,Revise name or placement,1,0,Family,Palaeomerycidae,Dromomerycidae
+CMI-d5aa358482f7677f4274,CMVP-B006-O0118,Cranioceras,sp.,Cranioceras,Revise name or placement,1,0,Family,Palaeomerycidae,Dromomerycidae
+CMI-135253ae6590a2bd7c4c,CMVP-B006-O0119,Cranioceras granti,,Cranioceras granti,Revise name or placement,2,0,Family,Palaeomerycidae,Dromomerycidae
+CMI-b3c74475a6c00af7fb62,CMVP-B006-O0122,Dromomeryx,sp.,Dromomeryx,Revise name or placement,8,0,Family,Palaeomerycidae,Dromomerycidae
+CMI-f8e8a2f00b074d0f50f7,CMVP-B006-O0139,Micromeryx flourensianus,,Micromeryx flourensianus,Family correction only,7,0,Family,Cervidae,Moschidae
+CMI-c7d1e837f0212b534f35,CMVP-B006-O0140,Bachitherium insigne,,Bachitherium insigne,Family placement,1,0,Family,Hypertragulidae,Bachitheriidae
+CMI-49313a6fc64ff2e09645,CMVP-B006-O0158,Cervalces americanus,,Cervalces scotti,Use replacement name in Scott’s sense,6,0,Species,americanus,scotti
+CMI-f23150c7091ee26dbd82,CMVP-B006-O0208,Bootherium giganteus,,Bootherium bombifrons,Apply junior synonym at name level,1,0,Species,giganteus,bombifrons
+CMI-a520726983bd977c4e2c,CMVP-B006-O0209,Ovibos cavifrons,,Bootherium bombifrons,Apply synonym. Hold locality,1,1,Genus,Ovibos,Bootherium
+CMI-a520726983bd977c4e2c,CMVP-B006-O0209,Ovibos cavifrons,,Bootherium bombifrons,Apply synonym. Hold locality,1,1,Species,cavifrons,bombifrons
+CMI-f8018add63d8d5d8d76c,CMVP-B006-O0235,Pseudotragus capricornis,,Protoryx capricornis,Revise name or placement,1,0,Genus,Pseudotragus,Protoryx
+CMI-94f4206feedbde1ba647,CMVP-B006-O0239,Pachytragus solignaci,,Protoryx solignaci,Revise name or placement,7,0,Genus,Pachytragus,Protoryx
+CMI-fa7bafc8672888cac5ee,CMVP-B006-O0255,Giraffa attica,,Bohlinia attica,Revise name or placement,1,0,Genus,Giraffa,Bohlinia
+CMI-2b6dbad6a72a9d1fc7b2,CMVP-B006-O0259,Alcicephalus sinensis,,Samotherium sinense,Revise name or placement,1,1,Genus,Alcicephalus,Samotherium
+CMI-2b6dbad6a72a9d1fc7b2,CMVP-B006-O0259,Alcicephalus sinensis,,Samotherium sinense,Revise name or placement,1,1,Species,sinensis,sinense
+CMI-735e9864fe3110f22fa3,CMVP-B006-O0266,Sivatherium gigantium,,Sivatherium giganteum,Spelling correction only,1,0,Species,gigantium,giganteum
+CMI-6e6e0220dfb90636f1aa,CMVP-B006-O1003,Armintodelphys dawsoni,,Armintodelphys dawsoni,Separate Peradectidae from broad Didelphidae,6,0,Family,Didelphidae,Peradectidae
+CMI-9e71154e2ea422e2e1c5,CMVP-B006-O1004,Herpetotherium tabrumi,,Herpetotherium tabrumi,Adopt Herpetotheriidae,5,0,Family,Didelphidae,Herpetotheriidae
+CMI-28c93db4bc5b2ac3c90b,CMVP-B006-O1020,Armintodelphys,sp.,Armintodelphys,Revise name or placement,4,0,Family,Didelphidae,Peradectidae
+CMI-769a3b1a08b1e3b30b47,CMVP-B006-O1021,Copedelphys,sp.,Copedelphys,Revise name or placement,69,0,Family,Didelphidae,Herpetotheriidae
+CMI-ea0d73ebc777f869bcaf,CMVP-B006-O1022,Copedelphys stevensoni,,Copedelphys stevensoni,Revise name or placement,5,0,Family,Didelphidae,Herpetotheriidae
+CMI-042889b8b4829c8f9b49,CMVP-B006-O1023,Copedelphys titanelix,,Copedelphys titanelix,Revise name or placement,43,0,Family,Didelphidae,Herpetotheriidae
+CMI-3c65b0c294506bbf6466,CMVP-B006-O1024,Didelphidectes pumilis,,Didelphidectes pumilis,Revise name or placement,2,0,Family,Didelphidae,Peradectidae
+CMI-255b21f1b7c0d0e87815,CMVP-B006-O1026,Didelphidectes pumilus,,Didelphidectes pumilis,Revise name or placement,1,1,Family,Didelphidae,Peradectidae
+CMI-255b21f1b7c0d0e87815,CMVP-B006-O1026,Didelphidectes pumilus,,Didelphidectes pumilis,Revise name or placement,1,1,Species,pumilus,pumilis
+CMI-37dbbf7c9286d6c51eab,CMVP-B006-O1028,Didelphis,sp.,Didelphis,Revise name or placement,3,0,Order,Marsupialia,Didelphimorphia
+CMI-23cd74016f024d93dfe8,CMVP-B006-O1029,Didelphis virginianus,,Didelphis virginiana,Revise name or placement,2,1,Order,Marsupialia,Didelphimorphia
+CMI-23cd74016f024d93dfe8,CMVP-B006-O1029,Didelphis virginianus,,Didelphis virginiana,Revise name or placement,2,1,Species,virginianus,virginiana
+CMI-02290aee334925f2a0f5,CMVP-B006-O1031,Herpetotherium,sp.,Herpetotherium,Revise name or placement,36,0,Family,Didelphidae,Herpetotheriidae
+CMI-b396de001543b3079c11,CMVP-B006-O1033,Herpetotherium fugax,,Herpetotherium fugax,Revise name or placement,245,0,Family,Didelphidae,Herpetotheriidae
+CMI-1a894aa8f39ebe14ee04,CMVP-B006-O1034,Herpetotherium knighti cf,,Herpetotherium,Revise name or placement,30,0,Family,Didelphidae,Herpetotheriidae
+CMI-3d1239f2d90e99524085,CMVP-B006-O1035,Herpetotherium marsupium,,Herpetotherium marsupium,Revise name or placement,3,0,Family,Didelphidae,Herpetotheriidae
+CMI-5031484a155fcd500e40,CMVP-B006-O1036,Herpetotherium merriani cf,,Herpetotherium,Spelling of comparative name and family,1,1,Family,Didelphidae,Herpetotheriidae
+CMI-5031484a155fcd500e40,CMVP-B006-O1036,Herpetotherium merriani cf,,Herpetotherium,Spelling of comparative name and family,1,1,Species,cf. merriani,cf. merriami (comparison only)
+CMI-4a4bb36b1f29d13001ba,CMVP-B006-O1037,Herpetotherium sp (large),,Herpetotherium,Revise name or placement,2,0,Family,Didelphidae,Herpetotheriidae
+CMI-a976db7cee60a511a0e4,CMVP-B006-O1038,Herpetotherium valens,,Herpetotherium valens,Revise name or placement,39,0,Family,Didelphidae,Herpetotheriidae
+CMI-24ef873a0308e6c44aaa,CMVP-B006-O1039,Herpetotherium valens cf,,Herpetotherium,Revise name or placement,10,0,Family,Didelphidae,Herpetotheriidae
+CMI-f155e07bee1ff3b03c8a,CMVP-B006-O1040,Mimoperadectes labrus,,Mimoperadectes labrus,Revise name or placement,1,0,Family,Didelphidae,Peradectidae
+CMI-f204a05fd68439a4f1cb,CMVP-B006-O1045,Peratherium comstocki,,Herpetotherium comstocki,Revise name or placement,12,1,Family,Didelphidae,Herpetotheriidae
+CMI-f204a05fd68439a4f1cb,CMVP-B006-O1045,Peratherium comstocki,,Herpetotherium comstocki,Revise name or placement,12,1,Genus,Peratherium,Herpetotherium
+CMI-22a2ceb31cacafa9d3d6,CMVP-B006-O1046,Peratherium edwardi,,Herpetotherium edwardi,Revise name or placement,1,1,Family,Didelphidae,Herpetotheriidae
+CMI-22a2ceb31cacafa9d3d6,CMVP-B006-O1046,Peratherium edwardi,,Herpetotherium edwardi,Revise name or placement,1,1,Genus,Peratherium,Herpetotherium
+CMI-5bf46b41ada348bb6192,CMVP-B006-O1047,Peratherium knighti,,Herpetotherium knighti,Revise name or placement,116,1,Family,Didelphidae,Herpetotheriidae
+CMI-5bf46b41ada348bb6192,CMVP-B006-O1047,Peratherium knighti,,Herpetotherium knighti,Revise name or placement,116,1,Genus,Peratherium,Herpetotherium
+CMI-c9346ef84e01edd8829d,CMVP-B006-O1050,Peratherium fugax,,Herpetotherium fugax,Revise name or placement,43,1,Family,Didelphidae,Herpetotheriidae
+CMI-c9346ef84e01edd8829d,CMVP-B006-O1050,Peratherium fugax,,Herpetotherium fugax,Revise name or placement,43,1,Genus,Peratherium,Herpetotherium
+CMI-292d007f124d3718f723,CMVP-B006-O1064,Peratherium marsupium,,Herpetotherium marsupium,Revise name or placement,54,1,Family,Didelphidae,Herpetotheriidae
+CMI-292d007f124d3718f723,CMVP-B006-O1064,Peratherium marsupium,,Herpetotherium marsupium,Revise name or placement,54,1,Genus,Peratherium,Herpetotherium
+CMI-f8ad21a3b41fbc82782e,CMVP-B006-O1065,Peratherium morrisi,,Herpetotherium knighti,Revise name or placement,1,1,Family,Didelphidae,Herpetotheriidae
+CMI-f8ad21a3b41fbc82782e,CMVP-B006-O1065,Peratherium morrisi,,Herpetotherium knighti,Revise name or placement,1,1,Genus,Peratherium,Herpetotherium
+CMI-f8ad21a3b41fbc82782e,CMVP-B006-O1065,Peratherium morrisi,,Herpetotherium knighti,Revise name or placement,1,1,Species,morrisi,knighti
+CMI-41ab77e88512766065a2,CMVP-B006-O1066,Peratherium spindleri,,Herpetotherium youngi,Revise name or placement,1,1,Family,Didelphidae,Herpetotheriidae
+CMI-41ab77e88512766065a2,CMVP-B006-O1066,Peratherium spindleri,,Herpetotherium youngi,Revise name or placement,1,1,Genus,Peratherium,Herpetotherium
+CMI-41ab77e88512766065a2,CMVP-B006-O1066,Peratherium spindleri,,Herpetotherium youngi,Revise name or placement,1,1,Species,spindleri,youngi
+CMI-f2e0629c14ae2bf78b0d,CMVP-B006-O1068,Peratherium titanelix,,Copedelphys titanelix,Revise name or placement,22,1,Family,Didelphidae,Herpetotheriidae
+CMI-f2e0629c14ae2bf78b0d,CMVP-B006-O1068,Peratherium titanelix,,Copedelphys titanelix,Revise name or placement,22,1,Genus,Peratherium,Copedelphys
+CMI-a3e819ede34a8ec263e5,CMVP-B006-O1087,Alphadon marshi,,Alphadon marshi,Revise name or placement,25,0,Family,Didelphidae,Leave open
+CMI-1e9a3f9851244889dc12,CMVP-B006-O1088,Alphadon rhaister,,Turgidodon rhaister,Revise name or placement,2,0,Genus,Alphadon,Turgidodon
+CMI-bc9f48334d7ccbb75c50,CMVP-B006-O1090,Eodelphis,sp.,Eodelphis,Revise name or placement,1,0,Family,Didelphidae,Stagodontidae
+CMI-db04c2577a81a07c3b81,CMVP-B006-O1091,Glasbius intricatus,,Glasbius intricatus,Revise name or placement,3,0,Family,Didelphidae,Glasbiidae
+CMI-7994efd7d4dc7d21aa16,CMVP-B006-O1092,Cladosictis,sp.,Cladosictis,Revise name or placement,1,1,Family,Borhyaenidae,Hathliacynidae
+CMI-7994efd7d4dc7d21aa16,CMVP-B006-O1092,Cladosictis,sp.,Cladosictis,Revise name or placement,1,1,Order,Marsupialia,Sparassodonta
+CMI-4daadbc879edeae5b482,CMVP-B006-O1093,Thylacosmilus atrox,,Thylacosmilus atrox,Revise name or placement,1,1,Family,Borhyaenidae,Thylacosmilidae
+CMI-4daadbc879edeae5b482,CMVP-B006-O1093,Thylacosmilus atrox,,Thylacosmilus atrox,Revise name or placement,1,1,Order,Marsupialia,Sparassodonta
+CMI-92e5e2588bab3b5ac4d1,CMVP-B006-O1094,Diprotodon australis,,Diprotodon optatum,Revise name or placement,1,1,Order,Marsupialia,Diprotodontia
+CMI-92e5e2588bab3b5ac4d1,CMVP-B006-O1094,Diprotodon australis,,Diprotodon optatum,Revise name or placement,1,1,Species,australis,optatum
+CMI-de394e08ee82fc81c08d,CMVP-B006-O1105,Pediomys hatcheri,,Protolambda hatcheri,Revise name or placement,1,0,Genus,Pediomys,Protolambda
+CMI-e0bbf0f9cf05e6591699,CMVP-B006-O1106,Pediomys hatcheri,species in question,Protolambda,Revise name or placement,1,0,Genus,Pediomys,Protolambda
+CMI-3df96cfe4f2a4789b866,CMVP-B006-O1107,Pediomys krejcii,species in question,Leptalestes,Revise name or placement,4,0,Genus,Pediomys,Leptalestes
+CMI-c6b29331740f6408eaae,CMVP-B006-O1108,Pediomys krejcii,,Leptalestes krejcii,Revise name or placement,3,0,Genus,Pediomys,Leptalestes
+CMI-ff4a5792f85cd195a2c0,CMVP-B006-O1123,Essonodon browni,,Essonodon browni,Revise name or placement,1,0,Family,Cimolodontidae,Cimolomyidae
+CMI-0ec51cff811072ae5691,CMVP-B006-O1128,Meniscoessus borealis,,Meniscoessus robustus,Revise name or placement,2,0,Species,borealis,robustus
+CMI-676a00840a4530ce686e,CMVP-B006-O1183,Catopsalis joyneri,,Valenopsalis joyneri,Revise name or placement,26,1,Family,Taeniolabididae,Leave open
+CMI-676a00840a4530ce686e,CMVP-B006-O1183,Catopsalis joyneri,,Valenopsalis joyneri,Revise name or placement,26,1,Genus,Catopsalis,Valenopsalis
+CMI-65973326effc7fb33dc0,CMVP-B006-O1185,Djadochtatherium catopsaloides,,Catopsbaatar catopsaloides,Revise name or placement,1,1,Family,Taeniolabididae,Djadochtatheriidae
+CMI-65973326effc7fb33dc0,CMVP-B006-O1185,Djadochtatherium catopsaloides,,Catopsbaatar catopsaloides,Revise name or placement,1,1,Genus,Djadochtatherium,Catopsbaatar
+CMI-6cc4bcbf02b11011ed72,CMVP-B006-O1188,Sphenopsalis nobilis,,Sphenopsalis nobilis,Revise name or placement,1,1,Family,Taeniolabididae,Lambdopsalidae
+CMI-6cc4bcbf02b11011ed72,CMVP-B006-O1188,Sphenopsalis nobilis,,Sphenopsalis nobilis,Revise name or placement,1,1,Order,Taeniolabidoidea,Multituberculata
+CMI-bfbe45c856403f7c5636,CMVP-B006-O2031,Leptacodon jepseni,,Dartonius jepseni,Revise name or placement,1,1,Family,Nyctitheriidae,Leave open
+CMI-bfbe45c856403f7c5636,CMVP-B006-O2031,Leptacodon jepseni,,Dartonius jepseni,Revise name or placement,1,1,Genus,Leptacodon,Dartonius
+CMI-896b80b13ad79b5544c5,CMVP-B006-O2038,Nyctitherium priscum,,Scenopagus priscus,Revise name or placement,1,1,Family,Nyctitheriidae,Sespedectidae
+CMI-896b80b13ad79b5544c5,CMVP-B006-O2038,Nyctitherium priscum,,Scenopagus priscus,Revise name or placement,1,1,Genus,Nyctitherium,Scenopagus
+CMI-896b80b13ad79b5544c5,CMVP-B006-O2038,Nyctitherium priscum,,Scenopagus priscus,Revise name or placement,1,1,Species,priscum,priscus
+CMI-d02089cb21bde7f5f192,CMVP-B006-O2057,Ankylodon,sp.,Ankylodon,Revise name or placement,6,0,Family,Adapisoricidae,Sespedectidae
+CMI-02d6e2e77207e18c2350,CMVP-B006-O2060,Entomolestes,sp.,Entomolestes,Revise name or placement,4,1,Family,Adapisoricidae,Erinaceidae
+CMI-02d6e2e77207e18c2350,CMVP-B006-O2060,Entomolestes,sp.,Entomolestes,Revise name or placement,4,1,Order,Insectivora,Eulipotyphla
+CMI-bda4714a37a910ada464,CMVP-B006-O2062,Entomolestes grangeri,,Entomolestes grangeri,Revise name or placement,1,1,Family,Adapisoricidae,Erinaceidae
+CMI-bda4714a37a910ada464,CMVP-B006-O2062,Entomolestes grangeri,,Entomolestes grangeri,Revise name or placement,1,1,Order,Insectivora,Eulipotyphla
+CMI-0f6f20803a992f7cd271,CMVP-B006-O2077,Macrocranion vandenbroeki,,Macrocranion vandebroeki,Revise name or placement,1,1,Family,Adapisoricidae,Leave open
+CMI-0f6f20803a992f7cd271,CMVP-B006-O2077,Macrocranion vandenbroeki,,Macrocranion vandebroeki,Revise name or placement,1,1,Species,vandenbroeki,vandebroeki
+CMI-d279b7334b2584423ad6,CMVP-B006-O2080,Messelina tenera,,Macrocranion tenerum,Revise name or placement,1,1,Family,Adapisoricidae,Leave open
+CMI-d279b7334b2584423ad6,CMVP-B006-O2080,Messelina tenera,,Macrocranion tenerum,Revise name or placement,1,1,Genus,Messelina,Macrocranion
+CMI-d279b7334b2584423ad6,CMVP-B006-O2080,Messelina tenera,,Macrocranion tenerum,Revise name or placement,1,1,Species,tenera,tenerum
+CMI-868fc794e866be4b5310,CMVP-B006-O2083,Marsholestes dasypelix,,Marsholestes dasypelix,Revise name or placement,3,0,Family,Adapisoricidae,Geolabididae
+CMI-1fb8d3169793e3e6e2ed,CMVP-B006-O2085,Proterixoides,sp.,Proterixoides,Revise name or placement,6,0,Family,Adapisoricidae,Sespedectidae
+CMI-afa97fb1b83b18dddd9b,CMVP-B006-O2087,Scenopagus,sp.,Scenopagus,Revise name or placement,42,0,Family,Adapisoricidae,Sespedectidae
+CMI-a923c28e3c245626cef7,CMVP-B006-O2090,Scenopagus curtidens,,Scenopagus curtidens,Revise name or placement,5,0,Family,Adapisoricidae,Sespedectidae
+CMI-a0008e5b62ae7fa2de07,CMVP-B006-O2092,Scenopagus edenensis,,Scenopagus edenensis,Revise name or placement,138,0,Family,Adapisoricidae,Sespedectidae
+CMI-57eb680640b398fcd5c3,CMVP-B006-O2094,Scenopagus priscus,,Scenopagus priscus,Revise name or placement,215,0,Family,Adapisoricidae,Sespedectidae
+CMI-8541f2c71b4855f4ea57,CMVP-B006-O2097,Sespedectes,sp.,Sespedectes,Revise name or placement,17,0,Family,Adapisoricidae,Sespedectidae
+CMI-212540db588199e4b0c0,CMVP-B006-O2098,Sespedectes singularis,,Sespedectes singularis,Revise name or placement,1,0,Family,Adapisoricidae,Sespedectidae
+CMI-9fdbe721c6c760a5a8f6,CMVP-B006-O2106,Ceutholestes,sp.,Ceutholestes,Revise name or placement,9,0,Family,Ceutholestidae,Nyctitheriidae
+CMI-6e01d82fed77d10427b8,CMVP-B006-O2108,Ceutholestes dolosus,,Ceutholestes dolosus,Revise name or placement,2,0,Family,Ceutholestidae,Nyctitheriidae
+CMI-54c23dabcc16847d45bf,CMVP-B006-O2122,Galerix socialis,,Parasorex socialis,Revise name or placement,1,1,Genus,Galerix,Parasorex
+CMI-54c23dabcc16847d45bf,CMVP-B006-O2122,Galerix socialis,,Parasorex socialis,Revise name or placement,1,1,Order,Insectivora,Eulipotyphla
+CMI-5cfd626640bfe3fc6da4,CMVP-B006-O2133,Leipsanolestes seigfriedti,,Leipsanolestes siegfriedti,Revise name or placement,8,0,Species,seigfriedti,siegfriedti
+CMI-61f0c792f4c23c1723f6,CMVP-B006-O2134,Leipsanolestes seigfriedti cf,,Leipsanolestes,Revise name or placement,1,0,Species,cf. seigfriedti,cf. siegfriedti (comparison only)
+CMI-be7cc176bd5daa39aa0c,CMVP-B006-O2145,Ocajila makpiyahi,,Ocajila makpiyahe,Revise name or placement,1,1,Order,Insectivora,Eulipotyphla
+CMI-be7cc176bd5daa39aa0c,CMVP-B006-O2145,Ocajila makpiyahi,,Ocajila makpiyahe,Revise name or placement,1,1,Species,makpiyahi,makpiyahe
+CMI-a977cf6eb0f4876632b8,CMVP-B006-O2152,Saturninia gracilis,,Saturninia gracilis,Revise name or placement,1,0,Family,Plesiosoricidae,Nyctitheriidae
+CMI-592a9d5df1ebad4eb8e8,CMVP-B006-O2160,Apternodus altitalonidus,,Oligoryctes altitalonidus,Revise name or placement,2,1,Family,Apternodontidae,Oligoryctidae
+CMI-592a9d5df1ebad4eb8e8,CMVP-B006-O2160,Apternodus altitalonidus,,Oligoryctes altitalonidus,Revise name or placement,2,1,Genus,Apternodus,Oligoryctes
+CMI-b0b4f708fc0b17d0b64c,CMVP-B006-O2162,Apternodus illifensis,,Apternodus,Revise name or placement,1,0,Species,illifensis,Leave open (compare iliffensis)
+CMI-aff7f470006ae4e557d8,CMVP-B006-O2175,Oligoryctes altitalonidus,,Oligoryctes altitalonidus,Revise name or placement,6,0,Family,Apternodontidae,Oligoryctidae
+CMI-090eb375ce75104b4562,CMVP-B006-O2177,Oligoryctes cameronensis,,Oligoryctes cameronensis,Revise name or placement,3,0,Family,Apternodontidae,Oligoryctidae
+CMI-8e2d85d8d1f44227344b,CMVP-B006-O2179,Oligoryctes cameronensis cf,,Oligoryctes,Revise name or placement,2,0,Family,Apternodontidae,Oligoryctidae
+CMI-7e41c306c1abbd99eaa4,CMVP-B006-O2191,Centetodon mellingeri,,Centetodon marginalis,Revise name or placement,3,0,Species,mellingeri,marginalis
+CMI-4e5818aec654d39c06fb,CMVP-B006-O2192,Centetodon mellingeri cf,,Centetodon,Revise name or placement,1,0,Species,cf. mellingeri,cf. marginalis (comparison only)
+CMI-ca6d0832ded04b830832,CMVP-B006-O3032,Brachyhyops wyomingensis,,Brachyhyops wyomingensis,"Family transfer, species retained",1,0,Family,Choeropotamidae,Entelodontidae
+CMI-bfcc4514ebebf564cd0a,CMVP-B006-O3034,Brachyhyops,sp.,Brachyhyops,Family transfer only,1,0,Family,Choeropotamidae,Entelodontidae
+CMI-c44b4e0750b5bc54d147,CMVP-B006-O3037,Helohyus,sp.,Helohyus,Revise name or placement,3,0,Family,Choeropotamidae,Helohyidae
+CMI-d9b3f152203ad54ba919,CMVP-B006-O3038,Helohyus plicodon,,Helohyus plicodon,Revise name or placement,1,0,Family,Choeropotamidae,Helohyidae
+CMI-e5490a02c3154cdb930b,CMVP-B006-O3040,Parahyus vagus,,Parahyus vagus,Revise name or placement,1,0,Family,Choeropotamidae,Helohyidae
+CMI-5b009428bae9a95efa1a,CMVP-B006-O3044,Dinohyus,sp.,Daeodon,Generic subjective synonymy,25,0,Genus,Dinohyus,Daeodon
+CMI-23b04cb46cc7649897fb,CMVP-B006-O3047,Leptochoerus quadricuspis,,Stibarus quadricuspis,Generic recombination,5,0,Genus,Leptochoerus,Stibarus
+CMI-b70dcab9e21aa710c085,CMVP-B006-O3058,Bunophorus gazini,,Bunophorus sinclairi sinclairi,Subjective synonymy and subspecies treatment,1,1,Family,Diacodexidae,Diacodexeidae
+CMI-b70dcab9e21aa710c085,CMVP-B006-O3058,Bunophorus gazini,,Bunophorus sinclairi sinclairi,Subjective synonymy and subspecies treatment,1,1,Species,gazini,sinclairi
+CMI-b70dcab9e21aa710c085,CMVP-B006-O3058,Bunophorus gazini,,Bunophorus sinclairi sinclairi,Subjective synonymy and subspecies treatment,1,1,Subspecies,Unspecified,sinclairi
+CMI-5c66278aaab9ddb61e77,CMVP-B006-O3063,Diacodexidae,sp.,Diacodexeidae,Family spelling,4,0,Family,Diacodexidae,Diacodexeidae
+CMI-0af047e769d645d3c43f,CMVP-B006-O3069,Bunophorus,sp.,Bunophorus,Revise name or placement,82,0,Family,Diacodexidae,Diacodexeidae
+CMI-543c8a4a4f6076f8e1ce,CMVP-B006-O3070,Bunophorus,sp.,Bunophorus,Revise name or placement,5,0,Family,Diacodexidae,Diacodexeidae
+CMI-7e20592b140d5ba6f530,CMVP-B006-O3072,Bunophorus etsagicus,,Bunophorus etsagicus,Revise name or placement,5,0,Family,Diacodexidae,Diacodexeidae
+CMI-4417304addcd08a14ec9,CMVP-B006-O3073,Bunophorus grangeri,,Bunophorus grangeri,Revise name or placement,8,0,Family,Diacodexidae,Diacodexeidae
+CMI-d1b067640711c5289323,CMVP-B006-O3074,Bunophorus grangeri,,Bunophorus grangeri,Revise name or placement,3,0,Family,Diacodexidae,Diacodexeidae
+CMI-151d224fbf2471f7913b,CMVP-B006-O3075,Bunophorus macropternus,,Bunophorus macropternus,Revise name or placement,16,0,Family,Diacodexidae,Diacodexeidae
+CMI-319c13c0f3b930549b72,CMVP-B006-O3076,Bunophorus robustus,,Bunophorus robustus,Revise name or placement,2,0,Family,Diacodexidae,Diacodexeidae
+CMI-5f891a7520cfe8dbe2d0,CMVP-B006-O3078,Bunophorus sinclairi,,Bunophorus sinclairi,Revise name or placement,4,0,Family,Diacodexidae,Diacodexeidae
+CMI-41621d7796bc44a3910b,CMVP-B006-O3079,Bunophorus sinclairi sinclairi,,Bunophorus sinclairi sinclairi,Revise name or placement,98,0,Family,Diacodexidae,Diacodexeidae
+CMI-1b717325ea68146241f3,CMVP-B006-O3101,Neodiacodexis,sp.,,Restore published tentative referral,2,0,Qualifier,Neodiacodexis sp.,cf. Neodiacodexis sp.
+CMI-02a346c9c0618d6aa3e7,CMVP-B006-O3112,Bothriodon americanus,,Aepinacodon americanus,Revise name or placement,2,0,Genus,Bothriodon,Aepinacodon
+CMI-f487ba09affdd2556605,CMVP-B006-O3117,Gelocus communis,,Gelocus communis,Correct family of the recorded name,1,0,Family,Anthracotheriidae,Gelocidae
+CMI-705078fd8a0cc70f1d44,CMVP-B006-O3119,Brachyodus aequatorialis,,Rusingameryx aequatorialis,Revise name or placement,1,0,Genus,Brachyodus,Rusingameryx
+CMI-8237dd7eb018354876ce,CMVP-B006-O3123,Merycopotamus anisae,,Libycosaurus anisae,Revise name or placement,11,0,Genus,Merycopotamus,Libycosaurus
+CMI-2b4482223231624fa3d4,CMVP-B006-O3128,Anthracobune pinfoldi,,Anthracobune pinfoldi,Move to perissodactyl total group,1,1,Family,Haplobunodontidae,Anthracobunidae
+CMI-2b4482223231624fa3d4,CMVP-B006-O3128,Anthracobune pinfoldi,,Anthracobune pinfoldi,Move to perissodactyl total group,1,1,Order,Artiodactyla,Perissodactyla
+CMI-ad7fce82afd60dcbeaa5,CMVP-B006-O3135,Anthracobunodon louisi,,Amphirhagatherium louisi,Revise name or placement,1,1,Family,Haplobunodontidae,Choeropotamidae
+CMI-ad7fce82afd60dcbeaa5,CMVP-B006-O3135,Anthracobunodon louisi,,Amphirhagatherium louisi,Revise name or placement,1,1,Genus,Anthracobunodon,Amphirhagatherium
+CMI-6571c58cb0429f75445b,CMVP-B006-O3136,Oreodontidae,sp.,Merycoidodontidae,Modernize family use,5,0,Family,Oreodontidae,Merycoidodontidae
+CMI-26cb5454388599b5a0e2,CMVP-B006-O3147,Buxobune daubreei,,Buxobune daubreei,Revise family under cited scheme,1,0,Family,Dichobunidae,Diacodexeidae
+CMI-5d2d34771f01fbd45186,CMVP-B006-O3165,Entelodon magnum,,Entelodon magnus,Align spelling with type collection,3,0,Species,magnum,magnus
+CMI-d2c83e848b7954190680,CMVP-B007-O0017,Notharctus crassus,,Notharctus robustior,Junior subjective synonym,1,0,Species,crassus,robustior
+CMI-e0ac990c738bf24e02ba,CMVP-B007-O0018,Notharctus jarrovii,,Pelycodus jarrovii,Propose nomenclatural or classification update,1,0,Genus,Notharctus,Pelycodus
+CMI-e24799e3c29a0a58b09e,CMVP-B007-O0028,Pelycodus tutus,,Copelemur tutus,Propose nomenclatural or classification update,1,0,Genus,Pelycodus,Copelemur
+CMI-6f9f3d7e86275513f471,CMVP-B007-O0029,Pelycodus abditus,,Cantius abditus,Genus reassignment,2,0,Genus,Pelycodus,Cantius
+CMI-9f5e9976023f99c6a1f0,CMVP-B007-O0030,Pelycodus mckennai,,Cantius mckennai,Genus reassignment,1,0,Genus,Pelycodus,Cantius
+CMI-db284b4cceb76524a34f,CMVP-B007-O0031,Pelycodus ralstoni,,Cantius ralstoni,Genus reassignment,13,0,Genus,Pelycodus,Cantius
+CMI-3ebf057bb67879511c9b,CMVP-B007-O0032,Pelycodus trigonodus,,Cantius trigonodus,Genus reassignment,7,0,Genus,Pelycodus,Cantius
+CMI-345d0f7398a5adb3822a,CMVP-B007-O0067,Palaechthon nacimienti,,Plesiolestes nacimienti,Generic recombination,1,0,Genus,Palaechthon,Plesiolestes
+CMI-ffb0ffbf25bd05e1752c,CMVP-B007-O0072,Altanius orlovi,,Altanius orlovi,Withhold historical family,1,0,Family,Adapidae,Leave open
+CMI-9ce4f6542086b6659461,CMVP-B007-O0106,Cebupitheria sarmientoi,,Cebupithecia sarmientoi,Propose nomenclatural or classification update,1,1,Family,Cebidae,Pitheciidae
+CMI-9ce4f6542086b6659461,CMVP-B007-O0106,Cebupitheria sarmientoi,,Cebupithecia sarmientoi,Propose nomenclatural or classification update,1,1,Genus,Cebupitheria,Cebupithecia
+CMI-97bc617bfb1a48cef6b4,CMVP-B007-O0113,Homo pekinensis,,Homo erectus,Propose nomenclatural or classification update,2,0,Species,pekinensis,erectus
+CMI-fe5cb6372308d933ce76,CMVP-B007-O0119,Gigantopithecus,sp.,Gigantopithecus,Propose nomenclatural or classification update,3,0,Family,Pongidae,Hominidae
+CMI-9b358a03f65432e1ed51,CMVP-B007-O0142,Chianshania qianghuaiensis,,Chianshania gianghuaiensis,Propose nomenclatural or classification update,1,1,Family,Anagalidae,Astigalidae
+CMI-9b358a03f65432e1ed51,CMVP-B007-O0142,Chianshania qianghuaiensis,,Chianshania gianghuaiensis,Propose nomenclatural or classification update,1,1,Species,qianghuaiensis,gianghuaiensis
+CMI-48569b0f7ef37dd7af0d,CMVP-B007-O0150,Hsiuannania tabiensis,,Hsiuannania tabiensis,Propose nomenclatural or classification update,2,1,Family,Unspecified,Anagalidae
+CMI-48569b0f7ef37dd7af0d,CMVP-B007-O0150,Hsiuannania tabiensis,,Hsiuannania tabiensis,Propose nomenclatural or classification update,2,1,Order,Lagomorpha,Anagalida
+CMI-1924ffd549b3db4edb7f,CMVP-B007-O0169,Barunlestes butler,,Barunlestes butleri,Propose nomenclatural or classification update,2,0,Species,butler,butleri
+CMI-2009f44c0cc3f2e7b032,CMVP-B007-O0194,Probathyopsis hobackensis,,Probathyopsis praecursor,Propose nomenclatural or classification update,1,1,Family,Uintatheriidae,Prodinoceratidae
+CMI-2009f44c0cc3f2e7b032,CMVP-B007-O0194,Probathyopsis hobackensis,,Probathyopsis praecursor,Propose nomenclatural or classification update,1,1,Species,hobackensis,praecursor
+CMI-d6a481d3ddf3179e1b16,CMVP-B007-O0195,Probathyopsis newbilli,,Probathyopsis harrisorum,Propose nomenclatural or classification update,1,1,Family,Uintatheriidae,Prodinoceratidae
+CMI-d6a481d3ddf3179e1b16,CMVP-B007-O0195,Probathyopsis newbilli,,Probathyopsis harrisorum,Propose nomenclatural or classification update,1,1,Species,newbilli,harrisorum
+CMI-dce718f15c99d8754547,CMVP-B007-O0211,Archaeolambda tabiensis,,Archaeolambda tabiensis,Propose nomenclatural or classification update,1,0,Family,Archaeolambdidae,Pantolambdodontidae
+CMI-51430e6ccc54d7a851a4,CMVP-B007-O0228,Coryphodon dabuensis,,Wutucoryphodon dabuensis,Propose nomenclatural or classification update,1,0,Genus,Coryphodon,Wutucoryphodon
+CMI-364fb598ad1a0e75b14a,CMVP-B007-O0250,Ectoganus arcamaenus,,Ectoganus gliriformis,Propose nomenclatural or classification update,1,0,Species,arcamaenus,gliriformis
+CMI-833fab0748421d2f93e0,CMVP-B007-O0256,Stylinodon cylindrifer,,Stylinodon mirus,Propose nomenclatural or classification update,6,0,Species,cylindrifer,mirus
+CMI-8cb9389d0fabfafc634a,CMVP-B007-O0260,Esthonyx bisuleatus,,Esthonyx bisulcatus,Propose nomenclatural or classification update,1,0,Species,bisuleatus,bisulcatus
+CMI-e08a5c049822fe2e631b,CMVP-B007-O0264,Kuanchuanius shantunensis,,Kuanchuanius shantungensis,Propose nomenclatural or classification update,1,0,Species,shantunensis,shantungensis
+CMI-630c17b8a97409790288,CMVP-B007-O0279,Sinodelphys szalayi,,Sinodelphys szalayi,"Annotate eutherian affinity, unchanged binomen",1,0,Higher placement,Uncertain placement,Possible eutherian affinity
+CMI-14b7e0072ccb67e7c197,CMVP-B007-O0292,Daimonelix,sp.,,Flag trace fossil for separate cataloguing,1,0,Record type,Daimonelix,Review as a burrow trace
+CMI-fa8566dbb82e3428d85a,CMVP-B007-O1004,Pseudotrimylus metaxay,,Pseudotrimylus metaxy,Correct transcription across published series,4,1,Family,Soricidae,Leave open
+CMI-fa8566dbb82e3428d85a,CMVP-B007-O1004,Pseudotrimylus metaxay,,Pseudotrimylus metaxy,Correct transcription across published series,4,1,Species,metaxay,metaxy
+CMI-00a0d9beb0253b9981ea,CMVP-B007-O1005,Talpa platybrachys,genus in question,Domninoides platybrachys,"Recombination of type name, validity open",1,1,Genus,Talpa,Domninoides
+CMI-00a0d9beb0253b9981ea,CMVP-B007-O1005,Talpa platybrachys,genus in question,Domninoides platybrachys,"Recombination of type name, validity open",1,1,Order,Insectivora,Eulipotyphla
+CMI-8b239f3dc50c5c2d9a96,CMVP-B007-O1006,Honrovits tsuwape,,Honrovits tsuwape,Provisional family reassignment only,5,0,Family,Natalidae,Onychonycteridae
+CMI-c232c31377d8c8fb10c1,CMVP-B007-O1009,Ageina tobieni,,Ageina tobieni,Provisional higher placement,1,0,Family,Incertae,Onychonycteridae
+CMI-a99f03c317c04f1c6046,CMVP-B007-O1012,Eptesicus grandis,,Eptesicus fuscus,Proposed subjective synonymy,1,0,Species,grandis,fuscus
+CMI-0e9d5cd2afe601fe4ecc,CMVP-B007-O1022,Myotis blythi,,Myotis blythii,Correct epithet spelling,1,0,Species,blythi,blythii
+CMI-545b0b5891efa9eed79e,CMVP-B007-O1041,Pipistrellus subflavus,,Perimyotis subflavus,Generic transfer,17,0,Genus,Pipistrellus,Perimyotis
+CMI-6f5eed3995fb43d455f2,CMVP-B007-O1042,Pipistrellus subflavus cf,,Perimyotis,"Generic transfer of comparison only, retain cf.",10,0,Genus,Pipistrellus,Perimyotis
+CMI-d7bacf59e042d6542bac,CMVP-B007-O1044,Pipistrellus io,,Ia io,Restore original combination,1,0,Genus,Pipistrellus,Ia
+CMI-fc541b11aa835689626b,CMVP-B007-O1062,Rousettus aegyptiacus,,Rousettus aegyptiacus,Family spelling,1,0,Family,Pteropidae,Pteropodidae
+CMI-b99e7da9913132f42b07,CMVP-B007-O1067,Ernosorex jilensis,,Ernosorex jilinensis,"Spelling correction only, competing families",1,1,Family,Soricidae,Leave open
+CMI-b99e7da9913132f42b07,CMVP-B007-O1067,Ernosorex jilensis,,Ernosorex jilinensis,"Spelling correction only, competing families",1,1,Species,jilensis,jilinensis
+CMI-bc08b23c52f478ce158b,CMVP-B007-O1072,Domnina thomponi,,Domnina thompsoni,Correct spelling,2,0,Species,thomponi,thompsoni
+CMI-3a49f21e490431419c92,CMVP-B007-O1093,Augustidens vireti cf,,Angustidens,"Genus spelling only, retain cf. vireti",1,1,Genus,Augustidens,Angustidens
+CMI-3a49f21e490431419c92,CMVP-B007-O1093,Augustidens vireti cf,,Angustidens,"Genus spelling only, retain cf. vireti",1,1,Order,Insectivora,Eulipotyphla
+CMI-f1fcfeabd7d284143554,CMVP-B007-O1103,Elephantulus,sp.,Elephantulus,Replace historical Insectivora with Macroscelidea,2,0,Order,Insectivora,Macroscelidea
+CMI-abeecd96a4705121deef,CMVP-B007-O1114,Cryptotis parva,,Cryptotis parvus,Gender agreement in historical species concept,12,1,Order,Insectivora,Eulipotyphla
+CMI-abeecd96a4705121deef,CMVP-B007-O1114,Cryptotis parva,,Cryptotis parvus,Gender agreement in historical species concept,12,1,Species,parva,parvus
+CMI-362d81d495218bb3d33c,CMVP-B007-O1122,Aethomylos,sp.,Aethomylos,Apatemyidae in Apatotheria instead of historical Insectivora,2,1,Family,Unspecified,Apatemyidae
+CMI-362d81d495218bb3d33c,CMVP-B007-O1122,Aethomylos,sp.,Aethomylos,Apatemyidae in Apatotheria instead of historical Insectivora,2,1,Order,Insectivora,Apatotheria
+CMI-46dac8138af9b48542fd,CMVP-B007-O1164,Scalopoides,genus in question,Talpidae,Replace junior homonym in queried name only,1,1,Genus,Scalopoides?,Mioscalops? (comparison only)
+CMI-46dac8138af9b48542fd,CMVP-B007-O1164,Scalopoides,genus in question,Talpidae,Replace junior homonym in queried name only,1,1,Order,Insectivora,Eulipotyphla
+CMI-7162205096dc68af9e40,CMVP-B007-O1165,Scalopoides,sp.,Mioscalops,Replace junior homonym,1,1,Genus,Scalopoides,Mioscalops
+CMI-7162205096dc68af9e40,CMVP-B007-O1165,Scalopoides,sp.,Mioscalops,Replace junior homonym,1,1,Order,Insectivora,Eulipotyphla
+CMI-3ec68e642a4c141194e0,CMVP-B007-O2030,Hyopsodus uintenisis,,Hyopsodus uintensis,Correct apparent catalogue spelling,1,0,Species,uintenisis,uintensis
+CMI-79da1355ea5405d74052,CMVP-B007-O2035,Hyopsodus vicarius,,Hyopsodus paulus,Subjective synonymy,2,0,Species,vicarius,paulus
+CMI-1b18084869e17c1a31e5,CMVP-B007-O2041,Aletodon,sp.,Aletodon,Revise name or placement,15,0,Family,Hyopsodontidae,Apheliscidae
+CMI-beec454afe6870430a07,CMVP-B007-O2042,Apheliscus,sp.,Apheliscus,Revise name or placement,20,0,Family,Hyopsodontidae,Apheliscidae
+CMI-cd8f8429df8ea40038fb,CMVP-B007-O2043,Apheliscus nitidus,,Apheliscus nitidus,Revise name or placement,180,0,Family,Hyopsodontidae,Apheliscidae
+CMI-cb0a0a9ba87634f60057,CMVP-B007-O2044,Haplaletes,sp.,Haplaletes,Revise name or placement,16,0,Family,Hyopsodontidae,Apheliscidae
+CMI-ec6c5e86379219eb983a,CMVP-B007-O2045,Haplomylus,sp.,Haplomylus,Revise name or placement,220,0,Family,Hyopsodontidae,Apheliscidae
+CMI-98bd511cbf2526a8da8d,CMVP-B007-O2046,Litomylus,sp.,Litomylus,Revise name or placement,22,0,Family,Hyopsodontidae,Apheliscidae
+CMI-165d984d0d832a4f0a56,CMVP-B007-O2048,Phenacodaptes,sp.,Phenacodaptes,Revise name or placement,1,0,Family,Hyopsodontidae,Apheliscidae
+CMI-dbbeb9e47daffd81c8fc,CMVP-B007-O2049,Phenacodaptes sabulosus,,Phenacodaptes sabulosus,Revise name or placement,16,0,Family,Hyopsodontidae,Apheliscidae
+CMI-8e30b287eb29e25eaf93,CMVP-B007-O2054,Haplomylus speirianus,,Haplomylus speirianus,Revise name or placement,41,1,Family,Hyopsodontidae,Apheliscidae
+CMI-8e30b287eb29e25eaf93,CMVP-B007-O2054,Haplomylus speirianus,,Haplomylus speirianus,Revise name or placement,41,1,Order,Condylarthra,Leave open
+CMI-3bfa18b0ad145297ad66,CMVP-B007-O2055,Haplaletes pelicatus,,Haplaletes pelicatus,Revise name or placement,8,0,Family,Hyopsodontidae,Apheliscidae
+CMI-3d5d71475aad932833f1,CMVP-B007-O2056,Haplaletes serior,,Utemylus serior,Generic recombination and family transfer,6,1,Family,Hyopsodontidae,Apheliscidae
+CMI-3d5d71475aad932833f1,CMVP-B007-O2056,Haplaletes serior,,Utemylus serior,Generic recombination and family transfer,6,1,Genus,Haplaletes,Utemylus
+CMI-156dd69ec67d8cc83f5f,CMVP-B007-O2057,Litomylus dissentaneus,,Litomylus dissentaneus,Revise name or placement,54,0,Family,Hyopsodontidae,Apheliscidae
+CMI-3562fcdcfb8a576f52a7,CMVP-B007-O2058,Litomylus scaphicus,,Litomylus scaphicus,Revise name or placement,6,0,Family,Hyopsodontidae,Apheliscidae
+CMI-285009e6637ef55b41a3,CMVP-B007-O2059,Litomylus scaphiscus,,Litomylus scaphiscus,Revise name or placement,1,0,Family,Hyopsodontidae,Apheliscidae
+CMI-d4dd15f01946667db943,CMVP-B007-O2067,Decoredon elongetus,,Decoredon elongatus,Correct apparent catalogue spelling,1,1,Family,Hyopsodontidae,Leave open
+CMI-d4dd15f01946667db943,CMVP-B007-O2067,Decoredon elongetus,,Decoredon elongatus,Correct apparent catalogue spelling,1,1,Species,elongetus,elongatus
+CMI-054c7b7e069b814b0b3a,CMVP-B007-O2073,Plagiocristodon serratus,,Dissacus serratus,Recombination and family assignment,1,1,Family,Indet,Mesonychidae
+CMI-054c7b7e069b814b0b3a,CMVP-B007-O2073,Plagiocristodon serratus,,Dissacus serratus,Recombination and family assignment,1,1,Genus,Plagiocristodon,Dissacus
+CMI-ba2b4dcad73fd4b6ade2,CMVP-B007-O2077,Orthaspidotherium,sp.,Orthaspidotherium,Revise name or placement,4,0,Family,Meniscotheriidae,Pleuraspidotheriidae
+CMI-4f465fc5c90b469ea171,CMVP-B007-O2079,Pleuraspidotherium,sp.,Pleuraspidotherium,Revise name or placement,4,0,Family,Meniscotheriidae,Pleuraspidotheriidae
+CMI-0d874fda126f943e5cde,CMVP-B007-O2081,Pleuraspidotherium aumonieri,,Pleuraspidotherium aumonieri,Revise name or placement,2,0,Family,Meniscotheriidae,Pleuraspidotheriidae
+CMI-4bf01586891f5ef9392c,CMVP-B007-O2085,Meniscotherium chameuse,,Meniscotherium chamense,Apparent transcription correction,4,0,Species,chameuse,chamense
+CMI-e315d810ba79f63b6640,CMVP-B007-O2091,Ectocion osbornianum,,Ectocion osbornianus,Correct spelling,4,0,Species,osbornianum,osbornianus
+CMI-9b82e2b704ad843a08bc,CMVP-B007-O2110,Ectocion montanensis,,Ectocion collinus,Revise name or placement,7,0,Species,montanensis,collinus
+CMI-de164813e48de6eaa113,CMVP-B007-O2116,Phenacodus brachypternus,,Copecion brachypternus,Generic reassignment,2,0,Genus,Phenacodus,Copecion
+CMI-21a046e330fc2911a478,CMVP-B007-O2117,Phenacodus copei,,Phenacodus vortmani,Revise name or placement,2,0,Species,copei,vortmani
+CMI-af0cdaced14023a6aae0,CMVP-B007-O2128,Anisonchus dracus,,Anisonchus sectorius,Subjective synonymy,2,0,Species,dracus,sectorius
+CMI-b0e009a3c92400997292,CMVP-B007-O2137,Oxyacodon marshater,,Oxyacodon apiculatus,Subjective synonymy,1,0,Species,marshater,apiculatus
+CMI-886719a523429a64c4a9,CMVP-B007-O2145,Tinuviel eurydice,,Hemithlaeus kowalewskianus,Subjective synonymy and genus change,1,1,Genus,Tinuviel,Hemithlaeus
+CMI-886719a523429a64c4a9,CMVP-B007-O2145,Tinuviel eurydice,,Hemithlaeus kowalewskianus,Subjective synonymy and genus change,1,1,Species,eurydice,kowalewskianus
+CMI-e78f537631e6cb36c819,CMVP-B007-O2169,Chriacus calenancus,,Chriacus baldwini,Subjective synonymy,1,0,Species,calenancus,baldwini
+CMI-d8e400b1b6557ca35f93,CMVP-B007-O2175,Eoconodon nidhoggi,,Eoconodon nidhoggi,Revise name or placement,1,0,Family,Arctocyonidae,Triisodontidae
+CMI-d12ef86c258e5c658918,CMVP-B007-O2192,Mioclaenus,sp.,Mioclaenus,Revise family,3,0,Family,Arctocyonidae,Mioclaenidae
+CMI-373f8e4b2987557e1b5b,CMVP-B007-O2194,Promioclaenus,sp.,Promioclaenus,Revise family,91,0,Family,Arctocyonidae,Mioclaenidae
+CMI-45d96e7bde8105a4ae57,CMVP-B007-O2196,Promioclaenus acolytus,,Promioclaenus acolytus,Revise family,34,0,Family,Arctocyonidae,Mioclaenidae
+CMI-a6136f00d81d8c50af66,CMVP-B007-O2198,Promioclaenus lemuroides,,Promioclaenus lemuroides,Revise family,2,0,Family,Arctocyonidae,Mioclaenidae
+CMI-cdc74bb0256baea6dfa3,CMVP-B007-O2200,Promioclaenus pipiringosi,,Promioclaenus pipiringosi,Revise family,9,0,Family,Arctocyonidae,Mioclaenidae
+CMI-ecab913acaf2b19f8426,CMVP-B007-O2202,Promioclaenus wilsoni,,Promioclaenus wilsoni,Revise family,1,0,Family,Arctocyonidae,Mioclaenidae
+CMI-ecad0a6dbaa90f389fa3,CMVP-B007-O2218,Thryptacodon belli,,Thryptacodon orthogonius,Subjective synonymy,1,0,Species,belli,orthogonius
+CMI-9d926e33074a5be4cf1c,CMVP-B007-O2219,Thryptacodon demari,,Thryptacodon orthogonius,Subjective synonymy,6,0,Species,demari,orthogonius
+CMI-7af89455f82b15fafabf,CMVP-B007-O3003,Eomoropus annectens,,Eomoropus amarorum,Apply subjective synonym. Withhold disputed family,1,1,Family,Eomoropidae,Leave open
+CMI-7af89455f82b15fafabf,CMVP-B007-O3003,Eomoropus annectens,,Eomoropus amarorum,Apply subjective synonym. Withhold disputed family,1,1,Species,annectens,amarorum
+CMI-369fa40dc9bdbc106b08,CMVP-B007-O3011,Ancylotherium pentelici,,Ancylotherium pentelicum,Correct pentelici to documented pentelicum,2,0,Species,pentelici,pentelicum
+CMI-7ac027cf03c2d50c5606,CMVP-B007-O3014,Chalicotherium grande,,Anisodon grande,Generic reassignment,4,0,Genus,Chalicotherium,Anisodon
+CMI-01b701dc54cb44f45662,CMVP-B007-O3015,Circotherium sivalense,,Nestoritherium sivalense,Earlier generic name for the Siwalik species,1,0,Genus,Circotherium,Nestoritherium
+CMI-5a38e50f609dd07508b0,CMVP-B007-O3021,Moropus distans,,Moropus oregonensis,Subjective synonymy,1,0,Species,distans,oregonensis
+CMI-9c5f67deaa14b4ee1e8c,CMVP-B007-O3053,Palaeosyops borealis,,Eotitanops borealis,Revise name or placement,6,0,Genus,Palaeosyops,Eotitanops
+CMI-fedf2ef2d02e6a5ede11,CMVP-B007-O3056,Eotitanops dayi,,Palaeosyops dayi,Generic reassignment,1,0,Genus,Eotitanops,Palaeosyops
+CMI-6feee7e92f9f3d11df8a,CMVP-B007-O3061,Nanotitan shanghuangensis,,Nanotitanops shanghuangensis,Replacement of preoccupied genus,13,0,Genus,Nanotitan,Nanotitanops
+CMI-f01b8532c5999a4822c3,CMVP-B007-O3064,Lambdotherium popagicum,,Lambdotherium popoagicum,Revise name or placement,2,1,Family,Brontotheriidae,Leave open
+CMI-f01b8532c5999a4822c3,CMVP-B007-O3064,Lambdotherium popagicum,,Lambdotherium popoagicum,Revise name or placement,2,1,Species,popagicum,popoagicum
+CMI-fe7f87efde584a75810e,CMVP-B007-O3099,Elephas primigenius,,Mammuthus primigenius,Generic reassignment,1,0,Genus,Elephas,Mammuthus
+CMI-38492c4886bd712ae05c,CMVP-B007-O3103,Elephas americanus,,Mammut americanum,"Change genus, family and gender ending",1,1,Family,Elephantidae,Mammutidae
+CMI-38492c4886bd712ae05c,CMVP-B007-O3103,Elephas americanus,,Mammut americanum,"Change genus, family and gender ending",1,1,Genus,Elephas,Mammut
+CMI-38492c4886bd712ae05c,CMVP-B007-O3103,Elephas americanus,,Mammut americanum,"Change genus, family and gender ending",1,1,Species,americanus,americanum
+CMI-118db0d80e8f04c03afe,CMVP-B007-O3107,Mammut americanus,,Mammut americanum,Revise name or placement,1,0,Species,americanus,americanum
+CMI-5948b30bae08df38b0f0,CMVP-B007-O3114,Andrewsiphius kutchensis,,Andrewsiphius sloani,Junior subjective synonym,3,1,Family,Unspecified,Remingtonocetidae
+CMI-5948b30bae08df38b0f0,CMVP-B007-O3114,Andrewsiphius kutchensis,,Andrewsiphius sloani,Junior subjective synonym,3,1,Species,kutchensis,sloani
+CMI-47c2a70c9d41e22f0e39,CMVP-B007-O3115,Andrewsiphius minor,,Andrewsiphius sloani,Junior subjective synonym,1,1,Family,Unspecified,Remingtonocetidae
+CMI-47c2a70c9d41e22f0e39,CMVP-B007-O3115,Andrewsiphius minor,,Andrewsiphius sloani,Junior subjective synonym,1,1,Species,minor,sloani
+CMI-fc55b37fafac72c36c7c,CMVP-B007-O3116,Protocetus sloani,,Andrewsiphius sloani,Generic and family reassignment,2,1,Family,Unspecified,Remingtonocetidae
+CMI-fc55b37fafac72c36c7c,CMVP-B007-O3116,Protocetus sloani,,Andrewsiphius sloani,Generic and family reassignment,2,1,Genus,Protocetus,Andrewsiphius
+CMI-ac9318a97cbf0eb38d46,CMVP-B007-O3121,Behemotops emlongi,,Seuku emlongi,Generic reassignment,2,1,Family,Desmostylidae,Leave open
+CMI-ac9318a97cbf0eb38d46,CMVP-B007-O3121,Behemotops emlongi,,Seuku emlongi,Generic reassignment,2,1,Genus,Behemotops,Seuku
+CMI-075f3562f8f61a4ccc63,CMVP-B007-O3136,Holmesina sententrionalis,,Holmesina septentrionalis,Revise name or placement,1,1,Family,Dasypodidae,Pampatheriidae
+CMI-075f3562f8f61a4ccc63,CMVP-B007-O3136,Holmesina sententrionalis,,Holmesina septentrionalis,Revise name or placement,1,1,Order,Edentata,Cingulata
+CMI-075f3562f8f61a4ccc63,CMVP-B007-O3136,Holmesina sententrionalis,,Holmesina septentrionalis,Revise name or placement,1,1,Species,sententrionalis,septentrionalis
+CMI-c3ac72758b7ad5b168b3,CMVP-B007-O3138,Pampatherium septentrionalis,,Holmesina septentrionalis,Revise name or placement,2,1,Genus,Pampatherium,Holmesina
+CMI-c3ac72758b7ad5b168b3,CMVP-B007-O3138,Pampatherium septentrionalis,,Holmesina septentrionalis,Revise name or placement,2,1,Order,Edentata,Cingulata
+CMI-fedcfb33279d73e3fe90,CMVP-B007-O3163,Mylodon robustus,,Glossotherium robustum,Generic reassignment and epithet agreement,2,1,Genus,Mylodon,Glossotherium
+CMI-fedcfb33279d73e3fe90,CMVP-B007-O3163,Mylodon robustus,,Glossotherium robustum,Generic reassignment and epithet agreement,2,1,Order,Edentata,Pilosa
+CMI-fedcfb33279d73e3fe90,CMVP-B007-O3163,Mylodon robustus,,Glossotherium robustum,Generic reassignment and epithet agreement,2,1,Species,robustus,robustum
+CMI-482d69cdcd147bbf371f,CMVP-B007-O3168,Diadiaphorus,sp.,Diadiaphorus,Revise name or placement,3,0,Family,Prototheriidae,Proterotheriidae
+CMI-970e9847ae27d350a2f6,CMVP-B007-O3170,Thoatherium,sp.,Thoatherium,Revise name or placement,1,0,Family,Prototheriidae,Proterotheriidae
+CMI-531a6b01be10334711c9,CMVP-B007-O3171,Allostylops periconotus,,Allostylops periconotus,Remove from Notoungulata,1,0,Order,Notoungulata,Arctostylopida
+CMI-bd985265dc0ad6845d92,CMVP-B007-O3173,Anatolostylops dubius,,Anatolostylops dubius,Remove from Notoungulata,1,0,Order,Notoungulata,Arctostylopida
+CMI-be7ffd768c2c4f624694,CMVP-B007-O3175,Asiostylops spanios,,Asiostylops spanios,Remove from Notoungulata,1,0,Order,Notoungulata,Arctostylopida
+CMI-37b1f6179b7e3debf720,CMVP-B007-O3177,Sinostylops progressus,,Bothriostylops progressus,Remove from Notoungulata and revise genus,1,1,Genus,Sinostylops,Bothriostylops
+CMI-37b1f6179b7e3debf720,CMVP-B007-O3177,Sinostylops progressus,,Bothriostylops progressus,Remove from Notoungulata and revise genus,1,1,Order,Notoungulata,Arctostylopida
+CMI-f196be25143d0ba9f3ba,CMVP-B007-O3179,Sinostylops promissus,,Sinostylops promissus,Remove from Notoungulata,1,0,Order,Notoungulata,Arctostylopida
+CMI-1067a372f8562cd78274,CMVP-B008-O0008,Saykanomys ijlsti,,Basalomys ijlsti,Recombine the named species under generic Basalomys,1,0,Genus,Saykanomys,Basalomys
+CMI-b9cf943c6a6b1448fbd7,CMVP-B008-O0010,Saykanomys vandermeuleni,,Basalomys vandermeuleni,Recombine the named species under generic Basalomys,1,0,Genus,Saykanomys,Basalomys
+CMI-c45c327d20e0c98e0873,CMVP-B008-O0014,Saykanomys sondaari,,Birbalomys sondaari,Transfer from Saykanomys to Birbalomys,2,0,Genus,Saykanomys,Birbalomys
+CMI-515178aa0111c2e451d7,CMVP-B008-O0016,Capromys,sp.,Capromys,"Update family, preserve open genus",1,0,Family,Capromyidae,Echimyidae
+CMI-96d0036045c4559b49c9,CMVP-B008-O0017,Capromys nana,,Mesocapromys nana,Recombine species and place Capromyinae in Echimyidae,1,1,Family,Capromyidae,Echimyidae
+CMI-96d0036045c4559b49c9,CMVP-B008-O0017,Capromys nana,,Mesocapromys nana,Recombine species and place Capromyinae in Echimyidae,1,1,Genus,Capromys,Mesocapromys
+CMI-dbae50655b4253da9ffa,CMVP-B008-O0020,Perimys,sp.,Perimys,Move the open genus from Chinchillidae to Neoepiblemidae,3,0,Family,Chinchillidae,Neoepiblemidae
+CMI-7ee04fb7dc2d6e665d33,CMVP-B008-O0021,Neoreomys australis,,Neoreomys australis,Correct family for the named species,2,0,Family,Capromyidae,Dasyproctidae
+CMI-0ded95fc639b272a9d8e,CMVP-B008-O0023,Sciamys,sp.,Sciamys,Replace Erethizontidae with Acaremyidae for Sciamys,1,0,Family,Erethizontidae,Acaremyidae
+CMI-dd8a445e481f276ff456,CMVP-B008-O0049,Diatomys shantungensis,,Diatomys shantungensis,Replace a questioned superfamily in the family field with Diatomyidae,2,0,Family,Geomyoidea,Diatomyidae
+CMI-1c80781b53489aa4b65a,CMVP-B008-O0061,Phiomys paraphiomyoides,,Neophiomys paraphiomyoides,Transfer Phiomys to Neophiomys and defer family,5,0,Genus,Phiomys,Neophiomys
+CMI-dbac3d6330fcd1eb6660,CMVP-B008-O0096,Leptotataromys gracilidens,,Tataromys sigmodon,Junior subjective synonym at the name level,1,1,Genus,Leptotataromys,Tataromys
+CMI-dbac3d6330fcd1eb6660,CMVP-B008-O0096,Leptotataromys gracilidens,,Tataromys sigmodon,Junior subjective synonym at the name level,1,1,Species,gracilidens,sigmodon
+CMI-657276835f189b4456ce,CMVP-B008-O0097,Tataromys grangeri,,Yindirtemys grangeri,Recombination with the original epithet,2,0,Genus,Tataromys,Yindirtemys
+CMI-a0fc1e54fcee11899939,CMVP-B008-O1001,Gerbillus dasyurus,,Gerbillus dasyurus,Family placement,1,0,Family,Cricetidae,Muridae
+CMI-2118e88a828f880ff503,CMVP-B008-O1002,Meriones meridianus,,Meriones meridianus,"Family only, preserve broad usage",1,0,Family,Cricetidae,Muridae
+CMI-8a1a6c81246508f878a9,CMVP-B008-O1003,Meriones tristrami,,Meriones tristrami,Family placement,2,0,Family,Cricetidae,Muridae
+CMI-61a5ef87709d32584a0a,CMVP-B008-O1023,Myospalax fontanieri,,Eospalax fontanierii,"Genus, family and epithet spelling",1,1,Family,Cricetidae,Spalacidae
+CMI-61a5ef87709d32584a0a,CMVP-B008-O1023,Myospalax fontanieri,,Eospalax fontanierii,"Genus, family and epithet spelling",1,1,Genus,Myospalax,Eospalax
+CMI-61a5ef87709d32584a0a,CMVP-B008-O1023,Myospalax fontanieri,,Eospalax fontanierii,"Genus, family and epithet spelling",1,1,Species,fontanieri,fontanierii
+CMI-1ba4f24296762a8bfbd8,CMVP-B008-O1025,Myospalax epitingi,,Yangia epitingi,Genus and family revision,1,1,Family,Cricetidae,Spalacidae
+CMI-1ba4f24296762a8bfbd8,CMVP-B008-O1025,Myospalax epitingi,,Yangia epitingi,Genus and family revision,1,1,Genus,Myospalax,Yangia
+CMI-92f0cf2c00756b19cff4,CMVP-B008-O1028,Rhizomyidae,sp.,,Rhizomyine classification and recorded usage,4,0,Family,Rhizomyidae,Spalacidae
+CMI-0cdded442d5666a864cb,CMVP-B008-O1030,Brachyrhizomys hehoensis,,Brachyrhizomys hehoensis,Rhizomyine classification and recorded usage,1,0,Family,Rhizomyidae,Spalacidae
+CMI-45b3bb2c8fd7a7817dfd,CMVP-B008-O1032,Kanisamys indicus,,Kanisamys indicus,Rhizomyine classification and recorded usage,1,0,Family,Rhizomyidae,Spalacidae
+CMI-8b8d29080a1f2f58565f,CMVP-B008-O1034,Protachyoryctes tatroti,,Protachyoryctes tatroti,Rhizomyine classification and recorded usage,1,0,Family,Rhizomyidae,Spalacidae
+CMI-1a8906882152e87988a5,CMVP-B008-O1038,Rhizomyoides nagrii,,Miorhizomys nagrii,Rhizomyine classification and recorded usage,2,1,Family,Rhizomyidae,Spalacidae
+CMI-1a8906882152e87988a5,CMVP-B008-O1038,Rhizomyoides nagrii,,Miorhizomys nagrii,Rhizomyine classification and recorded usage,2,1,Genus,Rhizomyoides,Miorhizomys
+CMI-41b1001a2216f8705082,CMVP-B008-O1040,Rhizomyoides pilgrimi,,Miorhizomys pilgrimi,Rhizomyine classification and recorded usage,2,1,Family,Rhizomyidae,Spalacidae
+CMI-41b1001a2216f8705082,CMVP-B008-O1040,Rhizomyoides pilgrimi,,Miorhizomys pilgrimi,Rhizomyine classification and recorded usage,2,1,Genus,Rhizomyoides,Miorhizomys
+CMI-80ae950e1ca2d9842dc9,CMVP-B008-O1045,Rhizomyoides punjabiensis,,Rhizomyides punjabiensis,Rhizomyine classification and recorded usage,2,1,Family,Rhizomyidae,Spalacidae
+CMI-80ae950e1ca2d9842dc9,CMVP-B008-O1045,Rhizomyoides punjabiensis,,Rhizomyides punjabiensis,Rhizomyine classification and recorded usage,2,1,Genus,Rhizomyoides,Rhizomyides
+CMI-9b7e0394e9d13ec7b502,CMVP-B008-O1047,Rhizomyoides sivalensis,,Rhizomyides sivalensis,Rhizomyine classification and recorded usage,3,1,Family,Rhizomyidae,Spalacidae
+CMI-9b7e0394e9d13ec7b502,CMVP-B008-O1047,Rhizomyoides sivalensis,,Rhizomyides sivalensis,Rhizomyine classification and recorded usage,3,1,Genus,Rhizomyoides,Rhizomyides
+CMI-54f26096b69bf6f5d9f7,CMVP-B008-O1054,Rhizospalax poirrieri,,Rhizospalax poirrieri,Family and generic authorship,1,0,Family,Rhizomyidae,Rhizospalacidae
+CMI-fd17e255ae36c72294a9,CMVP-B008-O1056,Prospalax priscus,,Prospalax priscus,Family revision,1,0,Family,Spalacidae,Anomalomyidae
+CMI-9aee97f75dbb2cfd5b8c,CMVP-B008-O1058,Tachyoryctoides intermedius,,Tachyoryctoides intermedius,Family placement and taxonomic scope,1,0,Family,Rhizomyidae,Muridae
+CMI-260c54f3d1d2662035a2,CMVP-B008-O1060,Tachyoryctoides kokonorensis,,Tachyoryctoides kokonorensis,Family placement and taxonomic scope,1,0,Family,Rhizomyidae,Muridae
+CMI-398b4b990ea859eb25e0,CMVP-B008-O1066,Tachyoryctoides pachygnathus,,Tachyoryctoides pachygnathus,Family placement and taxonomic scope,1,0,Family,Rhizomyidae,Muridae
+CMI-ad9ab5de9b2c362ba635,CMVP-B008-O1085,Afrocricetodon songhori,,Afrocricetodon songhori,Family revision,13,0,Family,Cricetidae,Nesomyidae
+CMI-52a23ca8e94c647cabae,CMVP-B008-O1087,Myocricetodon cherifiensis,,Myocricetodon cherifiensis,Family revision,9,0,Family,Cricetidae,Muridae
+CMI-3c82448cafed06b6d418,CMVP-B008-O1089,Entoptychus,sp.,Entoptychus,Correct family and reconcile historical genus,19,0,Family,Muridae,Geomyidae
+CMI-79685a28c9df14c894e6,CMVP-B008-O1092,Kritimys catreaus,,Kritimys catreus,Correct epithet spelling,6,0,Species,catreaus,catreus
+CMI-d7f33f48e508b1a420ba,CMVP-B008-O1095,Occitanomys androveri,,Occitanomys adroveri,Likely transcription error,13,0,Species,androveri,adroveri
+CMI-1ccd973c272c9994f851,CMVP-B008-O1102,Parapodemus gaudryi barbarae,,Parapodemus barbarae,Elevate named subspecies,8,1,Species,gaudryi,barbarae
+CMI-1ccd973c272c9994f851,CMVP-B008-O1102,Parapodemus gaudryi barbarae,,Parapodemus barbarae,Elevate named subspecies,8,1,Subspecies,barbarae,No separate subspecies
+CMI-d7d75b8a7bed8fb0f54f,CMVP-B008-O1108,Valerimys turolensis,,Huerzelerimys turolensis,Generic transfer and spelling,6,0,Genus,Valerimys,Huerzelerimys
+CMI-909e5f07bb11cd4c75d2,CMVP-B008-O2001,Cricetulus migratorius,,Nothocricetulus migratorius,Propose nomenclatural or classification update,1,0,Genus,Cricetulus,Nothocricetulus
+CMI-2f5e639458fb8820b09c,CMVP-B008-O2004,Phodopus songorus,,Cricetiscus sungorus,Spelling correction and genus reassignment,1,1,Genus,Phodopus,Cricetiscus
+CMI-2f5e639458fb8820b09c,CMVP-B008-O2004,Phodopus songorus,,Cricetiscus sungorus,Spelling correction and genus reassignment,1,1,Species,songorus,sungorus
+CMI-35679d440b144d37cc2a,CMVP-B008-O2006,Prometheomys schaposchnikovi,,Prometheomys schaposchnikowi,Restore original spelling,1,0,Species,schaposchnikovi,schaposchnikowi
+CMI-98272f485e419b7c78fc,CMVP-B008-O2023,Cricetodon atlasi,,Mellalomys atlasi,Propose nomenclatural or classification update,15,0,Genus,Cricetodon,Mellalomys
+CMI-3b63cc87f714873e154f,CMVP-B008-O2031,Cricetodon collatus,,Eucricetodon collatus,Propose nomenclatural or classification update,1,0,Genus,Cricetodon,Eucricetodon
+CMI-d6b027c299a3155c39df,CMVP-B008-O2032,Cricetodon gerandianum,,Eucricetodon gerandianus,Propose nomenclatural or classification update,7,1,Genus,Cricetodon,Eucricetodon
+CMI-d6b027c299a3155c39df,CMVP-B008-O2032,Cricetodon gerandianum,,Eucricetodon gerandianus,Propose nomenclatural or classification update,7,1,Species,gerandianum,gerandianus
+CMI-bb74148329cbc44bfc13,CMVP-B008-O2047,Cricetodon darocensis,,Fahlbuschia darocensis,Propose nomenclatural or classification update,6,0,Genus,Cricetodon,Fahlbuschia
+CMI-a749e29b0d0bfc288397,CMVP-B008-O2048,Cricetodon larteti,,Fahlbuschia larteti,Propose nomenclatural or classification update,1,0,Genus,Cricetodon,Fahlbuschia
+CMI-66be2de0164fd61a5f1e,CMVP-B008-O2049,Cricetodon affinis,,Democricetodon affinis,Propose nomenclatural or classification update,1,0,Genus,Cricetodon,Democricetodon
+CMI-99e15d1b61fdd986aa2d,CMVP-B008-O2053,Cricetodon gregarius,,Megacricetodon gregarius,Propose nomenclatural or classification update,4,0,Genus,Cricetodon,Megacricetodon
+CMI-8b632596c4cb89e535a8,CMVP-B008-O2054,Cricetodon lappi,,Megacricetodon lappi,Propose nomenclatural or classification update,1,0,Genus,Cricetodon,Megacricetodon
+CMI-5bda07b55799bdf54b19,CMVP-B008-O2057,Cricetodon collongensis,,Megacricetodon collongensis,Propose nomenclatural or classification update,1,0,Genus,Cricetodon,Megacricetodon
+CMI-f1adadaf8beb6d615bd2,CMVP-B008-O2058,Democricetodon collongensis,,Megacricetodon collongensis,Propose nomenclatural or classification update,1,0,Genus,Democricetodon,Megacricetodon
+CMI-363a7b41932f624c2062,CMVP-B008-O2066,Microtodon longidens,,Baranomys longidens,Propose nomenclatural or classification update,1,0,Genus,Microtodon,Baranomys
+CMI-bb454da2c2410b808f15,CMVP-B008-O2068,Stachomys trilobodon,,Germanomys trilobodon,Propose nomenclatural or classification update,2,0,Genus,Stachomys,Germanomys
+CMI-5e8ef9a6be07e602eaee,CMVP-B008-O2084,Microtoscoptes hibbardi,,Paramicrotoscoptes hibbardi,Propose nomenclatural or classification update,1,0,Genus,Microtoscoptes,Paramicrotoscoptes
+CMI-e92e25e2b68df82d0d5b,CMVP-B008-O2090,Mimomys primus,,Cosomys primus,Propose nomenclatural or classification update,1,0,Genus,Mimomys,Cosomys
+CMI-733a832310034c6408f0,CMVP-B008-O2092,Mimomys meadensis,,Ophiomys meadensis,Propose nomenclatural or classification update,5,0,Genus,Mimomys,Ophiomys
+CMI-cc70317ee6ee40bae95f,CMVP-B008-O2093,Mimomys taylori,,Ophiomys taylori,Propose nomenclatural or classification update,1,0,Genus,Mimomys,Ophiomys
+CMI-7b7fd1053424763ea203,CMVP-B008-O3003,Sicista betulina,,Sicista betulina,Family reassignment from historical Zapodidae to Sminthidae,1,0,Family,Zapodidae,Sminthidae
+CMI-e9cf6f2adc1fe6de9933,CMVP-B008-O3009,Zapus barti,,Zapus burti,Correct the spelling of the source name for a cast,1,0,Species,barti,burti
+CMI-3c1621c377be0c258f87,CMVP-B008-O3037,Himalayataga liui,,Himalayactaga liui,Correct spelling of genus on a cast record,1,0,Genus,Himalayataga,Himalayactaga
+CMI-19fbfc76095815b92d1e,CMVP-B008-O3041,Simimys,sp.,Simimys,Adopt a distinct fossil family while retaining open species,3,0,Family,Zapodidae?,Simimyidae
+CMI-5c46084768c4a5d0e267,CMVP-B008-O3070,Plesiospermophilus angustidens,,Plesispermophilus angustidens,Normalize the spelling of the published generic combination,1,0,Genus,Plesiospermophilus,Plesispermophilus
+CMI-bd317f2d63ad84994f61,CMVP-B008-O3073,Pseudosciuridae,,Pseudosciuridae,Correct order spelling only,1,0,Order,Rodentida,Rodentia
+CMI-cb6ada5d16dea763947c,CMVP-B008-O3076,Sciuroides fraasi,,Suevosciurus fraasi,Generic recombination,2,0,Genus,Sciuroides,Suevosciurus

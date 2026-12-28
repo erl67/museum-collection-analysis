@@ -93,6 +93,9 @@ class Evidence:
         # Links for AviList references cited in the 79-skin review.
         # Keep the exact workbook citation, including dates of print editions.
         for key,link in {
+            '551':'https://doi.org/10.1016/j.ympev.2006.05.006',
+            '569':'https://www.diva-portal.org/smash/get/diva2:1531220/FULLTEXT01.pdf',
+            '1322':'https://doi.org/10.1642/AUK-16-61.1',
             '777':'https://doi.org/10.1098/rspb.2004.2679',
             '795':'https://doi.org/10.56178/eh.v30i2.585',
             '974':'https://doi.org/10.7717/peerj.15787',

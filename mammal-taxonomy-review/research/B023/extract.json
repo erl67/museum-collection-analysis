@@ -1,0 +1,716 @@
+{
+  "archive": "308d15ae7fb79c08c31859131b13d67779f36a955da3bb1a5eb8970317ce0ec5",
+  "files": {
+    "laus.json": [
+      "https://api.gbif.org/v1/occurrence/search?locality=Lautrec&limit=300&institutionCode=UCMP",
+      "565e3396d113fe982389dbdd1b4a152c2a2637a478f82fc92f14ec9e39bfe9c5"
+    ],
+    "ansp.json": [
+      "https://api.gbif.org/v1/occurrence/4977525185/verbatim",
+      "d78fbe8507e2169c14449211aad5f13679c0ce81e1fb794226817d4f2004748a"
+    ],
+    "ypm.json": [
+      "https://api.gbif.org/v1/occurrence/1039441565/verbatim",
+      "d13c98a4fb92edaa255bf10749814ce939aa6cc62ae51d68a400efcd93cd310c"
+    ],
+    "wigall.json": [
+      "https://paleobiodb.org/data1.2/occs/list.json?coll_id=16642&show=full&vocab=pbdb&idtype=all",
+      "bf36970880aa2fdfde03b93968a9ac486018391ad184d204c4a468d582a1a680"
+    ],
+    "pbwig.json": [
+      "https://paleobiodb.org/data1.2/occs/list.json?strat=Wiggins%20Fm&cc=US&show=full&vocab=pbdb",
+      "3058f258048adcddc51940f17d8d0c852eb62b1a243138ce0a342955d538de88"
+    ],
+    "laus.html": [
+      "https://asnat.fr/Dossier%20geologie/vertebres_castrais/vertebres-castrais-lautrec.php",
+      "50d2b0f01812338afd2a741509bbc0879480f001092b03abb678217953940a1f"
+    ],
+    "milette.jpg": [
+      "https://asnat.fr/Dossier%20geologie/vertebres_castrais/vertebres-castres-images/Campichii-Millette.jpg",
+      "5f885454c5b76178d638c9135e7739c690befd027e09befd312adff8547f0b06"
+    ],
+    "leidy.pdf": [
+      "https://archive.org/download/extinctmammalian00leiduoft/extinctmammalian00leiduoft.pdf",
+      "2904ed1af7d4cdda2168d76f27b681720c7829fde8fc73bb169695f85df1587c"
+    ],
+    "wang.pdf": [
+      "https://archive.org/download/bulletin-american-museum-natural-history-243-001-391/bulletin-american-museum-natural-history-243-001-391.pdf",
+      "17f48b296074bd980e79e07f630b0757c09d519e4e64412a046d2b44ea19960f"
+    ],
+    "wigtax.pdf": [
+      "https://static1.squarespace.com/static/60051be42f57da1e2e70c2a3/t/60825a88e117a10a938a2b1b/1619155595425/Friscia%26Rasmussen2010.pdf",
+      "ca4c8a0196bf76373f32ce7eedcd70efbb43e9abe11f85786b943e9d6433ddcd"
+    ],
+    "newmex.pdf": [
+      "https://nmgs.nmt.edu/publications/guidebooks/downloads/37/37_p0257_p0260.pdf",
+      "6af775c9e5016076a042455c52e2444c87bb0eebe0d124b97b572f93a3f1a95f"
+    ],
+    "berk63022.html": [
+      "https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63022&one=T",
+      "26d083b85968d62c312ac125de413ed44a5630ce7f58da4531a2a9256952a029"
+    ],
+    "berk63023.html": [
+      "https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63023&one=T",
+      "48a3c12c7f99c46684fafd9929b47d4e9b7d2b412b17b9df4bf7b1c5e36bdf57"
+    ],
+    "berk63025.html": [
+      "https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63025&one=T",
+      "8c50baacdcce82dfb946c83737b9db1d50f6ea88214c32995975d964006a8279"
+    ],
+    "berk63026.html": [
+      "https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63026&one=T",
+      "85fd3dcafdc45728e6be3e5ed6752442171f073b103594b3c4aa6111324f4737"
+    ],
+    "berk63027.html": [
+      "https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63027&one=T",
+      "8a0cd32e131ac13c04f5447c8f876853af4af8727e606f3c0fcdc09c48e11f5f"
+    ],
+    "berk63028.html": [
+      "https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63028&one=T",
+      "1c914c783be29cac9a212697e2729ab768b01f73645ebaafe93e3fe6c081f87d"
+    ]
+  },
+  "events": {
+    "CMVP-1271932742": [
+      "urn:catalog:CM:VP:3994",
+      "U CAL: EXCH",
+      "1917",
+      "United States",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271932761": [
+      "urn:catalog:CM:VP:3995",
+      "U CAL: EXCH",
+      "1917",
+      "United States",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271932735": [
+      "urn:catalog:CM:VP:3996",
+      "U CAL: EXCH",
+      "1917",
+      "United States",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271932748": [
+      "urn:catalog:CM:VP:3997",
+      "U CAL: EXCH",
+      "1917",
+      "United States",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940558": [
+      "urn:catalog:CM:VP:11748",
+      "CHILDS FRICK: GIFT",
+      "1928",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941389": [
+      "urn:catalog:CM:VP:12429",
+      "U CAL: EXCH",
+      "1963",
+      "Switzerland",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941394": [
+      "urn:catalog:CM:VP:12430",
+      "U CAL: EXCH",
+      "1963",
+      "Switzerland",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941386": [
+      "urn:catalog:CM:VP:12431",
+      "U CAL: EXCH",
+      "1963",
+      "Switzerland",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941113": [
+      "urn:catalog:CM:VP:12432",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941123": [
+      "urn:catalog:CM:VP:12433",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941112": [
+      "urn:catalog:CM:VP:12434",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941108": [
+      "urn:catalog:CM:VP:12435",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940961": [
+      "urn:catalog:CM:VP:12442",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940951": [
+      "urn:catalog:CM:VP:12443",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941538": [
+      "urn:catalog:CM:VP:12424",
+      "U CAL: EXCH",
+      "1963",
+      "Switzerland",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941534": [
+      "urn:catalog:CM:VP:12425",
+      "U CAL: EXCH",
+      "1963",
+      "Switzerland",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941569": [
+      "urn:catalog:CM:VP:12426",
+      "U CAL: EXCH",
+      "1963",
+      "Switzerland",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941548": [
+      "urn:catalog:CM:VP:12427",
+      "U CAL: EXCH",
+      "1963",
+      "Switzerland",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941404": [
+      "urn:catalog:CM:VP:12428",
+      "U CAL: EXCH",
+      "1963",
+      "Switzerland",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940957": [
+      "urn:catalog:CM:VP:12444",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940979": [
+      "urn:catalog:CM:VP:12445",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941127": [
+      "urn:catalog:CM:VP:12446",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941160": [
+      "urn:catalog:CM:VP:12447",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271941109": [
+      "urn:catalog:CM:VP:12448",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940958": [
+      "urn:catalog:CM:VP:12436",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940969": [
+      "urn:catalog:CM:VP:12437",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940956": [
+      "urn:catalog:CM:VP:12438",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940960": [
+      "urn:catalog:CM:VP:12439",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940949": [
+      "urn:catalog:CM:VP:12440",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271940937": [
+      "urn:catalog:CM:VP:12441",
+      "U CAL: EXCH",
+      "1963",
+      "France",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271953350": [
+      "urn:catalog:CM:VP:25747",
+      "",
+      "",
+      "United States",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271958818": [
+      "urn:catalog:CM:VP:31245",
+      "U CAL: EXCH",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271962466": [
+      "urn:catalog:CM:VP:34968",
+      "MAY & WALTON REPENNING",
+      "1981",
+      "United States",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271970378": [
+      "urn:catalog:CM:VP:42929",
+      "U WYO, JEFF G EATON",
+      "1978",
+      "United States",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271970388": [
+      "urn:catalog:CM:VP:42930",
+      "U WYO, JEFF G EATON",
+      "",
+      "United States",
+      "",
+      "",
+      ""
+    ],
+    "CMVP-1271970396": [
+      "urn:catalog:CM:VP:42931",
+      "U WYO, K SUNDELL",
+      "",
+      "United States",
+      "",
+      "",
+      ""
+    ]
+  },
+  "berkeley": [
+    [
+      "63022",
+      "MNHN MP10",
+      "",
+      "urn:catalog:UCMP:V:63022",
+      787086125
+    ],
+    [
+      "63023",
+      "MNHN MP11",
+      "",
+      "urn:catalog:UCMP:V:63023",
+      787086126
+    ],
+    [
+      "63025",
+      "MNHN MP12",
+      "/R DP4-M2",
+      "urn:catalog:UCMP:V:63025",
+      787086128
+    ],
+    [
+      "63026",
+      "MNHN MP19",
+      "/L DP2-M2",
+      "urn:catalog:UCMP:V:63026",
+      787086129
+    ],
+    [
+      "63027",
+      "MNHN MP9",
+      "",
+      "urn:catalog:UCMP:V:63027",
+      787086130
+    ],
+    [
+      "63028",
+      "MNHN MP13",
+      "/R M1-2",
+      "urn:catalog:UCMP:V:63028",
+      787086131
+    ]
+  ],
+  "wiggins": [
+    [
+      "175614",
+      "16521",
+      "Beaver Divide Locality 5",
+      "Hyopsodus cf. uintensis",
+      "1435"
+    ],
+    [
+      "175615",
+      "16521",
+      "Beaver Divide Locality 5",
+      "Leptotragulus cf. clarki",
+      "1435"
+    ],
+    [
+      "175616",
+      "16522",
+      "Beaver Divide Locality 6",
+      "Protoreodon pumilus",
+      "1435"
+    ],
+    [
+      "175621",
+      "16524",
+      "Beaver Divide Locality 7 (Upper)",
+      "Protoreodon pumilus",
+      "1435"
+    ],
+    [
+      "175622",
+      "16525",
+      "Beaver Divide Locality 8 (Lower)",
+      "Protoreodon pumilus",
+      "6294"
+    ],
+    [
+      "175990",
+      "16596",
+      "Lower Wiggins Formation",
+      "Telmatherium cf. altidens",
+      "1405"
+    ],
+    [
+      "175991",
+      "16597",
+      "Lower Wiggins Formation",
+      "Telmatherium cf. altidens",
+      "1405"
+    ],
+    [
+      "176306",
+      "16642",
+      "Upper Wiggins Formation (UW V-77026)",
+      "Paramys cf. copei",
+      "1405"
+    ],
+    [
+      "176307",
+      "16642",
+      "Upper Wiggins Formation (UW V-77026)",
+      "Thisbemys cf. corrugatus",
+      "1405"
+    ],
+    [
+      "176308",
+      "16642",
+      "Upper Wiggins Formation (UW V-77026)",
+      "Miocyon sp.",
+      "36145"
+    ],
+    [
+      "176309",
+      "16642",
+      "Upper Wiggins Formation (UW V-77026)",
+      "Hyopsodus uintensis",
+      "1405"
+    ],
+    [
+      "176310",
+      "16642",
+      "Upper Wiggins Formation (UW V-77026)",
+      "Epihippus gracilis",
+      "6294"
+    ],
+    [
+      "176311",
+      "16642",
+      "Upper Wiggins Formation (UW V-77026)",
+      "Colodon cf. woodi",
+      "1405"
+    ],
+    [
+      "176312",
+      "16643",
+      "Upper Wiggins Formation (UW V-78020)",
+      "Macrotarsius cf. siegerti",
+      "1405"
+    ],
+    [
+      "176313",
+      "16643",
+      "Upper Wiggins Formation (UW V-78020)",
+      "Paramys cf. copei",
+      "1405"
+    ],
+    [
+      "176314",
+      "16643",
+      "Upper Wiggins Formation (UW V-78020)",
+      "Hyopsodus uintensis",
+      "1405"
+    ],
+    [
+      "176315",
+      "16643",
+      "Upper Wiggins Formation (UW V-78020)",
+      "Epihippus gracilis",
+      "6294"
+    ],
+    [
+      "176316",
+      "16643",
+      "Upper Wiggins Formation (UW V-78020)",
+      "Colodon cf. woodi",
+      "1405"
+    ],
+    [
+      "176317",
+      "16643",
+      "Upper Wiggins Formation (UW V-78020)",
+      "cf. Auxontodon sp.",
+      "1405"
+    ],
+    [
+      "176318",
+      "16644",
+      "Upper Wiggins Formation (UW V-78021)",
+      "Protoreodon cf. pumilus",
+      "1405"
+    ],
+    [
+      "176319",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Erinaceidae indet.",
+      "2121"
+    ],
+    [
+      "176320",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Macrotarsius cf. siegerti",
+      "1405"
+    ],
+    [
+      "176321",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "cf. Hemiacodon sp.",
+      "1405"
+    ],
+    [
+      "176322",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Microsyops cf. annectens",
+      "1405"
+    ],
+    [
+      "176323",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Paramys cf. copei",
+      "1405"
+    ],
+    [
+      "176324",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Reithroparamys cf. delicatissimus",
+      "1405"
+    ],
+    [
+      "176325",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "cf. Procynodictis sp.",
+      "1405"
+    ],
+    [
+      "176326",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Hyopsodus uintensis",
+      "1405"
+    ],
+    [
+      "176327",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Epihippus gracilis",
+      "6294"
+    ],
+    [
+      "176328",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Colodon cf. woodi",
+      "1405"
+    ],
+    [
+      "176329",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Dilophodon sp.",
+      "1405"
+    ],
+    [
+      "176330",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Amynodon sp.",
+      "1405"
+    ],
+    [
+      "176331",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "cf. Auxontodon sp.",
+      "1405"
+    ],
+    [
+      "176332",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Dichobunidae indet.",
+      "1405"
+    ],
+    [
+      "176333",
+      "16645",
+      "Upper Wiggins Formation (UW V-79004)",
+      "Protoreodon cf. pumilus",
+      "1405"
+    ]
+  ],
+  "history": [
+    [
+      "176308",
+      "",
+      "Uintacyon sp.",
+      "Eaton",
+      "1985",
+      "1405"
+    ],
+    [
+      "176308",
+      "3094",
+      "Miocyon sp.",
+      "Bryant",
+      "1992",
+      "1141"
+    ],
+    [
+      "176308",
+      "24757",
+      "Miocyon sp.",
+      "Friscia and Rasmussen",
+      "2010",
+      "36145"
+    ]
+  ]
+}

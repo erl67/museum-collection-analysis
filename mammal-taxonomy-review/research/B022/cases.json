@@ -1,0 +1,72 @@
+{
+  "beaver": {
+    "result": "Anatomy conflict",
+    "topic": "Can the measurement table settle the conflict?",
+    "context": "The five rows for Eucastor tortus reproduce all five averages in Korth’s table 2. The same paper lists a comparison skull as FAM 65252, then describes it as FAM 65257. This inconsistency concerns a different specimen. It gives no basis for choosing either side for the Carnegie jaws.",
+    "limit": "The table measures the last premolar, the entire cheek tooth row, the incisor and the gap in front of the cheek teeth. It does not give lengths of individual lower molars. Figure 7 shows other jaws. A matching table average cannot validate a specimen number or side.",
+    "sources": [
+      "release",
+      "korth",
+      "table",
+      "plate",
+      "socket",
+      "correction",
+      "beaver"
+    ]
+  },
+  "frick": {
+    "result": "Possible cast source",
+    "topic": "Does the donor history identify the original skull?",
+    "context": "The museum lists six records as gifts from Childs Frick. Four casts carry the year 1928, including CM 11746–11748 and the Pennsylvania tapir CM 11750. CM 11749 carries 1929. These are recorded event years. They do not establish a single shipment or a shared collecting site.",
+    "limit": "The AMNH type catalogue and the 1918 description identify the lower jaw AMNH 17203 as the type. Neither documents a cast transfer. The museum’s public fossil database was unavailable. Magazine text can miss numbers and does not replace the accession register.",
+    "sources": [
+      "release",
+      "original",
+      "typecat",
+      "matthew",
+      "wang",
+      "magazine",
+      "collections",
+      "catalogue"
+    ]
+  },
+  "flats": {
+    "result": "Genus unresolved",
+    "topic": "Is there a comparable toothless jaw in the collection?",
+    "context": "Of 1,776 Oligocene records with a museum family beginning Cricetidae, only two explicitly describe toothless material. Both read “JAW EDENTULOUS”. One is this jaw. The other, CM 21245, is recorded as Eumys from Driscoll Canyon, Wyoming.",
+    "limit": "The Wyoming identification is another catalogue entry, with no shared locality or field number. The jaw opening used in comparisons can vary in position. Korth could not check that character in the Blue Ash sample.",
+    "sources": [
+      "release",
+      "wa",
+      "korth2010",
+      "will"
+    ]
+  },
+  "coon": {
+    "result": "Cast untraced",
+    "topic": "Do any published raccoon teeth match the recorded parts?",
+    "context": "The only two casts among 29 Carnegie records with Procyon as the first word are CM 46622 and 46623. In the Florida paper, UF 243697 is a left upper premolar and molar still in a jaw fragment. UF 312851 is one right upper premolar. UF 243837 is a right lower jaw with teeth through the first molar.",
+    "limit": "The paper describes original specimens. No transfer to Carnegie is documented. Casts can copy selected teeth or be reversed. The absence of a complete match in this small comparison does not rule out a partial copy or establish a species.",
+    "sources": [
+      "release",
+      "florida",
+      "fl",
+      "teeth",
+      "rac",
+      "mdd"
+    ]
+  },
+  "lagny": {
+    "result": "Notation unresolved",
+    "topic": "Would a third lobe identify a camel?",
+    "context": "A third lobe on the last lower molar occurs in the published Paracamelus jaw from Odessa and also in deer. In deer the first two lower molars usually have two lobes. The back lobe can be reduced or damaged. Position and preservation matter before family can be assessed.",
+    "limit": "The Odessa jaw and the deer study provide anatomical comparisons only. The Boutelet gravel pit is at Chelles on the Paris–Lagny road. Its name and position do not identify the Maurel pit or the source of this jaw.",
+    "sources": [
+      "release",
+      "par",
+      "cameltooth",
+      "deer",
+      "gravel"
+    ]
+  }
+}

@@ -4,7 +4,12 @@ import { Workbook, SpreadsheetFile, FileBlob } from '@oai/artifact-tool';
 import fs from 'node:fs/promises';
 const read = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 const [mode, block] = process.argv.slice(2);
-const twentyfirst = mode==='b021';
+const twentysixth = mode==='b026';
+const twentyfifth = twentysixth || mode==='b025';
+const twentyfourth = twentyfifth || mode==='b024';
+const twentythird = twentyfourth || mode==='b023';
+const twentysecond = twentythird || mode==='b022';
+const twentyfirst = twentysecond || mode==='b021';
 const twentieth = twentyfirst || mode==='b020';
 const nineteenth = twentieth || mode==='b019';
 const eighteenth = nineteenth || mode==='b018';
@@ -19,7 +24,7 @@ const tenth = eleventh || mode==='b010';
 const ninth = tenth || mode==='b009';
 const integrated = ninth || mode==='b008';
 const decisionsTab = ninth?'Decisions':'Curator Review';
-const work = twentyfirst ? '.work/B021/excel' : twentieth ? '.work/B020/excel' : nineteenth ? '.work/B019/excel' : eighteenth ? '.work/B018/excel' : seventeenth ? '.work/B017/excel' : sixteenth ? '.work/B016/excel' : fifteenth ? '.work/B015/excel' : fourteenth ? '.work/B014/excel' : thirteenth ? '.work/B013/excel' : twelfth ? '.work/B012/excel' : eleventh ? '.work/B011/excel' : tenth ? '.work/B010/excel' : ninth ? '.work/B009/excel' : integrated ? '.work/B008' : '.work';
+const work = twentysixth ? '.work/B026/excel' : twentyfifth ? '.work/B025/excel' : twentyfourth ? '.work/B024/excel' : twentythird ? '.work/B023/excel' : twentysecond ? '.work/B022/excel' : twentyfirst ? '.work/B021/excel' : twentieth ? '.work/B020/excel' : nineteenth ? '.work/B019/excel' : eighteenth ? '.work/B018/excel' : seventeenth ? '.work/B017/excel' : sixteenth ? '.work/B016/excel' : fifteenth ? '.work/B015/excel' : fourteenth ? '.work/B014/excel' : thirteenth ? '.work/B013/excel' : twelfth ? '.work/B012/excel' : eleventh ? '.work/B011/excel' : tenth ? '.work/B010/excel' : ninth ? '.work/B009/excel' : integrated ? '.work/B008' : '.work';
 const cfg = await read(work+'/workbook.json');
 const m = await read('summary.json');
 const wb = Workbook.create({defaultFont:'Arial'});
@@ -156,7 +161,7 @@ function makeSummary(s) {
   reg('B2:H2').format.font=font(dark,true,14); reg('B2:H2').format.rowHeight=29;
   reg('B2:H2').format.borders={bottom:{style:'thin',color:'#9BB6C5'}};
   set('B3','Summary'); reg('B3').format.font=font('#526573',true);
-  set('C3',twentyfirst?'27 Dec 2026     Specimen Tests covers 10 records. See row 293 for results and the new CM 11748 comparison. All decisions are pending.':twentieth?'27 Dec 2026     Evidence Follow-up covers 10 records. See row 278 for counts. All decisions are pending.':nineteenth?'26 Dec 2026     See Detailed Review for 50 specimen checks. Summary starts at row 261. All decisions are pending.':eighteenth?'26 Dec 2026     See Specimen Rechecks and Verdigre Evidence. Decisions are pending. Current totals start at row 235.':seventeenth?'26 Dec 2026     Further Evidence and Verdigre Age start at Summary row 212. All proposals await approval.':sixteenth?'26 Dec 2026     Priority Records and Unresolved Names start at Summary row 191. All proposals await approval.':fifteenth?'26 Dec 2026     Publication Checks and Other Specimens start at Summary row 158. All decisions are pending.':fourteenth?'26 Dec 2026     See Source Review for 28 findings and Summary row 142 for totals. Every proposal awaits approval.':
+  set('C3',twentysixth?'27 Dec 2026     See Teeth and Casts for six checks and a type citation. Summary starts at row 386. All decisions remain pending.':twentyfifth?'27 Dec 2026     See Conflict Review for eight disputed identifications and two cast leads. Summary starts at row 371.':twentyfourth?'27 Dec 2026     Family Review and Family Specimens cover 66 groups and 784 records. See row 346.':twentythird?'27 Dec 2026     Cast Sources covers 6 replicas. See row 333 for the evidence and how to read the name fields.':twentysecond?'27 Dec 2026     See Specimen Evidence for 7 checks and Change Levels for 605 proposals. Counts start at row 315.':twentyfirst?'27 Dec 2026     Specimen Tests covers 10 records. See row 293 for results and the new CM 11748 comparison. All decisions are pending.':twentieth?'27 Dec 2026     Evidence Follow-up covers 10 records. See row 278 for counts. All decisions are pending.':nineteenth?'26 Dec 2026     See Detailed Review for 50 specimen checks. Summary starts at row 261. All decisions are pending.':eighteenth?'26 Dec 2026     See Specimen Rechecks and Verdigre Evidence. Decisions are pending. Current totals start at row 235.':seventeenth?'26 Dec 2026     Further Evidence and Verdigre Age start at Summary row 212. All proposals await approval.':sixteenth?'26 Dec 2026     Priority Records and Unresolved Names start at Summary row 191. All proposals await approval.':fifteenth?'26 Dec 2026     Publication Checks and Other Specimens start at Summary row 158. All decisions are pending.':fourteenth?'26 Dec 2026     See Source Review for 28 findings and Summary row 142 for totals. Every proposal awaits approval.':
            thirteenth?'26 Dec 2026     See Evidence Review for 41 reassessments and Summary row 127 for totals. All proposals await approval.':
            twelfth?'26 Dec 2026     See Literature Review for the 64 latest findings. Totals start at row 112. All proposals await approval.':
       eleventh?'CMVP-B011     26 Dec 2026     See Type Follow-up for the 95 checks and seven additional records. Totals start at row 96.':
@@ -227,8 +232,8 @@ function makeSummary(s) {
   const whyTotal=28+why.length;
   set('B'+whyTotal,'Total');set('C'+whyTotal,'=SUM(C28:C'+(whyTotal-1)+')');counts(28,36);total('B'+whyTotal+':D'+whyTotal);
   reg('D28:D34').format.font=font('#7D4D05');reg('D28:D34').format.fill='#FFF0CF';
-  heading(38,['Catalogue destinations','Records','Share'],['Wikipedia searches','Count','Level']);
-  [['Paleo Atlas',m.count.included-m.atlas_cases['(blank)']],['GBIF duplicate fallback',m.atlas_cases['(blank)']],
+  heading(38,[twentyfourth?'Original links':'Catalogue destinations','Records','Share'],['Wikipedia searches','Count','Level']);
+  [['Paleo Atlas',m.count.included-m.atlas_cases['(blank)']],[twentyfourth?'Original GBIF links':'GBIF duplicate fallback',m.atlas_cases['(blank)']],
     ['Total','=SUM(C39:C40)']].forEach(([a,b],i)=>{const j=i+39;set('B'+j,a);set('C'+j,b);set('D'+j,'=C'+j+'/$C$7');});
   [['Species','Binomial'],['Genus','Genus'],['Higher','Higher name'],['Name','Full label'],['(blank)','No name']].forEach(([k,l],i)=>{
     set('F'+(39+i),k==='(blank)'?'No search':k+' search');set('G'+(39+i),m.links[k]);set('H'+(39+i),l);});
@@ -241,7 +246,7 @@ function makeSummary(s) {
     ['Identification ID','Exact name, classification, qualifier, verbatim identification and verbatim rank define a group.'],
     ['Name form','The wording of the recorded name can differ from the GBIF rank. Neither column assigns a revised name.'],
     ['Source fields','Specimens keeps all 231 fields. Blank values stay blank. The museum order and family come from higherClassification.'],
-    ['Catalogue numbers','The first column opens the Atlas card. For 18 unlisted records it opens GBIF. Column M identifies the destination.'],
+    ['Catalogue numbers',twentyfourth?'Specimens preserves the original links. Atlas Links opens 19 records sharing 12 numbers. All records have cards.':'The first column opens the Atlas card. For 18 unlisted records it opens GBIF. Column M identifies the destination.'],
     ['Research',integrated?'Taxonomy Review shows proposed treatments in G–U. Match records by identification ID and decisions by opinion ID.':
         'Use the identification ID across sheets. The teal headers mark the blank research fields. Searches are for orientation.'],
     ['Source','Carnegie Museums, CM Vertebrate Paleontology Collection, GBIF dataset 10.15468/hw4khc.']
@@ -664,6 +669,92 @@ function makeSummary(s) {
                         set('B313','Unresolved names');set('C313','=SUM(C309:C312)');set('D313','=SUM(D309:D312)');
                         reg('D309:D313').setNumberFormat('0.0%');total('B313:D313');
                         set('B314','What changed');set('C314','CM 11748 has a possible model. All five follow-up records still lack a confirmed match. The six cast leads remain provisional.');
+                        if(twentysecond){
+                          if(twentyfourth){
+                            if(twentyfifth){
+                              set('B370','Current name proposals');
+                              set('C370','Five specimens in Family review have new proposals. Three appear on Family Specimens and two on Conflict Review.');
+                              reg('B370').format.font=font('#224D69',true);
+                              reg('C370').format.font=font();
+                              reg('B370:H370').format.rowHeight=22;
+                              reg('B371:H385').format={font:font(),verticalAlignment:'center',rowHeight:22};
+                              findings(371,'Conflict Review',cfg.reassessment.length,'C',cfg.reassessmentResults);
+                              for(const [i,[label,note]] of [
+                                ['Scope','These ten records are part of Family Specimens. Its eight conflicts and two cast leads are the starting set.'],
+                                ['New proposals','CM 29005 and 15799 are the only new name decisions. Both add a genus and species within Omomyidae.'],
+                                ['Tooth position','CM 15799 keeps its recorded tooth position. The published tables disagree about four upper molars.'],
+                                ['Published referrals','CM 9580, 38682 and 91654 have stronger support. Earlier name decisions remain separate.'],
+                                ['Open questions','Compare CM 38674 with 38647 and 38675. Check upper or lower for CM 91674 and 91677 separately.'],
+                                ['Cast models','The museum lists casts under 4985 without specimen numbers. Neither possible source is confirmed.'],
+                                ['What D decides','Read scope in F. Only the two names in H are proposed here. The other eight decisions cover evidence alone.'],
+                                ['Earlier decisions','Match Conflict Review column Y to Decisions column U. Those earlier decisions remain separate and pending.']
+                              ].entries()){set('B'+(378+i),label);set('C'+(378+i),note);reg('B'+(378+i)).format.font=font('#224D69',true);}
+                              if(twentysixth){
+                                reg('B386:H401').format={font:font(),verticalAlignment:'center',rowHeight:22};
+                                findings(386,'Teeth and Casts',cfg.traces.length,'C',cfg.traceResults);
+                                for(const [i,[label,note]] of [
+                                  ['Scope','Seven records in six identification groups. Column D on Teeth and Casts covers the evidence note alone.'],
+                                  ['CM 15799','The same four teeth switch molar positions between papers. The earlier name proposal stays separate.'],
+                                  ['CM 38674','The catalogue sequence supports the printed number. Compare three milk teeth before changing a label.'],
+                                  ['CM 91674 and 91677','All 13 right teeth in the published lower set are coded upper. Both specimens need a physical check.'],
+                                  ['CM 3000 and 3001','Accession 4985 lists three museums together. Neither original is linked by number in the report.'],
+                                  ['CM 12005','The type description agrees. The family is a separate proposal. Check the number in Dawson’s table 2.'],
+                                  ['Finding the sources','Compare the evidence in AA with links in AB through AG. AH gives pages and figure numbers.'],
+                                  ['Earlier decisions','X links to V on Conflict Review, or W on Holotype Review for CM 12005. No new name changes here.']
+                                ].entries()){set('B'+(394+i),label);set('C'+(394+i),note);reg('B'+(394+i)).format.font=font('#224D69',true);}
+                              }
+                            }
+                            reg('B346:H369').format={font:font(),verticalAlignment:'center',rowHeight:22};
+                            findings(346,'Family Review',cfg.familyGroups.length,'C',cfg.familyCategories);
+                            set('C346','Groups');set('G346','Groups');set('B351','Groups checked');
+                            findings(353,'Family Specimens',cfg.familyRows.length,'C',cfg.familyResults);
+                            set('B361','Numbers in print');set('C361',"=SUM('Family Review'!J2:J67)");
+                            set('B362','New name proposals');set('C362',"=SUM('Family Review'!K2:K67)");
+                            set('B363','Shared-number records');set('C363',"=COUNTA('Atlas Links'!G2:G20)");
+                            for(const [i,[label,note]] of [
+                              ['Rhinoceros records','CM 26 and 30 are separate teeth. CM 12017 lacks its snout. No group name change is proposed.'],
+                              ['Three heel bones','CM 34803 has a genus proposal. CM 34804 and 34805 have genus and species proposals. See Family Specimens G–H.'],
+                              ['What D decides','Read the scope in F first. The three name proposals are separate. All other decisions concern evidence notes.'],
+                              ['Reading the numbers','27 records have individual citations and 17 fall in a printed range. These 44 include eight conflicts.'],
+                              ['Earlier findings','The 11 earlier specimen opinions have separate decisions. Family Specimens lists their IDs in column Y.'],
+                              ['Current map links','Atlas Links covers 18 restored records and the CM 1159 holotype. All 66,463 records now have cards.']
+                            ].entries()){set('B'+(364+i),label);set('C'+(364+i),note);reg('B'+(364+i)).format.font=font('#224D69',true);}
+                          }
+                          if(twentythird){
+                            reg('B333:H345').format={font:font(),verticalAlignment:'center',rowHeight:22};
+                            findings(333,'Cast Sources',cfg.casts.length,'C',['Strong lead','Possible lead']);
+                            reg('H334:H337').setNumberFormat('0.0%');
+                            set('B337','Identification groups');set('C337',new Set(cfg.casts.map(r=>r[23])).size);
+                            set('B338','Confirmed sources');set('C338',"=COUNTIF('Cast Sources'!$C$2:$C$7,\"Confirmed\")");
+                            for(const [i,[key,note]] of [
+                              ['Strong lead','A distinctive tooth pattern or a close match in the field records supports a particular comparison.'],
+                              ['Possible lead','The name and general anatomy fit, but more than one skull could fit the description.'],
+                              ['Confirmation','No transfer record or mark on a cast links it directly to a numbered original.'],
+                              ['Decision scope','A decision on Cast Sources concerns one evidence note. It leaves the name and type fields unchanged.'],
+                              ['Name review','Use Change Levels to see the 605 groups with proposed changes. Other name fields can repeat an existing family.'],
+                              ['CM 26, 30 and 12017','Rhinocerotidae is already recorded. The genus and species need review. No replacement name is proposed.'],
+                              ['Evidence','CM 26 and 30 are molars. CM 12017 lacks the snout. The records do not describe the front teeth.']
+                            ].entries()){set('B'+(339+i),key);set('C'+(339+i),note);reg('B'+(339+i)).format.font=font('#224D69',true);}
+                          }
+                          reg('B315:H332').format={font:font(),verticalAlignment:'center',rowHeight:21};
+                          findings(315,'Specimen Evidence',cfg.investigations.length,'F',['Beaver jaws','Possible cast source','Catalogue only']);
+                          set('B320','Identification groups');set('C320',new Set(cfg.investigations.map(r=>r[23])).size);
+                          reg('H316:H319').setNumberFormat('0.0%');
+                          set('B321','CM 11748');set('C321','AMNH 18253 remains a possible model. The donor, year and published skull do not confirm the cast.');
+                          heading(322,['Change level','Groups','Specimens'],['Change level','Groups','Specimens']);
+                          Object.entries(cfg.levelCounts).forEach(([key,[groups,n]],i)=>{
+                            const row=323+i%5;
+                            set((i<5?'B':'F')+row,key);set((i<5?'C':'G')+row,groups);set((i<5?'D':'H')+row,n);
+                          });
+                          set('B328','Distinct proposals');set('C328',"=COUNTA('Change Levels'!$Q$2:$Q$606)");
+                          set('D328',"=SUM('Change Levels'!$C$2:$C$606)");counts(323,328);total('B328:D328');
+                          for(const [i,[key,note]] of [
+                            ['How to filter','On Change Levels, filter a rank column to exclude blanks. A group can appear at several ranks.'],
+                            ['Species','Species compares the epithet, the second word. A change of genus alone stays under Genus.'],
+                            ['Scope','These are group proposals. Check specimen exceptions and retained uncertainty before deciding.'],
+                            ['Decisions','Use Decisions for proposals. Specimen Evidence records a separate decision about each note.']
+                          ].entries()){set('B'+(329+i),key);set('C'+(329+i),note);reg('B'+(329+i)).format.font=font('#224D69',true);}
+                        }
 
                       }
                     }
@@ -810,7 +901,7 @@ function supplementary(name,tableName,rows,links,labels,widths){
   dim(s,1,3,n,2).format.fill='#FFF5DE';
   dim(s,1,3,n,2).format.font=font('#754511');
   dim(s,1,2,n,2).format.horizontalAlignment='center';
-  const isTypeStudy=name==='Type Follow-up'||name==='Literature Review'||name==='Evidence Review'||name==='Source Review'||name==='Publication Checks'||name==='Other Specimens'||name==='Priority Records'||name==='Unresolved Names'||name==='Further Evidence'||name==='Verdigre Age'||name==='Specimen Rechecks'||name==='Verdigre Evidence'||name==='Detailed Review'||name==='Evidence Follow-up'||name==='Specimen Tests';
+  const isTypeStudy=name==='Type Follow-up'||name==='Literature Review'||name==='Evidence Review'||name==='Source Review'||name==='Publication Checks'||name==='Other Specimens'||name==='Priority Records'||name==='Unresolved Names'||name==='Further Evidence'||name==='Verdigre Age'||name==='Specimen Rechecks'||name==='Verdigre Evidence'||name==='Detailed Review'||name==='Evidence Follow-up'||name==='Specimen Tests'||(name==='Specimen Evidence'||name==='Cast Sources');
   const at=name==='Age Review'?10:isTypeStudy?7:6;
   dim(s,0,at,1,2).format.fill=teal;
   dim(s,1,at,n,2).format.fill='#F1F8F6';
@@ -827,7 +918,8 @@ function supplementary(name,tableName,rows,links,labels,widths){
       const colors={'Likely':['#E4EFF6','#214760'],'Partial':['#FFF0CF','#754511'],'Index match':['#DFEAF5','#204A70']};
       if(name==='Specimen Rechecks')Object.assign(colors,{'Possible cast source':['#E4EFF6','#214760'],'No external match':['#FFF0CF','#754511']});
       if(name==='Detailed Review'&&row[2]!=='Name proposal'&&row[2]!=='Anatomy conflict')colors[row[2]]=['#FFF0CF','#754511'];
-      if((name==='Evidence Follow-up'||name==='Specimen Tests')&&!urgent)colors[row[2]]=row[2]==='Family supported'?['#E6F3F0',teal]:['#FFF0CF','#754511'];
+      if((name==='Evidence Follow-up'||name==='Specimen Tests'||(name==='Specimen Evidence'||name==='Cast Sources'))&&!urgent)colors[row[2]]=row[2]==='Family supported'?['#E6F3F0',teal]:['#FFF0CF','#754511'];
+      if(name==='Cast Sources'&&row[2]==='Strong lead')colors[row[2]]=['#E4EFF6','#214760'];
       const pair=colors[row[2]];
       if(pair){state.format.fill=pair[0];state.format.font=font(pair[1],true);}
     }
@@ -962,7 +1054,8 @@ async function main() {
   const comparisons=[];
   if(twentieth)comparisons.push(['Evidence Follow-up','CMfocused',cfg.focused,cfg.focusedLinks]);
   if(twentyfirst)comparisons.push(['Specimen Tests','CMtests',cfg.tests,cfg.testsLinks]);
-  for(const [tab,tableName,items,links] of comparisons){
+  if(twentysecond)comparisons.push(['Specimen Evidence','CMinvestigations',cfg.investigations,cfg.investigationsLinks]);
+  function addComparison([tab,tableName,items,links]){
     supplementary(tab,tableName,items,links,
       ['Catalogue','Original scientific name','Finding','Decision','Notes','Review set','Material or issue','Specimen evidence','Proposed action','Next check',
        'Source 1','Source 2','Source 3','Context','Limits of the evidence','Question','Compare records','Original preparation','Recorded locality','Field number',
@@ -977,6 +1070,97 @@ async function main() {
     dim(s,1,17,n,3).format.fill='#F5F3EF';
     dim(s,0,29,1,1).format.fill=gold;
     dim(s,1,29,n,1).format.fill='#FFF5DE';
+  }
+  comparisons.forEach(addComparison);
+  if(twentysecond){
+    const labels=['Original name','Change level','Specimens','Proposed name','Recorded → proposed','Original qualifier','Scope',
+      ...Object.keys(cfg.levelCounts).slice(0,9),'Nature of proposal','Identification ID','Group opinion ID'];
+    const widths=[31,25,14,32,53,23,21,32,36,31,36,37,36,35,38,36,50,32,26];
+    const rows=cfg.levelRows,n=rows.length,s=sheet('Change Levels',labels,teal,false,labels,widths);
+    const region=dim(s,1,0,n,labels.length);
+    region.values=rows;
+    region.format={font:font(),verticalAlignment:'center',wrapText:true};
+    dim(s,1,0,n,1).format.fill='#F5F3EF';
+    dim(s,0,1,1,1).format.fill=gold;dim(s,1,1,n,1).format.fill='#FFF5DE';
+    dim(s,1,1,n,1).format.font=font('#754511',true);
+    dim(s,0,3,1,2).format.fill=teal;dim(s,1,3,n,2).format.fill='#F1F8F6';
+    dim(s,1,2,n,1).setNumberFormat('#,##0');
+    dim(s,0,7,1,6).format.fill=teal;dim(s,0,13,1,4).format.fill='#315974';
+    dim(s,1,7,n,6).format.fill='#F1F8F6';dim(s,1,13,n,4).format.fill='#EFF5FA';
+    dim(s,1,17,n,2).format.font=font('#526573');
+    sizeResearchRows(s,rows,widths);table(s,labels,n,'CMchangelevels');
+  }
+  if(twentythird)addComparison(['Cast Sources','CMcastSources',cfg.casts,cfg.castsLinks]);
+  if(twentyfourth){
+    supplementary('Family Review','CMfamilyGroups',cfg.familyGroups,cfg.familyGroupsLinks,
+      ['Original scientific name','Specimens','Finding','Decision','Notes','Original family','Conclusion','Evidence and limits','Next check',
+       'Numbers in print','New proposals','Prior status','Original qualifier','Original order','Original classification','Decision scope',
+       'Source 1','Source 2','Source 3','Identification ID','Group check ID','Group opinion ID','Source location 1','Source location 2','Source location 3','Catalogue numbers'],
+      [30,14,24,17,24,21,44,70,49,15,14,18,23,20,45,23,30,30,30,31,30,25,54,54,54,76]);
+    supplementary('Family Specimens','CMfamilyRows',cfg.familyRows,cfg.familyRowsLinks,
+      ['Catalogue','Original scientific name','Finding','Decision','Notes','Decision scope','Change level','Proposed name','Evidence and limits',
+       'Next check','Basis','Source','Source location','Possible cast model','Original preparation','Recorded locality','Recorded formation',
+       'Original qualifier','Type label','Specimen ID','Specimen check ID','Identification ID','Group check ID','Group opinion ID',
+       'Earlier specimen opinion','Occurrence ID','Original classification','Field number'],
+      [15,30,26,17,23,24,20,28,61,48,22,29,54,19,42,42,26,21,18,25,24,31,30,23,26,38,45,22]);
+    for(const [name,rows] of [['Family Review',cfg.familyGroups],['Family Specimens',cfg.familyRows]]){
+      const sh=wb.worksheets.getItem(name);
+      dim(sh,0,8,1,1).format.fill=teal;
+      dim(sh,1,8,rows.length,1).format.fill='#F1F8F6';
+      if(name==='Family Specimens'){
+        dim(sh,1,14,rows.length,5).format.fill='#F5F3EF';
+        for(const [i,r] of rows.entries())if(r[7]){
+          dim(sh,i+1,5,1,3).format.fill='#DAF1E6';
+          dim(sh,i+1,5,1,3).format.font=font('#145743',true);
+        }
+      }else dim(sh,1,11,rows.length,4).format.fill='#F5F3EF';
+    }
+    const titles=['Catalogue','GBIF ID','Atlas category','Original scientific name','Type label','Original preparation','Specimen ID'];
+    const w=[15,19,21,32,20,55,27], cards=cfg.sharedCards;
+    const sh=sheet('Atlas Links',titles,teal,false,titles,w);
+    const data=cards.map(r=>r.slice(0,7));
+    const area=dim(sh,1,0,data.length,7);
+    area.values=data;area.format={font:font(),verticalAlignment:'center',wrapText:true,rowHeight:44};
+    const links=dim(sh,1,0,data.length,1);
+    links.formulas=cards.map(r=>[hyperlink(r[7],r[0])]);links.format.font=linkFont;
+    sizeResearchRows(sh,data,w);table(sh,titles,data.length,'CMsharedCards');
+  }
+  if(twentyfifth){
+    const values=cfg.reassessment;
+    supplementary('Conflict Review','CMconflicts',values,cfg.reassessmentLinks,
+      ['Catalogue','Original scientific name','Finding','Decision','Notes','Decision scope','Change level','Proposed name',
+       'Conclusion','Evidence','Limits and conflicts','Next check','Earlier proposed name','Possible cast model','Confidence',
+       'Original preparation','Recorded locality','Recorded formation','Original qualifier','Type label',
+       'Specimen ID','Review ID','Identification ID','Family specimen check','Earlier specimen opinion','Occurrence ID','Original classification',
+       'Field number','Historical name','Species authority','Comparison','Source 1','Source 2','Source 3','Source 4','Source 5','Source 6','Source locations'],
+      [15,28,25,17,22,23,21,28,45,66,66,53,28,20,25,41,43,23,18,16,25,24,32,26,26,34,49,16,29,25,71,32,32,32,32,32,32,95]);
+    const sh=wb.worksheets.getItem('Conflict Review');
+    dim(sh,1,15,values.length,5).format.fill='#F5F3EF';
+    dim(sh,1,8,values.length,1).format.fill='#ECF4F8';
+    dim(sh,1,12,values.length,2).format.fill='#F4F0FA';
+    for(const [i,row] of values.entries()){
+      if(row[7]){
+        dim(sh,i+1,5,1,3).format.fill='#DAF1E6';
+        dim(sh,i+1,5,1,3).format.font=font('#145743',true);
+      }else if(['Tooth position','Number check','Cast lead'].includes(row[2])){
+        dim(sh,i+1,2,1,1).format.fill='#FFF0CF';
+        dim(sh,i+1,2,1,1).format.font=font('#754511',true);
+      }
+    }
+  }
+  if(twentysixth){
+    const values=cfg.traces;
+    supplementary('Teeth and Casts','CMtraces',values,cfg.traceLinks,
+      ['Catalogue','Original scientific name','Finding','Decision','Notes','Decision scope','Conclusion','Evidence','Limits and conflicts',
+       'Next check','Confidence','Earlier proposed name','Possible cast model','Earlier finding','Original preparation','Recorded locality',
+       'Recorded formation','Original qualifier','Type label','Field number','Specimen ID','Evidence ID','Identification ID',
+       'Earlier review ID','Occurrence ID','Original classification','Comparison','Source 1','Source 2','Source 3','Source 4','Source 5','Source 6','Source locations'],
+      [15,28,23,17,22,23,47,68,68,58,27,29,23,22,42,44,22,19,17,17,25,24,32,26,36,49,87,32,32,32,32,32,32,100]);
+    const sh=wb.worksheets.getItem('Teeth and Casts');
+    dim(sh,1,0,values.length,34).format.rowHeight=205;
+    dim(sh,1,14,values.length,6).format.fill='#F5F3EF';
+    dim(sh,1,11,values.length,3).format.fill='#F4F0FA';
+    dim(sh,1,26,values.length,1).format.fill='#ECF4F8';
   }
   makeSummary(summary);
   await fs.writeFile(integrated?work+'/columns.json':'workbook_columns.json',
@@ -995,6 +1179,17 @@ async function main() {
       ...(eleventh?[['Summary','A96:H111'],['Type Follow-up','A1:I5'],['Type Follow-up','G59:L62'],['Type Follow-up','F93:I97'],['Type Follow-up','J1:P4'],['Holotype Review','AD1:AF6'],['Related Records','R1:T6']]:[]),
       ...(twelfth?[['Summary','A112:H126'],['Literature Review','A1:I5'],['Literature Review','J1:P5'],['Type Follow-up','Y1:AB4']]:[]),
       ...(thirteenth?[['Summary','A127:H141'],['Evidence Review','A1:I5'],['Evidence Review','J1:P4'],['Evidence Review','U1:AA3'],['Literature Review','Y1:AB4']]:[]),
+      ...(twentysixth?[['Summary','A386:H401'],['Teeth and Casts','A1:G4'],['Teeth and Casts','G1:J4'],
+        ['Teeth and Casts','G5:J8'],['Teeth and Casts','AA1:AC4'],['Teeth and Casts','AG1:AH4']]:[]),
+      ...(twentyfifth?[['Summary','A371:H385'],['Conflict Review','A1:I4'],['Conflict Review','I1:L4'],
+        ['Conflict Review','A6:I9'],['Conflict Review','I10:O11'],['Conflict Review','AE1:AH4']]:[]),
+      ...(twentyfourth?[['Summary','A346:H369'],['Family Review','A1:I4'],['Family Specimens','A1:J4'],
+        ['Family Specimens','A'+(cfg.familyRows.findIndex(r=>r[7])+2)+':J'+(cfg.familyRows.findIndex(r=>r[7])+4)],['Atlas Links','A1:G9']]:[]),
+      ...(twentythird?[['Summary','A333:H345'],['Cast Sources','A1:J4'],['Cast Sources','A5:J7'],
+        ['Cast Sources','K1:P4'],['Cast Sources','Q1:AA4'],['Cast Sources','AE2:AQ3']]:[]),
+      ...(twentysecond?[['Summary','A315:H332'],['Specimen Evidence','A1:J4'],['Specimen Evidence','A5:J8'],
+          ['Specimen Evidence','K1:P4'],['Specimen Evidence','AE3:AQ4'],['Change Levels','A1:G11'],['Change Levels','H1:M11'],
+          ['Change Levels','N1:S11']]:[]),
       ...(twentyfirst?[['Summary','A293:H307'],['Summary','A308:H314'],['Specimen Tests','A1:J4'],['Specimen Tests','A5:J7'],['Specimen Tests','A8:J11'],
         ['Specimen Tests','K1:P4'],['Specimen Tests','Q5:AB7'],['Specimen Tests','AE1:AM4'],['Specimen Tests','AN1:AQ6']]:[]),
       ...(twentieth?[['Summary','A278:H292'],['Evidence Follow-up','A1:J4'],['Evidence Follow-up','A5:J7'],['Evidence Follow-up','A8:J11'],
@@ -1008,6 +1203,9 @@ async function main() {
       ...(sixteenth?[['Summary','A191:H211'],['Priority Records','A1:I5'],['Unresolved Names','A1:I5'],['Unresolved Names','J1:P4']]:[]),
       ...(fifteenth?[['Summary','A158:H172'],['Summary','A173:H190'],['Publication Checks','A1:I5'],['Publication Checks','K1:P4'],['Other Specimens','A1:I5'],['Other Specimens','J1:P4']]:[]),
       ...(fourteenth?[['Summary','A142:H157'],['Source Review','A1:I5'],['Source Review','J1:P4'],['Source Review','U1:AA4'],['Evidence Review','AA1:AC6']]:[])]){
+    if(twentysixth&&process.argv.includes('--current-previews')&&!(s==='Teeth and Casts'||s==='Summary'&&r==='A386:H401'))continue;
+    if(!twentysixth&&twentyfifth&&process.argv.includes('--current-previews')&&!(s==='Conflict Review'||s==='Summary'&&['A371:H385','A26:H53'].includes(r)))continue;
+    if(!twentyfifth&&twentyfourth&&process.argv.includes('--current-previews')&&!(['Atlas Links','Family Review','Family Specimens'].includes(s)||s==='Summary'&&['A346:H369','A26:H53'].includes(r)))continue;
     const snap=await check.inspect({kind:'table',range:"'"+s+"'!"+r,include:'values,formulas',tableMaxRows:3,tableMaxCols:6,maxChars:500});
     console.log(s,r,snap.ndjson);
     const png=await check.render({sheetName:s,range:r,scale:1,format:'png'});
@@ -1092,6 +1290,26 @@ async function main() {
         }
         console.log('Source review, decisions and all 95 findings verified');
       }
+      if(twentysixth){
+        for(const [a,n] of Object.entries({C387:1,C388:1,C389:2,C390:1,C391:1,C392:1,C393:7,G387:7,G388:0,G391:0}))
+          if(val(a)!==n)throw Error('Teeth and Casts '+a+' '+val(a));
+      }
+      if(twentyfifth){
+        for(const [a,n] of Object.entries({C372:2,C373:3,C374:1,C375:2,C376:2,C377:10,G372:10,G373:0,G376:0}))
+          if(val(a)!==n)throw Error('Conflict review '+a+' '+val(a));
+      }
+      if(twentyfourth){
+        for(const [a,n] of Object.entries({C347:13,C351:66,G347:66,C354:3,C355:33,C356:8,G354:784,C360:784,C361:44,C362:3,C363:19}))
+          if(val(a)!==n)throw Error('Family review '+a+' '+val(a));
+      }
+      if(twentythird){
+        for(const [a,n] of Object.entries({C334:4,C335:2,C336:6,C337:5,C338:0,G334:6,G338:0}))
+          if(val(a)!==n)throw Error('Cast review '+a+' '+val(a));
+      }
+      if(twentysecond){
+        for(const [a,n] of Object.entries({C316:2,C317:1,C318:4,C319:7,C328:605,D328:5678,G316:7,G320:0}))
+          if(val(a)!==n)throw Error('Change levels or evidence count '+a+' '+val(a));
+      }
       if(twentyfirst){
         for(const [a,n] of Object.entries({C309:50,C310:693,C311:6,C312:4,C313:753,G309:1,G310:4,G311:5}))
           if(val(a)!==n)throw Error('Evidence distribution '+a);
@@ -1100,6 +1318,11 @@ async function main() {
         for(const [address,wanted] of Object.entries({C159:9,C166:5,D166:1,F168:1,H169:22,C171:82,D171:1,F171:12,G171:0,H171:95,C187:726,G178:726,G181:66127,G183:66072,G185:65346}))
           if(val(address)!==wanted)throw Error(address+' expected '+wanted+' got '+val(address));
         for(const [sheet,pending,approved,bad,n] of [['Publication Checks','G159','G160','G164',22],['Other Specimens','G174','G175','G179',726],...(sixteenth?[['Priority Records','G192','G193','G196',9],['Unresolved Names','G199','G200','G203',753]]:[]),...(seventeenth?[['Further Evidence','G213','G214','G217',485],['Verdigre Age','G221','G222','G225',130]]:[]),
+          ...(twentysixth?[['Teeth and Casts','G387','G388','G391',7]]:[]),
+          ...(twentyfifth?[['Conflict Review','G372','G373','G376',10]]:[]),
+          ...(twentyfourth?[['Family Review','G347','G348','G351',66],['Family Specimens','G354','G355','G358',784]]:[]),
+          ...(twentythird?[['Cast Sources','G334','G335','G338',6]]:[]),
+          ...(twentysecond?[['Specimen Evidence','G316','G317','G320',7]]:[]),
           ...(twentyfirst?[['Specimen Tests','G294','G295','G298',10]]:[]),
           ...(twentieth?[['Evidence Follow-up','G279','G280','G283',10]]:[]),
           ...(nineteenth?[['Detailed Review','G262','G263','G266',50]]:[]),
@@ -1110,6 +1333,7 @@ async function main() {
             c.values=[[choice]];check.recalculate();
             if(val(pending)!==(choice==='Pending'?n:n-1)||val(approved)!==Number(choice==='Approved')||
                 val(bad)!==Number(choice==='Invalid')||val('G143')!==28||val('H171')!==95||
+                (sheet==='Cast Sources'&&val('G316')!==7)||
                 (sheet==='Specimen Tests'&&val('G279')!==10)||
                 (sheet==='Evidence Follow-up'&&val('G262')!==50))throw Error('Independent check '+sheet);
           }

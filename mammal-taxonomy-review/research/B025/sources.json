@@ -1,0 +1,137 @@
+{
+  "list": [
+    "Krishtalka (1978), p. 340",
+    "https://archive.org/download/annalsofcarnegi471978carn/page/340.jpg",
+    "Annals of Carnegie Museum 47. Referred teeth, holotype, localities and institutional prefixes, under Phenacolemur."
+  ],
+  "dims": [
+    "Krishtalka (1978), table 1",
+    "https://archive.org/download/annalsofcarnegi471978carn/page/342.jpg",
+    "Page 342. Upper and lower tooth positions and measurements. PW is posterior width."
+  ],
+  "wal": [
+    "López-Torres et al. (2018)",
+    "https://palaeo-electronica.org/content/pdfs/756.pdf#page=8",
+    "With Silcox and Holroyd, doi 10.26879/756. Classification on pp. 6–8 and figure 5, panels 1, 4, 8, 9 and 11."
+  ],
+  "upper": [
+    "Upper teeth (2018)",
+    "https://palaeo-electronica.org/content/pdfs/756.pdf#page=24",
+    "Appendix 1, table 1, p. 24. Check the columns for the first and second upper molars."
+  ],
+  "lower": [
+    "Lower teeth (2018)",
+    "https://palaeo-electronica.org/content/pdfs/756.pdf#page=27",
+    "Appendix 1, table 2, p. 27. The UCM 29005 row cites Krishtalka (1978) and Badwater Creek."
+  ],
+  "ucm": [
+    "University of Colorado",
+    "https://api.gbif.org/v1/occurrence/5054400807/verbatim",
+    "UCM:FossilVert:29005. GBIF 5054400807, original Arctos fields for name, formation and locality."
+  ],
+  "west": [
+    "West (1972), p. 25",
+    "https://archive.org/download/annalsofcarnegie44carn/page/25.jpg",
+    "Annals of Carnegie Museum 44, doi 10.5962/p.243865. Number, identification, collecting year and locality."
+  ],
+  "wdims": [
+    "West (1972), table 1",
+    "https://archive.org/download/annalsofcarnegie44carn/page/27.jpg",
+    "Page 27. Compare the CM 9580 row. The two dimensions are length and width in millimetres."
+  ],
+  "wfig": [
+    "West (1972), figure 1",
+    "https://archive.org/download/annalsofcarnegie44carn/page/28.jpg",
+    "Page 28. Two views of the left upper jaw with its erupting second molar."
+  ],
+  "wend": [
+    "West (1972), p. 30",
+    "https://archive.org/download/annalsofcarnegie44carn/page/30.jpg",
+    "Discussion of tooth eruption. The timing of the third molar is uncertain."
+  ],
+  "adj": [
+    "Korth (2017), table 7",
+    "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=9",
+    "Paludicola 11(2), pp. 59–60. Seven numbers for Adjidaumo minimus. Compare CM 38686."
+  ],
+  "par": [
+    "Korth (2017), table 9",
+    "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=13",
+    "Pages 63–64. Paradjidaumo sp. Compare the sample sizes and the row labels for minimum, maximum and mean."
+  ],
+  "pfig": [
+    "Korth (2017), figure 5",
+    "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=12",
+    "Page 62, panels M–O. The lower first or second molar shown in N is CM 51746."
+  ],
+  "km": [
+    "Korth (2017), p. 64",
+    "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=14",
+    "Numbered lists and measurements for the two Aulolithomys species and referrals to Metanoiamys korthi."
+  ],
+  "kf": [
+    "Korth (2017), figure 7",
+    "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=15",
+    "Page 65. B shows CM 91654 and C shows CM 38674. The scale bar represents 1 mm."
+  ],
+  "kt": [
+    "Korth (2017), table 10",
+    "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=16",
+    "Page 66. Lower molar dimensions, ridge characters and the separate Yoderimys account."
+  ],
+  "old": [
+    "Carnegie catalogue (2016)",
+    "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.0",
+    "Version 4.0, 26 July 2016. Original names and preparations, linked by the publisher’s sameAs identifiers."
+  ],
+  "mid": [
+    "Carnegie catalogue (2022)",
+    "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.1",
+    "Version 4.1, 22 December 2022. Compare names only. Preparation is blank here for these specimens."
+  ],
+  "now": [
+    "Carnegie catalogue (2024)",
+    "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.5",
+    "Version 4.5, 25 September 2024. Compare original name, number and preparation in the occurrence file."
+  ],
+  "cope": [
+    "Cope (1879), p. 333",
+    "https://archive.org/download/sim_american-naturalist_1879-05_13_5/page/333.jpg",
+    "The American Naturalist 13. Original spelling and description of the Oregon lower jaw."
+  ],
+  "jaw": [
+    "Peterson (1920), figure 8",
+    "https://zenodo.org/api/records/16682250/files/bhlpart234838.pdf/content#page=14",
+    "The American diceratheres, pp. 412–413, doi 10.5962/p.234838. AMNH 7333, separate jaw pieces and measurements."
+  ],
+  "skull": [
+    "Peterson (1920), figure 12",
+    "https://zenodo.org/api/records/16682250/files/bhlpart234838.pdf/content#page=23",
+    "Pages 421–424, doi 10.5962/p.234838. AMNH 12933, Gregory, locality, preservation and measurements."
+  ],
+  "plate": [
+    "Peterson (1920), plate LIX",
+    "https://zenodo.org/api/records/16682250/files/bhlpart234838.pdf/content#page=65",
+    "Figures 1–2. Side and underside views of the skull of Diceratherium gregorii."
+  ],
+  "casts": [
+    "Carnegie Institute (1914)",
+    "https://archive.org/download/annualreports02instgoog/annualreports02instgoog.pdf#page=141",
+    "Carnegie Museum report, p. 132. Staff accessions, Serafino Agostini, no. 4985. Reporting period April 1913 to April 1914."
+  ],
+  "yale": [
+    "Peabody exchange (1914)",
+    "https://archive.org/download/annualreports02instgoog/annualreports02instgoog.pdf#page=149",
+    "Same report, p. 140. A separate exchange with Yale, no. 4964, lists two casts without Carnegie numbers."
+  ],
+  "alb": [
+    "Albright (1999), table 5",
+    "https://flmnhbulletin.com/index.php/flmnh/article/download/flmnh-vol42-no1/vol42-no1#page=27",
+    "Florida Museum Bulletin 42(1). Compare all seven pairs of cheek-tooth measurements for AMNH 12933."
+  ],
+  "hay": [
+    "Hayes (2007), table 6",
+    "https://flmnhbulletin.com/index.php/flmnh/article/download/flmnh-vol47-no1/vol47-no1#page=33",
+    "Florida Museum Bulletin 47(1). Comparison transcribed from Albright. This adds no independent information about the cast."
+  ]
+}

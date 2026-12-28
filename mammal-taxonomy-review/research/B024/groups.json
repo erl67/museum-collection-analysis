@@ -1,0 +1,969 @@
+[
+  {
+    "gid": "CMI-f7e52270e1e71404bafc",
+    "op": "CMVP-B004-O0187",
+    "name": "Aceratherium occidentalis",
+    "n": 3,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "Rhinocerotidae is already recorded. The old name may point to Subhyracodon occidentalis (Leidy, 1850).",
+    "reason": "Schultz traces Rhinoceros occidentalis through Aceratherium occidentale to Subhyracodon. That history explains the spelling and genus. It does not identify a loose molar. Front teeth help distinguish Trigonias from Subhyracodon. Neither molar preserves that comparison and the skull lacks its snout.",
+    "need": "Check the original determinations separately. Compare the teeth with dated reference material and the remaining skull with identified crania. Do not drop the uncertainty on the older two age labels.",
+    "refs": [
+      "sch",
+      "occ",
+      "san"
+    ]
+  },
+  {
+    "gid": "CMI-cf0ec216cfb059fc7b9f",
+    "op": "CMVP-B006-O0227",
+    "name": "Antilope",
+    "n": 11,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "The word ANTELOPE may be a common name.",
+    "reason": "All eleven records are from Bled Douarah in the Beglia Formation. Their shared locality cannot establish whether Antilope was meant as a scientific genus. CM 22974 records several teeth of one individual, while other entries pool isolated teeth.",
+    "need": "Read the field ledger for the intended spelling. Compare the associated teeth first and leave the separate lots independent.",
+    "refs": [
+      "museum"
+    ]
+  },
+  {
+    "gid": "CMI-d0e22f6b079c25354fe9",
+    "op": "CMVP-B006-O0226",
+    "name": "Bovidae",
+    "n": 4,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "A single spelling covers two countries and three fossil sites.",
+    "reason": "The two Samos records and CM 2759 from Pikermi can be compared with Greek material called Miotragocerus or Tragoportax. CM 2751 is from Shanxi. The historical TRAGOCEROS label alone cannot transfer a Greek determination to China.",
+    "need": "Check each exchange label and compare the Greek jaws separately from the Chinese teeth.",
+    "refs": [
+      "c3_0"
+    ]
+  },
+  {
+    "gid": "CMI-dfc3950ff053c7ad2338",
+    "op": "CMVP-B006-O0145",
+    "name": "Cervidae",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "These two entries have different collection problems.",
+    "reason": "CM 930 from Pittsburgh gives only a question mark for the preparation. CM 9040 from Glamis lists partial antlers with rodent and bird bones. A deer name could apply to only part of the latter lot.",
+    "need": "Locate the first specimen and inventory the second lot by part before assigning a narrower name. Preserve both entries.",
+    "refs": [
+      "museum"
+    ]
+  },
+  {
+    "gid": "CMI-0b7dc99e0c0eda86e549",
+    "op": "CMVP-B006-O0020",
+    "name": "Leptomerycidae",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "Two tooth rows can test the suggested new genus.",
+    "reason": "The publication names CM 72589 as the type of Pipestoneia douglassi. The right upper row CM 6509 and left lower jaw CM 6510 are different numbers. Similar mammals from the same pocket have been confused in the literature.",
+    "need": "Compare CM 6509 with the illustrated upper series and CM 6510 with the lower premolars. Look for original labels linking either to the referred list.",
+    "refs": [
+      "pipestone",
+      "c5_0",
+      "c5_1"
+    ]
+  },
+  {
+    "gid": "CMI-67df985445994752ccb9",
+    "op": "CMVP-B006-O0022",
+    "name": "Leptomerycidae",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The queried species on CM 9885 is still uncertain.",
+    "reason": "Its right lower premolar and molar series comes from the same Main Pocket as CM 6509 and 6510. The label GEN NOV does not supply a published name. I found no secure number match for CM 9885 in the Pipestoneia account.",
+    "need": "Compare the right premolars with the published lower teeth, reversing the view for left jaws. Keep the separate species question.",
+    "refs": [
+      "pipestone",
+      "c6_0",
+      "c6_1"
+    ]
+  },
+  {
+    "gid": "CMI-e59454f2bfb11ae2a36d",
+    "op": "CMVP-B006-O0023",
+    "name": "Leptomerycidae",
+    "n": 51,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The quotation marks around Leptomeryx matter.",
+    "reason": "Of 51 records, 49 are from Spring Gulch Quarry. CM 67333 and CM 67343 are from Little Spring Gulch nearby. The latter are an upper and a lower jaw entry. Their proximity does not make them a pair.",
+    "need": "Compare jaws that preserve premolars and molars together first. Use separate measurements for each site and tooth position.",
+    "refs": [
+      "c7_1"
+    ]
+  },
+  {
+    "gid": "CMI-6883ee63fe233b802321",
+    "op": "CMVP-B007-O3119",
+    "name": "Physeteridae",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "Two ear bone casts do not establish a single whale or a genus.",
+    "reason": "Both come from the Lee Creek Mine. CM 71577 is left and CM 71578 right, with different source credits. PHYSETERID describes a family affiliation and supplies no original specimen number.",
+    "need": "Look for the two master numbers and compare photographs of each ear bone before testing association or genus.",
+    "refs": [
+      "c8_1"
+    ]
+  },
+  {
+    "gid": "CMI-e51e0d007b5cf64b84b3",
+    "op": "CMVP-B007-O1053",
+    "name": "Rhinolophus",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The horseshoe bat identification was tentative.",
+    "reason": "CM 21645 is a right lower jaw from Goldberg in Germany. No tooth positions or measurements accompany the question mark after Rhinolophus.",
+    "need": "Check preserved teeth, jaw proportions and the original Goldberg determination.",
+    "refs": [
+      "c9_0"
+    ]
+  },
+  {
+    "gid": "CMI-7a90a2d5b74ba1a7c03c",
+    "op": "CMVP-B007-O1018",
+    "name": "Eptesicus",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The single New Paris upper arm bone needs comparison.",
+    "reason": "CM 5837 is a humerus. The label questions Eptesicus and gives neither dimensions nor a description of the joint surfaces. A bat list for the sinkhole cannot identify this bone.",
+    "need": "Compare both ends and shaft dimensions with identified bat humeri. Preserve the genus question.",
+    "refs": [
+      "museum"
+    ]
+  },
+  {
+    "gid": "CMI-c8deef7fbf72e5c9ccc1",
+    "op": "CMVP-B007-O1043",
+    "name": "Pipistrellus",
+    "n": 9,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "A modern name for the tricolored bat cannot be applied to all nine records.",
+    "reason": "Four records come from New Paris, two each from Bootlegger and Trout Cave and one from Cumberland. The combination Perimyotis subflavus concerns a particular species formerly in Pipistrellus. None of the nine labels specifies that species.",
+    "need": "Seek a numbered species determination and compare dentition at each site. Keep sp. and do not move the entire series.",
+    "refs": [
+      "per",
+      "c11_0"
+    ]
+  },
+  {
+    "gid": "CMI-19d4470796f532a5b7f9",
+    "op": "CMVP-B007-O1045",
+    "name": "Plecotus",
+    "n": 33,
+    "status": "Needs review",
+    "category": "Published records",
+    "title": "Seventeen Robinson Cave records are in the original bat list.",
+    "reason": "Guilday and colleagues give CM 8355–8371 under Plecotus, species uncertain. The authors could not distinguish the two candidate species in the fragments. This connects the lots to their account without selecting a modern species. Sixteen entries from other caves lie outside the printed range.",
+    "need": "The catalogue accounts for all nine left and eleven right upper jaws, 131 left and 124 right lower jaws. Keep 41 other jaw fragments separate. Check each other cave against its own publication before using Corynorhinus.",
+    "refs": [
+      "bat",
+      "c12_1"
+    ]
+  },
+  {
+    "gid": "CMI-e5834058b9de716c63ac",
+    "op": "CMVP-B007-O2095",
+    "name": "Phenacodontidae",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "PHENACODON needs a label check.",
+    "reason": "CM 42886 is a right lower molar from Twin Buttes. Its position is unknown. The spelling may shorten Phenacodus or a family label, and other phenacodontid genera also require comparison.",
+    "need": "Recover the field spelling and establish tooth position before comparing cusp patterns.",
+    "refs": [
+      "c13_0",
+      "c13_1"
+    ]
+  },
+  {
+    "gid": "CMI-eb64db1c741c097612a1",
+    "op": "CMVP-B006-O2017",
+    "name": "Centetodon alticuspidens",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "The original type name is secure. Its later placement is uncertain.",
+    "reason": "Peterson names CM 11917 as the holotype of Protictops alticuspidens. The preserved first two lower molars and the roots on either side match. The later synthesis treats the species as doubtful. Centetodon in the scientific-name field does not settle that question.",
+    "need": "Keep the type flag and original combination together. Resolve generic placement from a redescription or direct comparison of the jaw.",
+    "refs": [
+      "type",
+      "c14_0"
+    ]
+  },
+  {
+    "gid": "CMI-34609262111b00eb3519",
+    "op": "CMVP-B006-O2023",
+    "name": "Nyctitheriidae",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "GEN NOV is a working label.",
+    "reason": "CM 41107 preserves a left lower fourth premolar through the third molar from the Saddle locality in Bison Basin. That sequence is useful but no diagnostic characters or proposed name are given.",
+    "need": "Locate the working manuscript or accession entry and compare the premolar and last molar with named nyctitheriids.",
+    "refs": [
+      "c15_0"
+    ]
+  },
+  {
+    "gid": "CMI-bb6072c727a8b61ed738",
+    "op": "CMVP-B006-O2045",
+    "name": "Pontifactor",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The Pontifactor comparison is based on a replica.",
+    "reason": "CM 32802 represents right upper P4 through M2 from the Willwood Formation. The comparison with Pontifactor needs a master number, particularly given earlier comparisons involving Wyonycteris.",
+    "need": "Find the original of this cast, compare the upper teeth and preserve CF.",
+    "refs": [
+      "c16_0",
+      "c16_1"
+    ]
+  },
+  {
+    "gid": "CMI-cd5e76e172579f78aee3",
+    "op": "CMVP-B007-O1140",
+    "name": "Arctoryctes",
+    "n": 7,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "An old arm-bone name does not have one reliable replacement.",
+    "reason": "All seven Arctoryctes entries are humeri or parts of humeri. Later work connects arm bones described under this name with more than one proscalopid genus, including Proscalops and Oligoscalops. The teeth used in some diagnoses are absent.",
+    "need": "Photograph both ends of each complete humerus first. Compare the shaft and muscle attachments against the illustrated material by horizon.",
+    "refs": [
+      "arm",
+      "c17_0"
+    ]
+  },
+  {
+    "gid": "CMI-6a210714d0844c3766f7",
+    "op": "CMVP-B007-O1142",
+    "name": "Mesoscalops",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The two Chalk Cliffs specimens preserve different characters.",
+    "reason": "CM 61031 is a jaw with broken teeth from CC-9. CM 63538 is a lower molar fragment described by its inner shelf from CC-South. Neither record describes the same dental series as the other.",
+    "need": "Compare the jaw and the fragment independently with Mesoscalops and preserve both question marks.",
+    "refs": [
+      "c18_0"
+    ]
+  },
+  {
+    "gid": "CMI-4a5bbbf36e3d93b9c68d",
+    "op": "CMVP-B007-O1144",
+    "name": "Oligoscalops",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The two possible Oligoscalops teeth are from different sites.",
+    "reason": "CM 17441 is a left lower second molar from Badwater 19. CM 84812 is a partial first or second lower molar from Cook Ranch. The nearby number CM 84813 represents an arm bone and supplies no documented association.",
+    "need": "Establish position and wear on CM 84812 before comparing its cusps with CM 17441.",
+    "refs": [
+      "c19_0"
+    ]
+  },
+  {
+    "gid": "CMI-caecaa780a83c1088a09",
+    "op": "CMVP-B007-O1091",
+    "name": "Limnoecus",
+    "n": 8,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "Two upper jaws provide the best comparison for these eight shrew records.",
+    "reason": "At Chalk Cliffs South, CM 61066 preserves M1–M3 and CM 61068 preserves M1–M2. Neither includes a premolar. The other six entries include lower teeth and one isolated upper tooth.",
+    "need": "Measure the upper rows first, then compare like positions separately. Keep the question on Limnoecus.",
+    "refs": [
+      "c20_1"
+    ]
+  },
+  {
+    "gid": "CMI-fe3dd5eb2003690153e2",
+    "op": "CMVP-B007-O1159",
+    "name": "Domninoides",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "Both Kleinfelder Farm entries need a humerus comparison.",
+    "reason": "CM 31304 and CM 31305 are listed as arm bones without side or dimensions. Their consecutive numbers do not establish a pair. A tentative Domninoides label cannot be resolved from locality alone.",
+    "need": "Record the side and preservation of each joint and compare muscle ridges with identified fossil moles.",
+    "refs": [
+      "c21_0",
+      "c21_1"
+    ]
+  },
+  {
+    "gid": "CMI-f5c7ba1e437bc34fe86f",
+    "op": "CMVP-B007-O3038",
+    "name": "Brontops dispar",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The Dakota jaw does not settle the queried Brontops identification.",
+    "reason": "CM 11062 records only a jaw. Skull and horn features important in brontothere comparisons cannot be read from this description. The specific name dispar is more precise than the questioned genus in the classification.",
+    "need": "Check the historical determination and compare the preserved teeth before adopting any synonym.",
+    "refs": [
+      "c22_0"
+    ]
+  },
+  {
+    "gid": "CMI-255f2d43a455ec6007b4",
+    "op": "CMVP-B007-O3012",
+    "name": "Chalicotherium",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "The Agate label identifies a family.",
+    "reason": "CM 1913 is a jaw fragment from Agate Spring Quarry A. CHALICOTHERIID supplies no genus. The indexed link between Chalicotherium elatum and Moropus elatus is species-specific, while this specimen lacks an epithet.",
+    "need": "Check the quarry register and tooth positions. Treat Moropus as a comparison only.",
+    "refs": [
+      "mor",
+      "c23_1"
+    ]
+  },
+  {
+    "gid": "CMI-a6a4c1e28df58976d6a3",
+    "op": "CMVP-B005-O1071",
+    "name": "Equidae",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "A possible spelling correction and an age problem need separate checks.",
+    "reason": "NANNIPUS resembles Nannippus. CM 76764 is from Anderson Quarry 2 in the Ogallala. CM 21461 is a Mission jaw with a museum age of early Oligocene, Orellan. That age needs checking before comparison with later horses.",
+    "need": "Verify the Mission field lot and horizon first. Compare the jaw dentition separately from the Kansas molar.",
+    "refs": [
+      "c24_1",
+      "c24_2"
+    ]
+  },
+  {
+    "gid": "CMI-e5fafdfd64c5e4429697",
+    "op": "CMVP-B005-O1072",
+    "name": "Equidae",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "The Venice fragment may have been redeposited.",
+    "reason": "The entry calls CM 73382 a probably reworked tooth fragment. Its reported Pleistocene setting cannot settle the spelling NANNIPUS or the original age of the tooth.",
+    "need": "Check the recovery record and the fragment for enough enamel pattern to test Nannippus. Retain sp.",
+    "refs": [
+      "c25_1",
+      "c25_2"
+    ]
+  },
+  {
+    "gid": "CMI-e53fbab0f678a3e7eaa4",
+    "op": "CMVP-B004-O0035",
+    "name": "Hyracodontidae",
+    "n": 9,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The Utah series and the Indian material need separate comparisons.",
+    "reason": "The family label covers Uinta teeth and jaws and a record from India with little locality information. The Utah comparisons of Triplopus and other early rhinoceros relatives cannot be applied to the entire lot.",
+    "need": "Compare intact teeth by position and site. Seek a precise locality for the Indian cast.",
+    "refs": [
+      "c26_0",
+      "c26_1"
+    ]
+  },
+  {
+    "gid": "CMI-f13c1b25a23f26d477bf",
+    "op": "CMVP-B004-O0116",
+    "name": "Isectolophidae",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The quoted Homogalax name is attached to a cast.",
+    "reason": "CM 47890 from near Regina, New Mexico, represents lower tooth rows and other teeth. The record gives no master number or account linking the replica to a figured specimen.",
+    "need": "Trace the original before using the premolar series to test the genus. Retain the quotation marks.",
+    "refs": [
+      "c27_0"
+    ]
+  },
+  {
+    "gid": "CMI-7246aa26cb6af206226b",
+    "op": "CMVP-B004-O0156",
+    "name": "Aceratherium",
+    "n": 6,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "Aceratherium has been used broadly in older collections.",
+    "reason": "Two entries are from Manthelan, France. The four North American entries span Wyoming, Nebraska and the Dakotas. Limb bones, teeth and different horizons prevent a single modern genus assignment.",
+    "need": "Separate the French exchange material from the American series. Check the historical species labels and tooth positions.",
+    "refs": [
+      "c28_0",
+      "c28_1"
+    ]
+  },
+  {
+    "gid": "CMI-ec17d1b1fb1301a9b690",
+    "op": "CMVP-B004-O0157",
+    "name": "Aceratherium",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "Nombrevilla is a useful comparison, with no exact match yet.",
+    "reason": "CM 16926 is a lower molar of unknown position. Cerdeño includes Nombrevilla among Spanish sites known largely from teeth. The regional account does not identify this CM tooth.",
+    "need": "Check the local level and molar position before testing the queried Aceratherium.",
+    "refs": [
+      "spain",
+      "c29_0",
+      "c29_1"
+    ]
+  },
+  {
+    "gid": "CMI-5bda4c4ca42622a60328",
+    "op": "CMVP-B004-O0158",
+    "name": "Aceratherium habereri",
+    "n": 1,
+    "status": "Unresolved",
+    "category": "Name history",
+    "title": "The published species is now treated as Chilotherium habereri.",
+    "reason": "The recent revision traces Schlosser’s Rhinoceros habereri and selects a pair of upper premolars in Munich, SNSB-BSPG 1900 XII 622. CM 2712 is a Bavarian exchange of Chinese teeth with no matching inventory number. A shared epithet does not make it part of the type series.",
+    "need": "Compare the donor register, tooth positions and original plates. Use Chilotherium as a name-history lead only.",
+    "refs": [
+      "china"
+    ]
+  },
+  {
+    "gid": "CMI-c7d5bba7dfbea6e968e4",
+    "op": "CMVP-B004-O0159",
+    "name": "Aphelops",
+    "n": 3,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The queried Aphelops records come from two regions.",
+    "reason": "CM 2992 is an Oregon molar fragment from the John Day Formation. CM 60855 and CM 60856 are from different Chalk Cliffs sites in Montana. The damaged material lacks a common diagnostic description.",
+    "need": "Identify tooth positions and wear independently. Check the Oregon and Montana field records separately.",
+    "refs": [
+      "c31_0",
+      "c31_1"
+    ]
+  },
+  {
+    "gid": "CMI-62c473e59c390f3ef973",
+    "op": "CMVP-B004-O0164",
+    "name": "Diceratherium croijeti",
+    "n": 4,
+    "status": "Unresolved",
+    "category": "Label check",
+    "title": "The Ulm spelling has a historical lead in Munich.",
+    "reason": "Osborn reports teeth from near Ulm catalogued as A. croizeti in Munich. The four Bavarian exchange records read Diceratherium croijeti. Two list teeth, CM 2703 A jaw fragments and CM 2703 B ankle bones. The published spelling alone cannot identify all four.",
+    "need": "Check the Munich exchange list and the exact quarry for each suffix. Compare the teeth first. Keep the ankle bones separate.",
+    "refs": [
+      "ulm"
+    ]
+  },
+  {
+    "gid": "CMI-fc43854a0f16d52cfed5",
+    "op": "CMVP-B004-O0165",
+    "name": "Diceratherium gregorii",
+    "n": 1,
+    "status": "Unresolved",
+    "category": "Name history",
+    "title": "AMNH 12933 is a strong possible model for CM 3001.",
+    "reason": "Peterson identifies the original skull of Diceratherium gregorii from the Lower Rosebud beds and credits its discovery to W. K. Gregory. The 1913 CM cast has the same name, part, unit and Gregory credit. The later synonym with D. armatum concerns the species name, independently of the cast.",
+    "need": "Compare the crushed front of the skull, worn teeth and palate against figure 12 and plate LIX. Find a cast number or exchange entry before assigning the master.",
+    "refs": [
+      "greg",
+      "san"
+    ]
+  },
+  {
+    "gid": "CMI-aa7326b0da8af4f5ec77",
+    "op": "CMVP-B004-O0166",
+    "name": "Diceratherium trugnianum",
+    "n": 1,
+    "status": "Unresolved",
+    "category": "Label check",
+    "title": "AMNH 7333 is a possible model and truquianum a possible reading.",
+    "reason": "CM 3000 is a 1913 AMNH cast from the John Day Valley. Peterson’s figure 8 shows the front of the lower jaw and a left fragment with two molars. The older description calls lateral incisors canines, consistent with the unusual list on this cast. Peterson questioned the classification.",
+    "need": "Check for 7333 on the cast and compare the two pieces and incisor arrangement. Preserve trugnianum pending a label check. Do not adopt a species synonym from this resemblance.",
+    "refs": [
+      "tru"
+    ]
+  },
+  {
+    "gid": "CMI-a6f4b51b9cbc28d8d216",
+    "op": "CMVP-B004-O0167",
+    "name": "Rhinoceros",
+    "n": 39,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "Rhinoceros may be shorthand for a rhinoceros fossil.",
+    "reason": "This series includes vertebrae, miscellaneous fragments and material from several sites and ages. A common field term does not establish the modern genus Rhinoceros. Even the White Butte entries cannot be pooled with the two named skulls automatically.",
+    "need": "Seek a specific old determination or an associated diagnostic skull for each lot.",
+    "refs": [
+      "c35_0"
+    ]
+  },
+  {
+    "gid": "CMI-b0886d8bb68ec162671e",
+    "op": "CMVP-B004-O0188",
+    "name": "Subhyracodon",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "CAENOPUS? carries two uncertainties.",
+    "reason": "The spelling was historically used for more than one group. CM 67307 is a left premolar from Spring Gulch. CM 3529 A is the front of a lower jaw from Sand Creek. Neither text identifies a species.",
+    "need": "Check sockets and any retained front teeth of CM 3529 A. Review CM 67307 separately and preserve the question mark.",
+    "refs": [
+      "sch"
+    ]
+  },
+  {
+    "gid": "CMI-f2068d4dc53db3062985",
+    "op": "CMVP-B004-O0189",
+    "name": "Subhyracodon",
+    "n": 23,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "The old Caenopus label cannot establish Subhyracodon across 23 records.",
+    "reason": "Seven records come from Badland Creek. Other sites and a mixture of skulls and limb material are included. CM 3531 has a skull and jaws, whereas several nearby catalogue numbers represent limbs only.",
+    "need": "Start with the front teeth and skull of CM 3531. Require evidence of association before transferring the finding to any limb lot.",
+    "refs": [
+      "sch"
+    ]
+  },
+  {
+    "gid": "CMI-6007ac4d8ad9aafbc5b1",
+    "op": "CMVP-B004-O0193",
+    "name": "Subhyracodon tridactylus",
+    "n": 2,
+    "status": "Unresolved",
+    "category": "Name history",
+    "title": "The historical epithet points to Diceratherium tridactylum.",
+    "reason": "Both White Butte records use CAENOPUS in the classification and Subhyracodon tridactylus in the name field. The indexed combination Caenopus tridactylus leads to Diceratherium tridactylum. Santos and colleagues distinguish that species from Subhyracodon occidentalis.",
+    "need": "Inspect each skull and jaw separately for nasal and dental features and verify the Brule horizon. The generic history alone cannot reidentify these two specimens.",
+    "refs": [
+      "tri",
+      "san"
+    ]
+  },
+  {
+    "gid": "CMI-e63ef625dd9b77d9e428",
+    "op": "CMVP-B004-O0169",
+    "name": "Teleoceras",
+    "n": 4,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "Only one of the four queried Teleoceras entries lists teeth.",
+    "reason": "CM 3863 records upper teeth from the Niobrara area. CM 76072, CM 76079 and CM 76080 from Mumm Quarry are rib fragments. The teeth cannot support a genus for the ribs.",
+    "need": "Compare tooth position, crown height and wear on CM 3863. Check the field associations of the three rib lots separately.",
+    "refs": [
+      "c39_0",
+      "c39_1"
+    ]
+  },
+  {
+    "gid": "CMI-ecd92614cd3845a5f4e7",
+    "op": "CMVP-B004-O0195",
+    "name": "Trigonias",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The listed part of the jaw lacks the front teeth needed for the easiest comparison.",
+    "reason": "CM 10886 preserves a left fourth premolar through the last lower molar. The description provides no evidence about incisors or their sockets, which help separate Trigonias from Subhyracodon.",
+    "need": "Check the front of the jaw for preserved sockets, then compare cheek teeth and dimensions. Retain the question mark.",
+    "refs": [
+      "sch"
+    ]
+  },
+  {
+    "gid": "CMI-8f9a40eebdff722d4761",
+    "op": "CMVP-B004-O0203",
+    "name": "Tapirus",
+    "n": 9,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "TAPIR does not establish the genus Tapirus.",
+    "reason": "Nine entries span sites including Anceney, Thompson Creek and several Wyoming deposits. A family term applied to an isolated tooth from an Eocene deposit requires a different comparison from a later tooth.",
+    "need": "Recover the original labels. Compare diagnostic crowns within the same horizon and do not apply a single modern genus to the series.",
+    "refs": [
+      "c41_0",
+      "c41_1"
+    ]
+  },
+  {
+    "gid": "CMI-62ee0eb248f6be9e2221",
+    "op": "CMVP-B002-O3064",
+    "name": "Microsyopidae",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "UINTASORICINE suggests a subgroup within the family.",
+    "reason": "CM 67862 from the Red Hot Truck Stop T4 sand is a fragment of one cusp on an upper third premolar. The word suggests Uintasoricinae within Microsyopidae, but a full tooth or associated row is not described.",
+    "need": "Check the tooth position and the collection label before proposing even a subfamily determination.",
+    "refs": [
+      "c42_0",
+      "c42_1"
+    ]
+  },
+  {
+    "gid": "CMI-09891fa83b1551e299cc",
+    "op": "CMVP-B001-O3087",
+    "name": "Omomyidae",
+    "n": 34,
+    "status": "Needs review",
+    "category": "Published records",
+    "title": "Three heel bones have numbered identifications.",
+    "reason": "Gebo and colleagues list CM 34804 and 34805 as Hemiacodon gracilis. Tornow lists CM 34803 under Omomys without naming a species. The six earlier Walshina comparisons concern teeth from Badwater. None of these identifications applies to the whole group.",
+    "need": "Consider the three heel bones separately. CM 34806 remains open. Check the earlier tooth and institution conflicts on CM 15799 and 29005.",
+    "refs": [
+      "gebo",
+      "c43_0",
+      "tornow"
+    ]
+  },
+  {
+    "gid": "CMI-4bcfc35b3b5be651d482",
+    "op": "CMVP-B007-O3091",
+    "name": "Elephas",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "The Stuttgart label does not settle the modern elephant genus.",
+    "reason": "CM 419 is listed only as a tooth. Historical Elephas combinations have included species since placed in different genera. Neither the tooth position nor enamel characters are given here.",
+    "need": "Establish position, count plates and measure enamel thickness and spacing before comparing European fossil elephants.",
+    "refs": [
+      "c44_0"
+    ]
+  },
+  {
+    "gid": "CMI-6e2de2c65bd0e861ec25",
+    "op": "CMVP-B007-O3081",
+    "name": "Haplomastodon",
+    "n": 69,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "The Colombian series retains the original comparison with Haplomastodon.",
+    "reason": "All 69 records credit the same donor and lack a precise locality. Fifty-one say only tooth. A revision recognizes Notiomastodon platensis and Cuvieronius hyodon in South America. The comparison marker CF in the classification still matters.",
+    "need": "Start with the tooth-bearing jaws, check tooth positions and wear, and look for original field numbers. Keep the uncertainty on each separate entry.",
+    "refs": [
+      "c45_0",
+      "c45_1"
+    ]
+  },
+  {
+    "gid": "CMI-f828d3e5503ede4ef01d",
+    "op": "CMVP-B007-O3082",
+    "name": "Haplomastodon",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The ten limb bones form a separate entry.",
+    "reason": "CM 38775 shares the Colombian donor with the 69 tentative records but the classification lacks their CF. Neither association with a particular dental lot nor a precise locality is recorded.",
+    "need": "Check labels on individual bones and the gift inventory. Do not combine the lots or transfer the tentative identification.",
+    "refs": [
+      "c46_0",
+      "c46_1"
+    ]
+  },
+  {
+    "gid": "CMI-def9c3e2b29b1d6bdbac",
+    "op": "CMVP-B005-O2011",
+    "name": "Leptictidae",
+    "n": 35,
+    "status": "Needs review",
+    "category": "Published records",
+    "title": "A numbered account concerns CM 9580 alone.",
+    "reason": "West associates CM 9580 with Leptictis acutidens, with a different description of the developing teeth. FRICTOPS appears to be a working name. Even the 32 entries from Pipestone Springs include two different pockets.",
+    "need": "Recheck the tooth eruption sequence against West’s figure. Compare preserved skull crests on the other material before extending a name.",
+    "refs": [
+      "west",
+      "c47_0"
+    ]
+  },
+  {
+    "gid": "CMI-07c19789a3a7fe7dccb4",
+    "op": "CMVP-B008-O2017",
+    "name": "Cricetidae",
+    "n": 1,
+    "status": "Unresolved",
+    "category": "Label check",
+    "title": "The toothless Flats jaw cannot verify ELIMYS.",
+    "reason": "The earlier check compared CM 29216 with Eumys material and found no diagnostic teeth. Similar spelling and the existence of a toothless comparison jaw do not establish a synonym.",
+    "need": "Check the original handwriting and residual sockets. Leave the comparison distinct from an identification.",
+    "refs": [
+      "c48_0"
+    ]
+  },
+  {
+    "gid": "CMI-3374ed0ebafcfbd47052",
+    "op": "CMVP-B008-O2012",
+    "name": "Cricetidae",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "Two vole labels share one catalogue entry.",
+    "reason": "CM 20193 from Welch Cave contains jaw fragments and a loose tooth. MICROTUS & PITYMYS could describe mixed material. An account from Trout Cave cannot allocate these Kentucky pieces.",
+    "need": "Inventory each fragment and the loose tooth by position. Keep the ampersand and avoid splitting the entry without evidence.",
+    "refs": [
+      "c49_0"
+    ]
+  },
+  {
+    "gid": "CMI-5a96c0930d7f06027f10",
+    "op": "CMVP-B008-O2019",
+    "name": "Cricetidae",
+    "n": 1,
+    "status": "Unresolved",
+    "category": "Label check",
+    "title": "The cast has a possible source, with no verified replacement name.",
+    "reason": "The earlier comparison links the Truth or Consequences cast CM 34968 with possible model USNM 264303. The locality and collector evidence do not explain the quoted PREORYZOMYS or identify the replica securely.",
+    "need": "Compare the upper tooth row and scale with figure 1. Confirm a master number independently of the informal spelling.",
+    "refs": [
+      "rice",
+      "c50_0"
+    ]
+  },
+  {
+    "gid": "CMI-6266e3ac2278b4e8f9d3",
+    "op": "CMVP-B008-O2013",
+    "name": "Cricetidae",
+    "n": 129,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The published identification method uses a different tooth.",
+    "reason": "The 129 Trout Cave entries are all upper molars, comprising 18 first, 68 second and 43 third molars. Pfaff distinguished voles at Trout 2 using first lower molars. Nine upper first molars describe a groove, but those observations do not reproduce the lower-tooth test.",
+    "need": "Keep both names. Verify the cave grid and obtain a reliable upper-tooth comparison or an association with a diagnostic lower jaw. Do not transfer the fauna list to loose teeth.",
+    "refs": [
+      "pf"
+    ]
+  },
+  {
+    "gid": "CMI-7c33fb8af32c6dfe9b91",
+    "op": "CMVP-B008-O2018",
+    "name": "Cricetidae",
+    "n": 1,
+    "status": "Unresolved",
+    "category": "Label check",
+    "title": "The El Golfo tooth has an unverified working name.",
+    "reason": "CM 34999 lists only a tooth. HUAMYS in the classification is not accompanied by an author, species, position or illustrated voucher. A similar string alone could lead to a different genus.",
+    "need": "Check the field list, slip and tooth position before expanding HUAMYS.",
+    "refs": [
+      "c52_0"
+    ]
+  },
+  {
+    "gid": "CMI-7e93a9680bd6f195a04c",
+    "op": "CMVP-B008-O2016",
+    "name": "Cricetidae",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "The two Zaisan lots do not supply a formal new name.",
+    "reason": "Both entries describe casts. CM 41135 has upper and lower jaw material. CM 41136 represents a jaw and additional teeth. The shared GEN NOV tag does not demonstrate that all parts belong to the same taxon.",
+    "need": "Trace the field series and the original determination. Associate loose teeth only if the documentation supports it.",
+    "refs": [
+      "c53_0"
+    ]
+  },
+  {
+    "gid": "CMI-d8961062606c25cdf21a",
+    "op": "CMVP-B008-O3036",
+    "name": "Dipodidae",
+    "n": 2,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "The extra letter in PARALLACTAGA is a spelling lead.",
+    "reason": "CM 36334 and 36335 are casts from Shen-Mu. Both list the preparation as unknown. Paralactaga occurs in published jerboa nomenclature but that spelling does not identify these Miocene replicas.",
+    "need": "Locate the original numbers, identify the material and verify both labels before correcting the spelling.",
+    "refs": [
+      "c54_0",
+      "c54_1"
+    ]
+  },
+  {
+    "gid": "CMI-0dddcf133b8ca7fea563",
+    "op": "CMVP-B003-O2051",
+    "name": "Adjidaumo minimus",
+    "n": 65,
+    "status": "Needs review",
+    "category": "Published records",
+    "title": "Eight Pilgrim Creek teeth are listed in two different species accounts.",
+    "reason": "Korth includes seven under Adjidaumo minimus, provisionally retaining CM 38686 despite a feature like A. craigi. The eighth, CM 38682, is in the measurements for Metanoiamys korthi. The other 57 specimens are from different sites.",
+    "need": "Compare CM 38682 with table 10 and CM 38686 with figure 4C. Keep their existing individual opinions separate. Do not reassign the Montana and other Wyoming material.",
+    "refs": [
+      "pmin",
+      "pmet",
+      "c55_1"
+    ]
+  },
+  {
+    "gid": "CMI-f6924e583b40ba0965e4",
+    "op": "CMVP-B003-O2087",
+    "name": "Eomyidae",
+    "n": 5,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "The letter B distinguishes a form in the Badwater sample.",
+    "reason": "Five Badwater 19 specimens have the label EOMYID TYPE B. CM 33813 preserves a fourth upper premolar with a first molar. The letter supplies neither a genus nor a name-bearing type designation.",
+    "need": "Locate a key to the working forms. Compare the associated teeth of CM 33813 with CM 33814, 33815 and 17434 before considering the lower tooth.",
+    "refs": [
+      "c56_0"
+    ]
+  },
+  {
+    "gid": "CMI-2fa0ce19bf55400ef0da",
+    "op": "CMVP-B003-O2059",
+    "name": "Metanoiamys",
+    "n": 6,
+    "status": "Needs review",
+    "category": "Published records",
+    "title": "The published number for one deciduous tooth needs a transposition check.",
+    "reason": "Korth lists, measures and illustrates CM 38674 as Aulolithomys vexilliames. CM 38647 already carries that name and describes the same side, position and locality. CM 38675 also has a right deciduous upper premolar. Four other records are from Badwater.",
+    "need": "Compare all three Pilgrim Creek labels and crowns with figure 7C. Check the 1.32 by 1.17 mm dimensions before deciding which fossil the number denotes.",
+    "refs": [
+      "pvex"
+    ]
+  },
+  {
+    "gid": "CMI-fff88b2dc713ae08035d",
+    "op": "CMVP-B003-O2043",
+    "name": "Paradjidaumo sp (large)",
+    "n": 7,
+    "status": "Needs review",
+    "category": "Published records",
+    "title": "The seven numbers split between two accounts and two descriptions of tooth position.",
+    "reason": "Six are listed under a large unnamed Paradjidaumo. CM 91654 is figured under Aulolithomys bounites. CM 91674 and CM 91677 are upper molars in the catalogue but lower molars in the printed list. These are two separate questions.",
+    "need": "Check the two jaw positions against the teeth and original slips. Compare CM 91654 with figure 7B and preserve its earlier individual opinion.",
+    "refs": [
+      "par",
+      "pbou"
+    ]
+  },
+  {
+    "gid": "CMI-0caf75e105c081df2b20",
+    "op": "CMVP-B004-O2071",
+    "name": "Geomys",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The left Trout Cave tooth is still a tentative comparison.",
+    "reason": "CM 41819 is from the entrance at the ten-foot level. Even the lower first versus second molar position is uncertain. It cannot be grouped by site name with the rear cave series.",
+    "need": "Compare root and crown form with identified gophers after determining position. Preserve CF.",
+    "refs": [
+      "c59_0",
+      "c59_1"
+    ]
+  },
+  {
+    "gid": "CMI-9f1e4afaf7ab4396595a",
+    "op": "CMVP-B004-O2074",
+    "name": "Thomomys",
+    "n": 56,
+    "status": "Needs review",
+    "category": "Name history",
+    "title": "A recent genus split cannot be assigned by state alone.",
+    "reason": "The 49 Colorado records are from the Porcupine Cave Pit locality and seven from the rear of Trout Cave in West Virginia. Some are toothless jaws. The recent separation of Megascapheus from Thomomys relies on characters that many entries do not report.",
+    "need": "Keep the cave series separate. Prioritize jaws retaining incisors and diagnostic cranial parts before interpreting loose teeth.",
+    "refs": [
+      "c60_0",
+      "c60_2"
+    ]
+  },
+  {
+    "gid": "CMI-e77cf97a4e9883039daa",
+    "op": "CMVP-B004-O2028",
+    "name": "Cupidinimus",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The Chalk Cliffs tooth lacks a position.",
+    "reason": "CM 63572 is a single tooth from CC-South. A nearby fauna containing Cupidinimus would still leave the original genus question unresolved.",
+    "need": "Orient the tooth, determine upper or lower position and compare crown height and wear with identified material.",
+    "refs": [
+      "c61_0",
+      "c61_1"
+    ]
+  },
+  {
+    "gid": "CMI-246e3cf308cf33ea6b73",
+    "op": "CMVP-B004-O2109",
+    "name": "Diprionomys",
+    "n": 11,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The Valentine and Chalk Cliffs material have different limits.",
+    "reason": "The two Valentine entries are a toothless jaw and a jaw bearing an incisor. The nine Montana entries come from CC-South and Owl Gulley. The Montana cheek teeth cannot establish the identity of either Nebraska jaw.",
+    "need": "Compare the Montana premolars and molars by position. Review the Valentine jaws independently and retain the question on Diprionomys.",
+    "refs": [
+      "c62_0",
+      "c62_1"
+    ]
+  },
+  {
+    "gid": "CMI-76e50a087a2e16ef41ae",
+    "op": "CMVP-B004-O2117",
+    "name": "Heteromyidae",
+    "n": 3,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "The Anceney paper does not securely connect the new-genus label to these numbers.",
+    "reason": "CM 28040 and 28042 are upper fourth premolars. CM 28252 is a lower first molar. I found no unambiguous CM listing for these entries after checking the published number ranges. The locality includes multiple named rodents.",
+    "need": "Check manuscript numbers and handwritten determinations against the three tooth positions. Do not infer a genus from GEN NOV.",
+    "refs": [
+      "anc"
+    ]
+  },
+  {
+    "gid": "CMI-c35b3aba30b44cb50a5a",
+    "op": "CMVP-B004-O2116",
+    "name": "Heteromyidae",
+    "n": 92,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "Three Colorado records deserve a separate age and family check.",
+    "reason": "Of 92 records, 58 are from Anceney and 27 from Split Rock. Three near Meeker are labelled Wasatchian, Graybullian. Their horizon and original family assignment need checking together. Two Verdigre age reviews remain separate. Similar numbers in the Anceney paper include University of Kansas specimens.",
+    "need": "Verify the Meeker field lot and premolars. Compare Anceney material only with numbers carrying the correct institution prefix. Keep the other sites separate.",
+    "refs": [
+      "anc",
+      "c64_0"
+    ]
+  },
+  {
+    "gid": "CMI-7ebece046869dc328e75",
+    "op": "CMVP-B004-O2105",
+    "name": "Mookomys",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Material check",
+    "title": "The queried Goshen premolar still needs comparison.",
+    "reason": "CM 19971 records an upper premolar from the old Fort Laramie area. The tentative correlation to the Gering beds and the queried Mookomys identification answer different questions.",
+    "need": "Check the field correlation separately and compare the fourth premolar with jaw-associated material.",
+    "refs": [
+      "c65_0",
+      "c65_1"
+    ]
+  },
+  {
+    "gid": "CMI-01a52e68d6dfa4615029",
+    "op": "CMVP-B004-O1128",
+    "name": "Sciuridae",
+    "n": 1,
+    "status": "Needs review",
+    "category": "Label check",
+    "title": "The alternative after OR is incomplete.",
+    "reason": "CM 63895 from Owl Gulley is recorded simply as a tooth. SPERMOPHILUS OR MIOS does not establish whether Miospermophilus was intended or which genus the original worker preferred.",
+    "need": "Read the full slip and determine tooth position. Leave the incomplete alternative visible.",
+    "refs": [
+      "c66_0",
+      "c66_1"
+    ]
+  }
+]

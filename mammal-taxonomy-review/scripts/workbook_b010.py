@@ -76,6 +76,16 @@ def check_book(path,cfg,*,tabs=TABS):
         checks.append((12,'rechecks','recheckLinks'))
     if 'priority' in cfg:
         checks.extend([(15,'priority','priorityLinks'),(16,'unresolved','unresolvedLinks')])
+    if 'traces' in cfg:
+        checks.append((31,'traces','traceLinks'))
+    if 'reassessment' in cfg:
+        checks.append((30,'reassessment','reassessmentLinks'))
+    if 'familyGroups' in cfg:
+        checks.extend([(27,'familyGroups','familyGroupsLinks'),(28,'familyRows','familyRowsLinks')])
+    if 'casts' in cfg:
+        checks.append((26,'casts','castsLinks'))
+    if 'investigations' in cfg:
+        checks.append((24,'investigations','investigationsLinks'))
     if 'tests' in cfg:
         checks.append((23,'tests','testsLinks'))
     if 'focused' in cfg:

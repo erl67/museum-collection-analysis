@@ -1,0 +1,17 @@
+{
+  "standalone_sha256": "201af2966ea1dcbaeec09f9e95f3fbea74ed497893927449ee42decead222fda",
+  "prepared_sha256": "fe0177699138f3738479685e13a2a82309e8933d0fd70cb42b708f9efad79898",
+  "embedded_base64_sha256": "0515a50c7ad08ab5f39559c85018e996349ded6c4e8aab4c4e09e4102453713b",
+  "paleo_manifest_sha256": "c67ed7fd61c66ede61abc8d16cd079bb1a9c340b0c74d6452dc4a4944b605076",
+  "paleo_cards": 84309,
+  "paleo_shared_numbers": 13,
+  "groups": 4128,
+  "specimens": 66463,
+  "distinct_card_urls": 66463,
+  "gbif_fallbacks": 0,
+  "shared_numbers": 12,
+  "occurrence_specific_links": 19,
+  "suffixed_numbers": 352,
+  "restored_cards": 18,
+  "handoff_checked": true
+}

@@ -1,0 +1,4 @@
+# Keep the research archive, museum data, release builds and all scripts private.
+*
+!.gitignore
+!README.md

@@ -1,0 +1,85 @@
+{
+  "jaw": {
+    "result": "Strong lead",
+    "topic": "UCMP 63025 · MNHN MP12",
+    "context": "Berkeley lists six Lautrec specimens under the catalogue name Cebochoerus lautricense. Only 63025 specifies a right lower row from the fourth milk premolar through the second molar. Two others list different teeth or the opposite side, and three omit the element.",
+    "limit": "The last tooth in the Carnegie entry has a question mark. The Berkeley record links its own numbers. It does not document the transfer of this cast.",
+    "sources": [
+      "u25",
+      "u26",
+      "u28",
+      "u22",
+      "laut",
+      "cm"
+    ]
+  },
+  "palate": {
+    "result": "Strong lead",
+    "topic": "Paris N.P. 10 · possible link to UCMP 63022",
+    "context": "The written inventory starts both rows at the second premolar. The drawing shows six positions above and five below, including a shaded area in the longer row. In an unmirrored view from beneath with the snout to the left, the longer row is the animal’s left.",
+    "limit": "Berkeley lists MNHN MP10 without naming the body part. The inventory prints N.P. 10. A shared number is insufficient to equate those codes. A damaged tooth or a reversed figure could also affect the comparison.",
+    "sources": [
+      "sud",
+      "laut",
+      "u22",
+      "u23",
+      "u27",
+      "u25",
+      "cm"
+    ]
+  },
+  "molar": {
+    "result": "Strong lead",
+    "topic": "UW 12566 · Wiggins Formation",
+    "context": "The Paleobiology Database lists 35 occurrences across 10 Wiggins collections. Its single Miocyon entry is at UW V-77026. The 2010 paper describes a single Wiggins lower second molar, UW 12566. Both sources draw on the same study.",
+    "limit": "The database lists an earlier identification as Uintacyon. The paper reports an earlier tentative assignment to Prodaphaenus. Neither source pairs UW 12566 with a left side and that site code in a specimen entry.",
+    "sources": [
+      "wy",
+      "fris",
+      "tab",
+      "site",
+      "formation",
+      "cm"
+    ]
+  },
+  "maxilla": {
+    "result": "Strong lead",
+    "topic": "USNM 264303 · Truth or Consequences",
+    "context": "The collectors worked at the site in the early 1980s. The 1986 paper credits Anne Walton with collecting and preparing the fossils. A later account describes the figured specimen as an upper jaw bearing all three molars.",
+    "limit": "The 1986 paper mentions several specimens. Carnegie gives no side or tooth list. The 1981 catalogue date is consistent with the fieldwork, but it does not date the making of the cast.",
+    "sources": [
+      "rep",
+      "wal",
+      "nms",
+      "may",
+      "cm"
+    ]
+  },
+  "hayden": {
+    "result": "Possible lead",
+    "topic": "ANSP 10656 · Hayden’s White River skull",
+    "context": "The Philadelphia catalogue identifies Hayden’s 1866 skull, lower jaw and two neck vertebrae as the specimen behind the historical name. The museum now files it under Agriochoerus antiquus. Another skull under the historical name, YPM VPPU 011255, comes from the same region.",
+    "limit": "Leidy drew a left view with a complete left tooth row. Carnegie lists a separate right jaw. The drawing cannot verify that side, and the catalogue gives no donor or year. The skull and jaw may have different sources.",
+    "sources": [
+      "ansp",
+      "leidp",
+      "leidk",
+      "leidd",
+      "yale",
+      "cm"
+    ]
+  },
+  "frick": {
+    "result": "Possible lead",
+    "topic": "AMNH 18253 · Quarry B skull",
+    "context": "Matthew illustrated AMNH 18253 in 1924, before the 1928 Carnegie entry. A second specimen, F:AM 27530, has the same surviving tooth positions on a crushed front portion of a skull. A later three-view drawing shows yet another skull, F:AM 61039.",
+    "limit": "The other skulls show why tooth positions alone are insufficient. Their availability for copying in 1928 is unknown. The original name-bearing specimen, AMNH 17203, is a lower jaw.",
+    "sources": [
+      "matt",
+      "wang",
+      "fig",
+      "orig",
+      "cm"
+    ]
+  }
+}

@@ -1,0 +1,4014 @@
+{
+ "releases": [
+  [
+   "4.0",
+   "2016-07-26",
+   "fb2fa4ef0480f06ba548fa5f20e0584d70e60c47e0f45d69ac897bcb2698ef70",
+   56
+  ],
+  [
+   "4.1",
+   "2022-12-22",
+   "274eee9aa495e5141234aa6e3f4cdc5a00b4f61a9c8c79b94d5955c0566564c4",
+   66
+  ],
+  [
+   "4.2",
+   "2022-12-23",
+   "e3abca6a31185c8961521be1095fb7d7e902bf0f3950d6e9dba9cb167ea0ae3b",
+   66
+  ],
+  [
+   "4.3",
+   "2023-09-07",
+   "528bf574602d2ce2cc4e1eaf806885ca7303e1fb12b4219c886135ae044938b5",
+   66
+  ],
+  [
+   "4.4",
+   "2023-12-08",
+   "b097688058e01e15a134ec7d9d97a9cba6839e46fae53dd3dd701f694fbd23a8",
+   66
+  ],
+  [
+   "4.5",
+   "2024-09-25",
+   "308d15ae7fb79c08c31859131b13d67779f36a955da3bb1a5eb8970317ce0ec5",
+   66
+  ]
+ ],
+ "rows": [
+  [
+   "4.0",
+   "CMVP-1271931623",
+   "2994",
+   "urn:catalog:CM:VP:2994",
+   "urn:catalog:CM:VertPaleo:002994",
+   "002994",
+   "Trogosus hyracoides",
+   "SKULL & JAWS | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271931652",
+   "2995",
+   "urn:catalog:CM:VP:2995",
+   "urn:catalog:CM:VertPaleo:002995",
+   "002995",
+   "Hyrachyus agrestis",
+   "SKULL | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271931630",
+   "2996",
+   "urn:catalog:CM:VP:2996",
+   "urn:catalog:CM:VertPaleo:002996",
+   "002996",
+   "Moropus matthewi",
+   "PHALANX, 2 METAPODIALS | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271931620",
+   "2997",
+   "urn:catalog:CM:VP:2997",
+   "urn:catalog:CM:VertPaleo:002997",
+   "002997",
+   "Moropus oregonensis",
+   "9 T#/ | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271931720",
+   "2998",
+   "urn:catalog:CM:VP:2998",
+   "urn:catalog:CM:VertPaleo:002998",
+   "002998",
+   "Moropus oregonensis",
+   "6 T#/ | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271931696",
+   "2999",
+   "urn:catalog:CM:VP:2999",
+   "urn:catalog:CM:VertPaleo:002999",
+   "002999",
+   "Moropus oregonensis",
+   "6 T#/ | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271931748",
+   "3000",
+   "urn:catalog:CM:VP:3000",
+   "urn:catalog:CM:VertPaleo:003000",
+   "003000",
+   "Diceratherium trugnianum",
+   "2 L M/#, 2 INCISORS, 2 CANINES | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271931742",
+   "3001",
+   "urn:catalog:CM:VP:3001",
+   "urn:catalog:CM:VertPaleo:003001",
+   "003001",
+   "Diceratherium gregorii",
+   "SKULL | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271931716",
+   "3002",
+   "urn:catalog:CM:VP:3002",
+   "urn:catalog:CM:VertPaleo:003002",
+   "003002",
+   "Diceratherium annectens",
+   "SKULL | Cast"
+  ],
+  [
+   "4.0",
+   "CMVP-1271938193",
+   "9531",
+   "urn:catalog:CM:VP:9531",
+   "urn:catalog:CM:VertPaleo:009531",
+   "009531",
+   "Leptictidae",
+   "PARTIAL JAW"
+  ],
+  [
+   "4.0",
+   "CMVP-1271938284",
+   "9580",
+   "urn:catalog:CM:VP:9580",
+   "urn:catalog:CM:VertPaleo:009580",
+   "009580",
+   "Leptictidae",
+   "PARTIAL SKULL, DP4/-M3/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271938292",
+   "9591",
+   "urn:catalog:CM:VP:9591",
+   "urn:catalog:CM:VertPaleo:009591",
+   "009591",
+   "Leptictidae",
+   "PARTIAL MAX, L P1/-P4/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271943377",
+   "14598",
+   "urn:catalog:CM:VP:14598",
+   "urn:catalog:CM:VertPaleo:014598",
+   "014598",
+   "Omomyidae",
+   "M2/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271943821",
+   "15103",
+   "urn:catalog:CM:VP:15103",
+   "urn:catalog:CM:VertPaleo:015103",
+   "015103",
+   "Phenacolemur shifrae",
+   "L M1/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271944437",
+   "15797",
+   "urn:catalog:CM:VP:15797",
+   "urn:catalog:CM:VertPaleo:015797",
+   "015797",
+   "Phenacolemur shifrae",
+   "R M2/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271944413",
+   "15798",
+   "urn:catalog:CM:VP:15798",
+   "urn:catalog:CM:VertPaleo:015798",
+   "015798",
+   "Phenacolemur shifrae",
+   "L M1/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271944429",
+   "15799",
+   "urn:catalog:CM:VP:15799",
+   "urn:catalog:CM:VertPaleo:015799",
+   "015799",
+   "Omomyidae",
+   "L M2/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956549",
+   "29001",
+   "urn:catalog:CM:VP:29001",
+   "urn:catalog:CM:VertPaleo:029001",
+   "029001",
+   "Spurimus selbyi",
+   "L M/1-M/2"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956554",
+   "29002",
+   "urn:catalog:CM:VP:29002",
+   "urn:catalog:CM:VertPaleo:029002",
+   "029002",
+   "Rodentia",
+   "JAW, L P/4-M/1"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956563",
+   "29003",
+   "urn:catalog:CM:VP:29003",
+   "urn:catalog:CM:VertPaleo:029003",
+   "029003",
+   "Pareumys guensburgi cf",
+   "L P/4-M/2"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956585",
+   "29004",
+   "urn:catalog:CM:VP:29004",
+   "urn:catalog:CM:VertPaleo:029004",
+   "029004",
+   "Pareumys guensburgi cf",
+   "JAW, L M/3"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956566",
+   "29005",
+   "urn:catalog:CM:VP:29005",
+   "urn:catalog:CM:VertPaleo:029005",
+   "029005",
+   "Omomyidae",
+   "L M/2"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956587",
+   "29006",
+   "urn:catalog:CM:VP:29006",
+   "urn:catalog:CM:VertPaleo:029006",
+   "029006",
+   "Pseudocylindrodon tobeyi nr",
+   "R M/1-M/3"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956571",
+   "29007",
+   "urn:catalog:CM:VP:29007",
+   "urn:catalog:CM:VertPaleo:029007",
+   "029007",
+   "Mammalia",
+   "JAW FRAG, R C/#-P/3"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956567",
+   "29008",
+   "urn:catalog:CM:VP:29008",
+   "urn:catalog:CM:VertPaleo:029008",
+   "029008",
+   "Sciuravidae",
+   "R M/1-M/2"
+  ],
+  [
+   "4.0",
+   "CMVP-1271956573",
+   "29009",
+   "urn:catalog:CM:VP:29009",
+   "urn:catalog:CM:VertPaleo:029009",
+   "029009",
+   "Rodentia",
+   "L JAW EDENTULOUS"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966106",
+   "38647",
+   "urn:catalog:CM:VP:38647",
+   "urn:catalog:CM:VertPaleo:038647",
+   "038647",
+   "Erinaceidae",
+   "R M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966111",
+   "38650",
+   "urn:catalog:CM:VP:38650",
+   "urn:catalog:CM:VertPaleo:038650",
+   "038650",
+   "Yoderimys stewarti",
+   "L M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966145",
+   "38652",
+   "urn:catalog:CM:VP:38652",
+   "urn:catalog:CM:VertPaleo:038652",
+   "038652",
+   "Yoderimys stewarti",
+   "R M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965977",
+   "38660",
+   "urn:catalog:CM:VP:38660",
+   "urn:catalog:CM:VertPaleo:038660",
+   "038660",
+   "Metanoiamys",
+   "L M/1"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965989",
+   "38661",
+   "urn:catalog:CM:VP:38661",
+   "urn:catalog:CM:VertPaleo:038661",
+   "038661",
+   "Metanoiamys",
+   "L M2/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966008",
+   "38662",
+   "urn:catalog:CM:VP:38662",
+   "urn:catalog:CM:VertPaleo:038662",
+   "038662",
+   "Metanoiamys",
+   "L M/1"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965980",
+   "38663",
+   "urn:catalog:CM:VP:38663",
+   "urn:catalog:CM:VertPaleo:038663",
+   "038663",
+   "Metanoiamys",
+   "R P4/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965962",
+   "38664",
+   "urn:catalog:CM:VP:38664",
+   "urn:catalog:CM:VertPaleo:038664",
+   "038664",
+   "Metanoiamys",
+   "R M/2"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965981",
+   "38665",
+   "urn:catalog:CM:VP:38665",
+   "urn:catalog:CM:VertPaleo:038665",
+   "038665",
+   "Metanoiamys",
+   "R M/1"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965967",
+   "38666",
+   "urn:catalog:CM:VP:38666",
+   "urn:catalog:CM:VertPaleo:038666",
+   "038666",
+   "Metanoiamys",
+   "L M3/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965998",
+   "38667",
+   "urn:catalog:CM:VP:38667",
+   "urn:catalog:CM:VertPaleo:038667",
+   "038667",
+   "Metanoiamys",
+   "R M3/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965966",
+   "38668",
+   "urn:catalog:CM:VP:38668",
+   "urn:catalog:CM:VertPaleo:038668",
+   "038668",
+   "Metanoiamys",
+   "L M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965968",
+   "38669",
+   "urn:catalog:CM:VP:38669",
+   "urn:catalog:CM:VertPaleo:038669",
+   "038669",
+   "Metanoiamys",
+   "R M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965996",
+   "38670",
+   "urn:catalog:CM:VP:38670",
+   "urn:catalog:CM:VertPaleo:038670",
+   "038670",
+   "Metanoiamys",
+   "L M/2"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965973",
+   "38671",
+   "urn:catalog:CM:VP:38671",
+   "urn:catalog:CM:VertPaleo:038671",
+   "038671",
+   "Metanoiamys",
+   "L M/2"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965984",
+   "38672",
+   "urn:catalog:CM:VP:38672",
+   "urn:catalog:CM:VertPaleo:038672",
+   "038672",
+   "Metanoiamys",
+   "L P4/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965990",
+   "38673",
+   "urn:catalog:CM:VP:38673",
+   "urn:catalog:CM:VertPaleo:038673",
+   "038673",
+   "Metanoiamys",
+   "L P4/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965971",
+   "38674",
+   "urn:catalog:CM:VP:38674",
+   "urn:catalog:CM:VertPaleo:038674",
+   "038674",
+   "Metanoiamys",
+   "R DP4/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966002",
+   "38675",
+   "urn:catalog:CM:VP:38675",
+   "urn:catalog:CM:VertPaleo:038675",
+   "038675",
+   "Metanoiamys",
+   "R DP4/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965988",
+   "38680",
+   "urn:catalog:CM:VP:38680",
+   "urn:catalog:CM:VertPaleo:038680",
+   "038680",
+   "Metanoiamys",
+   "L P/4"
+  ],
+  [
+   "4.0",
+   "CMVP-1271965976",
+   "38681",
+   "urn:catalog:CM:VP:38681",
+   "urn:catalog:CM:VertPaleo:038681",
+   "038681",
+   "Adjidaumo minimus",
+   "R M/#"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966020",
+   "38682",
+   "urn:catalog:CM:VP:38682",
+   "urn:catalog:CM:VertPaleo:038682",
+   "038682",
+   "Adjidaumo minimus",
+   "L M/#"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966152",
+   "38684",
+   "urn:catalog:CM:VP:38684",
+   "urn:catalog:CM:VertPaleo:038684",
+   "038684",
+   "Adjidaumo minimus",
+   "L M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966136",
+   "38685",
+   "urn:catalog:CM:VP:38685",
+   "urn:catalog:CM:VertPaleo:038685",
+   "038685",
+   "Adjidaumo minimus",
+   "L P4/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966135",
+   "38686",
+   "urn:catalog:CM:VP:38686",
+   "urn:catalog:CM:VertPaleo:038686",
+   "038686",
+   "Adjidaumo minimus",
+   "L M/#"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966156",
+   "38687",
+   "urn:catalog:CM:VP:38687",
+   "urn:catalog:CM:VertPaleo:038687",
+   "038687",
+   "Adjidaumo minimus",
+   "R M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966130",
+   "38688",
+   "urn:catalog:CM:VP:38688",
+   "urn:catalog:CM:VertPaleo:038688",
+   "038688",
+   "Adjidaumo minimus",
+   "L M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966151",
+   "38689",
+   "urn:catalog:CM:VP:38689",
+   "urn:catalog:CM:VertPaleo:038689",
+   "038689",
+   "Adjidaumo minimus",
+   "L M#/"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966143",
+   "38694",
+   "urn:catalog:CM:VP:38694",
+   "urn:catalog:CM:VertPaleo:038694",
+   "038694",
+   "Metanoiamys",
+   "L M/1"
+  ],
+  [
+   "4.0",
+   "CMVP-1271966157",
+   "38695",
+   "urn:catalog:CM:VP:38695",
+   "urn:catalog:CM:VertPaleo:038695",
+   "038695",
+   "Metanoiamys",
+   "R P4/"
+  ],
+  [
+   "4.1",
+   "CMVP-1271931623",
+   "2994",
+   "urn:catalog:CM:VP:2994",
+   "urn:catalog:CM:VP:2994",
+   "2994",
+   "Trogosus hyracoides",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271931652",
+   "2995",
+   "urn:catalog:CM:VP:2995",
+   "urn:catalog:CM:VP:2995",
+   "2995",
+   "Hyrachyus agrestis",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271931630",
+   "2996",
+   "urn:catalog:CM:VP:2996",
+   "urn:catalog:CM:VP:2996",
+   "2996",
+   "Moropus matthewi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271931620",
+   "2997",
+   "urn:catalog:CM:VP:2997",
+   "urn:catalog:CM:VP:2997",
+   "2997",
+   "Moropus oregonensis",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271931720",
+   "2998",
+   "urn:catalog:CM:VP:2998",
+   "urn:catalog:CM:VP:2998",
+   "2998",
+   "Moropus oregonensis",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271931696",
+   "2999",
+   "urn:catalog:CM:VP:2999",
+   "urn:catalog:CM:VP:2999",
+   "2999",
+   "Moropus oregonensis",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271931748",
+   "3000",
+   "urn:catalog:CM:VP:3000",
+   "urn:catalog:CM:VP:3000",
+   "3000",
+   "Diceratherium trugnianum",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271931742",
+   "3001",
+   "urn:catalog:CM:VP:3001",
+   "urn:catalog:CM:VP:3001",
+   "3001",
+   "Diceratherium gregorii",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271931716",
+   "3002",
+   "urn:catalog:CM:VP:3002",
+   "urn:catalog:CM:VP:3002",
+   "3002",
+   "Diceratherium annectens",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271938193",
+   "9531",
+   "urn:catalog:CM:VP:9531",
+   "urn:catalog:CM:VP:9531",
+   "9531",
+   "Leptictidae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271938284",
+   "9580",
+   "urn:catalog:CM:VP:9580",
+   "urn:catalog:CM:VP:9580",
+   "9580",
+   "Leptictidae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271938292",
+   "9591",
+   "urn:catalog:CM:VP:9591",
+   "urn:catalog:CM:VP:9591",
+   "9591",
+   "Leptictidae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271943377",
+   "14598",
+   "urn:catalog:CM:VP:14598",
+   "urn:catalog:CM:VP:14598",
+   "14598",
+   "Omomyidae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271943821",
+   "15103",
+   "urn:catalog:CM:VP:15103",
+   "urn:catalog:CM:VP:15103",
+   "15103",
+   "Phenacolemur shifrae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271944437",
+   "15797",
+   "urn:catalog:CM:VP:15797",
+   "urn:catalog:CM:VP:15797",
+   "15797",
+   "Phenacolemur shifrae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271944413",
+   "15798",
+   "urn:catalog:CM:VP:15798",
+   "urn:catalog:CM:VP:15798",
+   "15798",
+   "Phenacolemur shifrae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271944429",
+   "15799",
+   "urn:catalog:CM:VP:15799",
+   "urn:catalog:CM:VP:15799",
+   "15799",
+   "Omomyidae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956549",
+   "29001",
+   "urn:catalog:CM:VP:29001",
+   "urn:catalog:CM:VP:29001",
+   "29001",
+   "Spurimus selbyi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956554",
+   "29002",
+   "urn:catalog:CM:VP:29002",
+   "urn:catalog:CM:VP:29002",
+   "29002",
+   "Rodentia",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956563",
+   "29003",
+   "urn:catalog:CM:VP:29003",
+   "urn:catalog:CM:VP:29003",
+   "29003",
+   "Pareumys guensburgi cf",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956585",
+   "29004",
+   "urn:catalog:CM:VP:29004",
+   "urn:catalog:CM:VP:29004",
+   "29004",
+   "Pareumys guensburgi cf",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956566",
+   "29005",
+   "urn:catalog:CM:VP:29005",
+   "urn:catalog:CM:VP:29005",
+   "29005",
+   "Omomyidae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956587",
+   "29006",
+   "urn:catalog:CM:VP:29006",
+   "urn:catalog:CM:VP:29006",
+   "29006",
+   "Pseudocylindrodon tobeyi nr",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956571",
+   "29007",
+   "urn:catalog:CM:VP:29007",
+   "urn:catalog:CM:VP:29007",
+   "29007",
+   "Mammalia",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956567",
+   "29008",
+   "urn:catalog:CM:VP:29008",
+   "urn:catalog:CM:VP:29008",
+   "29008",
+   "Sciuravidae",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271956573",
+   "29009",
+   "urn:catalog:CM:VP:29009",
+   "urn:catalog:CM:VP:29009",
+   "29009",
+   "Rodentia",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966106",
+   "38647",
+   "urn:catalog:CM:VP:38647",
+   "urn:catalog:CM:VP:38647",
+   "38647",
+   "Aulolithomys vexilliames",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966111",
+   "38650",
+   "urn:catalog:CM:VP:38650",
+   "urn:catalog:CM:VP:38650",
+   "38650",
+   "Yoderimys stewarti",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966145",
+   "38652",
+   "urn:catalog:CM:VP:38652",
+   "urn:catalog:CM:VP:38652",
+   "38652",
+   "Aulolithomys bounites",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965977",
+   "38660",
+   "urn:catalog:CM:VP:38660",
+   "urn:catalog:CM:VP:38660",
+   "38660",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965989",
+   "38661",
+   "urn:catalog:CM:VP:38661",
+   "urn:catalog:CM:VP:38661",
+   "38661",
+   "Aulolithomys vexilliames",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966008",
+   "38662",
+   "urn:catalog:CM:VP:38662",
+   "urn:catalog:CM:VP:38662",
+   "38662",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965980",
+   "38663",
+   "urn:catalog:CM:VP:38663",
+   "urn:catalog:CM:VP:38663",
+   "38663",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965962",
+   "38664",
+   "urn:catalog:CM:VP:38664",
+   "urn:catalog:CM:VP:38664",
+   "38664",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965981",
+   "38665",
+   "urn:catalog:CM:VP:38665",
+   "urn:catalog:CM:VP:38665",
+   "38665",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965967",
+   "38666",
+   "urn:catalog:CM:VP:38666",
+   "urn:catalog:CM:VP:38666",
+   "38666",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965998",
+   "38667",
+   "urn:catalog:CM:VP:38667",
+   "urn:catalog:CM:VP:38667",
+   "38667",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965966",
+   "38668",
+   "urn:catalog:CM:VP:38668",
+   "urn:catalog:CM:VP:38668",
+   "38668",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965968",
+   "38669",
+   "urn:catalog:CM:VP:38669",
+   "urn:catalog:CM:VP:38669",
+   "38669",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965996",
+   "38670",
+   "urn:catalog:CM:VP:38670",
+   "urn:catalog:CM:VP:38670",
+   "38670",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965973",
+   "38671",
+   "urn:catalog:CM:VP:38671",
+   "urn:catalog:CM:VP:38671",
+   "38671",
+   "Aulolithomys vexilliames",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965984",
+   "38672",
+   "urn:catalog:CM:VP:38672",
+   "urn:catalog:CM:VP:38672",
+   "38672",
+   "Aulolithomys vexilliames",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965990",
+   "38673",
+   "urn:catalog:CM:VP:38673",
+   "urn:catalog:CM:VP:38673",
+   "38673",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965971",
+   "38674",
+   "urn:catalog:CM:VP:38674",
+   "urn:catalog:CM:VP:38674",
+   "38674",
+   "Metanoiamys",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966002",
+   "38675",
+   "urn:catalog:CM:VP:38675",
+   "urn:catalog:CM:VP:38675",
+   "38675",
+   "Metanoiamys",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965988",
+   "38680",
+   "urn:catalog:CM:VP:38680",
+   "urn:catalog:CM:VP:38680",
+   "38680",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271965976",
+   "38681",
+   "urn:catalog:CM:VP:38681",
+   "urn:catalog:CM:VP:38681",
+   "38681",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966020",
+   "38682",
+   "urn:catalog:CM:VP:38682",
+   "urn:catalog:CM:VP:38682",
+   "38682",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966152",
+   "38684",
+   "urn:catalog:CM:VP:38684",
+   "urn:catalog:CM:VP:38684",
+   "38684",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966136",
+   "38685",
+   "urn:catalog:CM:VP:38685",
+   "urn:catalog:CM:VP:38685",
+   "38685",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966135",
+   "38686",
+   "urn:catalog:CM:VP:38686",
+   "urn:catalog:CM:VP:38686",
+   "38686",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966156",
+   "38687",
+   "urn:catalog:CM:VP:38687",
+   "urn:catalog:CM:VP:38687",
+   "38687",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966130",
+   "38688",
+   "urn:catalog:CM:VP:38688",
+   "urn:catalog:CM:VP:38688",
+   "38688",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966151",
+   "38689",
+   "urn:catalog:CM:VP:38689",
+   "urn:catalog:CM:VP:38689",
+   "38689",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966143",
+   "38694",
+   "urn:catalog:CM:VP:38694",
+   "urn:catalog:CM:VP:38694",
+   "38694",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-1271966157",
+   "38695",
+   "urn:catalog:CM:VP:38695",
+   "urn:catalog:CM:VP:38695",
+   "38695",
+   "Aulolithomys bounites",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455686462",
+   "51746",
+   "urn:catalog:CM:VP:51746",
+   "urn:catalog:CM:VP:51746",
+   "51746",
+   "Paradjidaumo",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455688390",
+   "51890",
+   "urn:catalog:CM:VP:51890",
+   "urn:catalog:CM:VP:51890",
+   "51890",
+   "Paradjidaumo minor",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455687229",
+   "91654",
+   "urn:catalog:CM:VP:91654",
+   "urn:catalog:CM:VP:91654",
+   "91654",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455687216",
+   "91657",
+   "urn:catalog:CM:VP:91657",
+   "urn:catalog:CM:VP:91657",
+   "91657",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455687151",
+   "91674",
+   "urn:catalog:CM:VP:91674",
+   "urn:catalog:CM:VP:91674",
+   "91674",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455687155",
+   "91676",
+   "urn:catalog:CM:VP:91676",
+   "urn:catalog:CM:VP:91676",
+   "91676",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455687134",
+   "91677",
+   "urn:catalog:CM:VP:91677",
+   "urn:catalog:CM:VP:91677",
+   "91677",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455687112",
+   "91687",
+   "urn:catalog:CM:VP:91687",
+   "urn:catalog:CM:VP:91687",
+   "91687",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455686767",
+   "91729",
+   "urn:catalog:CM:VP:91729",
+   "urn:catalog:CM:VP:91729",
+   "91729",
+   "Aulolithomys bounites",
+   ""
+  ],
+  [
+   "4.1",
+   "CMVP-4455686746",
+   "91730",
+   "urn:catalog:CM:VP:91730",
+   "urn:catalog:CM:VP:91730",
+   "91730",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931623",
+   "2994",
+   "urn:catalog:CM:VP:2994",
+   "urn:catalog:CM:VP:2994",
+   "2994",
+   "Trogosus hyracoides",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931652",
+   "2995",
+   "urn:catalog:CM:VP:2995",
+   "urn:catalog:CM:VP:2995",
+   "2995",
+   "Hyrachyus agrestis",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931630",
+   "2996",
+   "urn:catalog:CM:VP:2996",
+   "urn:catalog:CM:VP:2996",
+   "2996",
+   "Moropus matthewi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931620",
+   "2997",
+   "urn:catalog:CM:VP:2997",
+   "urn:catalog:CM:VP:2997",
+   "2997",
+   "Moropus oregonensis",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931720",
+   "2998",
+   "urn:catalog:CM:VP:2998",
+   "urn:catalog:CM:VP:2998",
+   "2998",
+   "Moropus oregonensis",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931696",
+   "2999",
+   "urn:catalog:CM:VP:2999",
+   "urn:catalog:CM:VP:2999",
+   "2999",
+   "Moropus oregonensis",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931748",
+   "3000",
+   "urn:catalog:CM:VP:3000",
+   "urn:catalog:CM:VP:3000",
+   "3000",
+   "Diceratherium trugnianum",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931742",
+   "3001",
+   "urn:catalog:CM:VP:3001",
+   "urn:catalog:CM:VP:3001",
+   "3001",
+   "Diceratherium gregorii",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271931716",
+   "3002",
+   "urn:catalog:CM:VP:3002",
+   "urn:catalog:CM:VP:3002",
+   "3002",
+   "Diceratherium annectens",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271938193",
+   "9531",
+   "urn:catalog:CM:VP:9531",
+   "urn:catalog:CM:VP:9531",
+   "9531",
+   "Leptictidae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271938284",
+   "9580",
+   "urn:catalog:CM:VP:9580",
+   "urn:catalog:CM:VP:9580",
+   "9580",
+   "Leptictidae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271938292",
+   "9591",
+   "urn:catalog:CM:VP:9591",
+   "urn:catalog:CM:VP:9591",
+   "9591",
+   "Leptictidae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271943377",
+   "14598",
+   "urn:catalog:CM:VP:14598",
+   "urn:catalog:CM:VP:14598",
+   "14598",
+   "Omomyidae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271943821",
+   "15103",
+   "urn:catalog:CM:VP:15103",
+   "urn:catalog:CM:VP:15103",
+   "15103",
+   "Phenacolemur shifrae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271944437",
+   "15797",
+   "urn:catalog:CM:VP:15797",
+   "urn:catalog:CM:VP:15797",
+   "15797",
+   "Phenacolemur shifrae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271944413",
+   "15798",
+   "urn:catalog:CM:VP:15798",
+   "urn:catalog:CM:VP:15798",
+   "15798",
+   "Phenacolemur shifrae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271944429",
+   "15799",
+   "urn:catalog:CM:VP:15799",
+   "urn:catalog:CM:VP:15799",
+   "15799",
+   "Omomyidae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956549",
+   "29001",
+   "urn:catalog:CM:VP:29001",
+   "urn:catalog:CM:VP:29001",
+   "29001",
+   "Spurimus selbyi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956554",
+   "29002",
+   "urn:catalog:CM:VP:29002",
+   "urn:catalog:CM:VP:29002",
+   "29002",
+   "Rodentia",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956563",
+   "29003",
+   "urn:catalog:CM:VP:29003",
+   "urn:catalog:CM:VP:29003",
+   "29003",
+   "Pareumys guensburgi cf",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956585",
+   "29004",
+   "urn:catalog:CM:VP:29004",
+   "urn:catalog:CM:VP:29004",
+   "29004",
+   "Pareumys guensburgi cf",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956566",
+   "29005",
+   "urn:catalog:CM:VP:29005",
+   "urn:catalog:CM:VP:29005",
+   "29005",
+   "Omomyidae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956587",
+   "29006",
+   "urn:catalog:CM:VP:29006",
+   "urn:catalog:CM:VP:29006",
+   "29006",
+   "Pseudocylindrodon tobeyi nr",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956571",
+   "29007",
+   "urn:catalog:CM:VP:29007",
+   "urn:catalog:CM:VP:29007",
+   "29007",
+   "Mammalia",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956567",
+   "29008",
+   "urn:catalog:CM:VP:29008",
+   "urn:catalog:CM:VP:29008",
+   "29008",
+   "Sciuravidae",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271956573",
+   "29009",
+   "urn:catalog:CM:VP:29009",
+   "urn:catalog:CM:VP:29009",
+   "29009",
+   "Rodentia",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966106",
+   "38647",
+   "urn:catalog:CM:VP:38647",
+   "urn:catalog:CM:VP:38647",
+   "38647",
+   "Aulolithomys vexilliames",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966111",
+   "38650",
+   "urn:catalog:CM:VP:38650",
+   "urn:catalog:CM:VP:38650",
+   "38650",
+   "Yoderimys stewarti",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966145",
+   "38652",
+   "urn:catalog:CM:VP:38652",
+   "urn:catalog:CM:VP:38652",
+   "38652",
+   "Aulolithomys bounites",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965977",
+   "38660",
+   "urn:catalog:CM:VP:38660",
+   "urn:catalog:CM:VP:38660",
+   "38660",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965989",
+   "38661",
+   "urn:catalog:CM:VP:38661",
+   "urn:catalog:CM:VP:38661",
+   "38661",
+   "Aulolithomys vexilliames",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966008",
+   "38662",
+   "urn:catalog:CM:VP:38662",
+   "urn:catalog:CM:VP:38662",
+   "38662",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965980",
+   "38663",
+   "urn:catalog:CM:VP:38663",
+   "urn:catalog:CM:VP:38663",
+   "38663",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965962",
+   "38664",
+   "urn:catalog:CM:VP:38664",
+   "urn:catalog:CM:VP:38664",
+   "38664",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965981",
+   "38665",
+   "urn:catalog:CM:VP:38665",
+   "urn:catalog:CM:VP:38665",
+   "38665",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965967",
+   "38666",
+   "urn:catalog:CM:VP:38666",
+   "urn:catalog:CM:VP:38666",
+   "38666",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965998",
+   "38667",
+   "urn:catalog:CM:VP:38667",
+   "urn:catalog:CM:VP:38667",
+   "38667",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965966",
+   "38668",
+   "urn:catalog:CM:VP:38668",
+   "urn:catalog:CM:VP:38668",
+   "38668",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965968",
+   "38669",
+   "urn:catalog:CM:VP:38669",
+   "urn:catalog:CM:VP:38669",
+   "38669",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965996",
+   "38670",
+   "urn:catalog:CM:VP:38670",
+   "urn:catalog:CM:VP:38670",
+   "38670",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965973",
+   "38671",
+   "urn:catalog:CM:VP:38671",
+   "urn:catalog:CM:VP:38671",
+   "38671",
+   "Aulolithomys vexilliames",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965984",
+   "38672",
+   "urn:catalog:CM:VP:38672",
+   "urn:catalog:CM:VP:38672",
+   "38672",
+   "Aulolithomys vexilliames",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965990",
+   "38673",
+   "urn:catalog:CM:VP:38673",
+   "urn:catalog:CM:VP:38673",
+   "38673",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965971",
+   "38674",
+   "urn:catalog:CM:VP:38674",
+   "urn:catalog:CM:VP:38674",
+   "38674",
+   "Metanoiamys",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966002",
+   "38675",
+   "urn:catalog:CM:VP:38675",
+   "urn:catalog:CM:VP:38675",
+   "38675",
+   "Metanoiamys",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965988",
+   "38680",
+   "urn:catalog:CM:VP:38680",
+   "urn:catalog:CM:VP:38680",
+   "38680",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271965976",
+   "38681",
+   "urn:catalog:CM:VP:38681",
+   "urn:catalog:CM:VP:38681",
+   "38681",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966020",
+   "38682",
+   "urn:catalog:CM:VP:38682",
+   "urn:catalog:CM:VP:38682",
+   "38682",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966152",
+   "38684",
+   "urn:catalog:CM:VP:38684",
+   "urn:catalog:CM:VP:38684",
+   "38684",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966136",
+   "38685",
+   "urn:catalog:CM:VP:38685",
+   "urn:catalog:CM:VP:38685",
+   "38685",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966135",
+   "38686",
+   "urn:catalog:CM:VP:38686",
+   "urn:catalog:CM:VP:38686",
+   "38686",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966156",
+   "38687",
+   "urn:catalog:CM:VP:38687",
+   "urn:catalog:CM:VP:38687",
+   "38687",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966130",
+   "38688",
+   "urn:catalog:CM:VP:38688",
+   "urn:catalog:CM:VP:38688",
+   "38688",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966151",
+   "38689",
+   "urn:catalog:CM:VP:38689",
+   "urn:catalog:CM:VP:38689",
+   "38689",
+   "Adjidaumo minimus",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966143",
+   "38694",
+   "urn:catalog:CM:VP:38694",
+   "urn:catalog:CM:VP:38694",
+   "38694",
+   "Metanoiamys korthi",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-1271966157",
+   "38695",
+   "urn:catalog:CM:VP:38695",
+   "urn:catalog:CM:VP:38695",
+   "38695",
+   "Aulolithomys bounites",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455686462",
+   "51746",
+   "urn:catalog:CM:VP:51746",
+   "urn:catalog:CM:VP:51746",
+   "51746",
+   "Paradjidaumo",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455688390",
+   "51890",
+   "urn:catalog:CM:VP:51890",
+   "urn:catalog:CM:VP:51890",
+   "51890",
+   "Paradjidaumo minor",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455687229",
+   "91654",
+   "urn:catalog:CM:VP:91654",
+   "urn:catalog:CM:VP:91654",
+   "91654",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455687216",
+   "91657",
+   "urn:catalog:CM:VP:91657",
+   "urn:catalog:CM:VP:91657",
+   "91657",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455687151",
+   "91674",
+   "urn:catalog:CM:VP:91674",
+   "urn:catalog:CM:VP:91674",
+   "91674",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455687155",
+   "91676",
+   "urn:catalog:CM:VP:91676",
+   "urn:catalog:CM:VP:91676",
+   "91676",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455687134",
+   "91677",
+   "urn:catalog:CM:VP:91677",
+   "urn:catalog:CM:VP:91677",
+   "91677",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455687112",
+   "91687",
+   "urn:catalog:CM:VP:91687",
+   "urn:catalog:CM:VP:91687",
+   "91687",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455686767",
+   "91729",
+   "urn:catalog:CM:VP:91729",
+   "urn:catalog:CM:VP:91729",
+   "91729",
+   "Aulolithomys bounites",
+   ""
+  ],
+  [
+   "4.2",
+   "CMVP-4455686746",
+   "91730",
+   "urn:catalog:CM:VP:91730",
+   "urn:catalog:CM:VP:91730",
+   "91730",
+   "Paradjidaumo sp (large)",
+   ""
+  ],
+  [
+   "4.3",
+   "CMVP-1271931623",
+   "2994",
+   "urn:catalog:CM:VP:2994",
+   "urn:catalog:CM:VP:2994",
+   "2994",
+   "Trogosus hyracoides",
+   "SKULL & JAWS | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271931652",
+   "2995",
+   "urn:catalog:CM:VP:2995",
+   "urn:catalog:CM:VP:2995",
+   "2995",
+   "Hyrachyus agrestis",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271931630",
+   "2996",
+   "urn:catalog:CM:VP:2996",
+   "urn:catalog:CM:VP:2996",
+   "2996",
+   "Moropus matthewi",
+   "PHALANX, 2 METAPODIALS | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271931620",
+   "2997",
+   "urn:catalog:CM:VP:2997",
+   "urn:catalog:CM:VP:2997",
+   "2997",
+   "Moropus oregonensis",
+   "9 T#/ | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271931720",
+   "2998",
+   "urn:catalog:CM:VP:2998",
+   "urn:catalog:CM:VP:2998",
+   "2998",
+   "Moropus oregonensis",
+   "6 T#/ | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271931696",
+   "2999",
+   "urn:catalog:CM:VP:2999",
+   "urn:catalog:CM:VP:2999",
+   "2999",
+   "Moropus oregonensis",
+   "6 T#/ | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271931748",
+   "3000",
+   "urn:catalog:CM:VP:3000",
+   "urn:catalog:CM:VP:3000",
+   "3000",
+   "Diceratherium trugnianum",
+   "2 L M/#, 2 INCISORS, 2 CANINES | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271931742",
+   "3001",
+   "urn:catalog:CM:VP:3001",
+   "urn:catalog:CM:VP:3001",
+   "3001",
+   "Diceratherium gregorii",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271931716",
+   "3002",
+   "urn:catalog:CM:VP:3002",
+   "urn:catalog:CM:VP:3002",
+   "3002",
+   "Diceratherium annectens",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.3",
+   "CMVP-1271938193",
+   "9531",
+   "urn:catalog:CM:VP:9531",
+   "urn:catalog:CM:VP:9531",
+   "9531",
+   "Leptictidae",
+   "PARTIAL JAW | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271938284",
+   "9580",
+   "urn:catalog:CM:VP:9580",
+   "urn:catalog:CM:VP:9580",
+   "9580",
+   "Leptictidae",
+   "PARTIAL SKULL, DP4/-M3/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271938292",
+   "9591",
+   "urn:catalog:CM:VP:9591",
+   "urn:catalog:CM:VP:9591",
+   "9591",
+   "Leptictidae",
+   "PARTIAL MAX, L P1/-P4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271943377",
+   "14598",
+   "urn:catalog:CM:VP:14598",
+   "urn:catalog:CM:VP:14598",
+   "14598",
+   "Omomyidae",
+   "M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271943821",
+   "15103",
+   "urn:catalog:CM:VP:15103",
+   "urn:catalog:CM:VP:15103",
+   "15103",
+   "Phenacolemur shifrae",
+   "L M1/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271944437",
+   "15797",
+   "urn:catalog:CM:VP:15797",
+   "urn:catalog:CM:VP:15797",
+   "15797",
+   "Phenacolemur shifrae",
+   "R M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271944413",
+   "15798",
+   "urn:catalog:CM:VP:15798",
+   "urn:catalog:CM:VP:15798",
+   "15798",
+   "Phenacolemur shifrae",
+   "L M1/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271944429",
+   "15799",
+   "urn:catalog:CM:VP:15799",
+   "urn:catalog:CM:VP:15799",
+   "15799",
+   "Omomyidae",
+   "L M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956549",
+   "29001",
+   "urn:catalog:CM:VP:29001",
+   "urn:catalog:CM:VP:29001",
+   "29001",
+   "Spurimus selbyi",
+   "L M/1-M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956554",
+   "29002",
+   "urn:catalog:CM:VP:29002",
+   "urn:catalog:CM:VP:29002",
+   "29002",
+   "Rodentia",
+   "JAW, L P/4-M/1 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956563",
+   "29003",
+   "urn:catalog:CM:VP:29003",
+   "urn:catalog:CM:VP:29003",
+   "29003",
+   "Pareumys guensburgi cf",
+   "L P/4-M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956585",
+   "29004",
+   "urn:catalog:CM:VP:29004",
+   "urn:catalog:CM:VP:29004",
+   "29004",
+   "Pareumys guensburgi cf",
+   "JAW, L M/3 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956566",
+   "29005",
+   "urn:catalog:CM:VP:29005",
+   "urn:catalog:CM:VP:29005",
+   "29005",
+   "Omomyidae",
+   "L M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956587",
+   "29006",
+   "urn:catalog:CM:VP:29006",
+   "urn:catalog:CM:VP:29006",
+   "29006",
+   "Pseudocylindrodon tobeyi nr",
+   "R M/1-M/3 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956571",
+   "29007",
+   "urn:catalog:CM:VP:29007",
+   "urn:catalog:CM:VP:29007",
+   "29007",
+   "Mammalia",
+   "JAW FRAG, R C/#-P/3 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956567",
+   "29008",
+   "urn:catalog:CM:VP:29008",
+   "urn:catalog:CM:VP:29008",
+   "29008",
+   "Sciuravidae",
+   "R M/1-M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271956573",
+   "29009",
+   "urn:catalog:CM:VP:29009",
+   "urn:catalog:CM:VP:29009",
+   "29009",
+   "Rodentia",
+   "L JAW EDENTULOUS | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966106",
+   "38647",
+   "urn:catalog:CM:VP:38647",
+   "urn:catalog:CM:VP:38647",
+   "38647",
+   "Aulolithomys vexilliames",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966111",
+   "38650",
+   "urn:catalog:CM:VP:38650",
+   "urn:catalog:CM:VP:38650",
+   "38650",
+   "Yoderimys stewarti",
+   "L M#/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966145",
+   "38652",
+   "urn:catalog:CM:VP:38652",
+   "urn:catalog:CM:VP:38652",
+   "38652",
+   "Aulolithomys bounites",
+   "R M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965977",
+   "38660",
+   "urn:catalog:CM:VP:38660",
+   "urn:catalog:CM:VP:38660",
+   "38660",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965989",
+   "38661",
+   "urn:catalog:CM:VP:38661",
+   "urn:catalog:CM:VP:38661",
+   "38661",
+   "Aulolithomys vexilliames",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966008",
+   "38662",
+   "urn:catalog:CM:VP:38662",
+   "urn:catalog:CM:VP:38662",
+   "38662",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965980",
+   "38663",
+   "urn:catalog:CM:VP:38663",
+   "urn:catalog:CM:VP:38663",
+   "38663",
+   "Metanoiamys korthi",
+   "R P4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965962",
+   "38664",
+   "urn:catalog:CM:VP:38664",
+   "urn:catalog:CM:VP:38664",
+   "38664",
+   "Metanoiamys korthi",
+   "R M/ OR M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965981",
+   "38665",
+   "urn:catalog:CM:VP:38665",
+   "urn:catalog:CM:VP:38665",
+   "38665",
+   "Metanoiamys korthi",
+   "R M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965967",
+   "38666",
+   "urn:catalog:CM:VP:38666",
+   "urn:catalog:CM:VP:38666",
+   "38666",
+   "Metanoiamys korthi",
+   "L M3/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965998",
+   "38667",
+   "urn:catalog:CM:VP:38667",
+   "urn:catalog:CM:VP:38667",
+   "38667",
+   "Metanoiamys korthi",
+   "R M3/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965966",
+   "38668",
+   "urn:catalog:CM:VP:38668",
+   "urn:catalog:CM:VP:38668",
+   "38668",
+   "Metanoiamys korthi",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965968",
+   "38669",
+   "urn:catalog:CM:VP:38669",
+   "urn:catalog:CM:VP:38669",
+   "38669",
+   "Metanoiamys korthi",
+   "R M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965996",
+   "38670",
+   "urn:catalog:CM:VP:38670",
+   "urn:catalog:CM:VP:38670",
+   "38670",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965973",
+   "38671",
+   "urn:catalog:CM:VP:38671",
+   "urn:catalog:CM:VP:38671",
+   "38671",
+   "Aulolithomys vexilliames",
+   "L M/2 OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965984",
+   "38672",
+   "urn:catalog:CM:VP:38672",
+   "urn:catalog:CM:VP:38672",
+   "38672",
+   "Aulolithomys vexilliames",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965990",
+   "38673",
+   "urn:catalog:CM:VP:38673",
+   "urn:catalog:CM:VP:38673",
+   "38673",
+   "Metanoiamys korthi",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965971",
+   "38674",
+   "urn:catalog:CM:VP:38674",
+   "urn:catalog:CM:VP:38674",
+   "38674",
+   "Metanoiamys",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966002",
+   "38675",
+   "urn:catalog:CM:VP:38675",
+   "urn:catalog:CM:VP:38675",
+   "38675",
+   "Metanoiamys",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965988",
+   "38680",
+   "urn:catalog:CM:VP:38680",
+   "urn:catalog:CM:VP:38680",
+   "38680",
+   "Metanoiamys korthi",
+   "L P/4 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271965976",
+   "38681",
+   "urn:catalog:CM:VP:38681",
+   "urn:catalog:CM:VP:38681",
+   "38681",
+   "Adjidaumo minimus",
+   "R M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966020",
+   "38682",
+   "urn:catalog:CM:VP:38682",
+   "urn:catalog:CM:VP:38682",
+   "38682",
+   "Adjidaumo minimus",
+   "L M/# | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966152",
+   "38684",
+   "urn:catalog:CM:VP:38684",
+   "urn:catalog:CM:VP:38684",
+   "38684",
+   "Adjidaumo minimus",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966136",
+   "38685",
+   "urn:catalog:CM:VP:38685",
+   "urn:catalog:CM:VP:38685",
+   "38685",
+   "Adjidaumo minimus",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966135",
+   "38686",
+   "urn:catalog:CM:VP:38686",
+   "urn:catalog:CM:VP:38686",
+   "38686",
+   "Adjidaumo minimus",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966156",
+   "38687",
+   "urn:catalog:CM:VP:38687",
+   "urn:catalog:CM:VP:38687",
+   "38687",
+   "Adjidaumo minimus",
+   "R M3/, PARTIAL | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966130",
+   "38688",
+   "urn:catalog:CM:VP:38688",
+   "urn:catalog:CM:VP:38688",
+   "38688",
+   "Adjidaumo minimus",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966151",
+   "38689",
+   "urn:catalog:CM:VP:38689",
+   "urn:catalog:CM:VP:38689",
+   "38689",
+   "Adjidaumo minimus",
+   "L M1 OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966143",
+   "38694",
+   "urn:catalog:CM:VP:38694",
+   "urn:catalog:CM:VP:38694",
+   "38694",
+   "Metanoiamys korthi",
+   "| cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-1271966157",
+   "38695",
+   "urn:catalog:CM:VP:38695",
+   "urn:catalog:CM:VP:38695",
+   "38695",
+   "Aulolithomys bounites",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455686462",
+   "51746",
+   "urn:catalog:CM:VP:51746",
+   "urn:catalog:CM:VP:51746",
+   "51746",
+   "Paradjidaumo",
+   "M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455688390",
+   "51890",
+   "urn:catalog:CM:VP:51890",
+   "urn:catalog:CM:VP:51890",
+   "51890",
+   "Paradjidaumo minor",
+   "DP/4 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455687229",
+   "91654",
+   "urn:catalog:CM:VP:91654",
+   "urn:catalog:CM:VP:91654",
+   "91654",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455687216",
+   "91657",
+   "urn:catalog:CM:VP:91657",
+   "urn:catalog:CM:VP:91657",
+   "91657",
+   "Paradjidaumo sp (large)",
+   "RP/4 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455687151",
+   "91674",
+   "urn:catalog:CM:VP:91674",
+   "urn:catalog:CM:VP:91674",
+   "91674",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455687155",
+   "91676",
+   "urn:catalog:CM:VP:91676",
+   "urn:catalog:CM:VP:91676",
+   "91676",
+   "Paradjidaumo sp (large)",
+   "RM/3 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455687134",
+   "91677",
+   "urn:catalog:CM:VP:91677",
+   "urn:catalog:CM:VP:91677",
+   "91677",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455687112",
+   "91687",
+   "urn:catalog:CM:VP:91687",
+   "urn:catalog:CM:VP:91687",
+   "91687",
+   "Paradjidaumo sp (large)",
+   "RP/4 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455686767",
+   "91729",
+   "urn:catalog:CM:VP:91729",
+   "urn:catalog:CM:VP:91729",
+   "91729",
+   "Aulolithomys bounites",
+   "LP/4 | cast: NO"
+  ],
+  [
+   "4.3",
+   "CMVP-4455686746",
+   "91730",
+   "urn:catalog:CM:VP:91730",
+   "urn:catalog:CM:VP:91730",
+   "91730",
+   "Paradjidaumo sp (large)",
+   "LP/4 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931623",
+   "2994",
+   "urn:catalog:CM:VP:2994",
+   "urn:catalog:CM:VP:2994",
+   "2994",
+   "Trogosus hyracoides",
+   "SKULL & JAWS | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931652",
+   "2995",
+   "urn:catalog:CM:VP:2995",
+   "urn:catalog:CM:VP:2995",
+   "2995",
+   "Hyrachyus agrestis",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931630",
+   "2996",
+   "urn:catalog:CM:VP:2996",
+   "urn:catalog:CM:VP:2996",
+   "2996",
+   "Moropus matthewi",
+   "PHALANX, 2 METAPODIALS | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931620",
+   "2997",
+   "urn:catalog:CM:VP:2997",
+   "urn:catalog:CM:VP:2997",
+   "2997",
+   "Moropus oregonensis",
+   "9 T#/ | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931720",
+   "2998",
+   "urn:catalog:CM:VP:2998",
+   "urn:catalog:CM:VP:2998",
+   "2998",
+   "Moropus oregonensis",
+   "6 T#/ | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931696",
+   "2999",
+   "urn:catalog:CM:VP:2999",
+   "urn:catalog:CM:VP:2999",
+   "2999",
+   "Moropus oregonensis",
+   "6 T#/ | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931748",
+   "3000",
+   "urn:catalog:CM:VP:3000",
+   "urn:catalog:CM:VP:3000",
+   "3000",
+   "Diceratherium trugnianum",
+   "2 L M/#, 2 INCISORS, 2 CANINES | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931742",
+   "3001",
+   "urn:catalog:CM:VP:3001",
+   "urn:catalog:CM:VP:3001",
+   "3001",
+   "Diceratherium gregorii",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271931716",
+   "3002",
+   "urn:catalog:CM:VP:3002",
+   "urn:catalog:CM:VP:3002",
+   "3002",
+   "Diceratherium annectens",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.4",
+   "CMVP-1271938193",
+   "9531",
+   "urn:catalog:CM:VP:9531",
+   "urn:catalog:CM:VP:9531",
+   "9531",
+   "Leptictidae",
+   "PARTIAL JAW | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271938284",
+   "9580",
+   "urn:catalog:CM:VP:9580",
+   "urn:catalog:CM:VP:9580",
+   "9580",
+   "Leptictidae",
+   "PARTIAL SKULL, DP4/-M3/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271938292",
+   "9591",
+   "urn:catalog:CM:VP:9591",
+   "urn:catalog:CM:VP:9591",
+   "9591",
+   "Leptictidae",
+   "PARTIAL MAX, L P1/-P4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271943377",
+   "14598",
+   "urn:catalog:CM:VP:14598",
+   "urn:catalog:CM:VP:14598",
+   "14598",
+   "Omomyidae",
+   "M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271943821",
+   "15103",
+   "urn:catalog:CM:VP:15103",
+   "urn:catalog:CM:VP:15103",
+   "15103",
+   "Phenacolemur shifrae",
+   "L M1/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271944437",
+   "15797",
+   "urn:catalog:CM:VP:15797",
+   "urn:catalog:CM:VP:15797",
+   "15797",
+   "Phenacolemur shifrae",
+   "R M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271944413",
+   "15798",
+   "urn:catalog:CM:VP:15798",
+   "urn:catalog:CM:VP:15798",
+   "15798",
+   "Phenacolemur shifrae",
+   "L M1/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271944429",
+   "15799",
+   "urn:catalog:CM:VP:15799",
+   "urn:catalog:CM:VP:15799",
+   "15799",
+   "Omomyidae",
+   "L M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956549",
+   "29001",
+   "urn:catalog:CM:VP:29001",
+   "urn:catalog:CM:VP:29001",
+   "29001",
+   "Spurimus selbyi",
+   "L M/1-M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956554",
+   "29002",
+   "urn:catalog:CM:VP:29002",
+   "urn:catalog:CM:VP:29002",
+   "29002",
+   "Rodentia",
+   "JAW, L P/4-M/1 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956563",
+   "29003",
+   "urn:catalog:CM:VP:29003",
+   "urn:catalog:CM:VP:29003",
+   "29003",
+   "Pareumys guensburgi cf",
+   "L P/4-M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956585",
+   "29004",
+   "urn:catalog:CM:VP:29004",
+   "urn:catalog:CM:VP:29004",
+   "29004",
+   "Pareumys guensburgi cf",
+   "JAW, L M/3 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956566",
+   "29005",
+   "urn:catalog:CM:VP:29005",
+   "urn:catalog:CM:VP:29005",
+   "29005",
+   "Omomyidae",
+   "L M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956587",
+   "29006",
+   "urn:catalog:CM:VP:29006",
+   "urn:catalog:CM:VP:29006",
+   "29006",
+   "Pseudocylindrodon tobeyi nr",
+   "R M/1-M/3 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956571",
+   "29007",
+   "urn:catalog:CM:VP:29007",
+   "urn:catalog:CM:VP:29007",
+   "29007",
+   "Mammalia",
+   "JAW FRAG, R C/#-P/3 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956567",
+   "29008",
+   "urn:catalog:CM:VP:29008",
+   "urn:catalog:CM:VP:29008",
+   "29008",
+   "Sciuravidae",
+   "R M/1-M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271956573",
+   "29009",
+   "urn:catalog:CM:VP:29009",
+   "urn:catalog:CM:VP:29009",
+   "29009",
+   "Rodentia",
+   "L JAW EDENTULOUS | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966106",
+   "38647",
+   "urn:catalog:CM:VP:38647",
+   "urn:catalog:CM:VP:38647",
+   "38647",
+   "Aulolithomys vexilliames",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966111",
+   "38650",
+   "urn:catalog:CM:VP:38650",
+   "urn:catalog:CM:VP:38650",
+   "38650",
+   "Yoderimys stewarti",
+   "L M#/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966145",
+   "38652",
+   "urn:catalog:CM:VP:38652",
+   "urn:catalog:CM:VP:38652",
+   "38652",
+   "Aulolithomys bounites",
+   "R M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965977",
+   "38660",
+   "urn:catalog:CM:VP:38660",
+   "urn:catalog:CM:VP:38660",
+   "38660",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965989",
+   "38661",
+   "urn:catalog:CM:VP:38661",
+   "urn:catalog:CM:VP:38661",
+   "38661",
+   "Aulolithomys vexilliames",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966008",
+   "38662",
+   "urn:catalog:CM:VP:38662",
+   "urn:catalog:CM:VP:38662",
+   "38662",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965980",
+   "38663",
+   "urn:catalog:CM:VP:38663",
+   "urn:catalog:CM:VP:38663",
+   "38663",
+   "Metanoiamys korthi",
+   "R P4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965962",
+   "38664",
+   "urn:catalog:CM:VP:38664",
+   "urn:catalog:CM:VP:38664",
+   "38664",
+   "Metanoiamys korthi",
+   "R M/ OR M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965981",
+   "38665",
+   "urn:catalog:CM:VP:38665",
+   "urn:catalog:CM:VP:38665",
+   "38665",
+   "Metanoiamys korthi",
+   "R M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965967",
+   "38666",
+   "urn:catalog:CM:VP:38666",
+   "urn:catalog:CM:VP:38666",
+   "38666",
+   "Metanoiamys korthi",
+   "L M3/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965998",
+   "38667",
+   "urn:catalog:CM:VP:38667",
+   "urn:catalog:CM:VP:38667",
+   "38667",
+   "Metanoiamys korthi",
+   "R M3/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965966",
+   "38668",
+   "urn:catalog:CM:VP:38668",
+   "urn:catalog:CM:VP:38668",
+   "38668",
+   "Metanoiamys korthi",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965968",
+   "38669",
+   "urn:catalog:CM:VP:38669",
+   "urn:catalog:CM:VP:38669",
+   "38669",
+   "Metanoiamys korthi",
+   "R M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965996",
+   "38670",
+   "urn:catalog:CM:VP:38670",
+   "urn:catalog:CM:VP:38670",
+   "38670",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965973",
+   "38671",
+   "urn:catalog:CM:VP:38671",
+   "urn:catalog:CM:VP:38671",
+   "38671",
+   "Aulolithomys vexilliames",
+   "L M/2 OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965984",
+   "38672",
+   "urn:catalog:CM:VP:38672",
+   "urn:catalog:CM:VP:38672",
+   "38672",
+   "Aulolithomys vexilliames",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965990",
+   "38673",
+   "urn:catalog:CM:VP:38673",
+   "urn:catalog:CM:VP:38673",
+   "38673",
+   "Metanoiamys korthi",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965971",
+   "38674",
+   "urn:catalog:CM:VP:38674",
+   "urn:catalog:CM:VP:38674",
+   "38674",
+   "Metanoiamys",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966002",
+   "38675",
+   "urn:catalog:CM:VP:38675",
+   "urn:catalog:CM:VP:38675",
+   "38675",
+   "Metanoiamys",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965988",
+   "38680",
+   "urn:catalog:CM:VP:38680",
+   "urn:catalog:CM:VP:38680",
+   "38680",
+   "Metanoiamys korthi",
+   "L P/4 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271965976",
+   "38681",
+   "urn:catalog:CM:VP:38681",
+   "urn:catalog:CM:VP:38681",
+   "38681",
+   "Adjidaumo minimus",
+   "R M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966020",
+   "38682",
+   "urn:catalog:CM:VP:38682",
+   "urn:catalog:CM:VP:38682",
+   "38682",
+   "Adjidaumo minimus",
+   "L M/# | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966152",
+   "38684",
+   "urn:catalog:CM:VP:38684",
+   "urn:catalog:CM:VP:38684",
+   "38684",
+   "Adjidaumo minimus",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966136",
+   "38685",
+   "urn:catalog:CM:VP:38685",
+   "urn:catalog:CM:VP:38685",
+   "38685",
+   "Adjidaumo minimus",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966135",
+   "38686",
+   "urn:catalog:CM:VP:38686",
+   "urn:catalog:CM:VP:38686",
+   "38686",
+   "Adjidaumo minimus",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966156",
+   "38687",
+   "urn:catalog:CM:VP:38687",
+   "urn:catalog:CM:VP:38687",
+   "38687",
+   "Adjidaumo minimus",
+   "R M3/, PARTIAL | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966130",
+   "38688",
+   "urn:catalog:CM:VP:38688",
+   "urn:catalog:CM:VP:38688",
+   "38688",
+   "Adjidaumo minimus",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966151",
+   "38689",
+   "urn:catalog:CM:VP:38689",
+   "urn:catalog:CM:VP:38689",
+   "38689",
+   "Adjidaumo minimus",
+   "L M1 OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966143",
+   "38694",
+   "urn:catalog:CM:VP:38694",
+   "urn:catalog:CM:VP:38694",
+   "38694",
+   "Metanoiamys korthi",
+   "| cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-1271966157",
+   "38695",
+   "urn:catalog:CM:VP:38695",
+   "urn:catalog:CM:VP:38695",
+   "38695",
+   "Aulolithomys bounites",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455686462",
+   "51746",
+   "urn:catalog:CM:VP:51746",
+   "urn:catalog:CM:VP:51746",
+   "51746",
+   "Paradjidaumo",
+   "M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455688390",
+   "51890",
+   "urn:catalog:CM:VP:51890",
+   "urn:catalog:CM:VP:51890",
+   "51890",
+   "Paradjidaumo minor",
+   "DP/4 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455687229",
+   "91654",
+   "urn:catalog:CM:VP:91654",
+   "urn:catalog:CM:VP:91654",
+   "91654",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455687216",
+   "91657",
+   "urn:catalog:CM:VP:91657",
+   "urn:catalog:CM:VP:91657",
+   "91657",
+   "Paradjidaumo sp (large)",
+   "RP/4 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455687151",
+   "91674",
+   "urn:catalog:CM:VP:91674",
+   "urn:catalog:CM:VP:91674",
+   "91674",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455687155",
+   "91676",
+   "urn:catalog:CM:VP:91676",
+   "urn:catalog:CM:VP:91676",
+   "91676",
+   "Paradjidaumo sp (large)",
+   "RM/3 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455687134",
+   "91677",
+   "urn:catalog:CM:VP:91677",
+   "urn:catalog:CM:VP:91677",
+   "91677",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455687112",
+   "91687",
+   "urn:catalog:CM:VP:91687",
+   "urn:catalog:CM:VP:91687",
+   "91687",
+   "Paradjidaumo sp (large)",
+   "RP/4 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455686767",
+   "91729",
+   "urn:catalog:CM:VP:91729",
+   "urn:catalog:CM:VP:91729",
+   "91729",
+   "Aulolithomys bounites",
+   "LP/4 | cast: NO"
+  ],
+  [
+   "4.4",
+   "CMVP-4455686746",
+   "91730",
+   "urn:catalog:CM:VP:91730",
+   "urn:catalog:CM:VP:91730",
+   "91730",
+   "Paradjidaumo sp (large)",
+   "LP/4 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931623",
+   "2994",
+   "urn:catalog:CM:VP:2994",
+   "urn:catalog:CM:VP:2994",
+   "2994",
+   "Trogosus hyracoides",
+   "SKULL & JAWS | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931652",
+   "2995",
+   "urn:catalog:CM:VP:2995",
+   "urn:catalog:CM:VP:2995",
+   "2995",
+   "Hyrachyus agrestis",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931630",
+   "2996",
+   "urn:catalog:CM:VP:2996",
+   "urn:catalog:CM:VP:2996",
+   "2996",
+   "Moropus matthewi",
+   "PHALANX, 2 METAPODIALS | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931620",
+   "2997",
+   "urn:catalog:CM:VP:2997",
+   "urn:catalog:CM:VP:2997",
+   "2997",
+   "Moropus oregonensis",
+   "9 T#/ | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931720",
+   "2998",
+   "urn:catalog:CM:VP:2998",
+   "urn:catalog:CM:VP:2998",
+   "2998",
+   "Moropus oregonensis",
+   "6 T#/ | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931696",
+   "2999",
+   "urn:catalog:CM:VP:2999",
+   "urn:catalog:CM:VP:2999",
+   "2999",
+   "Moropus oregonensis",
+   "6 T#/ | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931748",
+   "3000",
+   "urn:catalog:CM:VP:3000",
+   "urn:catalog:CM:VP:3000",
+   "3000",
+   "Diceratherium trugnianum",
+   "2 L M/#, 2 INCISORS, 2 CANINES | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931742",
+   "3001",
+   "urn:catalog:CM:VP:3001",
+   "urn:catalog:CM:VP:3001",
+   "3001",
+   "Diceratherium gregorii",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271931716",
+   "3002",
+   "urn:catalog:CM:VP:3002",
+   "urn:catalog:CM:VP:3002",
+   "3002",
+   "Diceratherium annectens",
+   "SKULL | cast: YES"
+  ],
+  [
+   "4.5",
+   "CMVP-1271938193",
+   "9531",
+   "urn:catalog:CM:VP:9531",
+   "urn:catalog:CM:VP:9531",
+   "9531",
+   "Leptictidae",
+   "PARTIAL JAW | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271938284",
+   "9580",
+   "urn:catalog:CM:VP:9580",
+   "urn:catalog:CM:VP:9580",
+   "9580",
+   "Leptictidae",
+   "PARTIAL SKULL, DP4/-M3/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271938292",
+   "9591",
+   "urn:catalog:CM:VP:9591",
+   "urn:catalog:CM:VP:9591",
+   "9591",
+   "Leptictidae",
+   "PARTIAL MAX, L P1/-P4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271943377",
+   "14598",
+   "urn:catalog:CM:VP:14598",
+   "urn:catalog:CM:VP:14598",
+   "14598",
+   "Omomyidae",
+   "M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271943821",
+   "15103",
+   "urn:catalog:CM:VP:15103",
+   "urn:catalog:CM:VP:15103",
+   "15103",
+   "Phenacolemur shifrae",
+   "L M1/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271944437",
+   "15797",
+   "urn:catalog:CM:VP:15797",
+   "urn:catalog:CM:VP:15797",
+   "15797",
+   "Phenacolemur shifrae",
+   "R M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271944413",
+   "15798",
+   "urn:catalog:CM:VP:15798",
+   "urn:catalog:CM:VP:15798",
+   "15798",
+   "Phenacolemur shifrae",
+   "L M1/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271944429",
+   "15799",
+   "urn:catalog:CM:VP:15799",
+   "urn:catalog:CM:VP:15799",
+   "15799",
+   "Omomyidae",
+   "L M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956549",
+   "29001",
+   "urn:catalog:CM:VP:29001",
+   "urn:catalog:CM:VP:29001",
+   "29001",
+   "Spurimus selbyi",
+   "L M/1-M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956554",
+   "29002",
+   "urn:catalog:CM:VP:29002",
+   "urn:catalog:CM:VP:29002",
+   "29002",
+   "Rodentia",
+   "JAW, L P/4-M/1 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956563",
+   "29003",
+   "urn:catalog:CM:VP:29003",
+   "urn:catalog:CM:VP:29003",
+   "29003",
+   "Pareumys guensburgi cf",
+   "L P/4-M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956585",
+   "29004",
+   "urn:catalog:CM:VP:29004",
+   "urn:catalog:CM:VP:29004",
+   "29004",
+   "Pareumys guensburgi cf",
+   "JAW, L M/3 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956566",
+   "29005",
+   "urn:catalog:CM:VP:29005",
+   "urn:catalog:CM:VP:29005",
+   "29005",
+   "Omomyidae",
+   "L M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956587",
+   "29006",
+   "urn:catalog:CM:VP:29006",
+   "urn:catalog:CM:VP:29006",
+   "29006",
+   "Pseudocylindrodon tobeyi nr",
+   "R M/1-M/3 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956571",
+   "29007",
+   "urn:catalog:CM:VP:29007",
+   "urn:catalog:CM:VP:29007",
+   "29007",
+   "Mammalia",
+   "JAW FRAG, R C/#-P/3 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956567",
+   "29008",
+   "urn:catalog:CM:VP:29008",
+   "urn:catalog:CM:VP:29008",
+   "29008",
+   "Sciuravidae",
+   "R M/1-M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271956573",
+   "29009",
+   "urn:catalog:CM:VP:29009",
+   "urn:catalog:CM:VP:29009",
+   "29009",
+   "Rodentia",
+   "L JAW EDENTULOUS | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966106",
+   "38647",
+   "urn:catalog:CM:VP:38647",
+   "urn:catalog:CM:VP:38647",
+   "38647",
+   "Aulolithomys vexilliames",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966111",
+   "38650",
+   "urn:catalog:CM:VP:38650",
+   "urn:catalog:CM:VP:38650",
+   "38650",
+   "Yoderimys stewarti",
+   "L M#/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966145",
+   "38652",
+   "urn:catalog:CM:VP:38652",
+   "urn:catalog:CM:VP:38652",
+   "38652",
+   "Aulolithomys bounites",
+   "R M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965977",
+   "38660",
+   "urn:catalog:CM:VP:38660",
+   "urn:catalog:CM:VP:38660",
+   "38660",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965989",
+   "38661",
+   "urn:catalog:CM:VP:38661",
+   "urn:catalog:CM:VP:38661",
+   "38661",
+   "Aulolithomys vexilliames",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966008",
+   "38662",
+   "urn:catalog:CM:VP:38662",
+   "urn:catalog:CM:VP:38662",
+   "38662",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965980",
+   "38663",
+   "urn:catalog:CM:VP:38663",
+   "urn:catalog:CM:VP:38663",
+   "38663",
+   "Metanoiamys korthi",
+   "R P4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965962",
+   "38664",
+   "urn:catalog:CM:VP:38664",
+   "urn:catalog:CM:VP:38664",
+   "38664",
+   "Metanoiamys korthi",
+   "R M/ OR M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965981",
+   "38665",
+   "urn:catalog:CM:VP:38665",
+   "urn:catalog:CM:VP:38665",
+   "38665",
+   "Metanoiamys korthi",
+   "R M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965967",
+   "38666",
+   "urn:catalog:CM:VP:38666",
+   "urn:catalog:CM:VP:38666",
+   "38666",
+   "Metanoiamys korthi",
+   "L M3/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965998",
+   "38667",
+   "urn:catalog:CM:VP:38667",
+   "urn:catalog:CM:VP:38667",
+   "38667",
+   "Metanoiamys korthi",
+   "R M3/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965966",
+   "38668",
+   "urn:catalog:CM:VP:38668",
+   "urn:catalog:CM:VP:38668",
+   "38668",
+   "Metanoiamys korthi",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965968",
+   "38669",
+   "urn:catalog:CM:VP:38669",
+   "urn:catalog:CM:VP:38669",
+   "38669",
+   "Metanoiamys korthi",
+   "R M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965996",
+   "38670",
+   "urn:catalog:CM:VP:38670",
+   "urn:catalog:CM:VP:38670",
+   "38670",
+   "Metanoiamys korthi",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965973",
+   "38671",
+   "urn:catalog:CM:VP:38671",
+   "urn:catalog:CM:VP:38671",
+   "38671",
+   "Aulolithomys vexilliames",
+   "L M/2 OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965984",
+   "38672",
+   "urn:catalog:CM:VP:38672",
+   "urn:catalog:CM:VP:38672",
+   "38672",
+   "Aulolithomys vexilliames",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965990",
+   "38673",
+   "urn:catalog:CM:VP:38673",
+   "urn:catalog:CM:VP:38673",
+   "38673",
+   "Metanoiamys korthi",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965971",
+   "38674",
+   "urn:catalog:CM:VP:38674",
+   "urn:catalog:CM:VP:38674",
+   "38674",
+   "Metanoiamys",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966002",
+   "38675",
+   "urn:catalog:CM:VP:38675",
+   "urn:catalog:CM:VP:38675",
+   "38675",
+   "Metanoiamys",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965988",
+   "38680",
+   "urn:catalog:CM:VP:38680",
+   "urn:catalog:CM:VP:38680",
+   "38680",
+   "Metanoiamys korthi",
+   "L P/4 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271965976",
+   "38681",
+   "urn:catalog:CM:VP:38681",
+   "urn:catalog:CM:VP:38681",
+   "38681",
+   "Adjidaumo minimus",
+   "R M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966020",
+   "38682",
+   "urn:catalog:CM:VP:38682",
+   "urn:catalog:CM:VP:38682",
+   "38682",
+   "Adjidaumo minimus",
+   "L M/# | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966152",
+   "38684",
+   "urn:catalog:CM:VP:38684",
+   "urn:catalog:CM:VP:38684",
+   "38684",
+   "Adjidaumo minimus",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966136",
+   "38685",
+   "urn:catalog:CM:VP:38685",
+   "urn:catalog:CM:VP:38685",
+   "38685",
+   "Adjidaumo minimus",
+   "L P4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966135",
+   "38686",
+   "urn:catalog:CM:VP:38686",
+   "urn:catalog:CM:VP:38686",
+   "38686",
+   "Adjidaumo minimus",
+   "L M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966156",
+   "38687",
+   "urn:catalog:CM:VP:38687",
+   "urn:catalog:CM:VP:38687",
+   "38687",
+   "Adjidaumo minimus",
+   "R M3/, PARTIAL | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966130",
+   "38688",
+   "urn:catalog:CM:VP:38688",
+   "urn:catalog:CM:VP:38688",
+   "38688",
+   "Adjidaumo minimus",
+   "L M1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966151",
+   "38689",
+   "urn:catalog:CM:VP:38689",
+   "urn:catalog:CM:VP:38689",
+   "38689",
+   "Adjidaumo minimus",
+   "L M1 OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966143",
+   "38694",
+   "urn:catalog:CM:VP:38694",
+   "urn:catalog:CM:VP:38694",
+   "38694",
+   "Metanoiamys korthi",
+   "| cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-1271966157",
+   "38695",
+   "urn:catalog:CM:VP:38695",
+   "urn:catalog:CM:VP:38695",
+   "38695",
+   "Aulolithomys bounites",
+   "R DP4/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455686462",
+   "51746",
+   "urn:catalog:CM:VP:51746",
+   "urn:catalog:CM:VP:51746",
+   "51746",
+   "Paradjidaumo",
+   "M/1 OR M/2 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455688390",
+   "51890",
+   "urn:catalog:CM:VP:51890",
+   "urn:catalog:CM:VP:51890",
+   "51890",
+   "Paradjidaumo minor",
+   "DP/4 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455687229",
+   "91654",
+   "urn:catalog:CM:VP:91654",
+   "urn:catalog:CM:VP:91654",
+   "91654",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455687216",
+   "91657",
+   "urn:catalog:CM:VP:91657",
+   "urn:catalog:CM:VP:91657",
+   "91657",
+   "Paradjidaumo sp (large)",
+   "RP/4 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455687151",
+   "91674",
+   "urn:catalog:CM:VP:91674",
+   "urn:catalog:CM:VP:91674",
+   "91674",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455687155",
+   "91676",
+   "urn:catalog:CM:VP:91676",
+   "urn:catalog:CM:VP:91676",
+   "91676",
+   "Paradjidaumo sp (large)",
+   "RM/3 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455687134",
+   "91677",
+   "urn:catalog:CM:VP:91677",
+   "urn:catalog:CM:VP:91677",
+   "91677",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455687112",
+   "91687",
+   "urn:catalog:CM:VP:91687",
+   "urn:catalog:CM:VP:91687",
+   "91687",
+   "Paradjidaumo sp (large)",
+   "RP/4 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455686767",
+   "91729",
+   "urn:catalog:CM:VP:91729",
+   "urn:catalog:CM:VP:91729",
+   "91729",
+   "Aulolithomys bounites",
+   "LP/4 | cast: NO"
+  ],
+  [
+   "4.5",
+   "CMVP-4455686746",
+   "91730",
+   "urn:catalog:CM:VP:91730",
+   "urn:catalog:CM:VP:91730",
+   "91730",
+   "Paradjidaumo sp (large)",
+   "LP/4 | cast: NO"
+  ]
+ ],
+ "verbatim": [
+  [
+   "1271931742",
+   "urn:catalog:CM:VP:3001",
+   "3001",
+   "Diceratherium gregorii",
+   "SKULL | cast: YES",
+   "South Dakota",
+   "",
+   "ROSEBUD, LOWER"
+  ],
+  [
+   "1271931748",
+   "urn:catalog:CM:VP:3000",
+   "3000",
+   "Diceratherium trugnianum",
+   "2 L M/#, 2 INCISORS, 2 CANINES | cast: YES",
+   "Oregon",
+   "",
+   "JOHN DAY"
+  ],
+  [
+   "1271938284",
+   "urn:catalog:CM:VP:9580",
+   "9580",
+   "Leptictidae",
+   "PARTIAL SKULL, DP4/-M3/ | cast: NO",
+   "Montana",
+   "",
+   "RENOVA"
+  ],
+  [
+   "1271944429",
+   "urn:catalog:CM:VP:15799",
+   "15799",
+   "Omomyidae",
+   "L M2/ | cast: NO",
+   "Wyoming",
+   "",
+   "WAGON BED"
+  ],
+  [
+   "1271956566",
+   "urn:catalog:CM:VP:29005",
+   "29005",
+   "Omomyidae",
+   "L M/2 | cast: NO",
+   "Wyoming",
+   "",
+   "WAGON BED"
+  ],
+  [
+   "1271965971",
+   "urn:catalog:CM:VP:38674",
+   "38674",
+   "Metanoiamys",
+   "R DP4/ | cast: NO",
+   "Wyoming",
+   "",
+   "WHITE RIVER?"
+  ],
+  [
+   "1271966020",
+   "urn:catalog:CM:VP:38682",
+   "38682",
+   "Adjidaumo minimus",
+   "L M/# | cast: NO",
+   "Wyoming",
+   "",
+   "WHITE RIVER?"
+  ],
+  [
+   "4455687134",
+   "urn:catalog:CM:VP:91677",
+   "91677",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO",
+   "Wyoming",
+   "",
+   "WHITE RIVER?"
+  ],
+  [
+   "4455687151",
+   "urn:catalog:CM:VP:91674",
+   "91674",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO",
+   "Wyoming",
+   "",
+   "WHITE RIVER?"
+  ],
+  [
+   "4455687229",
+   "urn:catalog:CM:VP:91654",
+   "91654",
+   "Paradjidaumo sp (large)",
+   "RM1/ OR M2/ | cast: NO",
+   "Wyoming",
+   "",
+   "WHITE RIVER?"
+  ],
+  [
+   "5054400807",
+   "https://arctos.database.museum/guid/UCM:FossilVert:29005",
+   "UCM:FossilVert:29005",
+   "Mammalia",
+   "unknown",
+   "Colorado",
+   "Sand Quarry",
+   "Wasatch Formation"
+  ]
+ ]
+}

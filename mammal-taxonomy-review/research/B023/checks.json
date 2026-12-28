@@ -1,0 +1,68 @@
+{
+  "CMVP-1271940956": {
+    "cat": "12438",
+    "case": "jaw",
+    "material": "Right lower baby tooth and molars",
+    "finding": "CM 12438 came through a 1963 University of California exchange. Berkeley’s UCMP 63025 has the same locality, historical name, side and tooth sequence if the last tooth is m2. Berkeley links it to Paris MP12. This is a closer comparison than the unsided description for N.P. 10.",
+    "follow": "Record UCMP 63025 and MNHN MP12 as the leading comparison. Keep the uncertain last tooth and check the two Lautrec casts separately.",
+    "need": "Look for 63025 or MP12 on the base or exchange list. Verify that the last tooth is m2 and compare the outer edges of the milk tooth.",
+    "related": [
+      "CMVP-1271940960"
+    ]
+  },
+  "CMVP-1271940960": {
+    "cat": "12439",
+    "case": "palate",
+    "material": "Palate with unequal tooth rows",
+    "finding": "The catalogue starts the left row at P2 and the right at P3. Both end at M3. The drawing of the La Millette skull shows the same six versus five pattern, despite the equal rows described in the inventory. The drawing makes Paris N.P. 10 a stronger candidate.",
+    "follow": "Keep N.P. 10 as the leading comparison for the palate. Treat Berkeley 63022 and its MP10 number as a possible route to check.",
+    "need": "Compare the short right row and the damaged third position on the longer row with figure 1b. Check the 1963 exchange list for 63022 and verify both Paris prefixes.",
+    "related": [
+      "CMVP-1271940956"
+    ]
+  },
+  "CMVP-1271970378": {
+    "cat": "42929",
+    "case": "molar",
+    "material": "Left lower second molar",
+    "finding": "UW 12566 fits the tooth, formation and historical name. A new locality check links the published comparison to exactly the site on CM 42929, UW V-77026. CM 42930 has the same site code and donor but represents another animal.",
+    "follow": "Retain UW 12566 as the leading candidate. Keep the recorded identification and the older Prodaphaenus wording visible.",
+    "need": "Check UW 12566 for a left tooth from V-77026. Compare the cast with the published length of 12.4 mm and width of 9.4 mm, allowing for distortion. Look for a matching cast number.",
+    "related": [
+      "CMVP-1271970388"
+    ]
+  },
+  "CMVP-1271962466": {
+    "cat": "34968",
+    "case": "maxilla",
+    "material": "Part of an upper jaw",
+    "finding": "All three surnames on CM 34968 match the team that collected and prepared the Truth or Consequences fauna. The locality, date, provisional rice rat label and part of the jaw fit USNM 264303, illustrated with three upper molars.",
+    "follow": "Keep USNM 264303 as the leading candidate. Leave the family identification in place. The published genus comparisons do not establish a species for this cast.",
+    "need": "Check for all three upper molars. Compare the outline and enamel folds of each tooth with figure 1 at the printed scale. Look for 264303 or the USGS locality M-1481 on the label.",
+    "related": []
+  },
+  "CMVP-1271953350": {
+    "cat": "25747",
+    "case": "hayden",
+    "material": "Painted plaster skull and right jaw",
+    "finding": "The skull described by Leidy can now be traced to ANSP 10656. The name, collector, year and locality connect the published account to that Philadelphia specimen. Only the name, region and general anatomy can be compared with Carnegie’s plaster set.",
+    "follow": "List ANSP 10656 as a candidate for the skull. Leave the source of the right jaw open. Keep the original species uncertainty.",
+    "need": "Check each plaster base for a number. Compare the break across the face and missing cheek arches with plate XIII. Obtain a right-side view of the Philadelphia jaw before linking the pair.",
+    "related": []
+  },
+  "CMVP-1271940558": {
+    "cat": "11748",
+    "case": "frick",
+    "material": "Skull cast from Childs Frick",
+    "finding": "AMNH 18253 remains possible. It had sockets from the canine through the second premolar and teeth from the third premolar through the second molar. F:AM 27530 has that pattern too. Carnegie recorded only a skull, with no list of teeth.",
+    "follow": "Keep the AMNH 18253 link unconfirmed and the family proposal on hold. Do not identify the cast from the tooth sequence or the later illustration alone.",
+    "need": "Compare the back of the skull and the broken cheek arches with Matthew’s figure 17. An intact rear portion would distinguish it from the crushed front fragment. Check the base and the gift list for a source number.",
+    "related": [
+      "CMVP-1271940552",
+      "CMVP-1271940555",
+      "CMVP-1271940532",
+      "CMVP-1271940566",
+      "CMVP-1271937625"
+    ]
+  }
+}

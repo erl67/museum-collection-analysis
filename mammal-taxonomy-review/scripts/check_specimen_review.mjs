@@ -9,7 +9,7 @@ try{
  const p=await browser.newPage({viewport:{width:1280,height:860}});
  const errors=[],requests=[];
  const savePreview=async name=>{
-   if(process.argv.includes('--preview'))await p.screenshot({path:'.work/B021/'+name+'.png'});
+   if(process.argv.includes('--preview'))await p.screenshot({path:'.work/B026/'+name+'.png'});
  };
  p.on('pageerror',e=>errors.push(e.message));
  p.on('request',r=>{if(!r.url().startsWith('file:'))requests.push(r.url())});
@@ -19,7 +19,7 @@ try{
   const text=n.toLocaleString('en-US')+' record'+(n===1?'':'s');
   await p.waitForFunction(t=>document.getElementById('count').innerText.startsWith(t+' ·'),text)
     .catch(async()=>assert.fail('Expected '+text+' got '+await p.locator('#count').innerText()));
-  const s=await p.locator('#count').innerText();
+  const s=(await p.locator('#count').innerText()).replace(/ · [0-9,]+ comparisons?/,'');
   if(g!==undefined)assert.equal(s,text+' · '+g.toLocaleString('en-US')+' identification group'+(g===1?'':'s'));
  };
  const pick=(k,v)=>p.selectOption('#'+k,v);
@@ -31,29 +31,302 @@ try{
  await count(66463,4128);
  assert.equal(await p.locator('.record').count(),50);
  await savePreview('all');
- assert.deepEqual(await p.locator('.filters select').evaluateAll(els=>els.map(x=>x.id)),['type','status','material','filter','age']);
+ assert.equal(await p.isChecked('#consolidate'),true);
+ assert.equal(await p.innerText('#count'),'66,463 records · 7,374 comparisons · 4,128 identification groups');
+ const optionFor=async(id,value)=>p.locator('#'+id+' option[value="'+value+'"]');
+ const assertMenu=async(id,v,label)=>assert.equal(await (await optionFor(id,v)).textContent(),label);
+ await assertMenu('type','yes','Holotype (336)');
+ await assertMenu('changeLevel','Family','Family (3,110)');
+ await p.fill('#search','CMI-710874269726eb4ab2ea');await count(38,1);
+ assert.equal(await p.locator('.record').count(),1);
+ assert.equal(await p.innerText('.record .age'),'3 ages');
+ assert.equal(await p.locator('.record .taxon').innerText(),'Cainotherium commune');
+ await assertMenu('age','epoch|Oligocene','Oligocene (33)');
+ await assertMenu('material','Jaws','Jaws (33)');
+ assert.ok(await (await optionFor('type','yes')).evaluate(el=>el.hidden&&el.disabled&&el.textContent.endsWith('(0)')));
+ await pick('age','epoch|Oligocene');await count(33,1);
+ await assertMenu('material','Jaws','Jaws (28)');
+ await pick('material','Jaws');await count(28,1);
+ await assertMenu('age','epoch|Miocene','Miocene (4)');
+ await assertMenu('material','Skulls','Skulls (3)');
+ await assertMenu('order','ARTIODACTYLA','Artiodactyla (28)');
+ await assertMenu('family','CAINOTHERIIDAE','Cainotheriidae (28)');
+ await p.click('#histogram [data-i="6"]');await count(28,1);
+ await p.waitForFunction(()=>document.querySelector('option[value="epoch|Miocene"]').disabled);
+ await assertMenu('age','epoch|Miocene','Miocene (0)');
+ await p.click('#allTime');await pick('material','');await pick('age','');await count(38,1);
+ await p.locator('.record > summary').focus();await p.keyboard.press('Enter');
+ await p.waitForSelector('[data-member]');assert.equal(await p.locator('[data-member]').count(),38);
+ assert.ok(!/record=|specimen=/.test(p.url()));
+ await p.locator('#results').evaluate(e=>e.scrollIntoView());
+ await savePreview('consolidated');
+ await p.fill('.find-number','CM 2261');
+ assert.equal(await p.locator('[data-member]:visible').count(),1);
+ await p.locator('[data-member]:visible').focus();await p.keyboard.press('Enter');
+ await p.waitForSelector('.member-detail .rowfoot');
+ assert.match(p.url(),/[?#](record|specimen)=2261$/);
+ assert.equal(await p.locator('.member-detail .globe').getAttribute('href'),'https://cmbirds.org/atlas/paleo?layer=paleontology-jaw&record=2261');
+ assert.equal(await p.locator('.member-detail .rowfoot a').first().getAttribute('href'),'?record=2261');
+ await p.click('[data-close-member]');assert.ok(!/record=|specimen=/.test(p.url()));
+ await p.fill('.find-number','');await p.click('[data-copy-numbers]');
+ await p.waitForFunction(()=>/Copied 38|Select and copy/.test(document.querySelector('.member-hint').textContent));
+ await p.uncheck('#consolidate');await count(38,1);assert.equal(await p.locator('.record').count(),38);
+ await p.check('#consolidate');await p.click('.record > summary');assert.equal(await p.locator('.record').count(),1);
+ for(const width of [390,320,768,1280]){
+   await p.setViewportSize({width,height:850});
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Grouped layout '+width);
+   if(width===390){await p.locator('#results').evaluate(e=>e.scrollIntoView());await savePreview('consolidated-phone')}
+ }
+ await reset();await p.click('[data-view=teethcasts]');await count(7,6);await p.click('#expand');
+ assert.equal(await p.locator('.trace-study .proposal:has-text("Pending approval")').count(),7);
+ assert.equal(await p.locator('.trace-study table').count(),7);
+ assert.equal(await p.locator('.trace-study li a[href^="https://"]').count(),40);
+ await checkWording('.trace-study');
+ await pick('filter','trace:Jaw position');await count(2,1);
+ assert.equal(await p.locator('.record').count(),2);
+ await p.click('.tabs [data-view=all]');await count(2,1);
+ await assertMenu('filter','trace:Type citation','Type citation (1)');
+ await reset();await p.fill('#search','CM 12005');await count(1,1);
+ await p.waitForSelector('.record[open] .trace-study');
+ assert.match(await p.innerText('.badges'),/Type comparison\s*Agreement/);
+ assert.match(await p.innerText('.change-note'),/Ischyromyidae.*Eutypomyidae/s);
+ assert.match(await p.innerText('.trace-study'),/CM 9951/);
+ await p.locator('.record').evaluate(e=>e.scrollIntoView());await savePreview('janimus');
+ await reset();
+
+ assert.equal(await p.locator('script#specimen-links').count(),1);
+ const recordOpened=async(cat,sid,suffix='')=>{
+   await count(1,1);
+   const row=p.locator('.record[open] .rowfoot');
+   await row.waitFor({state:'visible'});
+   assert.ok((await row.innerText()).includes(sid));
+   assert.equal(await row.locator('a:first-of-type').getAttribute('href'),'?record='+cat+suffix);
+ };
+ for(const q of ['?37','?CM37','?record=37','#CMVP-1271928605']){
+   await p.goto(url+q);await recordOpened('37','CMVP-1271928605');
+ }
+ await p.goto(url+'?1159');const choices=p.locator('dialog.specimen-picker a');
+ await choices.first().waitFor({state:'visible'});
+ assert.deepEqual((await choices.evaluateAll(all=>all.map(a=>a.getAttribute('href')))).sort(),
+   ['?record=1159&gbif=1271929670','?record=1159&gbif=1271968507']);
+ await p.locator('dialog.specimen-picker a[href$="1271968507"]').click();
+ await recordOpened('1159','CMVP-1271968507','&gbif=1271968507');
+ await p.goto(url+'?record=1159&gbif=1271929670');
+ await recordOpened('1159','CMVP-1271929670','&gbif=1271929670');
+ await p.goto(url+'?record=37&gbif=1271968507');
+ await p.waitForSelector('dialog.specimen-picker h2:has-text("Specimen not found")');
+ await p.click('dialog.specimen-picker button');
+ await p.goto(url);await count(66463,4128);
+ await p.fill('#search','CM 37');await recordOpened('37','CMVP-1271928605');
+ assert.ok(/[?&#](?:record|specimen)=37(?:&|$)/.test(p.url()),p.url());
+ await reset();
+ assert.deepEqual(await p.locator('.filters select').evaluateAll(els=>els.map(x=>x.id)),['type','status','changeLevel','material','filter','age']);
  for(const id of ['status','material','filter'])assert.ok(await p.locator('#'+id).isVisible());
  for(const id of ['group','order','family'])assert.ok(await p.locator('#'+id).isHidden());
+ for(const [key,n,g] of [['any',5683,606],['Order',401,70],['Family',3110,263],['Subfamily',2,2],['Genus',2121,267],
+    ['Species',673,158],['Subspecies',25,8],['Higher placement',1,1],['Record type',1,1],['Qualifier',2,1],['Multiple ranks',638,152]]){
+   await pick('changeLevel',key);await count(n,g);
+   const labels=await p.locator('.record>summary .change-level span').allTextContents();
+   assert.ok(labels.length && labels.every(t=>key==='any'?!!t:key==='Multiple ranks'?t.includes(' · '):t.split(' · ').includes(key)),key);
+ }
+ await pick('status','Proposed change');await count(634,151);
+ await p.click('[data-sort=change]');
+ const sorted=async()=>await p.locator('.record>summary .change-level span').allTextContents();
+ const ordered=await sorted(),cmp=new Intl.Collator('en',{numeric:true,sensitivity:'base'}).compare;
+ assert.deepEqual(ordered,[...ordered].sort(cmp));
+ await p.focus('[data-sort=change]');await p.keyboard.press('Enter');
+ const reversed=await sorted();
+ assert.deepEqual(reversed,[...reversed].sort((a,b)=>cmp(b,a)));assert.notDeepEqual(reversed,ordered);
+ await p.locator('.record>summary').first().click();
+ await p.locator('.change-note').waitFor({state:'visible'});
+ assert.ok(await p.locator('.change-note dt').count()>1);
+ await checkWording('.change-note');
+ await p.locator('.record[open]').scrollIntoViewIfNeeded();await savePreview('ranks');
+ await reset();
+ await p.click('[data-sort=change]');assert.equal(await p.locator('.record>summary .change-level.empty').count(),0);
+ await p.click('[data-sort=change]');assert.equal(await p.locator('.record>summary .change-level.empty').count(),0);
+ await reset();
+ await p.click('[data-view=pronghorn]');await count(37,1);
+ await pick('changeLevel','Genus');await count(37,1);await p.locator('.record>summary').first().click();
+ assert.match(await p.locator('.change-note').innerText(),/Merycodus.*Cosoryx/s);
+ assert.ok(await (await optionFor('changeLevel','Species')).evaluate(el=>el.hidden&&el.disabled&&el.textContent.endsWith('(0)')));await reset();
+ await p.click('#guide-open');await p.click('#guide a[href="#castmodels"]');await count(6,5);
+ assert.equal(await p.locator('.record>summary .badges:has-text("Strong lead")').count(),4);
+ assert.equal(await p.locator('.record>summary .badges:has-text("Possible lead")').count(),2);
+ await p.click('#expand');await checkWording('.cast-source');
+ assert.equal(await p.locator('.cast-source .proposal:has-text("Pending approval")').count(),6);
+ assert.equal(await p.locator('.cast-source ol a[href^="https://"]').count(),35);
+ assert.equal(await p.locator('.cast-source .compare a[href^="#CMVP-"]').count(),8);
+ assert.equal(await p.locator('.cast-source dl dt').count(),19);
+ assert.equal(await p.locator('.cast-source:has-text("Unconfirmed")').count(),6);
+ for(const match of ['UCMP 63025 · MNHN MP12','Paris N.P. 10 · possible link','ANSP 10656','USNM 264303','UW 12566','F:AM 27530'])
+   assert.equal(await p.locator('.cast-source').filter({hasText:match}).count(),1,match);
+ await p.locator('.cast-source .skull-plate summary').click();
+ assert.deepEqual(await p.locator('.cast-source .skull-plate figure img').evaluate(async i=>{
+   await i.decode();return [i.naturalWidth,i.naturalHeight,i.src.startsWith('data:image/webp;base64,')]}),[1497,1086,true]);
+ if(process.argv.includes('--preview'))await p.locator('.cast-source .skull-plate').screenshot({path:'.work/B026/leidy-preview.png'});
+ await pick('filter','cast:Strong lead');await count(4,3);
+ await pick('filter','cast:Possible lead');await count(2,2);
+ await reset();
+ await pick('filter','cast:Strong lead');await count(4,3);
+ await reset();
+ await p.goto(url+'#CMVP-CS-1271940960');await count(1,1);
+ await p.locator('.cast-source').waitFor({state:'visible'});
+ assert.match(await p.locator('.cast-source').innerText(),/six versus five/);
+ assert.equal(await p.locator('.cast-source a[href$="Campichii-Millette.jpg"]').count(),2);
+ if(process.argv.includes('--preview'))await p.locator('.cast-source').screenshot({path:'.work/B026/palate.png'});
+ await p.setViewportSize({width:360,height:830});
+ await p.goto(url+'#castmodels');await count(6,5);await p.click('#expand');
+ await p.locator('.cast-source details').evaluateAll(nodes=>nodes.forEach(n=>n.open=true));
+ assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&
+     [...document.querySelectorAll('.cast-source')].every(el=>el.scrollWidth<=el.clientWidth+1)),'Cast details on phone');
+ await p.setViewportSize({width:1280,height:860});
+ for(const sid of ['1271928559','1271928573','1271940810']){
+   await p.goto(url+'#CMVP-'+sid);await count(1,1);
+   await p.locator('.rhino-context').waitFor({state:'visible'});
+   assert.equal(await p.locator('.change-note').count(),0);
+   assert.equal(await p.locator('.record dt:has-text("Proposed")').count(),0);
+   assert.match(await p.locator('.family-context').innerText(),/No group name change proposed/);
+   assert.equal(await p.locator('dt:has-text("Family already recorded") + dd').innerText(),'Rhinocerotidae');
+   assert.match(await p.locator('.rhino-context').innerText(),/front teeth/);
+ }
+ await reset();
+ await p.click('#guide-open');await p.click('#guide a[href="#conflictreview"]');await count(10,7);
+ assert.equal(await p.locator('[data-view=conflictreview]').getAttribute('aria-pressed'),'true');
+ await savePreview('conflict-filter');
+ for(const [label,n,g] of [['Name proposal',2,1],['Published referral',3,3],['Number check',1,1],['Tooth position',2,1],['Cast lead',2,2]]){
+   await pick('filter','conflict:'+label);await count(n,g);
+   assert.ok((await p.locator('.record .badges').allTextContents()).every(x=>x===label));
+ }
+ await pick('filter','');await count(10,7);
+ await pick('changeLevel','Multiple ranks');await count(2,1);
+ await pick('changeLevel','');await count(10,7);await p.click('#expand');
+ const revised=p.locator('.conflict-study');
+ await checkWording('.conflict-study');
+ assert.equal(await revised.count(),10);
+ for(const [n,gbif] of Object.entries({'38674':'1271965971','38682':'1271966020','91654':'4455687229','91674':'4455687151','91677':'4455687134'})){
+   const specimen=p.locator('.record[open]').filter({has:p.locator('summary .cat',{hasText:'CM '+n})});
+   const url=await specimen.locator('.review-links a').evaluate(a=>a.href);
+   assert.equal(url,'https://cmbirds.org/research/vp/literature/?record='+n+'&gbif='+gbif);
+ }
+ assert.equal(await revised.locator('.proposal:has-text("Pending approval")').count(),10);
+ assert.equal(await revised.locator('.proposal:has-text("Evidence note only")').count(),8);
+ assert.equal(await revised.locator('table').count(),10);
+ assert.equal(await revised.locator('li a[href^="https://"]').count(),51);
+ assert.equal(await revised.locator('a[href*="5054400807"]').count(),1);
+ assert.equal(await revised.locator('.proposal:has-text("Walshina")').count(),2);
+ assert.equal(await revised.locator('.proposal:has-text("Earlier proposal")').count(),4);
+ assert.equal(await p.locator('.record[open] .family-study:visible').count(),0);
+ for(const n of ['CMVP-1271931748','CMVP-1271931742']){
+   const fig=p.locator('[data-specimen='+n+'] .conflict-study .skull-plate');
+   await fig.locator('summary').click();
+   await fig.locator('figure img').evaluate(el=>el.decode());
+   assert.ok(await fig.locator('figure img').evaluate(el=>el.naturalWidth>800&&el.src.startsWith('data:image/jpeg;')));
+   if(process.argv.includes('--preview'))await fig.screenshot({path:'.work/B026/'+n+'-art.png'});
+ }
+ for(const width of [320,390,768,1280]){
+   await p.setViewportSize({width,height:850});
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1 &&
+     [...document.querySelectorAll('.conflict-study,.conflict-study table,.record>summary')].every(el=>el.scrollWidth<=el.clientWidth+1)),'Recheck on '+width);
+   if([390,1280].includes(width)&&process.argv.includes('--preview')){
+     await p.locator('[data-specimen=CMVP-1271956566] .conflict-study').screenshot({path:'.work/B026/badwater-'+width+'.png'});
+   }
+ }
+ await reset();await pick('filter','conflict:all');await count(10,7);
+ await p.goto(url+'?record=15799');await recordOpened('15799','CMVP-1271944429');
+ assert.match(await revised.innerText(),/Walshina shifrae/);
+ await p.goto(url+'#CMVP-1271956566');await recordOpened('29005','CMVP-1271956566');
+ assert.match(await revised.innerText(),/Sand Quarry/);
+ await reset();await pick('filter','conflict:all');await count(10,7);await p.fill('#search','Walshina');await p.waitForFunction(()=>document.querySelector('#count').innerText.startsWith('2 records'));
+ await count(2,1);
+ await reset();
+ await p.click('#guide-open');await p.click('#guide a[href="#familyreview"]');await count(784,66);
+ assert.equal(await p.locator('[data-view=familyreview]').getAttribute('aria-pressed'),'true');
+ for(const [label,n,g] of [['Name proposal',5,1],['Cast lead',2,2],['Number check',1,1],['Tooth position',2,1],['Published referral',3,3],['Numbered evidence',33,5],['Follow-up',25,9],['Group evidence',713,58]]){
+   await pick('filter','family:'+label);await count(n,g);await p.click('#expand');await checkWording('.family-study');
+   assert.equal(await p.locator('.family-study').count(),Math.min(n,50));
+   if(label==='Name proposal'){
+     assert.equal(await p.locator('.family-study .proposal:has-text("Hemiacodon gracilis")').count(),2);
+     const main=p.locator('.family-study:visible li:has-text("Main comparison") a');
+     assert.equal(await main.count(),3);
+     assert.equal(await main.and(p.locator('[href="https://doi.org/10.1016/j.jhevol.2012.03.010"]')).count(),2);
+     assert.equal(await main.filter({hasText:"Tornow (2005)"}).count(),1);
+     assert.deepEqual(await p.locator('.record[open]').evaluateAll(a=>a.map(e=>e.dataset.specimen).sort()),['CMVP-1271944429','CMVP-1271956566','CMVP-1271962260','CMVP-1271962295','CMVP-1271962296']);
+     assert.equal(await p.locator('.change-level:has-text("Specimen only")').count(),5);
+     assert.equal(await p.locator('.family-study .proposal:has-text("Omomys sp.")').count(),1);
+     assert.equal(await p.locator('[data-specimen=CMVP-1271962260] .change-level span').innerText(),'Genus');
+     assert.ok(await p.locator('.change-level small').evaluateAll(notes=>notes.every(el=>
+       el.getBoundingClientRect().top>=el.previousElementSibling.getBoundingClientRect().bottom-1)),'Separate the scope from the rank on desktop');
+     await savePreview('five-proposals');
+   }else if(label==='Cast lead'){
+     assert.equal(await p.locator('.family-study:has-text("AMNH 7333")').count(),1);
+     assert.equal(await p.locator('.family-study:has-text("AMNH 12933")').count(),1);
+   }else if(label==='Tooth position'){
+     assert.equal(await p.locator('.conflict-study:has-text("lower first or second molars")').count(),2);
+   }
+ }
+ await pick('filter','');await count(784,66);
+ await pick('changeLevel','Species');await count(4,1);await pick('changeLevel','Genus');await count(5,1);
+ assert.ok(await (await optionFor('changeLevel','Family')).evaluate(el=>el.hidden&&el.disabled&&el.textContent.endsWith('(0)')));
+ await reset();await pick('filter','family:all');await count(784,66);
+ await p.goto(url+'?record=26');await count(1,1);
+ await p.locator('.family-study').waitFor();assert.match(await p.locator('.family-study').innerText(),/lower molar.*Chadronian/s);
+ await p.locator('.family-study').scrollIntoViewIfNeeded();await savePreview('family-rhino');
+ for(const width of [320,390,768,1280]){
+   await p.setViewportSize({width,height:840});
+   await p.goto(url+'?record=34804');await p.locator('.family-study .proposal').waitFor();
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1 &&
+      [...document.querySelectorAll('.family-study,.record>summary')].every(el=>el.scrollWidth<=el.clientWidth+1)),'Family proposal on '+width);
+   if(width===390){await p.locator('.family-study').scrollIntoViewIfNeeded();await savePreview('family-phone')}
+ }
+ await reset();
+ await p.click('#guide-open');await p.click('#guide a[href="#specimenevidence"]');await count(7,5);
+ await p.click('#expand');await checkWording('.evidence-note');
+ assert.equal(await p.locator('.evidence-note .proposal:has-text("Pending approval")').count(),7);
+ assert.equal(await p.locator('.evidence-note ol a[href^="https://"]').count(),43);
+ assert.equal(await p.locator('.evidence-note .compare a[href^="#CMVP-"]').count(),23);
+ assert.equal(await p.locator('.evidence-note:has-text("4.54 mm")').count(),1);
+ assert.equal(await p.locator('.evidence-note:has-text("FAM 65252")').count(),2);
+ assert.equal(await p.locator('.evidence-note:has-text("UF 243697")').count(),2);
+ assert.equal(await p.locator('.evidence-note:has-text("CM 21245")').count(),1);
+ assert.equal(await p.locator('.evidence-note:has-text("third lobe")').count(),1);
+ await p.goto(url+'#CMVP-XF-1271940558');await count(1,1);
+ assert.match(await p.locator('.evidence-note').innerText(),/AMNH 18253 remains a plausible model/);
+ assert.equal(await p.locator('.evidence-note .compare a:has-text("11749")').count(),1);
+ if(process.argv.includes('--preview'))await p.locator('.evidence-note').screenshot({path:'.work/B026/frick.png'});
+ await reset();
+ for(const width of [1151,911,768,681,390,320]){
+   await p.setViewportSize({width,height:840});
+   await pick('changeLevel','Multiple ranks');await count(638,152);
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Change level filter at '+width);
+   if(width===390){
+     await p.click('[data-sort=change]');await p.locator('.record>summary').first().click();
+     await p.locator('.change-note').waitFor({state:'visible'});
+     await p.locator('.head').evaluate(node=>node.scrollIntoView());
+     await savePreview('ranks-phone');
+   }
+ }
+ await p.setViewportSize({width:1280,height:860});await reset();
  for(const [k,n] of [['Supported',88],['Partial',13],['Index match',1]]){
    await pick('filter','current:'+k);await count(n);
    assert.ok((await p.locator('.record .badges').allTextContents()).every(x=>x===k));
  }
  await pick('filter','');await count(66463,4128);
- await pick('material','Teeth');await count(43428);await pick('material','');
+ await pick('material','Teeth');await count(43436,2153);await pick('material','');
  await pick('status','Proposed change');await count(5678,605);await reset();
 
  await p.click('#guide-open');assert.ok(await p.locator('#guide').isVisible());
  await checkWording('#guide');
  assert.match(await p.innerText('#guide'),/For 100, the main evidence was digitized publication text.*For 57, we reassessed/);
  await p.keyboard.press('Escape');assert.ok(await p.locator('#guide').isHidden());
- await p.click('.tabs [data-view="types"]');await count(336,332);
+ await reset();await p.click('.tabs [data-view="types"]');await count(336,332);
  const seen=new Set();
  for(let i=0;i<7;i++){
    if(i)await p.click('#navTop [data-go="1"]');
    await p.click('#expand');
    await checkWording('.record');
    const values=await p.locator('.record').evaluateAll(rows=>rows.map(r=>[r.id,r.open,
-    r.querySelector('.rowfoot:last-child .outlink:last-child')?.href,r.querySelector('.report .box:not(.specific) h3')?.textContent]));
+    r.querySelector('.rowfoot .outlink.globe:last-child')?.href,r.querySelector('.report .box:not(.specific) h3')?.textContent]));
    for(const [id,open,href,heading] of values){
      assert.match(id,/^CMVP-B0(09|10)-T\d{4}$/);assert.ok(open);assert.match(href,/^https:\/\//);
      assert.match(heading,/Holotype comparison/);seen.add(id);
@@ -103,11 +376,11 @@ try{
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),width+' px literature layout');
  }
  for(const [earlier,n,stats] of [['Index match',22,[21,1,0,0]],['Partial',33,[24,0,9,0]],['Still open',9,[6,0,3,0]]]){
-   await pick('earlier',earlier);await count(n);await p.click('#expand');
+   if(await p.inputValue('#outcome'))await pick('outcome','');if(await p.isVisible('#need')&&await p.inputValue('#need'))await pick('need','');await pick('earlier',earlier);await count(n);await p.click('#expand');
    // Two formerly open cases were partial by the next assessment.
    assert.equal(await p.locator('.record .earlier-report').count(),n+({22:21,33:56,9:14})[n]);
    assert.equal(await p.locator('.record .report h3:has-text("Literature review")').count(),n);
-   assert.equal(await p.locator('.rowfoot a[href^="#CMVP-1"]').count(),n);
+   assert.equal(await p.locator('.rowfoot a[href^="?record="]').count(),n);
    if(n===22)assert.equal(await p.locator('.follow-report:has(a[href^="https://doi.org/"])').count(),22);
    for(const [j,v] of ['Supported','Index match','Partial','Still open'].entries()){
      if(stats[j]){await pick('outcome',v);await count(stats[j])}
@@ -130,13 +403,13 @@ try{
    await pick('need',need);await count(n);
  }
  for(const [earlier,n,stats] of [['Index match',8,[7,1,0,0]],['Partial',28,[19,0,9,0]],['Still open',5,[2,0,3,0]]]){
-   await pick('earlier',earlier);await count(n);
+   if(await p.inputValue('#outcome'))await pick('outcome','');if(await p.isVisible('#need')&&await p.inputValue('#need'))await pick('need','');await pick('earlier',earlier);await count(n);
    assert.equal(await p.inputValue('#need'),'');
    for(const [j,v] of ['Supported','Index match','Partial','Still open'].entries()){
      if(stats[j]){await pick('outcome',v);await count(stats[j])}
    }
  }
- await pick('need','Assess proposal');await count(2);
+ await pick('outcome','');await pick('need','Assess proposal');await count(2);
  assert.deepEqual((await p.locator('.cat').allTextContents()).map(x=>x.replace('Holotype','').trim()),['CM 725 A','CM 9353']);
  await p.click('#guide-open');await p.click('#guide a[href="#sources"]');await count(28,27);
  await savePreview('sources');
@@ -151,7 +424,7 @@ try{
    await pick('need',need);await count(n);
  }
  for(const [earlier,n,stats] of [['Index match',7,[6,1,0,0]],['Partial',17,[8,0,9,0]],['Still open',4,[1,0,3,0]]]){
-   await pick('earlier',earlier);await count(n);
+   if(await p.inputValue('#outcome'))await pick('outcome','');if(await p.isVisible('#need')&&await p.inputValue('#need'))await pick('need','');await pick('earlier',earlier);await count(n);
    for(const [j,v] of ['Supported','Index match','Partial','Still open'].entries()){
      if(stats[j]){await pick('outcome',v);await count(stats[j])}
    }
@@ -164,7 +437,7 @@ try{
  assert.equal(await p.locator('.follow-report .compare a').count(),83);
  assert.equal(await p.locator('.follow-report ol a[href^="https://"]').count(),66);
  for(const [earlier,n,stats] of [['Index match',6,[5,1,0]],['Partial',15,[4,0,11]],['Still open',1,[0,0,1]]]){
-   await pick('earlier',earlier);await count(n);
+   if(await p.inputValue('#outcome'))await pick('outcome','');if(await p.isVisible('#need')&&await p.inputValue('#need'))await pick('need','');await pick('earlier',earlier);await count(n);
    for(const [j,v] of ['Supported','Index match','Partial'].entries()){
      if(stats[j]){await pick('outcome',v);await count(stats[j])}
    }
@@ -186,7 +459,7 @@ try{
  for(const id of ['CMVP-B011-F0082','CMVP-B012-F0082','CMVP-1271991841']){
    await p.goto(url+'#'+id);await p.waitForSelector('.record[open] .cat:has-text("71442")');
    assert.match(await p.innerText('.record[open] .follow-report'),/Supported/);
-   assert.equal(await p.locator('.record[open] .rowfoot a:first-of-type').getAttribute('href'),'#CMVP-1271991841');
+   assert.equal(await p.locator('.record[open] .rowfoot a:first-of-type').getAttribute('href'),'?record=71442');
  }
  await p.click('.record[open] .fold:has(.earlier-report) > summary');
  assert.match(await p.innerText('.earlier-report'),/Still open/);
@@ -203,7 +476,7 @@ try{
  assert.match(await p.innerText('.follow-report .compare'),/11801 A/);
  await p.click('#guide-open');await p.click('#guide a[href="#CMVP-1272002442"]');
  await p.waitForSelector('.record[open] .cat:has-text("84662")');assert.ok(await p.locator('#guide').isHidden());
- await p.click('.tabs [data-view="types"]');await count(336,332);
+ await reset();await p.click('.tabs [data-view="types"]');await count(336,332);
  await p.click('[data-view="new"]');await count(157,157);
  await p.click('[data-view="links"]');await count(10,9);
  await p.click('#expand');assert.equal(await p.locator('.report .box.specific:not(.follow-report) a[href^="#CMVP"]').count(),10);
@@ -226,7 +499,7 @@ try{
  for(const [v,n,g] of [['Needs review',28,27],['Agreement',71,70],['Partial match',47,47],['Discrepancy',33,33]]){
    await pick('filter',v);await count(n,g);
  }
- await pick('filter','none');await count(66127);
+ assert.ok(await (await optionFor('filter','none')).evaluate(el=>el.hidden&&el.disabled&&el.textContent.endsWith('(0)')));await reset();await pick('filter','none');await count(66127);
  await pick('filter','current:Index match');await count(1);
  await reset();await pick('type','yes');await count(336,332);
  await p.click('#more');
@@ -237,7 +510,7 @@ try{
  await reset();await p.click('#more');await pick('order','RODENTIA');await pick('family','CRICETIDAE');await pick('age','epoch|Pleistocene');await count(3487,137);
  await reset();await p.click('#more');await pick('rock','WHITE RIVER');await count(4781);
  await pick('rock','');await pick('formation','WIND RIVER');await count(9789);
- await pick('formation','');await pick('material','Teeth');await count(43428);
+ await pick('formation','');await pick('material','Teeth');await count(43436,2153);
  await pick('material','');await pick('status','Proposed change');await count(5678,605);
  await pick('status','');
  for(const [v,n] of [['screened',726],['nameset',753],['screenonly',64593],['exception',670],['individual',5084],['candidate',32],['cast',8],['age',95],['other',235],
@@ -256,18 +529,24 @@ try{
  await count(13763);
  await p.click('#unknown');await count(233);
  await p.click('#calendar');await count(66463);await p.click('#unknown');await count(10325);
- await pick('from',{label:'1960'});await pick('to',{label:'1969'});await count(11876,1132);
+ const yearKey=(id,y)=>p.locator('#'+id+' option').filter({hasText:new RegExp('^'+y+' ')}).getAttribute('value');
+ await pick('from',await yearKey('from',1960));await pick('to',await yearKey('to',1969));await count(11876,1132);
  await reset();
  await p.fill('#search','CM 1159');await count(2,2);await p.click('#expand');
- assert.deepEqual((await p.locator('.outlink').allTextContents()).map(v=>v.trim()).sort(),['','GBIF record']);
- assert.equal(await p.locator('.rowfoot .globe:last-child svg[viewBox="0 0 48 48"]').count(),1);
- assert.equal(await p.locator('.globe').getAttribute('aria-label'),'Open this specimen in the Paleo Atlas');
+ assert.deepEqual((await p.locator('.outlink').allTextContents()).map(v=>v.trim()).sort(),['','']);
+ assert.equal(await p.locator('.rowfoot .globe:last-child svg[viewBox="0 0 48 48"]').count(),2);
+ assert.equal(await p.locator('.globe').first().getAttribute('aria-label'),'Open this specimen in the Paleo Atlas');
+ assert.deepEqual(await p.locator('.rowfoot .globe').evaluateAll(aa=>aa.map(a=>a.href).sort()),[
+   'https://cmbirds.org/atlas/paleo?layer=paleontology-teeth&record=1159&gbif=1271929670',
+   'https://cmbirds.org/atlas/paleo?layer=paleontology-types&record=1159&gbif=1271968507']);
+ assert.equal(await p.locator('.record .review-links a').count(),1);
+ assert.equal(await p.locator('.record .review-links a').evaluate(a=>a.href),'https://cmbirds.org/research/vp/literature/?record=1159&gbif=1271968507');
  await p.fill('#search','CMVP-B009-T0053');await count(1,1);
  assert.ok(await p.locator('#CMVP-B009-T0053[open]').count());
  await p.click('.relatives');await count(3,1);
  await reset();await p.fill('#search','no_such_catalogue_entry');await count(0,0);
  await p.click('#emptyReset');await count(66463);
- await p.focus('#navTop select');await p.selectOption('#navTop select','1329');
+ await p.uncheck('#consolidate');await p.focus('#navTop select');await p.selectOption('#navTop select','1329');
  assert.equal(await p.locator('.record').count(),13);
  await p.goto(url+'#CMVP-B009-T0006');await count(1,1);
  assert.ok(await p.locator('#CMVP-B009-T0006[open]').count());
@@ -314,13 +593,14 @@ try{
  }
  await pick('filter','check:Cast source');await count(1,1);
  await p.click('#expand');assert.match(await p.innerText('.check-entry'),/CM 54093/);
- await pick('type','yes');await count(336,332);
+ assert.ok(await (await optionFor('type','yes')).evaluate(el=>el.hidden&&el.disabled&&el.textContent.endsWith('(0)')));await reset();await pick('type','yes');await count(336,332);await reset();
  await p.click('.tabs [data-view="otherchecks"]');await count(726);
  for(const [v,n] of [['Cast source',5],['Number conflict',9],['Identifier check',33],['Anatomy conflict',8],['Type series',8],['Name comparison',46],['Published qualifier',35],['Tooth position',3],['Inventory check',9],['Field number',2],['Type wording',5],['Juvenile material',58],['List comparison',505]]){
    await pick('filter','check:'+v);await count(n);await p.click('#expand');
    assert.equal(await p.locator('.check-entry').count(),Math.min(n,50));
    await checkWording('.check-entry');
  }
+ await pick('filter','');
  for(const [v,n] of [['priority',9],['conflicts',17],['names',84],['badwater',68],['series',8],['identifiers',33],['priorcases',55],['unmarked',66127]]){
    await p.click('#otherSets [data-view="'+v+'"]');await count(n);
  }
@@ -405,7 +685,9 @@ try{
  await pick('filter','recent:Possible cast source');await count(4,4);await p.click('#expand');
  for(const label of ['UW 12566','USNM 264303','Plate XIII, figure 1'])assert.ok((await p.innerText('#list')).includes(label));
  await savePreview('models');
- assert.equal(await p.locator('.skull-plate').count(),1);
+ assert.equal(await p.locator('.skull-plate').count(),2);
+ assert.equal(await p.locator('.cast-source .skull-plate').count(),1);
+ assert.equal(await p.locator('.test-study .skull-plate').count(),1);
  await p.goto(url+'#catalogue');await count(4,3);await p.click('#expand');await checkWording('.record');
  await p.goto(url+'#verdigre');await count(130,31);
  const ageCases=new Set();let siteComparisons=0;
@@ -454,7 +736,9 @@ try{
  for(const [key,sid]of [['urn:catalog:CM:VertPaleo:000408','CMVP-1271928986'],
       ['urn:catalog:CM:VP:408','CMVP-1271928986'],['urn:catalog:CM:VP:19678','CMVP-1271947536']]){
    await reset();await p.fill('#search',key);await count(1,1);
-   await p.waitForSelector('.record[open] .rowfoot a[href="#'+sid+'"]');
+   const cat=sid==='CMVP-1271928986'?'408':'19678';
+   await p.waitForSelector('.record[open] .rowfoot a[href="?record='+cat+'"]');
+   assert.match(await p.innerText('.record[open] .rowfoot'),new RegExp(sid));
    assert.equal(await p.locator('.record .catalogue-history').count(),1);
  }
  await reset();await p.fill('#search','USNM 264303');await count(1,1);
@@ -483,6 +767,7 @@ try{
  assert.equal(await p.locator('.detail-study').evaluateAll(a=>new Set(a.map(v=>v.dataset.detail)).size),50);
  await pick('filter','focus:Name proposal');await count(37,1);
  await pick('filter','focus:Anatomy conflict');await count(2,1);
+ await pick('filter','');
  for(const [k,n,g]of [['pronghorn',37,1],['skinneri',3,2],['procamelus',3,2],['beavers',2,1],['untraced',5,4]]){
    await p.click('#detailSets [data-view="'+k+'"]');await count(n,g);
    await p.click('#expand');assert.equal(await p.locator('.detail-study').count(),n);
@@ -524,11 +809,11 @@ try{
  assert.match(await p.locator('.test-study').innerText(),/Microtomarctus conferta/);
  assert.match(await p.locator('.test-study').innerText(),/on hold/);
  assert.equal(await p.locator('.focus-study').isVisible(),false);
- if(process.argv.includes('--preview'))await p.locator('.test-study').screenshot({path:'.work/B021/skull.png'});
+ if(process.argv.includes('--preview'))await p.locator('.test-study').screenshot({path:'.work/B026/skull.png'});
  await p.locator('.skull-plate summary').click();
  assert.deepEqual(await p.locator('.skull-plate figure img').evaluate(async i=>{await i.decode();return [i.naturalWidth,i.naturalHeight,i.src.startsWith('data:image/webp;base64,')]}),[1021,1616,true]);
  assert.match(await p.locator('.skull-plate figcaption').innerText(),/page 97, figure 17/);
- if(process.argv.includes('--preview'))await p.locator('.skull-plate').screenshot({path:'.work/B021/plate.png'});
+ if(process.argv.includes('--preview'))await p.locator('.skull-plate').screenshot({path:'.work/B026/plate.png'});
  await p.locator('.skull-plate summary').click();
  await p.locator('.test-study details:has(ol) summary').click();
  assert.equal(await p.locator('.test-study ol a[href$="#page=39"]').count(),1);
@@ -543,7 +828,7 @@ try{
  assert.match(await p.locator('.focus-study').innerText(),/Chapter 2 confirms/);
  assert.match(await p.locator('.focus-study').innerText(),/All six indexed/);
  await p.locator('.focus-study details summary').click();
- if(process.argv.includes('--preview'))await p.locator('.focus-study').screenshot({path:'.work/B021/camel.png'});
+ if(process.argv.includes('--preview'))await p.locator('.focus-study').screenshot({path:'.work/B026/camel.png'});
  await p.locator('.focus-study .compare a:has-text("19621")').click();
  await p.waitForSelector('[data-study="CMVP-ST-1271947477"]');
  await p.locator('.fold:has(> [data-study="CMVP-EF-1271947477"]) > summary').click();
@@ -557,7 +842,7 @@ try{
  await p.locator('.detail-study details:has(.public-check) summary').click();
  assert.match(await p.locator('.public-check').innerText(),/Eucastor Allen, 1877/);
  assert.match(await p.locator('.public-check').innerText(),/Eucastor Leidy, 1858/);
- if(process.argv.includes('--preview'))await p.locator('.public-check').screenshot({path:'.work/B021/authority.png'});
+ if(process.argv.includes('--preview'))await p.locator('.public-check').screenshot({path:'.work/B026/authority.png'});
  await p.locator('.detail-study').scrollIntoViewIfNeeded();
  await savePreview('beaver-detail');
  await p.locator('.detail-study .compare a:has-text("18877")').click();
@@ -569,9 +854,9 @@ try{
  await reset();await pick('filter','focus:Name proposal');await count(37,1);
  await reset();await p.fill('#search','PBDB 1030817');await count(3,2);
  await p.goto(url+'#pronghorn');await count(37,1);await p.fill('#search','CM 19657');await count(1,1);
- await p.locator('.record > summary').click();await p.waitForSelector('.record[open] .detail-study');
+ await p.waitForSelector('.record[open] .detail-study');
  assert.match(await p.locator('.detail-study .proposal').innerText(),/Cosoryx furcatus Leidy, 1869/);
- if(process.argv.includes('--preview'))await p.locator('.detail-study').screenshot({path:'.work/B021/pronghorn.png'});
+ if(process.argv.includes('--preview'))await p.locator('.detail-study').screenshot({path:'.work/B026/pronghorn.png'});
  const footer=p.locator('#about');
  const normalize=s=>s.trim().replace(/\s+/g,' ');
  assert.equal(normalize(await footer.locator('.independence').innerText()),'This is an unofficial, independently created and maintained website. It is not owned, operated, sponsored, or endorsed by Carnegie Museums of Pittsburgh or Carnegie Museum of Natural History (CMNH). The content presented here is independently maintained and does not represent official museum communications or institutional positions.');
@@ -589,28 +874,28 @@ try{
    const iconData=await p.locator('link[rel=icon]').getAttribute('href');
    const sheet=await browser.newPage({viewport:{width:264,height:146}});
    await sheet.setContent('<main style="display:flex;gap:16px;align-items:center">'+[128,48,32,16].map(w=>'<img width="'+w+'" src="'+iconData+'">').join('')+'</main>');
-   await sheet.screenshot({path:'.work/B021/icon.png'});await sheet.close();
+   await sheet.screenshot({path:'.work/B026/icon.png'});await sheet.close();
  }
  for(const width of [1280,1024,720,590,390,360,320]){
     await p.setViewportSize({width,height:844});
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&
        [...document.querySelectorAll('.tabs button')].every(b=>b.scrollWidth<=b.clientWidth+1)),width+' px page and navigation');
-    if([390,1280].includes(width)&&process.argv.includes('--preview'))await footer.screenshot({path:'.work/B021/footer'+width+'.png'});
+    if([390,1280].includes(width)&&process.argv.includes('--preview'))await footer.screenshot({path:'.work/B026/footer'+width+'.png'});
  }
  await p.goto(url+'#beavers');await count(2,1);await p.click('#expand');
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Phone detail');
- if(process.argv.includes('--preview'))await p.locator('.test-study').first().screenshot({path:'.work/B021/jaw-phone.png'});
+ if(process.argv.includes('--preview'))await p.locator('.test-study').first().screenshot({path:'.work/B026/jaw-phone.png'});
  await p.goto(url+'#evidencecheck');await count(10,7);await p.click('#expand');
  assert.equal(await p.locator('.focus-study table').count(),10);
  assert.equal(await p.locator('.test-study table').count(),10);
  await p.locator('.skull-plate summary').click();
  assert.ok(await p.locator('.skull-plate figure img').isVisible());
- if(process.argv.includes('--preview'))await p.locator('.skull-plate').screenshot({path:'.work/B021/plate-phone.png'});
+ if(process.argv.includes('--preview'))await p.locator('.skull-plate').screenshot({path:'.work/B026/plate-phone.png'});
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&
    [...document.querySelectorAll('.test-study table,.focus-study table')].every(t=>t.scrollWidth<=t.clientWidth+1)),'All ten on phone');
  await p.goto(url+'#unresolvednames');await count(753,148);await savePreview('names-phone');
  }
  await p.click('#guide-open');await p.click('#guide .close');
  assert.deepEqual(requests,[]);assert.deepEqual(errors,[]);
- console.log('Offline review verified. 10 specimen tests with 66 citations and 25 comparisons, 10 follow-ups with 65 sources and 28 comparisons, 50 detailed records, 265 specimen citations, 104 additional references, 50 paired GBIF comparisons, 109 comparisons, 336 comparisons, 102 follow-ups including 64 literature, 41 evidence, 28 source and 22 publication checks, 726 earlier checks, nine priority follow-ups, 753 unresolved records including 73 reassessments, 130 independent Verdigre age checks including 9 published numbers, footer, icon, 264 current citations, 222 related links, earlier and current results, age sets, filters, range controls, globe, guide and desktop/phone widths passed.');
+ console.log('Offline review verified. 7,374 comparisons, 38 Cainotherium commune records, dynamic facets, seven new evidence notes and 40 links. 784 family records, 66 groups, five individual specimen proposals including two new teeth, 10 conflict reviews, 51 citations, two illustrated cast leads, 6 cast comparisons, 35 citations, 3 rhinoceros records, 7 earlier checks with 43 citations, 605 group proposals across 5,678 records, all change filters and both sorts. 10 specimen tests with 66 citations and 25 comparisons, 10 follow-ups with 65 sources and 28 comparisons, 50 detailed records, 265 specimen citations, 104 additional references, 50 paired GBIF comparisons, 109 comparisons, 336 comparisons, 102 follow-ups including 64 literature, 41 evidence, 28 source and 22 publication checks, 726 earlier checks, nine priority follow-ups, 753 unresolved records including 73 reassessments, 130 independent Verdigre age checks including 9 published numbers, footer, icon, 264 current citations, 222 related links, earlier and current results, age sets, filters, range controls, globe, guide and desktop/phone widths passed.');
 }finally{await browser.close()}

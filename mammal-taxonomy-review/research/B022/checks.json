@@ -1,0 +1,95 @@
+{
+  "CMVP-1271946845": {
+    "cat": "18877",
+    "case": "beaver",
+    "material": "Two lower molars on a fragment",
+    "finding": "Korth lists a left jaw with the second and third molars. The catalogue gives a right jaw with the first and second. The three published measurements of the complete tooth row belong to CM 18876 and the two sides of FAM 64966. There is no measurement of the disputed molars under CM 18877.",
+    "follow": "Keep both descriptions. Leave side and tooth numbers undecided. A third upper molar socket described for the comparison skull cannot identify a lower tooth on this jaw.",
+    "need": "Photograph the numbered fragment from above, inside and outside. With the back edge intact, an empty third molar socket behind the pair would support the first and second molars. If that edge is broken, absence of a socket is inconclusive.",
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271946855",
+      "CMVP-1271947506"
+    ]
+  },
+  "CMVP-1271946855": {
+    "cat": "18878",
+    "case": "beaver",
+    "material": "Fourth lower premolar and first molar",
+    "finding": "Both accounts identify the last premolar and first molar. The printed premolar width of 4.54 mm is the largest of the five, and the incisor width is 3.61 mm. Including this row gives means of 4.23 and 3.81 mm. Omitting it gives 4.16 and 3.88 mm. This supports the reading of the table, but the row has no side label.",
+    "follow": "Keep the shared tooth positions. Leave the catalogue’s left side and Korth’s right side in conflict. Do not transfer this measurement to CM 18877.",
+    "need": "Check the number on the jaw. Measure the last premolar near its base (4.62 by 4.54 mm) and the incisor width if preserved. Establish side independently from the inside and outside surfaces with the front marked.",
+    "related": [
+      "CMVP-1271946595",
+      "CMVP-1271946845",
+      "CMVP-1271947506"
+    ]
+  },
+  "CMVP-1271940558": {
+    "cat": "11748",
+    "case": "frick",
+    "material": "Skull cast labelled Amphicyon confertus",
+    "finding": "AMNH 18253 remains a plausible model. It is a skull published under the same species epithet, but no number on the Carnegie record connects them. A search of 27 issues of Carnegie Magazine for 1927–29 found eight mentions of Childs Frick and no matching cast reference. The April 1928 entry describes a $100 membership gift. Matthew describes a smooth midline on top of the skull and only a faint ridge at the back. These are additional features to check if the snout was restored.",
+    "follow": "Keep the model unconfirmed and hold the earlier family proposal. Preserve Amphicyon confertus, the Canidae field and the Amphicyonidae classification. Do not assign the type number or the revised name of the AMNH skull to this cast.",
+    "need": "First check the underside and the 1928 gift or mould ledger for a link to AMNH 18253. Then compare the broken front of the snout, missing cheek arches and sockets before P3 with figure 17. Match the break edges in all three views and check for repairs.",
+    "related": [
+      "CMVP-1271940552",
+      "CMVP-1271940555",
+      "CMVP-1271940532",
+      "CMVP-1271940566",
+      "CMVP-1271937625"
+    ]
+  },
+  "CMVP-1271956762": {
+    "cat": "29216",
+    "case": "flats",
+    "material": "Toothless jaw from Flats, Colorado",
+    "finding": "CM 21245 is the only one of 932 Eumys entries explicitly described as toothless. In contrast, all three Eumys records at Flats list the first through third lower molars. A comparison with the Wyoming jaw could test the shape of surviving bone, but it cannot validate the reading of ELIMYS.",
+    "follow": "Retain Cricetidae and the exact ELIMYS entry. Keep Eumys as a spelling lead only. Do not add a genus from another locality.",
+    "need": "Check the Sutton slip first. If the front of the jaw survives, compare the opening on its outer face with the first molar socket. Record the depth of the jaw and where the ascending part begins. Compare directly with CM 21245, allowing for damage.",
+    "related": [
+      "CMVP-1271956784",
+      "CMVP-1271956786",
+      "CMVP-1271956807",
+      "CMVP-1271949273"
+    ]
+  },
+  "CMVP-1271973671": {
+    "cat": "46622",
+    "case": "coon",
+    "material": "Cast of a left upper molar",
+    "finding": "The side agrees with the Florida upper jaw UF 243697. The Carnegie record lists a left upper molar of unspecified position, with no associated premolar or jaw. It cannot be matched to that illustrated pair by side alone.",
+    "follow": "Keep “ursanus” exactly as recorded. Leave both the original specimen and the molar number open. Treat the published upper jaw as a comparison only.",
+    "need": "Seek a mould number and check for an attached premolar or a cut surface. If this is the first upper molar, photograph the small inner cusp and the groove or ridge next to it as shown in figure 1. Do not use those characters for the second molar.",
+    "related": [
+      "CMVP-1271973704"
+    ]
+  },
+  "CMVP-1271973704": {
+    "cat": "46623",
+    "case": "coon",
+    "material": "Right premolar and molar recorded as cast material",
+    "finding": "The right premolar and molar do not reproduce the left upper pair as described. UF 312851 is just one tooth. UF 243837 includes additional teeth in a lower jaw. None of these three Florida descriptions is an exact match to the recorded right pair.",
+    "follow": "Keep the right side. Neither jaw nor tooth numbers are established. Keep this cast separate from CM 46622 and withhold any species substitution.",
+    "need": "Check for a shared base and matching contact surfaces. Determine upper or lower before comparing the last premolar and first molar. For an upper pair compare the inner basin of the premolar with figure 1. For a lower tooth use figure 2.",
+    "related": [
+      "CMVP-1271973671"
+    ]
+  },
+  "CMVP-1271974661": {
+    "cat": "47626",
+    "case": "lagny",
+    "material": "Jaw recorded as “JAW WITH 2 _ M/#”",
+    "finding": "The “2” in the preparation describes a count of molars. It gives neither the number of lobes on a tooth nor a secure tooth position. The underscore remains unexplained. No image or record of the crown outline connects 70-3 to a family.",
+    "follow": "Preserve 70-3, the full preparation and the question marks in the classification. A three-lobed tooth alone would not justify confirming Camelidae or replacing it with Cervidae.",
+    "need": "Match the field code to the original label. Photograph the chewing surface and both faces with a scale. Check whether the back edge of the last crown is intact, then record lobe count, enamel folds and crown dimensions for each tooth.",
+    "related": [
+      "CMVP-1271974634",
+      "CMVP-1271974524",
+      "CMVP-1271974610",
+      "CMVP-1271974642",
+      "CMVP-1271974692",
+      "CMVP-1271974674"
+    ]
+  }
+}

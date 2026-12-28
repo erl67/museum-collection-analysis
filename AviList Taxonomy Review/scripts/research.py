@@ -7,10 +7,12 @@ import csv
 import re
 from collections import Counter
 from catalogue import ROOT, clean
-from names import short
+from names import short,proposed_levels
 from evidence import url
 from subspecies import Subspecies
 from skins import SkinReview
+from largest import Largest
+from priority import Priority
 
 RULES = ROOT/'scripts/research.tsv'
 RESEARCH = ROOT/'research'
@@ -265,6 +267,8 @@ class Research:
         self.keys=set()
         self.follow=Subspecies(ck,ev)
         self.skins=SkinReview(ck,ev)
+        self.largest=Largest(ck,ev)
+        self.priority=Priority(ck,ev)
         with RULES.open(encoding='utf-8-sig',newline='') as f:
             self.rules={}
             for rule in csv.DictReader(f,delimiter='\t'):
@@ -347,6 +351,8 @@ class Research:
                 counts['researchBasis'][evidence]+=1
         scope=self.follow.apply(g,r,layer,scope,counts)
         scope=self.skins.apply(g,r,layer,scope,counts)
+        scope=self.largest.apply(g,r,scope,counts)
+        scope=self.priority.apply(g,r,scope,counts)
         if scope=='Pending' and g['status']=='Review' and MIXED not in g['flags']:
             counts['pendingReview'][label]+=1
         counts['secondPass'][scope]+=1
@@ -369,7 +375,7 @@ class Research:
                 'Subspecies evidence','Locality','Collected','Previous identifications','AviList range','Alternative description links',
                 'Initial hold reason','Recheck basis','Associated catalogue number',
                 'Recheck continent','Recheck accession','Recheck other numbers',
-                'Recheck hold reason','Latest basis','Evidence needed','Verbatim elevation','Catalogue field notes','Age comments','Reproductive condition','Disposition','T number','Catalogue remarks'])
+                'Recheck hold reason','Latest basis','Evidence needed','Verbatim elevation','Catalogue field notes','Age comments','Reproductive condition','Disposition','T number','Catalogue remarks','79 basis','79 hold reason','79 evidence needed','61 basis','Georeference remarks','61 hold reason','61 evidence needed','49 basis','49 hold reason','49 evidence needed','39 basis','39 hold reason','39 evidence needed','35 basis','35 hold reason','35 evidence needed','29 basis','29 hold reason','29 evidence needed','27 basis','Earlier Lake County proposal','Earlier Lake County reasoning','Proposed change levels'])
             for cat,label,before,old,scope,g,typ,country,state,place,date,prior_id in sorted(self.rows,key=lambda x:(x[1]!='Skins',x[1],x[5]['n'],x[0])):
                 t=g['t']
                 decisions=[self.ev.proposals[i] for i,_ in g['dec']]
@@ -382,6 +388,9 @@ class Research:
                     typ,desc[cat][1] if cat in desc else '','https://cmbirds.org/ornis/?'+cat,
                     *g.get('refinement',['Pending',old,g['skinPass'],''] if 'skinPass' in g else [scope,t,g['why'],'']),place,date,prior_id,self.ck.av[t][13] if t else '',alt_links,
                     g.get('initialHold',''),g.get('skinBasis',''),self.ev.notes.get(cat,[''])[0],*g.get('skinSource',['']*3),
-                    g.get('deepHold',''),g.get('deepBasis',''),g.get('need',''),*g.get('deepSource',['']*7)]))
+                    g.get('deepHold',''),g.get('round27Basis') or g.get('round29Basis',g.get('round35Basis',g.get('round39Basis',g.get('round49Basis',g.get('round61Basis',g.get('deepBasis','')))))),g.get('need',''),*g.get('deepSource',['']*7),
+                    g.get('deepBasis',''),g.get('round61Hold',''),g.get('priorNeed',''),g.get('round61Basis',''),g.get('locationNote',''),g.get('round49Hold',''),g.get('need61',''),g.get('round49Basis',''),g.get('round39Hold',''),g.get('need49',''),g.get('round39Basis',''),g.get('round35Hold',''),g.get('need39',''),g.get('round35Basis',''),g.get('round29Hold',''),g.get('need35',''),g.get('round29Basis',''),g.get('round27Hold',''),g.get('need29',''),g.get('round27Basis',''),*g.get('lakePrior',['','']),' | '.join(proposed_levels(g,self.ck.av))]))
         self.follow.write(RESEARCH/'records.csv')
         self.skins.write(RESEARCH/'records.csv')
+        self.largest.write(RESEARCH/'records.csv')
+        self.priority.write(RESEARCH/'records.csv',safe)

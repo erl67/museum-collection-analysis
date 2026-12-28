@@ -9,9 +9,14 @@ from pathlib import Path
 import re
 import sqlite3
 import tempfile
+import sys
 from contextlib import closing
 
 from research_b009 import DB, HERE, ROOT, digest, display, require
+
+sys.path.insert(0, str(ROOT.parent / 'review-style'))
+from review_layout import taxonomy
+import atlas_links
 
 TEMPLATE = Path(__file__).with_suffix('.html')
 OUT = ROOT / 'review' / 'index.html'
@@ -104,6 +109,7 @@ def make_data(db,ev):
     require(db.execute('select count(*) '+SOURCE+' where '+' or '.join(
         'r.'+k+' is not r.'+k.replace('earliest','latest').replace('Lowest','Highest') for k in GEO)).fetchone()[0]==0,
         'Age ranges in new data need explicit handling')
+    links = atlas_links.destinations()
     pool={'':0}
     known=set()
     tally=collections.Counter()
@@ -124,7 +130,8 @@ def make_data(db,ev):
             notes=individual[sid]
             require(notes.get('op',group['opinion'])==group['opinion'] and
                     all(opinions[op]['gid']==r['gid'] for op in notes.get('limited',[])),'Individual linkage')
-        # Preserve exact URLs including all GBIF fallbacks and shared catalogue numbers.
+        # Refresh only the reader fields. The evidence snapshot retains the intake URLs.
+        r['layer'],r['url']=links[sid,r['cat']]
         age=r['epoch'] or r['period'] or r['era']
         lo,hi=INTERVALS_BY_NAME[age] if age else (-1,-1)
         conflict=int(bool(r['stage']) and STAGES[r['stage']]!=age)
@@ -317,6 +324,69 @@ def generate(evidence=EVIDENCE):
     stamp.extend([digest(detail.OUT),digest(focused.OUT),digest(evidence_notes.OUT)])
     data['tests']=evidence_notes.by_specimen()
     data['testTables']=test_tables(evidence_notes)
+    import research_b022 as latest
+    import change_levels as rank
+    stamp.append(digest(latest.OUT))
+    data['investigations']=latest.by_specimen()
+    require(set(data['investigations'])=={k for k,x in data['tests'].items() if x['case']!='camel'},'Evidence subset')
+    for k,x in data['investigations'].items():
+        old=data['tests'][k]
+        require((x['prior'],x['gid'],x['op'],x['result'],x['decision'],x['scope'])==
+             (old['id'],old['gid'],old['op'],old['result'],'Pending','Evidence note only') and
+             set(x['related'])<=known.keys(),k)
+    import research_b024 as family
+    stamp.append(digest(family.OUT))
+    study=data['familyStudy']=family.reader()
+    selected_groups={g['id'] for g in data['groups'] if g['status'] in ('Unresolved','Needs review')
+        and g['family'] and (data['opinions'][g['opinion']].get('name') or '').casefold()==g['family'].casefold()}
+    require(study['groups'].keys()==selected_groups and len(selected_groups)==66 and
+        sum(g['n'] for g in study['groups'].values())==784,
+        'Family review scope')
+    with family.readonly(family.OUT) as con:
+        reviewed=list(con.execute('select * from review'))
+        require(len(reviewed)==784 and all(r['gid']==data['groups'][known[r['sid']][1]]['id']
+          and r['cat']==known[r['sid']][2] and r['decision']=='Pending' and
+          (not r['prior'] or r['prior'] in data['individual'][r['sid']]['limited'])for r in reviewed),
+          'Individual family checks')
+        require(con.execute("select count(*) from group_checks where decision='Pending'").fetchone()[0]==66,'Group decisions')
+    import research_b025 as reassessment
+    stamp.append(digest(reassessment.OUT))
+    conflicts=data['conflictReview']=reassessment.reader()
+    require(conflicts.keys()=={sid for sid,x in study['records'].items() if x['result']in
+            ('Conflicting evidence','Cast lead')},'Conflict review scope')
+    with reassessment.readonly(reassessment.OUT) as con:
+        require(all(x['gid']==data['groups'][known[x['sid']][1]]['id'] and x['cat']==known[x['sid']][2]
+             and x['decision']=='Pending' and x['previous']=='FS-'+x['sid'][5:] for x in con.execute('select * from findings')),
+             'Conflict check keys')
+        require(dict(con.execute('select * from inputs'))==reassessment.manifest(),'Stale conflict review')
+    import research_b026 as traces
+    stamp.append(digest(traces.OUT))
+    data['traceReview']=traces.reader()
+    with traces.readonly(traces.OUT) as con:
+        require(dict(con.execute('select * from inputs'))==traces.manifest(),'Stale tooth and cast evidence')
+        require(all(x['gid']==data['groups'][known[x['sid']][1]]['id'] and x['cat']==known[x['sid']][2]
+                    and x['decision']=='Pending' and (x['sid'] in conflicts and x['previous']=='CR-'+x['sid'][5:]
+                    or x['result']=='Type citation' and x['previous']==data['cases'][x['sid']]['id'])
+                    for x in con.execute('select * from findings')),'Tooth and cast keys')
+    import research_b023 as casts
+    stamp.extend([digest(casts.OUT),digest(casts.PLATE)])
+    data['castSources']=casts.by_specimen()
+    data['leidyPlate']=base64.b64encode(casts.PLATE.read_bytes()).decode('ascii')
+    data['castComparisons']=casts.load('comparisons')
+    previous={**data['further'],**data['reinvestigated'],**data['investigations']}
+    require(data['castSources'].keys()=={k for k,x in previous.items()if x['result']=='Possible cast source'},
+            'Check every possible cast source')
+    for k,x in data['castSources'].items():
+        old=previous[k]
+        require((x['prior'],x['op'],x['gid'],x['decision'],x['scope'])==
+            (old['id'],old['op'],old['gid'],'Pending',casts.SCOPE)and set(x['related'])<=known.keys(),k)
+    data['changes']=latest.by_group()
+    data['changeLevels']=rank.LEVELS
+    with latest.readonly(latest.DB)as source:
+        records,index=rank.index(source)
+    require(index==data['changes'] and index.keys()=={g['id']for g in data['groups']if g['status']=='Proposed change'},'Rank coverage')
+    data['changeCounts']=rank.counts(records,index)
+
     from extract_b021 import PLATE
     require(digest(PLATE)=='aae52cacc7ff134de2c1cecf6d148a3bf88a7e0290935d430aa68f3f0243f6a3','Published skull plate')
     stamp.append(digest(PLATE))
@@ -359,7 +429,7 @@ def generate(evidence=EVIDENCE):
             and set(x['related'])<=known.keys() and all(v[1].startswith('https://')for v in x['refs']),k)
     template=TEMPLATE.read_text(encoding='utf-8')
     require(template.count('%PAYLOAD%')==1 and MARKER in template,'Review template')
-    return template.replace('%RELEASE%',','.join(stamp)).replace('%PAYLOAD%',encoded(data)).encode('utf-8')
+    return taxonomy(template, 'mammals').replace('%RELEASE%',','.join(stamp)).replace('%PAYLOAD%',encoded(data)).encode('utf-8')
 
 
 def test_tables(batch):
@@ -462,10 +532,19 @@ def verify(path=OUT):
            r.earliestAgeOrLowestStage,r."group",r.formation,r.member,r.bed,r.verbatimLocality,r.preparations,
            r.recordedBy,r.verbatimEventDate,r.fieldNumber,r.identifiedBy,r.identificationRemarks,r.occurrenceRemarks,
            s.scope_note,s.atlas_layer,s.catalogue_url,r.eventDate,r.dateIdentified """+SOURCE)}
+    links = atlas_links.destinations()
+    restored = set()
     for r in rows:
         sid,gi,cat,typ,year=r[:5]
         raw=(data['groups'][gi]['id'],cat,text[typ],str(year or ''),*(text[v] for v in r[5:23]),r[23],text[r[24]],text[r[25]])
-        require(src.pop(sid)==raw,'Source data mismatch '+sid)
+        source=src.pop(sid)
+        dest=links[sid,cat]
+        require((*source[:21],*dest,*source[23:])==raw,'Source data mismatch '+sid)
+        if not source[21]:
+            restored.add((sid,cat))
+        else:
+            require(source[21]==dest[0] and source[22]==dest[1].split('&gbif=')[0], 'Atlas route changed '+sid)
+        counts['occurrence_links']+=int('&gbif=' in dest[1])
         counts['records']+=1
         counts['holotypes']+=int(bool(typ))
         case=data['cases'].get(sid)
@@ -480,6 +559,23 @@ def verify(path=OUT):
         b.row_factory=sqlite3.Row
         ps=latest.load_ages(latest.raw(b))
     require(all(data['timeLabels'][v]==ps[r[0]] for r,v in zip(rows,data['publisher'],strict=True)),'Age text')
+    study=data['familyStudy']
+    counts['family_records']=sum(g['n']for g in study['groups'].values())
+    counts['family_proposals']=sum(bool(s.get('proposed'))for s in study['records'].values())
+    require((counts['family_records'],counts['family_proposals'],len(study['records']))==(784,3,71),'Family findings')
+    traces=data['traceReview']
+    counts['teeth_and_casts']=dict(collections.Counter(x['result'] for x in traces.values()))
+    require(counts['teeth_and_casts']=={'Molar position':1,'Catalogue number':1,'Jaw position':2,'Jaw cast':1,'Skull cast':1,'Type citation':1}
+            and sum(len(x['refs']) for x in traces.values())==40,'Teeth and casts')
+    changes=data['conflictReview']
+    counts['conflict_review']=dict(collections.Counter(x['result']for x in changes.values()))
+    require(counts['conflict_review']=={'Name proposal':2,'Cast lead':2,'Number check':1,'Tooth position':2,'Published referral':3}
+          and sum(bool(x.get('plate'))for x in changes.values())==2,'Conflict review results')
+    combined={**study['records'],**changes}
+    require({k:x['proposed'] for k,x in changes.items() if x.get('proposed')}==
+            {'CMVP-1271956566':'Walshina mcgrewi','CMVP-1271944429':'Walshina shifrae'},'Restricted name proposals')
+    counts['current_specimen_proposals']=sum(bool(x.get('proposed'))for x in combined.values())
+    require(counts['current_specimen_proposals']==5,'Specimen proposals')
     counts['b011']=len(data['followups'])
     counts['b012']=len(data['updates'])
     require(counts['b012']==64 and sum(len(x['refs']) for x in data['updates'].values())==167,'Literature citations')
@@ -522,6 +618,19 @@ def verify(path=OUT):
     counts['focused']=dict(collections.Counter(x['level']for x in data['focused'].values()))
     require(counts['focused']=={'Camel teeth':3,'Beaver jaws':2,'Catalogue only':5}and
             sum(len(x['refs'])for x in data['focused'].values())==65,'Specimen follow-up')
+    casts=list(data['castSources'].values())
+    counts['cast_sources']=dict(collections.Counter(x['result']for x in casts))
+    require(counts['cast_sources']=={'Strong lead':4,'Possible lead':2}and len({x['gid']for x in casts})==5 and
+            sum(len(x['refs'])for x in casts)==35 and sum(map(len,data['castComparisons'].values()))==19,
+            'Cast evidence')
+    family_only=[g for g in data['groups']if g['status']in ('Needs review','Unresolved') and g['family'] and
+                 (data['opinions'][g['opinion']].get('name') or '').casefold()==g['family'].casefold()]
+    require(len(family_only)==66 and sum(g['n']for g in family_only)==784 and
+            all(g['id']not in data['changes'] for g in family_only),'Family names in unresolved groups')
+    counts['individual_evidence_notes']=len(data['investigations'])
+    counts['changes_by_level']=data['changeCounts']
+    require(len(data['investigations'])==7 and sum(len(x['refs'])for x in data['investigations'].values())==43 and
+            sum(g['n']for g in data['groups'] if g['id']in data['changes'])==5678,'New evidence or group counts')
     counts['specimen_tests']=dict(collections.Counter(x['result'] for x in data['tests'].values()))
     require(counts['specimen_tests']=={'Regional comparison':3,'Anatomy conflict':2,'Possible cast source':1,
             'Genus unresolved':1,'Cast untraced':2,'Notation unresolved':1} and
@@ -534,7 +643,7 @@ def verify(path=OUT):
     require(counts['matched_since']=={'2016 · v4.0':199,'2022 · v4.1':4},'Catalogue history')
     require(not data['verdigre'].keys()&data['ages'].keys(),'Age series overlap')
     require(counts['unmarked_checks']==1479,'Double counted priority records')
-    require(not src and counts['b011']==102 and counts['holotypes']==336 and counts['fallbacks']==18 and counts['b009']==179 and
+    require(not src and counts['b011']==102 and counts['holotypes']==336 and counts['fallbacks']==0 and restored==atlas_links.restored() and len(restored)==18 and counts['occurrence_links']==19 and counts['b009']==179 and
             counts['b010']==157 and len(data['ages'])==330 and len(data['companions'])==10,'Incomplete specimen coverage')
     print(dict(counts),hashlib.sha256(saved).hexdigest())
 

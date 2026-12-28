@@ -1,15 +1,20 @@
 """Build one read-only, offline HTML file. No network, credentials or hosting steps."""
-import base64,gzip,json,re
+import base64,gzip,json,re,sys
 from collections import Counter,defaultdict
 from urllib.parse import unquote
 from catalogue import ROOT,ATLAS,SITE,WORK,ORNIS,clean,digest,load,man,obj,ornis,projects
-from names import Checklist,binom,short
+from names import Checklist,binom,short,proposed_levels
 from descriptions import descriptions
 from evidence import Evidence,url
 from reconcile import review,CHECKS,RANGES
 from research import Research,RULES
 from subspecies import SUBSPECIES
-from skins import SKINS, REVISIT, DEEP
+from largest import LARGEST
+from priority import PRIORITY
+from skins import SKINS, REVISIT, DEEP, ROUND61, ROUND49, ROUND39, ROUND35, ROUND29, ROUND27, LAKE
+
+sys.path.insert(0, str(ROOT.parent/'review-style'))
+from review_layout import taxonomy
 
 HERE=ROOT/'scripts'
 OUT=ROOT/'review/index.html'
@@ -58,6 +63,7 @@ def collect():
     counts=defaultdict(Counter)
     prior=ev.prior
     groups=[]
+    ranks=[]
     rows=[]
     ids=set()
     pool={'':0}
@@ -65,6 +71,8 @@ def collect():
     known={}
     bytype={}
     details={}
+    date_notes={}
+    default_records=0
     used=set()
     audit=Counter()
     reassessed=set()
@@ -88,6 +96,7 @@ def collect():
         gi=known.setdefault(key,len(groups))
         if gi==len(groups):
             groups.append(g)
+            ranks.append(proposed_levels(g,ck.av))
             used.update([g['n'],g['t'],*g['also'],*(n for d,n in g['dec'])])
         g=groups[gi]
         status=g['status']
@@ -116,8 +125,16 @@ def collect():
             counts['preparations'][secondary]+=1
             counts['byPreparation'][secondary+' · '+status]+=1
         counts['flags'].update(g['flags'])
+        counts['changeLevels'].update(ranks[gi])
         y=int(r['year'] or 0)
-        assert y==0 or 1842<=y<=2022 or cat=='S2067' and y==1560
+        if g['n'] in {'Unknown','No specimen'}:
+            counts['hiddenByDefault'][g['n']]+=1
+        else:default_records+=1
+        if cat=='S2067':
+            assert y==1560 and r['OtherCatalogNumbers']=='CM Anthropology 36-AL-16'
+            date_notes[cat]='ORNIS records 1560 for this radius from McKees Rocks Village Site (CM Anthropology 36-AL-16). The collection date is unknown.'
+            y=0
+        assert y==0 or 1842<=y<=2022
         t=clean(r['typeStatus'])
         tag=short(t).strip(';')
         if t:
@@ -125,7 +142,7 @@ def collect():
             if tag=='Possible':tag='Possible paratype'
             bytype[cat]=t
             counts['typeEntries'][tag]+=1
-        if t or cat=='E841' or g.get('refinement') or g.get('skinPass') or (g.get('research') and ('Hybrid or intergrade' in g['flags'] or cat in {'P171603','P171604','P171605','A6515','P123768','P123769','P123770','P123771'})):
+        if t or cat=='E841' or g.get('priority') or g.get('large') or g.get('refinement') or g.get('skinPass') or (g.get('research') and ('Hybrid or intergrade' in g['flags'] or cat in {'P171603','P171604','P171605','A6515','P123768','P123769','P123770','P123771'})):
             details[cat]=[clean(r['occurrenceRemarks']),clean(r['RelatedCatalogedItems'])]
         if g['t']:counts['coverage']['withAviListEntry']+=1
         if g['n'] in ck.av:counts['coverage']['recordedStringInChecklist']+=1
@@ -174,10 +191,10 @@ def collect():
     assert all(all(code and url(link) for code,link in v['codes']+v['related']) for v in proposals.values())
     rows.sort(key=lambda row:(re.match('[A-Z]+',row[0])[0],int(re.search(r'\d+',row[0])[0])))
     (WORK/'name-audit.txt').write_text('\n'.join(f'{count}\t'+'\t'.join(s) for s,count in Counter(samples).most_common()),encoding='utf8')
-    stats=dict(researchSHA256=digest(RULES),subspeciesSHA256=digest(SUBSPECIES),skinsSHA256=digest(SKINS),revisitSHA256=digest(REVISIT),deepSHA256=digest(DEEP),ornisSnapshot=man['snapshot'],ornisWorkbook=man['source'],ornisSHA256=man['inputs']['workbook'],
+    stats=dict(prioritySHA256=digest(PRIORITY),largestSHA256=digest(LARGEST),researchSHA256=digest(RULES),subspeciesSHA256=digest(SUBSPECIES),skinsSHA256=digest(SKINS),revisitSHA256=digest(REVISIT),deepSHA256=digest(DEEP),round61SHA256=digest(ROUND61),round49SHA256=digest(ROUND49),round39SHA256=digest(ROUND39),round35SHA256=digest(ROUND35),round29SHA256=digest(ROUND29),round27SHA256=digest(ROUND27),lakeSHA256=digest(LAKE),ornisSnapshot=man['snapshot'],ornisWorkbook=man['source'],ornisSHA256=man['inputs']['workbook'],
         releaseManifest=digest(ORNIS/'catalogue.json'),aviListSHA256=digest(WORK/'AviList.xlsx'),
         aliasesSHA256=digest(ATLAS/'reference/avilist-aliases.json'),records=len(rows),
-        earlierUniqueRecords=len(ev.original),names=len({g['n'] for g in groups}),decisions=len(proposals),discussions=len({u for p in proposals.values() for code,u in p['codes']+p['related'] if 'github.com' in u}),
+        defaultRecords=default_records,earlierUniqueRecords=len(ev.original),names=len({g['n'] for g in groups}),decisions=len(proposals),discussions=len({u for p in proposals.values() for code,u in p['codes']+p['related'] if 'github.com' in u}),
         publications=len(refs),linkedPublications=sum(bool(v[2]) for v in refs.values()),
         earlier=ev.books,reassessments=audit,reassessedRecords=len(reassessed),**counts)
     print(pack({k:stats[k] for k in ['records','names','status','methods','flags','coverage','discussions','decisions','publications','linkedPublications','holotypeSources','reassessments']}),flush=True)
@@ -185,19 +202,9 @@ def collect():
     sheetlinks={k:sorted(cat for cat,items in ev.original.items() if any(book==k for book,_ in items)) for k in ('Eggs','Fluids','Types')}
     assert len(sheetlinks['Types'])==534 and 'E841' in sheetlinks['Eggs'] and 'E841' in sheetlinks['Types']
     assert set(sheetlinks['Types'])=={r[0] for r in rows if r[3]==pool['Types']}|{'E841'}
-    return dict(ornisTypes=series,rows=rows,strings=list(pool),groups=groups,taxa=taxa,notes=notes['byRecord'],cards=notes['cards'],
+    return dict(dateNotes=date_notes,ornisTypes=series,rows=rows,strings=list(pool),groups=groups,ranks=ranks,taxa=taxa,notes=notes['byRecord'],cards=notes['cards'],
                 labels=LABELS,otherLayers=other_layers,types=desc,individual=details,typeNotes=ev.notes,decisions=proposals,
                 pubs=refs,stats=stats,sheets=sheetlinks,reassessed=sorted(reassessed))
-
-def footer():
-    base='https://cmbirds.org/'
-    src=(SITE/'research/index.html').read_text(encoding='utf8')
-    part=re.search(r'<footer id="about">.*?</footer>',src,re.S)[0]
-    assert DISCLAIMER in part and 'id="licensing-link"' in part
-    icon=base64.b64encode((SITE/'assets/bird-projects.svg').read_bytes()).decode()
-    part=part.replace('href="../','href="'+base).replace('../assets/bird-projects.svg','data:image/svg+xml;base64,'+icon)
-    script=(SITE/'assets/contact.js').read_text(encoding='utf8')
-    return part+'\n<script>\n'+script+'\n</script>'
 
 def build(cache=False):
     store=WORK/'data.json'
@@ -207,10 +214,13 @@ def build(cache=False):
         data=collect()
         store.write_text(pack(data),encoding='utf8')
     payload=base64.b64encode(gzip.compress(store.read_bytes(),compresslevel=6,mtime=0)).decode()
-    icon=base64.b64encode((ROOT/'flamingo.svg').read_bytes()).decode()
+    dodo=(ROOT/'favicon-options/dodo-mount.svg').read_bytes()
+    # The current website importer checks this legacy filename against the favicon.
+    (ROOT/'flamingo.svg').write_bytes(dodo)
+    icon=base64.b64encode(dodo).decode()
     src=(HERE/'review.html').read_text(encoding='utf8').replace('%ICON%','data:image/svg+xml;base64,'+icon)
-    html=src.replace('%FOOTER%',footer()).replace('%STYLE%',(HERE/'review.css').read_text(encoding='utf8')).replace(
-        '%SCRIPT%',(HERE/'review.js').read_text(encoding='utf8')).replace('%PAYLOAD%',payload)
+    html=taxonomy(src, 'avilist').replace('%SCRIPT%', (HERE/'review.js').read_text(encoding='utf8'))
+    html=html.replace('%PAYLOAD%',payload)
     assert html.count(DISCLAIMER)==1 and len(payload)>1_000_000 and payload in html
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(html,encoding='utf8',newline='\n')

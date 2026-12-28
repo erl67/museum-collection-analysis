@@ -1,0 +1,139 @@
+# Shared review layout
+
+Each project builds one complete HTML file. The CSS, icons, contact behavior,
+review controls and catalogue or study register travel inside that file. The
+Webpage project serves a prepared copy with site navigation, analytics and
+search metadata. It has no runtime dependency on this folder.
+
+## Where to edit
+
+| Source | Purpose |
+| --- | --- |
+| [base.css](base.css) | Shared colors, type, widths, margins, masthead, buttons, keyboard focus, summary and footer |
+| [header.html](header.html) and [footer.html](footer.html) | Collection, title, project icon, guide button, summary, contact, licensing and independence notice |
+| [review_layout.py](review_layout.py) | Header text, embedded components and the two builder functions |
+| [review_matches.py](review_matches.py) | Match the partner's prepared records and flag pages needing a refresh |
+| [specimen-links.js](specimen-links.js) | Catalogue number lookup, shared numbers, browser history and shareable URLs |
+| [taxonomy-links.js](taxonomy-links.js) and [literature-links.js](literature-links.js) | Expanded records and specimen evidence dialogs |
+| [taxonomy.css](taxonomy.css) | Review tabs, date controls, catalogue filters, expandable records and dialogs |
+| [literature.css](literature.css) | Publication years, attribution, study lists, evidence tables and dialogs |
+| [avilist.css](avilist.css), [mammals.css](mammals.css), [birds.css](birds.css) and [paleo.css](paleo.css) | Details particular to one collection, such as the source index and geologic time controls |
+
+The taxonomy builders call `taxonomy(template, project)` after inserting the
+embedded favicon. Keep the original tab markup between `%HEADER%` and
+`%ENDHEADER%` in each template. The builder fills `%STYLE%` and `%FOOTER%`.
+The old AviList `scripts/review.css` retains only the historical footer excerpt
+used by the archived bird literature builder.
+
+The two literature builders call `literature(html, project)` once on their
+original reader shell, before final validation. The function moves the existing
+live counters to the header, keeps each citation and edition statement, and
+opens the reader's own methods text from **Review guide**. The register stays
+inside the existing `script#data` element. Update the date range in the header
+together with the register, chart and directory labels when coverage changes.
+
+## Linking to a specimen
+
+Append `?record=` and the catalogue number to the reader path on either
+`https://cmbirds.org/` or `https://ericlaslo.com/birds/`. Keep the bird
+catalogue letter. Opening a row or a **Review** link updates the address bar.
+Copy that address to share the selection.
+
+| Reader | Example after publication |
+| --- | --- |
+| Mammal taxonomy | `research/vp/mammals/?record=37` |
+| Bird taxonomy | `research/avilist/?record=S11606` |
+| Bird literature | `research/literature/?record=S11606` |
+| Paleo literature | `research/vp/literature/?record=37` |
+
+Short forms such as `?37`, `?CM37`, `?CM%2037` and `?S11606` work too.
+When several records share a number, the reader asks which one to open.
+For links from the Atlas, use the full bird catalogue number or supply the
+matching VP occurrence key, e.g. `?record=1159&gbif=1271968507`. A conflicting
+number and occurrence key must never select a different specimen.
+An outside record from the Paleo literature review can carry its own `id`.
+In either literature review, **Compare** adds the work identifier so the
+link reopens the same evidence. Existing study and section links still work.
+
+In the literature readers, use `specimenNav.link(key, atlasURL)` for the
+catalogue number and its small ↗. The number opens the specimen review.
+The arrow opens Atlas and is omitted when there is no matching record.
+Place the external collection links on the specimen itself. Use
+`specimenNav.share('study', query)` at the end of a study and the equivalent
+with `'comparison'` for paired evidence. The specimen dialog already includes
+its own copy button. Shared URLs retain record disambiguation and work IDs.
+The offline copy targets cmbirds.org. Test both the clipboard and the
+manual selection shown when browser clipboard access is unavailable.
+
+Keep the two required JavaScript sources in each project's archived build
+inputs. The finished reader embeds them, so they stay out of the website
+file list. The browser test uses local copies, intercepts both public paths
+and blocks analytics. From this directory, with Playwright and Edge available,
+run `node check-links.cjs "path/to/Carnegie_Paleo_Audit_2005-2026.html"`.
+The optional next argument selects one reader, e.g. `mammals`.
+
+## Links between reviews
+
+Place one small text link at the bottom of an expanded taxonomy record or
+a literature specimen or comparison dialog. Open the other reader on the
+same specimen in a new tab. Omit the whole row when there is no match.
+
+* A **Literature review** link requires specimen evidence. Use the full bird
+  number in `links[].catalog` or the VP occurrence in `papers[].evidence`
+  with its catalogue number from the VP register. A download, a lead or a
+  taxon name alone never qualifies. Of the two CM 1159s, only the occurrence
+  documented in the literature gets a link.
+* A **Taxonomy review** link requires an exact record in the taxonomy reader.
+  Keep bird prefixes and suffixes. Require both GBIF occurrence and catalogue
+  number for a fossil. Exclude outside specimens and fossils missing from
+  the mammal reader.
+
+The ordinary build reads the partner's last prepared HTML in the sibling
+`ericlaslo-website/dist` tree and embeds the matching information in the new
+page. The reader makes no background request for another register. Keep
+`review_matches.py` beside `review_layout.py` in build archives. For a
+reproducible archive, save `review_matches.declaration(html)` from that
+completed page as `<project>-partner.js` beside those modules **inside the
+archive only**. Active builders must always read the current prepared data.
+
+After substantial changes, the following optional check from the analysis
+checkout shows which pages need fresh links. It only reads local files.
+
+```powershell
+python -B review-style/review_matches.py
+```
+
+For each flagged page, ask its own chat to “Refresh the specimen links from
+the latest prepared companion and stage your own reader.” A change that
+leaves membership unchanged needs no companion rebuild. The individual
+page check below also reports a stale companion after preparation. Keep
+this work out of the Webpage publish command.
+
+## Checks for the originating chat
+
+Follow [the project instructions](../AGENTS.md) for the individual preparation
+command and route. Work on the current approved source. Leave archived releases
+and private research untouched. When changing the design alone, compare the
+embedded register against the last completed release. Preserve the page's
+record links, coordinates policy, citations, attribution and review controls.
+
+Test the standalone file offline. Check keyboard navigation, the guide, date
+range, filters, detail views and downloads. Check the website copy under both
+the domain root and `/birds/`, including narrow screens. For a new project,
+draw a distinct icon in the style of Dippy and use it on all of its cards too.
+
+After preparing an individual page, the following read-only check compares it
+with its local website copy. Supply one of `avilist`, `mammals`, `birds` or
+`paleo` and the completed standalone HTML. For example, from the analysis
+checkout, the bird literature chat can run
+
+```powershell
+python -B review-style/check_review.py birds "Carnegie-Birds-Audit/deliverables/Carnegie_Birds_Audit_2005-2026.html"
+```
+
+The check reads the embedded styles, icon, data, links and web-only selection.
+For bird literature it also checks the study sitemap and allows the documented
+website host change for ORNIS and Atlas links. Keep the individual project's
+own validation and browser checks. For a shared design change, coordinate with
+each affected chat so it rebuilds, verifies and stages its own version.
+The owner runs the publication command from Webpage.

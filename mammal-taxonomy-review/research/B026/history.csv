@@ -1,0 +1,13 @@
+﻿sid,version,published,sha256,occurrences,source_number,source_id,credit,name,year,preparation,other_numbers,field_number,remarks,associated_references,previous_identifications,record_number,relation
+CMVP-1271931748,4.0,2016-07-26,fb2fa4ef0480f06ba548fa5f20e0584d70e60c47e0f45d69ac897bcb2698ef70,79254,003000,urn:catalog:CM:VertPaleo:003000,AMNH,Diceratherium trugnianum,1913,"2 L M/#, 2 INCISORS, 2 CANINES | Cast",,,,,,,sameAs
+CMVP-1271931742,4.0,2016-07-26,fb2fa4ef0480f06ba548fa5f20e0584d70e60c47e0f45d69ac897bcb2698ef70,79254,003001,urn:catalog:CM:VertPaleo:003001,W K GREGORY,Diceratherium gregorii,1913,SKULL | Cast,,,,,,,sameAs
+CMVP-1271931748,4.1,2022-12-22,274eee9aa495e5141234aa6e3f4cdc5a00b4f61a9c8c79b94d5955c0566564c4,84309,3000,urn:catalog:CM:VP:3000,AMNH,Diceratherium trugnianum,1913,,,,,,,,sameAs
+CMVP-1271931742,4.1,2022-12-22,274eee9aa495e5141234aa6e3f4cdc5a00b4f61a9c8c79b94d5955c0566564c4,84309,3001,urn:catalog:CM:VP:3001,W K GREGORY,Diceratherium gregorii,1913,,,,,,,,sameAs
+CMVP-1271931748,4.2,2022-12-23,e3abca6a31185c8961521be1095fb7d7e902bf0f3950d6e9dba9cb167ea0ae3b,84309,3000,urn:catalog:CM:VP:3000,AMNH,Diceratherium trugnianum,1913,,,,,,,,sameAs
+CMVP-1271931742,4.2,2022-12-23,e3abca6a31185c8961521be1095fb7d7e902bf0f3950d6e9dba9cb167ea0ae3b,84309,3001,urn:catalog:CM:VP:3001,W K GREGORY,Diceratherium gregorii,1913,,,,,,,,sameAs
+CMVP-1271931748,4.3,2023-09-07,528bf574602d2ce2cc4e1eaf806885ca7303e1fb12b4219c886135ae044938b5,84309,3000,urn:catalog:CM:VP:3000,AMNH,Diceratherium trugnianum,1913,"2 L M/#, 2 INCISORS, 2 CANINES | cast: YES",,,,,,,sameAs
+CMVP-1271931742,4.3,2023-09-07,528bf574602d2ce2cc4e1eaf806885ca7303e1fb12b4219c886135ae044938b5,84309,3001,urn:catalog:CM:VP:3001,W K GREGORY,Diceratherium gregorii,1913,SKULL | cast: YES,,,,,,,sameAs
+CMVP-1271931748,4.4,2023-12-08,b097688058e01e15a134ec7d9d97a9cba6839e46fae53dd3dd701f694fbd23a8,84309,3000,urn:catalog:CM:VP:3000,AMNH,Diceratherium trugnianum,1913,"2 L M/#, 2 INCISORS, 2 CANINES | cast: YES",,,,,,,sameAs
+CMVP-1271931742,4.4,2023-12-08,b097688058e01e15a134ec7d9d97a9cba6839e46fae53dd3dd701f694fbd23a8,84309,3001,urn:catalog:CM:VP:3001,W K GREGORY,Diceratherium gregorii,1913,SKULL | cast: YES,,,,,,,sameAs
+CMVP-1271931748,4.5,2024-09-25,308d15ae7fb79c08c31859131b13d67779f36a955da3bb1a5eb8970317ce0ec5,84309,3000,urn:catalog:CM:VP:3000,AMNH,Diceratherium trugnianum,1913,"2 L M/#, 2 INCISORS, 2 CANINES | cast: YES",,,,,,,sameAs
+CMVP-1271931742,4.5,2024-09-25,308d15ae7fb79c08c31859131b13d67779f36a955da3bb1a5eb8970317ce0ec5,84309,3001,urn:catalog:CM:VP:3001,W K GREGORY,Diceratherium gregorii,1913,SKULL | cast: YES,,,,,,,sameAs

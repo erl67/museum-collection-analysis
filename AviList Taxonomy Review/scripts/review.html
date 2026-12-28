@@ -11,16 +11,8 @@
 <style>%STYLE%</style>
 </head>
 <body>
-<header class="mast"><div class="wrap">
- <div class="top">
-  <div><div class="brand">Carnegie Museum of Natural History &nbsp;·&nbsp; Birds</div>
-   <h1><img alt="" class="flamingo" src="%ICON%">Bird specimen review</h1>
-   <p class="subtitle">ORNIS catalogue <span>compared with</span> <a href="https://www.avilist.org/checklist/v2026/">AviList v2026</a> · <button id="openIndex" aria-haspopup="dialog" aria-controls="library" disabled>Source index</button></p>
-  </div>
-  <button id="guide-open" aria-haspopup="dialog" aria-controls="guide"><span class="qmark" aria-hidden="true">?</span>Review guide</button>
- </div>
- <nav class="tabs" id="tabs" aria-label="Review sets"></nav>
-</div></header>
+%HEADER%<nav class="tabs" id="tabs" aria-label="Review sets"></nav>
+%ENDHEADER%
 <main class="wrap">
  <p id="loading" role="status">Opening the collection…</p>
  <noscript>Enable JavaScript to read the embedded catalogue.</noscript>
@@ -56,7 +48,7 @@
   <label>Preparation<select id="prep"></select></label>
   <label>Name review<select id="status"></select></label>
   <label>Type status<select id="type"></select></label>
-  <label>Change or issue<select id="change"></select></label>
+  <label>Proposed change or issue<select id="change"></select></label>
   <label>Evidence &amp; links<select id="link"></select></label>
  </div>
  <div class="extras" id="extra" hidden>
@@ -65,20 +57,24 @@
   <label>AviList family<select id="avfamily"></select></label>
   <label>Country<select id="country"></select></label>
   <label>Comparison method<select id="method"></select></label>
+  <label>Catalogue entries<select id="visibility"></select></label>
   <label>Sort records<select id="sort"></select></label>
  </div>
- <div id="typeNote" class="research-note" hidden>The <a href="#prep=types">534 Atlas Types</a> include 520 holotypes, 13 syntypes and one associated clutch. <a href="#record=E841">E841</a> belongs to both Eggs and Types. The holotype is <a href="#record=P57348">P57348</a>. <a href="#set=ornis-types">ORNIS Types</a> covers 755 records across six type designations.</div>
+ <div id="typeNote" class="research-note" hidden>The <a href="#prep=types">534 Atlas Types</a> include 520 holotypes, 13 syntypes and one associated clutch. <a href="?record=E841">E841</a> belongs to both Eggs and Types. The holotype is <a href="?record=P57348">P57348</a>. <a href="#set=ornis-types">ORNIS Types</a> covers 755 records across six type designations.</div>
  <div id="context" hidden></div>
  <div class="nav" id="results">
+  <label class="consolidate" title="Show one row for records with the same identification, comparison and evidence">
+   <input type="checkbox" id="consolidate" checked aria-controls="records"> Consolidate records
+  </label>
   <output id="count" aria-live="polite" aria-atomic="true"></output>
   <button id="expand" class="textbtn">Expand page</button>
   <button id="export" class="textbtn">Download CSV</button>
   <div class="pager" id="navTop"></div>
  </div>
  <div class="head" aria-label="Sort records">
-  <button data-sort="cat">Catalogue</button><button data-sort="old">ORNIS name</button>
+  <button data-sort="cat" title="Sort by catalogue number">Catalogue</button><button data-sort="old">ORNIS name</button>
   <button data-sort="new">AviList comparison</button><button data-sort="prep">Preparation</button>
-  <button data-sort="year">Year</button><button data-sort="status">Review</button>
+  <button data-sort="year">Year</button><button data-sort="status">Review</button><button data-sort="change">Change</button>
  </div>
  <section id="records" aria-label="Bird catalogue records"></section>
  <div id="empty" hidden><p>No records match these filters.</p><button class="light" id="clearEmpty">Show all records</button></div>
@@ -97,7 +93,10 @@
 <dialog id="guide" aria-labelledby="guide-title">
  <div class="dialog-head"><h2 id="guide-title">Review guide</h2><button class="close" aria-label="Close review guide" autofocus>×</button></div>
  <div class="info">
-  <p>This review compares the names on Carnegie Museum of Natural History bird records with the 20 October 2026 extended release of AviList. Each row represents one ORNIS catalogue number. A clutch can contain several eggs.</p>
+  <p>This review compares the names on Carnegie Museum of Natural History bird records with the 20 October 2026 extended release of AviList. Each record represents one ORNIS catalogue number. A clutch can contain several eggs.</p>
+  <h3>Consolidated records</h3>
+  <p>By default, one row brings together records that share the same ORNIS identification, AviList comparison, review outcome, explanation and sources. Expand a row to read the evidence once. Select a catalogue number to see that specimen’s labels, links and review history. In a long list, use <b>Find a number</b> to locate a specimen. <b>Copy all numbers</b> copies the whole group, one catalogue number per line.</p>
+  <p>Filters and years apply to individual records before grouping. Totals and CSV downloads count each record once. Sorting places a group at its first matching record in that order. Clear <b>Consolidate records</b> above the results for one row per catalogue number.</p>
   <h3>Reading the comparison</h3>
   <dl>
    <dt>Match</dt><dd>The recorded name, separate name fields, order and family agree with the checklist. A matching name alone cannot confirm an identification.</dd>
@@ -105,24 +104,30 @@
    <dt>Review</dt><dd>Check the identification, range, type history or conflicting fields. A displayed candidate is provisional. A hybrid or intergrade may have several components.</dd>
    <dt>Unresolved</dt><dd>The identification is too broad or the available evidence does not establish a placement.</dd>
    <dt>Outside scope</dt><dd>The checklist has no entry for the elephant bird in this catalogue.</dd>
-   <dt>No specimen</dt><dd>ORNIS retains these numbers as placeholders. They remain visible for completeness.</dd>
+   <dt>No specimen</dt><dd>ORNIS retains these numbers as placeholders. The review hides them and records named exactly “Unknown” by default. Choose <b>More filters → Catalogue entries</b> to include all entries or see either group on its own. Choose <b>Include all entries</b> to reproduce the full catalogue and original review totals. The download follows that choice. A direct catalogue link can still open a hidden entry.</dd>
   </dl>
+  <p><b>Proposed change</b> lists each rank that would change in the full ORNIS name or its separate fields. Species means the species epithet differs, including a spelling or gender correction. Subspecies includes adding or removing a third name. A genus transfer alone counts only as Genus. One update can appear under several ranks. The common name appears below the AviList scientific name. The highlighted lines show only the proposed changes. For example, “New species: <i>crepitans</i>” on P165502 leaves the genus, family and subspecies unchanged. “Set” or “Clear” refers to a separate ORNIS field when the corresponding part of the scientific name already agrees. The Change column and downloaded CSV list the same ranks. Choose a rank in the dropdown to filter, or click Change to sort. Issues include provisional comparisons.</p>
   <h3>Follow-up research</h3>
+  <p id="prioritySummary"></p>
+  <p id="largeSummary"></p>
+  <p>Under <b>Evidence &amp; links</b>, choose <b>Largest groups and related records</b> to see the full set. Narrow it to the ten largest groups, new placements, the evidence used or the records still open. A population proposal uses locality, date or breeding evidence. It does not confirm an individual bird’s identity. Each record retains its earlier comparison and the group’s original size.</p>
   <p id="researchSummary"></p>
-  <p>Under Evidence &amp; links, select the original queue, resolved records, species-only results or records held for further checks. Species-only results retain the recorded wording and stay in Review. A source can concern a broader group. The explanation states which finding supports the comparison.</p>
-  <p><b>Skin follow-up</b> covers 465 skins. <b>Review of 141 skins</b> and <b>Review of 79 skins</b> show the two later rounds. Each round has a separate placements filter. <b>Series or locality</b> uses specimen, expedition or geographic evidence. <b>Recorded name only</b> follows the existing identification. Choose <b>Skins held for evidence</b> for the current open cases, or narrow them by the evidence needed. A candidate on a held record is provisional. Expand the earlier reviews in a record to see why it was held.</p>
+  <p>Under Evidence &amp; links, select the original queue, resolved records, species-only results or records held for further checks. The earlier species-only results cover the subspecies review. These records retain the original wording and stay in Review. A source can concern a broader group. The explanation states which finding supports the comparison.</p>
+  <p><b>Skin follow-up</b> covers 465 skins. <b>Review of 141 skins</b>, <b>Review of 79 skins</b>, <b>Review of 61 skins</b>, <b>Review of 49 skins</b>, <b>Review of 39 skins</b>, <b>Review of 35 skins</b>, <b>Review of 29 skins</b> and <b>Review of 27 skins</b> show the later rounds. Rounds with new placements have a separate placements filter. <b>Lake County scrub-jays</b> brings together two new proposals, two revisions and three earlier proposals supported by Pitelka’s specimen list. All seven remain conditional. <b>39 · species only</b> shows two plovers still in Review. <b>Series or locality</b> uses specimen, expedition or geographic evidence. <b>Recorded name only</b> carries forward a catalogue determination without confirming the individual bird’s identity. This includes two Almirante manakins from a hybrid zone. Choose <b>Skins held for evidence</b> for the current open cases, or narrow them by the evidence needed. A candidate on a held record is provisional. Expand the earlier reviews in a record to see why it was held.</p>
   <p><b>Pending review excluding hybrids and intergrades</b> shows records in Review still awaiting a first follow-up. Choose a preparation to narrow the set. The separate Unresolved records and previously examined cases are excluded.</p>
+  <p>In <b>Review of 27 skins</b>, <b>27 · subspecies open</b> shows two Hermit Thrushes and two Kentish Plovers supported at species rank. <b>27 · species open</b> shows 23 birds that still need a species identification. All 27 remain in Review. To look for labels or transfer papers, choose one of the three disposition filters for this round. A blank disposition in ORNIS leaves the bird’s current whereabouts unconfirmed.</p>
   <p>Use <b>Subspecies review</b> for the original 698 skins. Select <b>Subspecies proposed</b>, <b>Subspecies still open</b> or <b>No subspecies in AviList</b> to see each result separately. Select <b>Related records checked</b> for associated types and other material. Expand a record to see the previous comparison.</p>
   <p><b>Published population</b> connects a named population with a published description or specimen series. Only some papers mention the individual skin. <b>Earlier determination</b> uses an older identification in ORNIS. <b>Range and name</b> uses the historical name together with the documented distribution. Every proposal assumes the original specimen identification can be trusted unless the note says otherwise.</p>
   <h3>Finding records</h3>
   <p>Enter a complete catalogue number for one record. Otherwise search scientific or English names, earlier determinations, localities, collectors, field numbers, proposal numbers or study authors. Search terms can span fields. Expand a row to compare the record and its sources.</p>
-  <p>Each menu counts records that meet all your other filters, search terms and dates. Its first option clears just that filter. Options with no matches disappear unless selected. Choosing an outcome or Holotypes keeps your other filters. All records resets everything. The count above the records follows every filter. Preparation follows the nine Atlas layers. The separate type filter uses the full ORNIS type field. A topotype indicates a locality association.</p>
+  <p>Opening a record updates the address bar. Use <b>Copy record link</b> to share that specimen. A link such as <code>?record=P4</code> includes the catalogue prefix. A number such as <code>?37</code> can match several preparations. Choose the intended record before sharing.</p>
+  <p>Each menu counts records that meet all your other filters, search terms and dates. Its first option clears just that filter. Options with no matches disappear unless selected. Choosing an outcome or Holotypes keeps your other filters. All records restores the default view of named records. The count above the records follows every filter. Preparation follows the nine Atlas layers. The separate type filter uses the full ORNIS type field. A topotype indicates a locality association.</p>
   <p>Choose <b>Original Types worksheet</b> for all 534 catalogue numbers. The same 534 records appear under Preparation → Types. They include 520 holotypes, 13 syntypes and E841, eggs from the holotype P57348. ORNIS assigns no type status to the eggs. E841 appears under Eggs and Types and counts once in the collection total. The 40 syntypes in the full catalogue include 27 outside the Atlas Types group.</p>
   <p><b>ORNIS Types</b> includes 520 holotypes, 132 paratypes, 40 syntypes, 36 paratopotypes, 25 paralectotypes and 2 lectotypes. <b>Any type entry</b> includes other notations such as topotypes.</p>
   <p>Under Change or issue, <b>Type series reviewed</b> shows placements tied to a type name and corroborating locality or publication. <b>Type conflict</b> retains cases where the original series and current evidence still disagree.</p>
   <p>Under Evidence &amp; links, Earlier worksheets shows records from the three original audits. Reassessed outcomes shows records whose current result differs from at least one earlier worksheet. Source disagreement under Change or issue shows cases where the earlier sheet and ORNIS use different scientific names.</p>
   <h3>Collection dates</h3>
-  <p>Drag either handle, select years or choose a histogram bar. Bars count dated records within the other filters. The first position represents the single year 1560 as recorded for S2067. The scale resumes in 1840. All time includes undated material. Use Undated to see it separately.</p>
+  <p>Drag either handle, select years or choose a histogram bar. Bars count dated records within the other filters. Each step represents a year with records under the other filters. An active date range keeps its endpoints when the other filters change. S2067 is a bone from an archaeological site. Its recorded year of 1560 is preserved in a note because the collection date is unknown. All time includes undated material. Use Undated to see it separately.</p>
   <h3>Evidence and limits</h3>
   <p>Open the Source index to search the full text of decision summaries and citations or find a holotype by its original name. Choose a result to start a fresh selection of related catalogue records.</p>
   <p>AviList is the only checklist used for accepted names. The review compares complete names, genus and epithets, family, order, original combinations and selected range conflicts. Earlier worksheets and Atlas cross-references supply leads. A shared epithet, locality or old synonym alone cannot establish identity.</p>

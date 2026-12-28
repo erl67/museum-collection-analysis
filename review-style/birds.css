@@ -1,0 +1,6 @@
+.typeLinks{margin:16px 0;padding:12px 16px;background:#edf3ed;border-left:3px solid #166b60}.typeLinks h3{margin:0 0 8px}.typeLinks>div+div{border-top:1px solid #c4d4ce;margin-top:10px;padding-top:10px}.typeLinks button{margin-top:3px}
+body.active #examples .detail{display:flex;flex-wrap:wrap;gap:4px 16px}
+#examples .detail a{display:inline-flex;align-items:center;min-height:24px;white-space:nowrap;font-weight:600}
+#earlyGuide .grid{margin:12px 0 0}.quick{flex-wrap:wrap}#earlyGuide a.action:not(.onlyjs){display:inline}
+@media(max-width:650px){.quick button{flex:1 0 21%;font-size:12px}}
+@media(max-width:365px){.quick button{flex-basis:42%}}

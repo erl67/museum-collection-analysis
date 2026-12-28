@@ -1,0 +1,38 @@
+﻿sid,position,object,first_value,second_value
+CMVP-1271944429,0,Tooth and size in mm,1978 upper row,2018 upper row
+CMVP-1271944429,1,CM 15799 · 1.20 × 1.90,Second,First
+CMVP-1271944429,2,CM 15797 · 1.30 × 2.00,Second · figure 2a,"First · figure 5.1, mirrored"
+CMVP-1271944429,3,CM 15798 · length 1.40,First,Second
+CMVP-1271944429,4,CM 15103 · 1.40 × 2.00,First,Second · figure 5.4
+CMVP-1271965971,0,Catalogue numbers,In the study,Catalogue comparison
+CMVP-1271965971,1,38660–38673,11 M. korthi and 3 A. vexilliames,14 of 14 agree by name
+CMVP-1271965971,2,38674,A. vexilliames · figure 7C,Metanoiamys · right milk tooth
+CMVP-1271965971,3,38675,No matching entry in the lists,Metanoiamys · right milk tooth
+CMVP-1271965971,4,38647,No entry under this number,Now A. vexilliames · right milk tooth
+CMVP-4455687151,0,Published position,Catalogue comparison,Result
+CMVP-4455687151,1,Upper · 31 listed,30 upper,"Set aside CM 91652, also listed elsewhere"
+CMVP-4455687151,2,Lower · 13 marked right,13 coded upper,Includes CM 91674 and 91677
+CMVP-4455687151,3,Lower · 10 marked left,"8 lower, 1 upper, 1 unclear","CM 91702 upper, CM 91651 unclear"
+CMVP-4455687151,4,Lower · 6 without a side,All six coded lower,Includes the figured CM 51746
+CMVP-4455687151,5,Large form · 3 points,Length about 1.48–1.63 mm,Width about 1.50–1.55 mm
+CMVP-4455687134,0,Published position,Catalogue comparison,Result
+CMVP-4455687134,1,Upper · 31 listed,30 upper,"Set aside CM 91652, also listed elsewhere"
+CMVP-4455687134,2,Lower · 13 marked right,13 coded upper,Includes CM 91674 and 91677
+CMVP-4455687134,3,Lower · 10 marked left,"8 lower, 1 upper, 1 unclear","CM 91702 upper, CM 91651 unclear"
+CMVP-4455687134,4,Lower · 6 without a side,All six coded lower,Includes the figured CM 51746
+CMVP-4455687134,5,Large form · 3 points,Length about 1.48–1.63 mm,Width about 1.50–1.55 mm
+CMVP-1271931748,0,Evidence,What it connects,What remains missing
+CMVP-1271931748,1,Accession 4985,"Agostini · American Museum, Yale, Princeton",No individual numbers
+CMVP-1271931748,2,CM 2993–2995,Yale credits · compare 4941 and 4964,No automatic assignment by sequence
+CMVP-1271931748,3,CM 2999–3001,"American Museum, American Museum, Gregory",No transfer list
+CMVP-1271931748,4,CM 3000 · 2016–2024,AMNH · 1913,No numbered link to 7333
+CMVP-1271931742,0,Evidence,What it connects,What remains missing
+CMVP-1271931742,1,Accession 4985,"Agostini · American Museum, Yale, Princeton",No individual numbers
+CMVP-1271931742,2,CM 2993–2995,Yale credits · compare 4941 and 4964,No automatic assignment by sequence
+CMVP-1271931742,3,CM 2999–3001,"American Museum, American Museum, Gregory",No transfer list
+CMVP-1271931742,4,CM 3001 · 2016–2024,W. K. Gregory · 1913,No numbered link to 12933
+CMVP-1271940756,0,Question,Source,Finding
+CMVP-1271940756,1,Which specimen?,Description and figures 4–6,CM 12005 · right lower jaw
+CMVP-1271940756,2,Which measurements?,Table 2 · printed CM 9951,Lower teeth · number in doubt
+CMVP-1271940756,3,What is CM 9951?,Figure 7 and table 3,Left upper molar · different place
+CMVP-1271940756,4,Which family?,Catalogue → proposed,Ischyromyidae → Eutypomyidae

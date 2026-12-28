@@ -1,0 +1,55 @@
+# Which fossil was copied?
+
+**27 December 2026 UTC** · [Six casts](../../review/index.html#castmodels) · [Workbook](../../outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B023.xlsx) · [Evidence database](CMVP-B023-evidence.sqlite) · [Validation](../../validation_B023.json)
+
+**No source is confirmed.** Four leads have a distinctive tooth pattern or a close match with the collecting records. Two skulls have broader matches that fit multiple specimens. These labels describe the usefulness of a lead. They are not probabilities. A direct transfer entry, an attributable mould or a sufficiently distinctive match between the cast and the original could resolve a case.
+
+## Four strong leads
+
+- [CM 12438](../../review/index.html#CMVP-1271940956) · [UCMP 63025](https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63025&one=T) carries the historical name, locality and right lower tooth sequence, including the last tooth if it is m2. The cross-reference to **MNHN MP12** is documented for Berkeley. Of the six comparable Berkeley entries, [63026](https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63026&one=T) is left, [63028](https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63028&one=T) lists only two molars and three omit the part. The [French inventory](https://asnat.fr/Dossier%20geologie/vertebres_castrais/vertebres-castrais-lautrec.php) describes a similar lower row without a side. Check the 1963 exchange list and the marking on the plaster before assigning any original.
+- [CM 12439](../../review/index.html#CMVP-1271940960) · The [reproduced drawing of the La Millette skull](https://asnat.fr/Dossier%20geologie/vertebres_castrais/vertebres-castres-images/Campichii-Millette.jpg) shows six positions above and five below in the underside view. One position in the longer row is shaded. Assuming the drawing was not reversed, the left row is longer, as in the Carnegie entry. This helps explain the discrepancy with the equal rows described in print. The inventory identifies **N.P. 10**. Berkeley’s [63022](https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63022&one=T) lists **MNHN MP10** without an element. Keep the prefixes separate. [63023](https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63023&one=T) and [63027](https://ucmpdb.berkeley.edu/cgi/ucmp_query2?spec_id=V63027&one=T) also have blank element fields. The two Carnegie casts belong to the same name group but may have different originals.
+- [CM 42929](../../review/index.html#CMVP-1271970378) · [Friscia & Rasmussen](https://static1.squarespace.com/static/60051be42f57da1e2e70c2a3/t/60825a88e117a10a938a2b1b/1619155595425/Friscia%26Rasmussen2010.pdf#page=2) describe one lower m2 from the Wiggins Formation and [table 3](https://static1.squarespace.com/static/60051be42f57da1e2e70c2a3/t/60825a88e117a10a938a2b1b/1619155595425/Friscia%26Rasmussen2010.pdf#page=4) gives **UW 12566** as 12.4 × 9.4 mm. The only *Miocyon* in the [35 Wiggins occurrences examined](https://paleobiodb.org/data1.2/occs/list.json?strat=Wiggins%20Fm&cc=US&show=full&vocab=pbdb) is [176308](https://paleobiodb.org/data1.2/occs/single.json?id=176308&show=full,ref&vocab=pbdb) from UW V-77026. Its [identification history](https://paleobiodb.org/data1.2/occs/list.json?coll_id=16642&show=full&vocab=pbdb&idtype=all) represents one occurrence, not three. The initial database entry and the 2010 paper differ over the older name. Both the occurrence and the measurement trace back to that paper. Neither proves the left side or supplies an exchange number. CM 42930 shares the site. CM 42931 is from V-79004.
+- [CM 34968](../../review/index.html#CMVP-1271962466) · [The acknowledgments](https://nmgs.nmt.edu/publications/guidebooks/downloads/37/37_p0257_p0260.pdf#page=6) connect Anne Walton to the collecting and preparation by Repenning and May. [Morgan, Sealey & Lucas](https://www.researchgate.net/publication/283079332_PLIOCENE_AND_EARLY_PLEISTOCENE_BLANCAN_VERTEBRATES_FROM_THE_PALOMAS_FORMATION_IN_THE_VICINITY_OF_ELEPHANT_BUTTE_LAKE_AND_CABALLO_LAKE_SIERRA_COUNTY_SOUTHWESTERN_NEW_MEXICO) date that work to the early 1980s and describe an upper jaw with all three molars. This fits the Carnegie date and people. Compare the cast with [USNM 264303 in figure 1](https://nmgs.nmt.edu/publications/guidebooks/downloads/37/37_p0257_p0260.pdf#page=4). The [subsequent genus comparison](https://palaeo-electronica.org/2011_3/11_may/11_may.pdf#page=37) does not establish the identity of the cast. Neither the tooth row nor a USNM number is listed at Carnegie.
+
+## Two possible leads
+
+- [CM 25747](../../review/index.html#CMVP-1271953350) · [ANSP 10656](https://www.gbif.org/occurrence/4977525185) can be linked to [Leidy’s description](https://archive.org/download/extinctmammalian00leiduoft/extinctmammalian00leiduoft.pdf#page=141) and the [plate key](https://archive.org/download/extinctmammalian00leiduoft/extinctmammalian00leiduoft.pdf#page=465) by the type name, collector, locality, anatomy and 1866 expedition. The catalogue’s reference field prints 1969, while the type remarks and the book identify 1869. [Plate XIII](https://archive.org/download/extinctmammalian00leiduoft/extinctmammalian00leiduoft.pdf#page=503) shows the **left** side. The cast includes a **right** jaw. Check the skull and jaw separately. [YPM VPPU 011255](https://www.gbif.org/occurrence/1039441565) is a different White River skull carrying the historical name. There is no direct Carnegie link to either one.
+- [CM 11748](../../review/index.html#CMVP-1271940558) · [Matthew’s figure 17](https://archive.org/download/bulletin-american-museum-natural-history-50-059-210/bulletin-american-museum-natural-history-50-059-210.pdf#page=39) documents **AMNH 18253** before the 1928 entry. [Wang et al., p. 141](https://archive.org/download/bulletin-american-museum-natural-history-243-001-391/bulletin-american-museum-natural-history-243-001-391.pdf#page=140) list the same sockets and remaining teeth for F:AM 27530, a crushed front fragment. It is a comparison specimen, with no evidence it was available in 1928. [Figure 64](https://archive.org/download/bulletin-american-museum-natural-history-243-001-391/bulletin-american-museum-natural-history-243-001-391.pdf#page=141) actually shows the skull F:AM 61039 and the jaw of AMNH 17203. The [original jaw](https://archive.org/download/bulletin-american-museum-natural-history-38-183-229/bulletin-american-museum-natural-history-38-183-229.pdf#page=7) cannot be a source for the skull. The family proposal stays on hold.
+
+## Source checks and approval
+
+The [Carnegie export](https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.5) lists 25 casts with the same 1963 California exchange wording, CM 12424–12448. Seventeen are from France and eight from Switzerland. Neither the year nor adjacent numbers prove which casts shared a mould. None of the six entries provides an alternate number, a linked occurrence or an image. No private register or physical specimen was examined.
+
+**Cast Sources** in Excel has six pending notes. Column D records the decision on that note alone. Column E accepts comments. Columns U–Y link to the finding, earlier finding, specimen, identification and opinion. Approving a note cannot change the original taxonomy or authorize a name change. Filter **Change Levels** for actual group proposals. The Summary distinguishes existing family entries from changes at rows 343–345, using CM 26, 30 and 12017. All three keep their original names and need review.
+
+The [review export](review.csv) has six rows in five groups. The [comparison register](comparisons.csv) lists 19 points of comparison. The [source list](sources.csv) has 27 references, used 35 times. Source links require internet access. The GBIF landing pages for the Philadelphia and Yale specimens and the two later New Mexico papers blocked direct automated link checks. The museum fields were checked through the GBIF occurrence API, and the text of both papers was checked in indexed copies.
+
+The supplementary SQLite database uses specimen IDs and finding IDs. The `findings` table joins to `questions`, `citations` and `related`. The `review` view adds original fields and catalogue events. The 41 rows in `specimens` include contextual records. Only the six rows in `findings` are new decisions. A museum number in `specimens_compared` names a comparison, never a confirmed catalogue alias. `berkeley`, `wiggins` and `identifications` preserve the supporting records. `snapshots` stores URLs and file hashes. The public reader embeds the entire [1869 plate](leidy-1869-plate-xiii.webp) from the bound volume, oriented for reading. The 1978 drawing remains an external reference.
+
+## Reproduction
+
+Run the following from the mammal review directory using the existing project environment.
+
+```text
+python scripts/research_b023.py check
+python scripts/workbook_b023.py verify
+python scripts/specimen_review.py --verify
+python scripts/workbook_b023.py crosscheck
+node scripts/check_specimen_review.mjs
+```
+
+The optional `python scripts/extract_b023.py check` rechecks local source copies listed in [extract.json](extract.json) and the frozen Carnegie archive. No live lookups are needed for a build. For a fresh copy with no existing decisions or outputs, use `research_b023.py build`, `workbook_b023.py prepare`, `node --max-old-space-size=8192 scripts/workbook.mjs b023`, `workbook_b023.py assemble` and `specimen_review.py` in order. Keep earlier inputs intact.
+
+## Local website check
+
+The local page in `ericlaslo-website/dist/research/vp/mammals/index.html` is included in the web-only selection. The second mammal-only preparation preserved its contents and timestamp. No live publication was performed.
+
+The standalone page and website both embed the specimen link helpers. Opening a record creates a link such as `?record=26`. Old specimen and review hashes still work. The short forms `?37` and `?CM37` open CMVP-1271928605. The number 1159 offers two choices with different GBIF identifiers. Tests covered keyboard selection, clearing and expanding rows, reloading a duplicate link, the mammoth artwork, the header without its former top line, both skull plates, name labels, cast filters, the time slider, older findings, guide, contact and disclaimer. Desktop and phone checks passed on both root and `/birds/` local previews. Analytics were checked offline.
+
+The 66 groups where an unresolved or review name repeats the recorded family represent 784 specimens. One specimen per group was checked in the browser. CM 26, 30 and 12017 were each checked individually. The reader names the existing family and preserves the earlier evidence without counting a higher-level identification as a change. The historical opinion and original workbook columns are unchanged.
+
+| Artifact | SHA-256 |
+| --- | --- |
+| Standalone HTML | `ba89f84759a0c9297f4524106bd21274ce69e1529ddefb3b1514b2467d16dc98` |
+| Prepared website HTML | `7522c6f56ac711d180eb8ef4d3f07a897e89be674e352bcb0720df4a386465c6` |
+| Embedded base64 data in both | `15490bda5a0f051282ffc3742f4256b379c8ee0cb30bfb696547d85dbdf91d75` |

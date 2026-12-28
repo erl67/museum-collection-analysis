@@ -24,12 +24,13 @@ const methods={Research:'Follow-up research',Exact:'Name in checklist',Workbook:
  'Species limits':'Species limits',Mixed:'Mixed identification',Moved:'Epithet under another species',Transfer:'Possible genus transfer',
  Protonym:'Original combination',Species:'Species-level comparison',Parent:'Possible parent species',Nominate:'Nominate form',
  Open:'Incomplete identification','Name check':'Individual name check',Placeholder:'No specimen',Case:'Capitalization',Missing:'No direct match'};
-const years=[1560,...Array.from({length:183},(_,i)=>1840+i)],last=years.length-1;
-const prefs=['prep','status','type','change','link','order','family','avfamily','country','method'];
-const sorts={cat:'Catalogue number',old:'ORNIS name',new:'AviList name',family:'ORNIS family',prep:'Preparation',year:'Year collected',status:'Review result'};
+let years,last;
+const prefs=['prep','status','type','change','link','order','family','avfamily','country','method','visibility'];
+const sorts={cat:'Catalogue number',old:'ORNIS name',new:'AviList name',family:'ORNIS family',prep:'Preparation',year:'Year collected',status:'Review result',change:'Proposed change'};
 const collator=new Intl.Collator('en',{sensitivity:'base',numeric:true});
 const per=50;
-let db,S,G,T,rows,order,reverse,page,filtered,lo,hi,undated,queryTimer,activeName,byCat,quick,strings,recordLink;
+let db,S,G,T,rows,order,reverse,page,filtered,lo,hi,undated,queryTimer,activeName,byCat,quick,strings;
+let specimenNav;
 let studySearch,groupSearch,reassessed,sourceFilter,library;
 $('guide-open').onclick=()=>{$('guide').showModal();track('avilist-guide-open')};
 $('guide').querySelector('.close').onclick=()=>$('guide').close();
@@ -62,16 +63,22 @@ function paper(k){
 function papers(keys){
  return keys.length?'<ol>'+keys.map(paper).join('')+'</ol>':'';
 }
-function recordButton(cat,caption){
- return '<button class="inline" data-go="'+esc(cat)+'">'+esc(caption||cat)+'</button>';
+function recordLink(cat){
+ const row=rows[byCat.get(cat)];
+ return row?'<a data-go="'+esc(cat)+'" href="'+esc(specimenNav.href(row))+'">'+esc(cat)+'</a>':esc(cat);
 }
 function comparisons(g){
  const x=T[g.t];
  if(!x)return '';
  const parts=g.t.split(' ');
  const before=[g.o,g.f,...g.s], after=[x[3],x[4],...parts];
- const changes=['Order','Family','Genus','Species epithet','Subspecies'].map((k,i)=>
-   (before[i]||'')===(after[i]||'')?'':'<tr><th scope="row">'+k+'</th><td>'+esc(before[i]||'—')+'</td><td>'+esc(after[i]||'—')+'</td></tr>').join('');
+ const full=recordedRanks(g);
+ const changes=['Order','Family','Genus','Species epithet','Subspecies'].map((k,i)=>{
+   const a=before[i]||'',b=after[i]||'',c=g.status==='Update'?full[i]||'':a;
+   if(a===b&&c===b)return '';
+   const original=a===c?esc(a||'—'):esc(c||'—')+' (name)<br>'+esc(a||'—')+' (field)';
+   return '<tr><th scope="row">'+k+'</th><td>'+original+'</td><td>'+esc(b||'—')+'</td></tr>';
+ }).join('');
  return changes?'<table><thead><tr><th>Field</th><th>ORNIS</th><th>AviList</th></tr></thead><tbody>'+changes+'</tbody></table>':'';
 }
 function taxonInfo(n){
@@ -96,52 +103,71 @@ function decisionInfo(g){
  const additional=g.refs.filter(k=>!cited.has(k));
  return out+(additional.length?'<section class="section"><h3>Related studies</h3>'+papers(additional)+'</section>':'');
 }
-function renderDetail(i){
- const r=rows[i],cat=r[0],g=G[r[1]],x=T[g.t],t=S[r[14]],description=db.types[cat],
-   [related,typeNote]=db.typeNotes[cat]||[],[remark,other]=db.individual[cat]||[];
+function recordEntry(i){
+ const r=rows[i],cat=r[0],g=G[r[1]],t=S[r[14]],description=db.types[cat],
+   [related]=db.typeNotes[cat]||[],[remark,other]=db.individual[cat]||[];
  const field=(db.notes[cat]||[]).map(id=>'<li>'+link(site+'field-notes/?note='+id,db.cards[id].join(' · '))+'</li>').join('');
- const earlier=g.legacy;
- let h='<div class="pair"><div class="entry"><h3>ORNIS · '+esc(cat)+'</h3>'+
+ let h='<h3>ORNIS · '+esc(cat)+'</h3>'+
     '<div class="links">'+projects(r).map(([label,u])=>link(u,label+' ↗')).join('')+'</div>'+
     dl([['Scientific name',g.n],['Order',g.o],['Family',g.f],['Genus',g.s[0]],['Species epithet',g.s[1]],['Subspecies',g.s[2]],
-      ['Preparation',S[r[4]]||'Unrecorded'],['Atlas layers',layers(r)],['Sex / age',S[r[12]]],['Collected',S[r[11]]||'Undated'],
+      ['Preparation',S[r[4]]||'Unrecorded'],['Atlas layers',layers(r)],['Sex / age',S[r[12]]],['Collected',S[r[11]]||'Undated'],['Date note',db.dateNotes[cat]],
       ['Collector',S[r[9]]],['Field number',S[r[10]]],['Locality',S[r[8]]],['County',S[r[7]]],['State / province',S[r[6]]],['Country',S[r[5]]],
       ['Previous identifications',S[r[13]]]]);
  if(g.skinSource){
    const [continent,accession,otherNumbers]=g.skinSource;
    h+=dl([['Continent',continent],['Accession',accession],['Other numbers',otherNumbers]]);
  }
- if(g.deepSource)h+=dl([['Verbatim elevation',g.deepSource[0]],['Catalogue field notes',g.deepSource[1]],['Age comments',g.deepSource[2]],['Reproductive condition',g.deepSource[3]],['Disposition',g.deepSource[4]],['T number',g.deepSource[5]]]);
+ if(g.deepSource)h+=dl([['Verbatim elevation',g.deepSource[0]],['Catalogue field notes',g.deepSource[1]],['Age comments',g.deepSource[2]],['Reproductive condition',g.deepSource[3]],['Disposition',g.deepSource[4]],['T number',g.deepSource[5]],['Georeference remarks',g.locationNote]]);
  if(t){
     h+='<section class="description"><h3>'+esc(description?'Original name and publication':'ORNIS type entry')+'</h3><p>'+esc(t)+'</p>';
     if(description){
        const [name,u,kind,src,peer]=description;
        h+=link(u,kind+' ↗');
-       if(peer)h+='<p class="hint">This link opens the same paper at the entry for '+recordButton(peer)+'. Use the printed page above for '+esc(name)+'.</p>';
+       if(peer)h+='<p class="hint">This link opens the same paper at the entry for '+recordLink(peer)+'. Use the printed page above for '+esc(name)+'.</p>';
        if(src)h+='<p class="hint">AviList '+(src===name?'also uses '+scientific(name):'records '+scientific(name)+' as the original name of '+scientific(src))+' ('+esc(T[src][5])+', row '+fmt(T[src][0])+').</p>';
     }
     h+='</section>';
  }
- if(related)h+='<p>Associated record · '+recordButton(related)+'</p>';
+ if(related)h+='<p>Associated record · '+recordLink(related)+'</p>';
  if(remark||other)h+=fold('Catalogue remarks',dl([['Remarks',remark],['Related items',other]]));
  if(field)h+='<h3>Field notes with matching numbers</h3><ul>'+field+'</ul><p class="hint">Check the expedition and date before treating a match as certain.</p>';
- h+='<button class="light" data-group="'+i+'">All records under this ORNIS name</button></div><div class="report">';
- h+='<div class="box"><h3>'+esc(methods[g.mode])+' '+badge(g.status)+'</h3><p>'+esc(g.why)+'</p>'+comparisons(g);
+ return h+'<button class="light" data-group="'+i+'">All records under this ORNIS name</button>';
+}
+function recordHistory(i){
+ const r=rows[i],cat=r[0],g=G[r[1]],earlier=g.legacy,typeNote=db.typeNotes[cat]?.[1];
+ let h='';
  if(g.research){
    const [result,prior,old]=g.research;
    h+='<p class="note">'+esc(result==='Hold'?'Further evidence needed':result)+' · '+esc(prior)+' → '+esc(g.status)+'</p>';
    if(old!==g.t)h+='<p class="hint">First comparison · '+(old?scientific(old):'No single candidate')+'</p>';
    if(g.initialHold){
-     const basis={'Name mapping':'Recorded name only · specimen identification unverified',Population:'Population and locality',Series:'Collection series or expedition',Hold:'Still awaiting evidence'};
-     h+='<p class="hint">'+(g.deepHold?'Review of 79 skins':'Review of 141 skins')+' · '+esc(basis[g.deepBasis||g.skinBasis])+'</p>';
+     const basis={'Species only':'Species supported · subspecies still open','Name mapping':'Recorded name only · specimen identification unverified',Population:'Population and locality',Series:'Collection series or expedition',Hold:'Still awaiting evidence'};
+     h+='<p class="hint">'+(g.round27Hold?'Review of 27 skins':g.round29Hold?'Review of 29 skins':g.round35Hold?'Review of 35 skins':g.round39Hold?'Review of 39 skins':g.round49Hold?'Review of 49 skins':g.round61Hold?'Review of 61 skins':g.deepHold?'Review of 79 skins':'Review of 141 skins')+' · '+esc(basis[g.round27Basis||g.round29Basis||g.round35Basis||g.round39Basis||g.round49Basis||g.round61Basis||g.deepBasis||g.skinBasis])+'</p>';
      if(g.need)h+=dl([['Evidence needed',g.need]]);
+     if(g.lakePrior)h+=fold('Earlier Lake County proposal · '+esc(g.lakePrior[0]),'<p>'+esc(g.lakePrior[1])+'</p>');
+     if(g.round27Hold)h+=fold('Review of 29 skins · '+(g.round29Basis==='Species only'?'Species only':'Hold')+' · '+esc(g.need29),'<p>'+esc(g.round27Hold)+'</p>');
+     if(g.round29Hold)h+=fold('Review of 35 skins · '+(g.round35Basis==='Species only'?'Species only':'Hold')+' · '+esc(g.need35),'<p>'+esc(g.round29Hold)+'</p>');
+     if(g.round35Hold)h+=fold('Review of 39 skins · '+(g.round39Basis==='Species only'?'Species only':'Hold')+' · '+esc(g.need39),'<p>'+esc(g.round35Hold)+'</p>');
+     if(g.round39Hold)h+=fold('Review of 49 skins · Hold · '+esc(g.need49),'<p>'+esc(g.round39Hold)+'</p>');
+     if(g.round49Hold)h+=fold('Review of 61 skins · Hold · '+esc(g.need61),'<p>'+esc(g.round49Hold)+'</p>');
+     if(g.round61Hold)h+=fold('Review of 79 skins · Hold · '+esc(g.priorNeed),'<p>'+esc(g.round61Hold)+'</p>');
      if(g.deepHold)h+=fold('Review of 141 skins · Hold','<p>'+esc(g.deepHold)+'</p>');
      h+=fold('Earlier skin review · Hold','<p>'+esc(g.initialHold)+'</p>');
    }
    if(g.skinPass)h+=fold('Previous comparison · Pending','<p>'+esc(g.skinPass)+'</p>');
+   if(g.priority){
+     const [rank,size,,scope,priorName,reason]=g.priority;
+     h+=fold('Before the latest review · group '+rank+' of 322 · '+size+(size===1?' record':' records'),
+        '<p>'+esc(scope)+' · '+(priorName?scientific(priorName):'No single candidate')+'</p><p>'+esc(reason)+'</p>');
+   }
+   if(g.large){
+     const [rank,size,,scope,priorName,reason]=g.large;
+     h+=fold('Earlier review · group '+rank+' of 544 · '+size+(size===1?' record':' records'),
+        '<p>'+esc(scope)+' · '+(priorName?scientific(priorName):'No single candidate')+'</p><p>'+esc(reason)+'</p>');
+   }
    if(g.refinement){
      const [priorResult,priorName,rationale,basis]=g.refinement;
-     if(basis!=='Open')h+='<p class="hint">Subspecies evidence · '+esc(basis)+'</p>';
+     if(basis!=='Open'&&!g.large&&!g.priority)h+='<p class="hint">Subspecies evidence · '+esc(basis)+'</p>';
      h+=fold('Previous comparison · '+esc(priorResult),'<p>'+scientific(priorName)+'</p><p>'+esc(rationale)+'</p>');
    }
    if(g.monotypic)h+='<p>AviList recognizes this species without subspecies. Preserve the proposed name for historical research.</p>';
@@ -156,53 +182,241 @@ function renderDetail(i){
     if(earlier[2]!==g.t && earlier[2]!=='Not determined')h+='<p>Earlier proposal · '+scientific(earlier[2])+'</p>';
  }
  if(typeNote && typeNote!==g.why && !typeNote.startsWith('The earlier review proposed'))h+=fold('Earlier type note','<p>'+esc(typeNote)+'</p>');
- h+='</div>';
+ return h;
+}
+const largeSources={Series:'Conditional proposal from a published series',Song:'Song transcribed for this bird','Published number':'Published specimen number',Population:'Conditional population proposal', 'Name mapping':'Recorded name only · individual identification unverified',
+ 'Egg slip':'Original egg slip', 'Checklist rank':'Species complete in AviList · historical annotation retained',Hold:'Further evidence needed'};
+function rationale(g,history=''){
+ const evidence=g.priority||g.large;
+ const note=evidence?'<p class="hint">'+esc(largeSources[evidence[2]])+'</p>':'';
+ return '<div class="box"><h3>'+esc(methods[g.mode])+' '+badge(g.status)+'</h3>'+note+'<p>'+esc(g.why)+'</p>'+comparisons(g)+history+'</div>';
+}
+function evidence(g){
+ const x=T[g.t];
+ let h='';
  if(x)h+='<p class="label">AviList v2026'+(g.status==='Review'?' · provisional comparison':'')+'</p>'+taxonInfo(g.t);
  else if(g.status!=='No specimen')h+='<p>No single AviList taxon assigned.</p>';
  for(const name of g.also)h+=fold('Compare '+name,taxonInfo(name));
- h+=decisionInfo(g);
- h+='</div></div><div class="rowfoot"><button class="plain" data-copy="'+cat+'">Copy record link</button>'+
-  link('https://www.avilist.org/checklist/v2026/','AviList v2026')+link('https://explore.avilist.org/','AviList Explorer ↗')+'</div>';
- return h;
+ return h+decisionInfo(g);
 }
-function summary(i){
+function copyButton(cat){
+ return '<button class="plain" data-copy="'+esc(cat)+'">Copy record link</button>';
+}
+function reviewLinks(){
+ return link('https://www.avilist.org/checklist/v2026/','AviList v2026')+link('https://explore.avilist.org/','AviList Explorer ↗');
+}
+function renderDetail(i){
+ const r=rows[i],g=G[r[1]];
+ return '<div class="pair"><div class="entry">'+recordEntry(i)+'</div><div class="report">'+
+    rationale(g,recordHistory(i))+evidence(g)+'</div></div><div class="rowfoot">'+
+    copyButton(r[0])+reviewLinks()+'</div>'+specimenNav.related(r);
+}
+function recordedRanks(g){
+ const [genus,species,...annotation]=g.n.split(' ');
+ return [g.o,g.f,genus,species,annotation.join(' ')];
+}
+function changeCaptions(g,x){
+ if(!g.levels.length)return '';
+ const target=[x[3],x[4],...g.t.split(' ')];
+ const recorded=recordedRanks(g);
+ return g.levels.map(rank=>{
+   const i=rankNames.indexOf(rank),value=target[i],previous=recorded[i];
+   // A separate ORNIS field can differ even when the displayed name agrees.
+   let text;
+   if(rank==='Subspecies'&&!value){
+     text=g.monotypic?'No subspecies in AviList':previous?'Remove subspecies: '+scientific(previous):'Clear subspecies field';
+   }else{
+     const label=value===previous?'Set '+rank.toLowerCase()+' field':'New '+rank.toLowerCase();
+     text=label+': '+(i<2?esc(value):scientific(value));
+   }
+   return '<small class="changed" data-rank="'+rank+'">'+text+'</small>';
+ }).join('');
+}
+// Current taxonomy and evidence can agree across worksheets. Keep accession,
+// type, preparation, prior reviews and collection links on each specimen.
+function comparisonKeys(){
+ const keys=new Map();
+ return G.map(g=>{
+   const key=JSON.stringify([g.n,g.o,g.f,g.s,g.t,g.status,g.levels,g.mode,g.flags,g.why,g.also,g.dec,g.refs]);
+   if(!keys.has(key))keys.set(key,keys.size);
+   return keys.get(key);
+ });
+}
+let comparisonKey,sets,displayed,selectedMember;
+function groupResults(){
+ // Iterate in the chosen sort order. A group takes the position of its first
+ // matching member. The original filtered array still drives CSV and counts.
+ sets=new Map();
+ displayed=[];
+ for(const i of filtered){
+   const key=comparisonKey[rows[i][1]];
+   let members=sets.get(key);
+   if(!members){
+     members=[];sets.set(key,members);displayed.push(i);
+   }
+   members.push(i);
+ }
+}
+function groupStats(members){
+ let first=Infinity,last=0,undated=0;
+ const preps=new Map(),types=new Map();
+ for(const i of members){
+   const r=rows[i],prep=layers(r),type=S[r[16]];
+   preps.set(prep,(preps.get(prep)||0)+1);
+   if(type)types.set(type,(types.get(type)||0)+1);
+   if(!r[2])undated++;
+   else {first=Math.min(first,r[2]);last=Math.max(last,r[2])}
+ }
+ const sorted=Array.from(preps).sort((a,b)=>b[1]-a[1]||collator.compare(a[0],b[0]));
+ const dated=!last?'Undated':first===last?String(first):first+'–'+last;
+ const description=sorted.map(([k,v])=>k+' '+fmt(v)).join(' · ');
+ const info=Array.from(types,([k,v])=>k+' '+fmt(v)).join(' · ');
+ const tag=types.size===1?info:types.size?'Mixed types':'';
+ return {
+   dates:dated+(last&&undated?'<small>+ undated</small>':''),
+   preparation:'<span title="'+esc(description)+'">'+esc(sorted[0][0])+(sorted.length>1?'<small>+'+(sorted.length-1)+' more</small>':'')+'</span>',
+   tag,details:[description,info,undated?fmt(undated)+' undated':''].filter(Boolean).join(' · ')
+ };
+}
+function memberList(members){
+ const links=members.map(i=>{
+   const r=rows[i],type=S[r[16]],caption=[r[0],type,layers(r),r[2]||'Undated',S[r[5]]].filter(Boolean).join(' · ');
+   return '<a data-member="'+i+'" href="'+esc(specimenNav.href(r))+'" title="'+esc(caption)+'" aria-label="'+esc(caption)+'">'+
+      esc(r[0])+(type?'<small>'+esc(type)+'</small>':'')+'</a>';
+ });
+ const n=fmt(members.length);
+ return '<div class="number-head"><h3>Catalogue numbers <span class="member-count">'+n+'</span></h3>'+
+   '<button class="plain" data-copy-numbers>Copy all numbers</button></div>'+
+   '<p class="breakdown">'+esc(groupStats(members).details)+'</p>'+
+   (members.length>16?'<input class="find-number" type="search" autocomplete="off" spellcheck="false" placeholder="Find a number" aria-label="Find a catalogue number in this comparison">':'')+
+   '<div class="numbers">'+links.join('')+'</div>'+
+   '<p class="member-hint" role="status">Choose a number for specimen details and links.</p>'+
+   '<div class="member-detail" hidden></div>';
+}
+function groupDetail(key){
+ const members=sets.get(key),g=G[rows[members[0]][1]];
+ return '<div class="pair"><div class="report reason">'+rationale(g)+'</div>'+
+   '<div class="entry">'+memberList(members)+'</div>'+
+   '<div class="report sources-for-name">'+evidence(g)+'</div></div>'+
+   '<div class="rowfoot">'+reviewLinks()+'</div>';
+}
+function memberHint(entry){
+ const hint=entry.querySelector('.member-hint');
+ const current=entry.querySelector('[data-member][aria-current]');
+ if(current){
+   hint.textContent='Showing '+rows[+current.dataset.member][0]+' below.';
+ }else if(entry.querySelector('.find-number')?.value.trim()){
+   const n=entry.querySelectorAll('[data-member]:not([hidden])').length;
+   hint.textContent=n?fmt(n)+' of '+fmt(entry.querySelector('.numbers').childElementCount)+' numbers':
+     'No matching numbers in this comparison.';
+ }else hint.textContent='Choose a number for specimen details and links.';
+}
+function hideMember(clear=true){
+ if(!selectedMember)return;
+ const panel=selectedMember.closest('.entry').querySelector('.member-detail');
+ panel.hidden=true;
+ panel.replaceChildren();
+ selectedMember.removeAttribute('aria-current');
+ memberHint(panel.closest('.entry'));
+ selectedMember=null;
+ if(clear)specimenNav.clear();
+}
+function openMember(a,keyboard){
+ const i=Number(a.dataset.member),r=rows[i],entry=a.closest('.entry');
+ const panel=entry.querySelector('.member-detail');
+ const push=!selectedMember;
+ hideMember(false);
+ selectedMember=a;
+ a.setAttribute('aria-current','true');
+ panel.innerHTML='<div class="member-actions">'+copyButton(r[0])+
+   '<button class="plain" data-dismiss>Close record</button></div>'+
+   recordEntry(i)+specimenNav.related(r)+recordHistory(i);
+ panel.hidden=false;
+ memberHint(entry);
+ specimenNav.select(r,null,push);
+ if(keyboard)panel.querySelector('button').focus();
+ else if(panel.getBoundingClientRect().top>window.innerHeight-140){
+   // Keep the selected number in view while revealing the start of the record.
+   panel.querySelector('h3').scrollIntoView({block:'nearest'});
+ }
+}
+$('records').addEventListener('input',e=>{
+ if(!e.target.matches('.find-number'))return;
+ const entry=e.target.closest('.entry'),grid=entry.querySelector('.numbers');
+ const q=e.target.value.toUpperCase().replace(/^CM\s*/,'').replace(/\s+/g,'');
+ for(const a of grid.children)a.hidden=!rows[+a.dataset.member][0].includes(q);
+ if(selectedMember?.hidden&&grid.contains(selectedMember))hideMember();
+ grid.scrollTop=0;
+ memberHint(entry);
+});
+function summary(i,members){
  const r=rows[i],g=G[r[1]],x=T[g.t],type=S[r[16]],s=g.status;
  const right=x?esc(g.t):'<span class="quiet">'+(g.flags.includes('Hybrid or intergrade')?'Mixed identification':s==='Review'?(g.also.length?'Compare candidates':'No assignment'):s==='No specimen'?'—':'No assignment')+'</span>';
- const detail=x?(g.f!==x[4]?'<small class="changed">'+esc(x[4])+' · family change</small>':'<small>'+esc(x[6])+'</small>'):'';
- return '<details class="record '+tone[s]+'" data-row="'+i+'"><summary>'+
-  '<span class="cat">'+esc(r[0])+(type?'<em>'+esc(type)+'</em>':'')+'</span>'+
+ const detail=x?'<small class="common">'+esc(x[6])+'</small>'+changeCaptions(g,x):'';
+ const many=members?.length>1,stats=many?groupStats(members):null;
+ const head=many?'<details class="comparison '+tone[s]+'" data-set="'+comparisonKey[r[1]]+'">':
+   '<details class="record '+tone[s]+'" data-row="'+i+'">';
+ const tag=many?stats.tag:type;
+ const catalogue=many?'<strong>'+fmt(members.length)+' records</strong><small>'+esc(r[0])+
+   (members.length===2?' · '+esc(rows[members[1]][0]):' …')+'</small>':esc(r[0]);
+ return head+'<summary>'+
+  '<span class="cat">'+catalogue+(tag?'<em>'+esc(tag)+'</em>':'')+'</span>'+
   '<span class="taxon">'+esc(g.n)+'<small>'+esc(g.f)+'</small></span>'+
   '<span class="taxon new">'+right+detail+'</span>'+
-  '<span class="meta">'+esc(layers(r))+'</span><span class="year">'+(r[2]||'Undated')+'</span><span class="badges">'+badge(s)+'</span>'+
-  '</summary></details>';
+  '<span class="meta">'+(many?stats.preparation:esc(layers(r)))+'</span>'+
+  '<span class="year">'+(many?stats.dates:r[2]||'Undated')+'</span><span class="badges">'+badge(s)+'</span>'+
+  '<span class="levels"'+(g.levels.length?'':' aria-label="No proposed change"')+'>'+(g.levels.join(' · ')||'—')+'</span></summary></details>';
 }
 function showDetail(el){
- if(!el.querySelector('.pair'))el.insertAdjacentHTML('beforeend',renderDetail(+el.dataset.row));
+ if(el.querySelector('.pair'))return;
+ const html=el.hasAttribute('data-set')?groupDetail(+el.dataset.set):renderDetail(+el.dataset.row);
+ el.insertAdjacentHTML('beforeend',html);
 }
 $('records').addEventListener('toggle',e=>{
- if(!e.target.matches('.record'))return;
+ if(e.target.parentElement!==$('records'))return;
  if(e.target.open)showDetail(e.target);
- $('expand').textContent=$('records').querySelector('.record:not([open])')?'Expand page':'Collapse page';
+ else if(selectedMember&&e.target.contains(selectedMember))hideMember();
+ $('expand').textContent=$('records').querySelector(':scope > details:not([open])')?'Expand page':'Collapse page';
 },true);
+// Keep the preceding specimen in history. A modified click still opens a normal link.
+$('browser').addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="?record="]');
+ if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ if(a.hasAttribute('data-member')){
+   e.preventDefault();
+   openMember(a,e.detail===0);
+   return;
+ }
+ const row=rows[byCat.get(new URL(a.href).searchParams.get('record'))];
+ if(!row)return;
+ e.preventDefault();
+ specimenNav.select(row);
+ specimenNav.read();
+});
 $('records').onclick=async e=>{
+ if(e.target.closest('.record > summary'))hideMember();
  const b=e.target.closest('button');
  if(!b)return;
- if(b.dataset.group){
+ if(b.hasAttribute('data-dismiss')){
+    const target=selectedMember;
+    hideMember();target.focus();
+ }else if(b.dataset.group){
     const n=G[rows[+b.dataset.group][1]].n;
     reset(false);activeName=n;apply();window.scrollTo(0,0);
- }else if(b.dataset.go){
-    location.hash='record='+encodeURIComponent(b.dataset.go);
- }else if(b.dataset.copy){
-    const u=location.href.split('#')[0]+'#record='+b.dataset.copy;
-    try{await navigator.clipboard.writeText(u);b.textContent='Link copied';setTimeout(()=>b.textContent='Copy record link',1800)}
-    catch{window.prompt('Record link',u)}
+ }else if(b.dataset.copy||b.hasAttribute('data-copy-numbers')){
+    const all=b.hasAttribute('data-copy-numbers');
+    const value=all?sets.get(+b.closest('.comparison').dataset.set).map(i=>rows[i][0]).join('\n'):
+      new URL(specimenNav.href(rows[byCat.get(b.dataset.copy)]),location.href).href;
+    try{
+      await navigator.clipboard.writeText(value);
+      b.textContent=all?'Numbers copied':'Link copied';
+      setTimeout(()=>b.textContent=all?'Copy all numbers':'Copy record link',1800);
+    }catch{window.prompt(all?'Catalogue numbers': 'Record link',value)}
  }
 };
 const bars=[];
+let dateRange=null;
 function setupTime(){
- const ys=years.map((y,i)=>opt(i,y)).join('');
- $('from').innerHTML=$('to').innerHTML=ys;
- for(const id of ['upper','lower'])$(id).max=last;
  for(const id of ['from','to','lower','upper']){
    $(id).oninput=e=>{
      const at=+e.target.value;
@@ -211,50 +425,78 @@ function setupTime(){
    $(id).onchange=$(id).oninput;
  }
  $('unknown').onclick=()=>setRange(0,last,true);
- $('allTime').onclick=()=>setRange(0,last);
- // The gap from 1560 to 1840 has no records. Give it a separate first position.
- const left=i=>'calc(11px + (100% - 22px) * '+i/last+')';
- for(const year of [1560,1870,1900,1930,1960,1990,2022]){
-   const t=document.createElement('span');
-   t.textContent=year===1560?'1560  //':year;
-   t.style.left=left(years.indexOf(year));$('ticks').append(t);
- }
- for(let i=0;i<=last;i+=i===0?1:5){
-   const j=i===0?0:Math.min(last,i+4);
-   const el=document.createElement('button');
-   el.innerHTML='<i></i>';
-   el.style.left=left((i+j)/2);
-   el.style.setProperty('--bar','calc((100% - 22px) * '+(j-i+1)/last+' + 1px)');
-   el.style.setProperty('--pad','1px');
-   el.onclick=()=>setRange(i,j);
-   el.onfocus=el.onmouseenter=()=>{
-     const e=$('barTip');e.textContent=el.getAttribute('aria-label');e.hidden=false;
-     e.style.left=Math.max(0,Math.min(el.offsetLeft-e.offsetWidth/2,el.parentElement.offsetWidth-e.offsetWidth))+'px';
-   };
-   el.onblur=el.onmouseleave=()=>$('barTip').hidden=true;
-   bars.push({i,j,el});$('histogram').append(el);
- }
+ $('allTime').onclick=()=>setRange(0,last,false,true);
  $('rail').onclick=e=>{
-   if(e.target.tagName==='INPUT')return;
+   if(!years.length||e.target.tagName==='INPUT')return;
    const rect=$('rail').getBoundingClientRect();
    const at=Math.max(0,Math.min(last,Math.round((e.clientX-rect.left-11)/(rect.width-22)*last)));
    if(Math.abs(at-lo)<=Math.abs(at-hi))setRange(at,hi);else setRange(lo,at);
  };
 }
-function setRange(l,h,u=false){
- if(lo===l&&hi===h&&undated===u)return;
- lo=l;hi=h;undated=u;updateTime();
+// A stop is a year represented in the current selection. Keep any explicit
+// bounds so filtering out a year never broadens a date search silently.
+function calendar(totals){
+ const next=unique([...totals.keys(),...(dateRange||[])]).sort((a,b)=>a-b);
+ if(!years||years.length!==next.length||years.some((v,i)=>v!==next[i])){
+   years=next;last=Math.max(0,years.length-1);
+   const ys=years.map((y,i)=>opt(i,y)).join('')||opt(0,'—');
+   $('from').innerHTML=$('to').innerHTML=ys;
+   for(const id of ['upper','lower'])$(id).max=last;
+   for(const id of ['from','to','lower','upper'])$(id).disabled=!years.length;
+   $('histogram').replaceChildren();$('ticks').replaceChildren();$('barTip').hidden=true;
+   bars.length=0;
+   const left=i=>last?'calc(11px + (100% - 22px) * '+i/last+')':'50%';
+   const ticks=new Set();
+   if(years.length){
+     const steps=Math.min(6,last);
+     for(let j=0;j<=steps;j++)ticks.add(steps?Math.round(j*last/steps):0);
+   }
+   for(const i of ticks){
+     const t=document.createElement('span');
+     t.textContent=years[i];t.style.left=left(i);$('ticks').append(t);
+   }
+   for(let i=0;i<years.length;){
+     let j=i;
+     if(years.length>40)while(j<last&&Math.floor(years[j+1]/5)===Math.floor(years[i]/5))j++;
+     const el=document.createElement('button');
+     el.innerHTML='<i></i>';
+     el.style.left=left((i+j)/2);
+     // Sparse years sit at the thumb centers. Keep their hit areas inside narrow screens.
+     const cap=i===j?36:68;
+     el.style.setProperty('--bar','min('+cap+'px, calc((100% - 22px) * '+(j-i+1)/Math.max(1,last)+' + 1px))');
+     el.style.setProperty('--pad','1px');
+     const start=i;
+     el.onclick=()=>setRange(start,j,false,false,true);
+     el.onfocus=el.onmouseenter=()=>{
+       const e=$('barTip');e.textContent=el.getAttribute('aria-label');e.hidden=false;
+       e.style.left=Math.max(0,Math.min(el.offsetLeft-e.offsetWidth/2,el.parentElement.offsetWidth-e.offsetWidth))+'px';
+     };
+     el.onblur=el.onmouseleave=()=>$('barTip').hidden=true;
+     bars.push({i,j,el});$('histogram').append(el);
+     i=j+1;
+   }
+ }
+ lo=dateRange?years.indexOf(dateRange[0]):0;hi=dateRange?years.indexOf(dateRange[1]):last;
+ plot(bars.map(({i,j})=>years.slice(i,j+1).reduce((n,y)=>n+(totals.get(y)||0),0)));
+}
+function setRange(l,h,u=false,clear=false,bar=false){
+ if(!years.length&&!clear&&!u)return;
+ const previous=dateRange;
+ undated=u;
+ dateRange=u||clear||(!bar&&l===0&&h===last&&last>0)?null:[years[l],years[h]];
+ if(previous&&!dateRange){apply();return}
+ lo=l;hi=h;updateTime();
 }
 function updateTime(){
  $('lower').value=$('from').value=lo;
  $('upper').value=$('to').value=hi;
- $('lower').setAttribute('aria-valuetext',years[lo]);
- $('upper').setAttribute('aria-valuetext',years[hi]);
+ $('lower').setAttribute('aria-valuetext',years[lo]||'No dated records');
+ $('upper').setAttribute('aria-valuetext',years[hi]||'No dated records');
  $('lower').style.zIndex=lo===last?'2':'1';
- $('activeRange').style.left=(100*lo/last)+'%';
- $('activeRange').style.width=(100*(hi-lo)/last)+'%';
- $('activeRange').hidden=undated;
- press($('allTime'),lo===0&&hi===last&&!undated);
+ $('activeRange').style.left=(last?100*lo/last:0)+'%';
+ $('activeRange').style.width=(last?100*(hi-lo)/last:100)+'%';
+ $('activeRange').hidden=undated||!years.length;
+ press($('allTime'),!dateRange&&!undated);
  press($('unknown'),undated);
  for(const bar of bars)bar.el.classList.toggle('out',undated||bar.j<lo||bar.i>hi);
  listByTime();
@@ -301,7 +543,9 @@ function indexFilters(){
  const groups=G.map(g=>{
    const start=at;
    add('status',g.status);add('order',g.o);add('family',g.f);add('avfamily',T[g.t]?.[4]);add('method',g.mode);
-   for(const flag of new Set(g.flags))add('change',flag);
+   for(const level of g.levels)add('change',level);
+   for(const flag of new Set(g.flags))if(!rankNames.includes(flag))add('change',flag);
+   add('visibility',g.n==='Unknown'?'unknown':g.n==='No specimen'?'empty':'named');
    if(g.dec.length)link('decision');
    if(references(g).length)link('paper');
    if(!g.t)link('noname');
@@ -310,6 +554,22 @@ function indexFilters(){
    if(initial==='Review'||initial==='Unresolved'){
      link('queue');link(initial==='Review'?'wasReview':'wasOpen');link(g.research?.[0]||'pending');
      if(!g.research&&g.status==='Review'&&!g.flags.includes('Hybrid or intergrade'))link('pendingreview');
+   }
+   if(g.status==='Review'&&!g.flags.includes('Hybrid or intergrade'))link('nonmixed');
+   if(g.priority){
+     const basis=g.priority[2];
+     link('priority');
+     if(basis!=='Hold')link('priorityplaced');
+     if(['Song','Egg slip','Published number'].includes(basis))link('prioritydirect');
+     link(({Population:'prioritypop',Series:'priorityseries','Name mapping':'prioritynames',
+       'Egg slip':'priorityslips','Published number':'prioritynumbers',Song:'prioritysongs',Hold:'priorityheld'})[basis]);
+   }
+   if(g.large){
+     link('largest');
+     if(g.large[0]<=10)link('largeten');
+     const basis=g.large[2];
+     if(basis!=='Hold')link('largeplaced');
+     link(({Population:'largepop','Name mapping':'largenames','Egg slip':'largecards','Checklist rank':'largemono',Hold:'largeheld'})[basis]);
    }
    if(g.refinement?.[0]==='Species only'){
      link('subskins');link(g.monotypic?'submono':g.research[0]==='Resolved'?'subresolved':'subopen');
@@ -321,8 +581,41 @@ function indexFilters(){
        link('skins79');
        if(g.deepBasis!=='Hold'){
          link('skinlatest');link(g.deepBasis==='Name mapping'?'deepnames':'deeprecords');
-       }else link(g.need==='Provenance'?'deeporigin':g.need==='Population limits'?'deeplimits':'deepcheck');
+       }else if(g.round61Hold){
+         link('skins61');
+         if(g.round61Basis!=='Hold'){
+           link('placed61');link(g.round61Basis==='Name mapping'?'names61':'records61');
+         }else if(g.round49Hold){
+           link('skins49');
+           if(g.round49Basis!=='Hold'){
+             link('placed49');link(g.round49Basis==='Name mapping'?'names49':'records49');
+           }else if(g.round39Hold){
+             link('skins39');
+             if(g.round35Hold){
+               if(g.round39Basis==='Species only')link('partial39');
+               link('skins35');
+               if(g.round29Hold){
+                 link('skins29');
+                 if(g.round27Hold){
+                   link('skins27');
+                   link(g.round27Basis==='Species only'?'partial27':'species27');
+                   const disposition=g.deepSource[4];
+                   if(!disposition)link('blank27');
+                   else if(['Given away','Exchanged'].includes(disposition))link('transfer27');
+                   else if(['Destroyed or discarded','Missing'].includes(disposition))link('missing27');
+                   if(g.need)link(g.need==='Provenance'?'deeporigin':g.need==='Population limits'?'deeplimits':'deepcheck');
+                 }else link('placed29');
+               }else{
+                 link('placed35');link(g.round35Basis==='Name mapping'?'names35':'records35');
+               }
+             }else{
+               link('placed39');link(g.round39Basis==='Name mapping'?'names39':'records39');
+             }
+           }
+         }
+       }
      }
+     if(g.lakePrior||g.round29Basis==='Series')link('lakejays');
      if(g.skinBasis!=='Hold'){
        link('skinnew');link(g.skinBasis==='Name mapping'?'skinnames':'skinrecords');
      }
@@ -369,22 +662,30 @@ function refreshMenus(all){
      entries[i].last=n;
    }
  }
+ for(const group of $('change').querySelectorAll('optgroup'))group.hidden=![...group.children].some(el=>!el.hidden);
  for(const id of prefs)$(id).title=$(id).selectedOptions[0]?.textContent||'';
  for(const b of document.querySelectorAll('[data-tab]')){
    const v=b.dataset.tab;
-   if(!v)continue;
+   if(!v){
+     b.title='Reset to named records';
+     b.setAttribute('aria-pressed',String(!dateRange&&!undated&&prefs.every(id=>$(id).value===(id==='visibility'?'named':''))&&!$('search').value.trim()&&!sourceFilter&&!activeName));
+     continue;
+   }
    const n=counts[menus[v==='Holotype'?'type':'status'].get(v)];
    b.querySelector('b').textContent=fmt(n);b.disabled=!n&&b.getAttribute('aria-pressed')!=='true';
  }
 }
+const rankNames=['Order','Family','Genus','Species','Subspecies'];
 function prepare(){
  ({strings:S,groups:G,taxa:T,rows}=db);
+ G.forEach((g,i)=>g.levels=db.ranks[i]);
+ comparisonKey=comparisonKeys();
  quick=Object.fromEntries(Object.entries(db.labels).map(([k,v])=>[v,k]));
  reassessed=new Set(db.reassessed);
  byCat=new Map();
  rows.forEach((r,i)=>byCat.set(r[0],i));
  const a=db.stats;
- $('tabs').innerHTML=[['','All records',rows.length],['Update','Updates',a.status.Update],['Review','Review',a.status.Review],
+ $('tabs').innerHTML=[['','All records',a.defaultRecords],['Update','Updates',a.status.Update],['Review','Review',a.status.Review],
     ['Unresolved','Unresolved',a.status.Unresolved],['Holotype','Holotypes',a.typeEntries.Holotype]].map(
    ([k,label,n])=>'<button data-tab="'+k+'"><b>'+fmt(n)+'</b><span>'+label+'</span></button>').join('');
  $('tabs').onclick=e=>{
@@ -396,19 +697,45 @@ function prepare(){
    $(t==='Holotype'?'type':'status').value=t;
    apply();
  };
+ menu('visibility','Include all entries',[['named','Named records'],['unknown','Unknown only'],['empty','No specimen only']]);
  menu('prep','All preparations',Object.keys(a.preparations));
  menu('status','All outcomes',Object.keys(a.status));
  menu('type','All records',[['ornis','ORNIS Types'],['worksheet','Original Types worksheet'],['any','Any type entry'],['none','No type entry'],...Object.keys(a.typeEntries).sort()]);
- menu('change','All fields',Object.keys(a.flags));
+ const issues=Object.keys(a.flags).filter(k=>!rankNames.includes(k));
+ menu('change','All fields',[...rankNames,...issues.map(k=>[k,({Name:'Name differs',Rank:'Rank differs'})[k]||k])]);
+ for(const [label,fields] of [['Proposed change',rankNames],['Differences and review issues',issues]]){
+   const group=document.createElement('optgroup');
+   group.label=label;
+   for(const key of fields)group.append(entries[menus.change.get(key)].el);
+   $('change').append(group);
+ }
+ const batch=a.largeReview;
+ const latest=a.priorityReview,basis=a.priorityBasis;
+ $('prioritySummary').textContent='We checked '+fmt(latest.examined)+' of the 882 records in Review after excluding hybrids and intergrades. We covered all 36 comparisons affecting five or more records, plus selected smaller groups. The '+fmt(latest.placed)+' new proposals include '+fmt(basis.Population)+' based on populations, '+fmt(basis.Series)+' on published series, '+fmt(basis['Name mapping'])+' on recorded names and '+fmt(basis.Song+basis['Published number']+basis['Egg slip'])+' on song notes, published numbers or egg slips. The first evidence filter shows all '+fmt(882-latest.placed)+' records still in Review outside hybrids and intergrades.';
+ $('largeSummary').textContent='An earlier review ranked 544 comparisons by number of records. It checked '+fmt(batch.examined)+' records across 29 groups, including all '+fmt(batch.topTen)+' in the ten largest. That round added '+fmt(batch.placed)+' placements and left '+fmt(batch.held)+' records for later study.';
  const pass=a.secondPass,sub=a.subspecies,skins=a.skinFollowup,recheck=a.skinRevisit,deep=a.skinDeep;
- $('researchSummary').textContent='The first comparison left 7,676 records in Review and 561 Unresolved. Follow-up research resolved '+fmt(pass.Resolved)+' records. Of the original 698 skins placed to species only, '+fmt(sub.skinResolved)+' now have a proposed subspecies and '+fmt(sub.skinSpeciesonly)+' remain at species rank. Of these, '+fmt(sub.monotypic)+' belong to a species for which AviList recognizes no subspecies. Of 465 additional skins, 324 were placed in the first pass and '+fmt(141-recheck.Hold)+' in the review of 141. The latest review of 79 added '+fmt((deep.Series||0)+deep.Population)+' placements based on population or series evidence and '+fmt(deep['Name mapping'])+' based on the recorded name alone. Name mappings carry forward identifications without independently verifying specimens. '+fmt(skins.Hold)+' skins still need evidence. ORNIS remains unchanged.';
+ $('researchSummary').textContent='The first comparison left 7,676 records in Review and 561 Unresolved. Follow-up research resolved '+fmt(pass.Resolved)+' records. Of the original 698 skins placed to species only, '+fmt(sub.skinResolved)+' now have a proposed subspecies, '+fmt(sub.monotypic)+' are placed in a species with no recognized subspecies and '+fmt(sub.skinSpeciesonly)+' still need subspecies review. Of 465 additional skins, 324 were placed in the first pass and '+fmt(141-recheck.Hold)+' in the review of 141. The review of 79 added '+fmt((deep.Series||0)+deep.Population)+' placements based on population or series evidence and '+fmt(deep['Name mapping'])+' based on the recorded name alone. Name mappings carry forward identifications without independently verifying specimens. The review of 61 added '+fmt(a.skinRound61.Series)+' proposals from series, '+fmt(a.skinRound61.Population)+' from populations and '+fmt(a.skinRound61['Name mapping'])+' from published name corrections. The review of 49 added '+fmt((a.skinRound49.Series||0)+a.skinRound49.Population)+' proposals based on series or localities and '+fmt(a.skinRound49['Name mapping'])+' based on the recorded name. Of the next 39, '+fmt(a.skinRound39.Population)+' received conditional population proposals and '+fmt(a.skinRound39['Name mapping'])+' have a proposed name change based on the recorded identification. The review of 35 added '+fmt(a.skinRound35.Series)+' expedition proposal, '+fmt(a.skinRound35.Population)+' population proposals and '+fmt(a.skinRound35['Name mapping'])+' changes to the recorded name alone. The review of 29 added '+fmt(a.skinRound29.Series)+' conditional California Scrub Jay proposals. Pitelka’s station list also supports revising two earlier Woodhouse’s Scrub Jay proposals. The remaining '+fmt(skins.Hold)+' skins still need evidence, including two Philippine plovers placed only to species. ORNIS remains unchanged.';
  menu('link','All sources',[
-   ['queue','Original queue'],['Resolved','Resolved in follow-up'],['Species only','Species only'],
+   ['nonmixed','Review excluding hybrids and intergrades'],['priority','Latest review · all examined'],
+   ['priorityplaced','Latest review · proposed placements'],['priorityheld','Latest review · still open'],
+   ['prioritydirect','Song notes, egg slips or published numbers'],['prioritysongs','Latest review · song notes'],
+   ['priorityslips','Latest review · egg slips'],['prioritynumbers','Latest review · published numbers'],
+   ['prioritynames','Latest review · recorded names'],['priorityseries','Latest review · series proposals'],
+   ['prioritypop','Latest review · population proposals'],
+   ['largest','Earlier large groups and related records'],['largeten','Ten largest review groups'],
+   ['largeplaced','Placements from large groups'],['largepop','Large groups · population proposals'],
+   ['largecards','Large groups · egg slips'],['largenames','Large groups · name mappings'],
+   ['largemono','Large groups · no subspecies in AviList'],['largeheld','Held in the earlier large groups review'],
+   ['queue','Original queue'],['Resolved','Resolved in follow-up'],['Species only','Species only · earlier review'],
    ['Hold','Held for evidence'],['pending','Awaiting follow-up'],
    ['skins465','Skin follow-up'],['skinsplaced','Skin placements'],['skins141','Review of 141 skins'],['skinnew','Placements from 141'],
    ['skinrecords','141 · series or locality'],['skinnames','141 · recorded name only'],
    ['skins79','Review of 79 skins'],['skinlatest','Placements from 79'],
-   ['deeprecords','79 · series or locality'],['deepnames','79 · recorded name only'],['skinsheld','Skins held for evidence'],
+   ['deeprecords','79 · series or locality'],['deepnames','79 · recorded name only'],['skins61','Review of 61 skins'],['placed61','Placements from 61'],
+   ['records61','61 · series or locality'],['names61','61 · recorded name only'],
+   ['skins49','Review of 49 skins'],['placed49','Placements from 49'],['records49','49 · series or locality'],['names49','49 · recorded name only'],['skins39','Review of 39 skins'],['placed39','Placements from 39'],['records39','39 · population evidence'],['names39','39 · recorded name only'],['partial39','39 · species only'],['skins35','Review of 35 skins'],['placed35','Placements from 35'],['records35','35 · series or locality'],['names35','35 · recorded name only'],['skins29','Review of 29 skins'],['placed29','Placements from 29'],['lakejays','Lake County scrub-jays'],['skins27','Review of 27 skins'],
+   ['partial27','27 · subspecies open'],['species27','27 · species open'],['blank27','27 · no disposition recorded'],
+   ['transfer27','27 · given away or exchanged'],['missing27','27 · missing or discarded'],['skinsheld','Skins held for evidence'],
    ['deeporigin','Held · provenance'],['deeplimits','Held · population limits'],['deepcheck','Held · specimen comparison'],
    ['subskins','Subspecies review'],['subresolved','Subspecies proposed'],['subopen','Subspecies still open'],
    ['submono','No subspecies in AviList'],['submore','Related records checked'],
@@ -424,9 +751,12 @@ function prepare(){
  menu('method','All methods',Object.keys(a.methods).map(k=>[k,methods[k]]).sort((a,b)=>a[1].localeCompare(b[1])));
  $('sort').innerHTML=Object.entries(sorts).flatMap(([k,label])=>[opt(k,label+' ↑'),opt('-'+k,label+' ↓')]).join('');
  for(const [k,ids] of Object.entries(db.sheets))db.sheets[k]=new Set(ids);
- $('sheets').innerHTML='Original worksheet records · '+Object.entries(db.sheets).map(([k,ids])=>'<a href="#set='+k.toLowerCase()+'">'+k+' ('+fmt(ids.size)+')</a>').join(' · ')+
+ $('sheets').innerHTML='Original worksheet records · '+Object.entries(db.sheets).map(([k,ids])=>{
+   const named=[...ids].filter(cat=>!['No specimen','Unknown'].includes(G[rows[byCat.get(cat)][1]].n)).length;
+   return '<a href="#set='+k.toLowerCase()+'">'+k+' ('+fmt(named)+(named===ids.size?'':' named of '+fmt(ids.size))+')</a>';
+ }).join(' · ')+
   ' · '+link('https://github.com/erl67/museum-collection-analysis/tree/main/AviList%20Taxonomy%20Review','Methods');
- $('scope').textContent=fmt(a.records)+' records · '+fmt(a.names)+' ORNIS name strings · '+fmt(a.decisions)+
+ $('scope').textContent=fmt(a.records)+' total records · '+fmt(a.defaultRecords)+' visible by default · '+fmt(a.names)+' ORNIS name strings · '+fmt(a.decisions)+
   ' decision summaries · '+fmt(a.discussions)+' GitHub discussions · '+fmt(a.publications)+' bibliography entries. The CSV download includes all filtered records, across pages.';
  indexFilters();
  setupTime();
@@ -445,45 +775,75 @@ function prepare(){
  $('back').onclick=()=>{$('search').focus({preventScroll:true});window.scrollTo(0,0)};
  $('expand').onclick=()=>{
    const open=$('expand').textContent==='Expand page';
-   document.querySelectorAll('details.record').forEach(e=>{if(open)showDetail(e);e.open=open});
+   hideMember();
+   for(const e of $('records').children){if(open)showDetail(e);e.open=open}
    $('expand').textContent=open?'Collapse page':'Expand page';
+ };
+ $('consolidate').onchange=()=>{
+   const anchor=displayed[page*per];
+   listByTime(anchor);
  };
  $('export').onclick=download;
  setupIndex();
  $('browser').hidden=false;$('loading').hidden=true;
- window.addEventListener('hashchange',restore);
+ specimenNav=specimenLinks({
+   keys:rows,birds:true,number:r=>r[0],
+   describe:r=>G[r[1]].n+' · '+layers(r),
+   show:r=>restore(r[0]),reset:()=>selectedMember?hideMember(false):reset()
+ });
+ bindSpecimenRows($('records'),el=>rows[+el.dataset.row],specimenNav);
+ // Back from a query to a bookmarked filter can fire popstate alone.
+ // A plain fragment navigation can also send hashchange for the same URL.
+ let restoredFragment='';
+ window.addEventListener('popstate',()=>{
+   restoredFragment='';
+   if(location.hash&&!location.hash.startsWith('#specimen=')){
+     restoredFragment=location.href;
+     restore();
+   }
+ });
+ window.addEventListener('hashchange',e=>{
+   if(e.newURL===restoredFragment||location.hash.startsWith('#specimen='))return;
+   if(location.hash||!new URLSearchParams(location.search).has('record'))restore();
+ });
  restore();
+ if(!location.hash||location.hash.startsWith('#specimen='))specimenNav.read();
 }
 function forgetLink(){
- if(/^#(record|set|prep|research)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
- recordLink='';
+ if(/^#(record|set|prep|research|change)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
 }
-function restore(){
- if(location.hash==='#sources'){
+function restore(requested){
+ if(!requested&&location.hash==='#sources'){
    if(!filtered)reset();
    requestAnimationFrame(()=>$('sources').scrollIntoView({block:'start'}));
    return;
  }
- const params=new URLSearchParams(location.hash.slice(1)),cat=params.get('record');
+ const params=new URLSearchParams(location.hash.slice(1)),cat=requested||params.get('record');
  reset(false);
  const sheet=Object.keys(db.sheets).find(k=>k.toLowerCase()===params.get('set'));
  if(params.get('set')==='ornis-types')$('type').value='ornis';
  else if(sheet==='Types')$('type').value='worksheet';
  else if(sheet)$('link').value='sheet'+sheet;
  else if(db.labels[params.get('prep')])$('prep').value=db.labels[params.get('prep')];
- else if(['subskins','subresolved','subopen','submono','submore','pendingreview','skins465','skinsplaced','skins141','skinnew','skinrecords','skinnames','skinsheld','skins79','skinlatest','deeprecords','deepnames','deeporigin','deeplimits','deepcheck'].includes(params.get('research')))$('link').value=params.get('research');
+ else if(['nonmixed','priority','priorityplaced','priorityheld','prioritypop','priorityseries','prioritynames','prioritydirect','priorityslips','prioritysongs','prioritynumbers','largest','largeten','largeplaced','largepop','largecards','largenames','largemono','largeheld','subskins','subresolved','subopen','submono','submore','pendingreview','skins465','skinsplaced','skins141','skinnew','skinrecords','skinnames','skinsheld','skins79','skinlatest','deeprecords','deepnames','skins61','placed61','records61','names61','skins49','placed49','records49','names49','skins39','placed39','records39','names39','partial39','skins35','placed35','records35','names35','skins29','placed29','lakejays','skins27','partial27','species27','blank27','transfer27','missing27','deeporigin','deeplimits','deepcheck'].includes(params.get('research')))$('link').value=params.get('research');
  else if(params.get('research')==='resolved')$('link').value='Resolved';
- if(cat){$('search').value=cat;recordLink=cat}
+ const level=rankNames.find(k=>k.toLowerCase()===params.get('change')?.toLowerCase());
+ if(level)$('change').value=level;
+ if(cat){
+   $('search').value=cat;
+   const i=byCat.get(cat.toUpperCase());
+   if(i!=null&&['Unknown','No specimen'].includes(G[rows[i][1]].n))$('visibility').value='';
+ }
  apply(true);
  if(cat)requestAnimationFrame(()=>$('results').scrollIntoView({block:'start'}));
- else if(params.has('set')||params.has('prep')||params.has('research'))requestAnimationFrame(()=>document.querySelector('.filters').scrollIntoView({block:'start'}));
+ else if(level||params.has('set')||params.has('prep')||params.has('research'))requestAnimationFrame(()=>document.querySelector('.filters').scrollIntoView({block:'start'}));
 }
 function reset(run=true){
  clearTimeout(queryTimer);
  for(const key of prefs)$(key).value='';
  $('search').value='';activeName='';sourceFilter=null;reverse=false;order='cat';
  $('extra').hidden=true;$('more').setAttribute('aria-expanded','false');
- lo=0;hi=last;undated=false;
+ $('visibility').value='named';lo=0;hi=last;undated=false;dateRange=null;
  if(run)apply();
 }
 function makeSearch(){
@@ -509,7 +869,7 @@ function apply(keepLink=false){
    }
  }
  const prep=$('prep').value,status=$('status').value,type=$('type').value;
- const hiddenN=prefs.slice(5).filter(id=>$(id).value).length;
+ const hiddenN=prefs.slice(5).filter(id=>$(id).value!==(id==='visibility'?'named':'')).length;
  $('more').querySelector('span').textContent='More filters'+(hiddenN?' ('+hiddenN+')':'');
  const raw=$('search').value.trim();
  const cat=raw.toUpperCase().replace(/^CM\s+/,'').replace(/\s+/g,'');
@@ -529,7 +889,7 @@ function apply(keepLink=false){
    if((sourceFilter&&!sourceFilter.groups.has(j))||(activeName&&activeName!==g.n))return null;
    return terms.length?terms.filter(q=>!groupSearch[j].includes(q)):true;
  });
- const bins=new Uint32Array(bars.length);
+ const annual=new Map();
  selection=[];nearbyCount=0;
  const start=single?byCat.get(cat):0,end=single?start+1:rows.length;
  for(let i=start;i<end;i++){
@@ -546,17 +906,19 @@ function apply(keepLink=false){
      strings[r[4]].includes(q)))continue;
    if(missed){nearby[nearbyCount++]=i;misses[i]=missed;continue}
    selection.push(i);
-   if(r[2])bins[r[2]===1560?0:1+Math.floor((r[2]-1840)/5)]++;
+   if(r[2])annual.set(r[2],(annual.get(r[2])||0)+1);
  }
- plot(bins);sortRows();updateTime();
+ calendar(annual);sortRows();updateTime();
 }
 function sortRows(){
- const keys={old:g=>g.n,new:g=>g.t||'~',family:g=>g.f+' '+g.n,status:g=>g.status};
+ const keys={old:g=>g.n,new:g=>g.t||'~',family:g=>g.f+' '+g.n,status:g=>g.status,change:g=>g.levels.join(' · ')};
  const key=keys[order];
  if(key){
    const sorted=unique(G.map(key)).sort(collator.compare);
    const rank=new Map(sorted.map((v,i)=>[v,i]));
-   const scores=G.map(g=>rank.get(key(g))??sorted.length);
+   // Keep rows with no proposal after all change labels in both directions.
+   const missing=order==='change'&&reverse?-1:sorted.length;
+   const scores=G.map(g=>rank.get(key(g))??missing);
    selection.sort((a,b)=>scores[rows[a][1]]-scores[rows[b][1]]||a-b);
  }else if(order==='year')selection.sort((a,b)=>(rows[a][2]||9999)-(rows[b][2]||9999)||a-b);
  else if(order==='prep'){
@@ -570,25 +932,42 @@ function sortRows(){
    el.textContent=el.textContent.replace(/ [↑↓]$/,'')+(on?reverse?' ↓':' ↑':'');
  });
 }
-function listByTime(){
- const all=lo===0&&hi===last&&!undated;
+function listByTime(anchor){
+ const all=!dateRange&&!undated;
  filtered=all?selection:selection.filter(i=>{
    const y=rows[i][2];return undated?!y:y>=years[lo]&&y<=years[hi];
  });
  refreshMenus(all);
  const names=new Set();
  for(const i of filtered)names.add(G[rows[i][1]].n);
- $('count').innerHTML='<b>'+fmt(filtered.length)+'</b> record'+(filtered.length===1?'':'s')+' · <span>'+fmt(names.size)+' ORNIS name'+(names.size===1?'':'s')+'</span>';
+ const grouped=$('consolidate').checked;
+ if(grouped)groupResults();
+ else {sets=null;displayed=filtered}
+ const unit=displayed.length===1?'comparison':'comparisons';
+ $('count').innerHTML='<b>'+fmt(filtered.length)+'</b> record'+(filtered.length===1?'':'s')+
+   (grouped?' · <strong>'+fmt(displayed.length)+' '+unit+'</strong>':'')+
+   ' · <span>'+fmt(names.size)+' ORNIS name'+(names.size===1?'':'s')+'</span>';
  $('empty').hidden=!!filtered.length;
  $('expand').disabled=$('export').disabled=!filtered.length;
- page=0;renderPage();
+ let position=0;
+ if(anchor!=null){
+   const lead=grouped?sets.get(comparisonKey[rows[anchor][1]])[0]:anchor;
+   position=displayed.indexOf(lead);
+ }
+ page=Math.max(0,Math.floor(position/per));renderPage();
 }
 function renderPage(scroll=false){
- const start=page*per,stop=Math.min(start+per,filtered.length),total=Math.ceil(filtered.length/per);
- $('records').innerHTML=filtered.slice(start,stop).map(summary).join('');
+ selectedMember=null;
+ specimenNav?.clear();
+ const start=page*per,stop=Math.min(start+per,displayed.length),total=Math.ceil(displayed.length/per);
+ $('records').innerHTML=displayed.slice(start,stop).map(i=>summary(i,sets?.get(comparisonKey[rows[i][1]]))).join('');
  $('expand').textContent='Expand page';
- if(filtered.length===1){
+ if(displayed.length===1){
    const el=$('records').firstElementChild;showDetail(el);el.open=true;$('expand').textContent='Collapse page';
+   if(filtered.length===1){
+     const r=rows[filtered[0]];
+     if($('search').value.toUpperCase().replace(/^CM\s*/,'').replace(/\s+/g,'')===r[0])specimenNav.select(r,null,false);
+   }
  }
  for(const id of ['navTop','navBottom']){
    const nav=$(id);
@@ -702,7 +1081,9 @@ async function download(){
    'Type entry','ORNIS order','ORNIS family','ORNIS name','Genus','Specific epithet','Infraspecific epithet','Previous identifications',
    'Outcome','Reason','Fields and issues','AviList comparison','English name','AviList order','AviList family','Rank','Taxon ID','AviList v2026 row',
    'Other comparisons','Earlier worksheet','Earlier outcome','Reassessed outcome','Earlier review name','Earlier proposal','Original publication link','Link scope','GitHub or errata','Related studies',
-   'ORNIS','Atlas','Egg slip','Taxidermy','Field notes','Date collected','County','Sex / age','Comparison method','Earlier affected row','Original queue outcome','Original queue candidate','Research result','AviList original name link','Additional Atlas link','Previous research result','Previous comparison','Previous reasoning','Subspecies evidence','Alternative description links','Initial hold reason','Recheck basis','Associated catalogue number','Recheck continent','Recheck accession','Recheck other numbers','Recheck hold reason','Latest basis','Evidence needed','Verbatim elevation','Catalogue field notes','Age comments','Reproductive condition','Disposition','T number','Catalogue remarks'];
+   'ORNIS','Atlas','Egg slip','Taxidermy','Field notes','Date collected','County','Sex / age','Comparison method','Earlier affected row','Original queue outcome','Original queue candidate','Research result','AviList original name link','Additional Atlas link','Previous research result','Previous comparison','Previous reasoning','Subspecies evidence','Alternative description links','Initial hold reason','Recheck basis','Associated catalogue number','Recheck continent','Recheck accession','Recheck other numbers','Recheck hold reason','Latest basis','Evidence needed','Verbatim elevation','Catalogue field notes','Age comments','Reproductive condition','Disposition','T number','Catalogue remarks','79 basis','79 hold reason','79 evidence needed','61 basis','Georeference remarks','61 hold reason','61 evidence needed','49 basis','49 hold reason','49 evidence needed','39 basis','39 hold reason','39 evidence needed','35 basis','35 hold reason','35 evidence needed','29 basis','29 hold reason','29 evidence needed','27 basis','Earlier Lake County proposal','Earlier Lake County reasoning','Date note','Proposed change levels',
+   'Starting group','Starting size','Large group evidence','Prior result in group','Prior comparison in group','Prior reasoning in group',
+   'Latest starting group','Latest starting size','Latest evidence','Prior result before latest review','Prior comparison before latest review','Prior reasoning before latest review'];
  const chunks=['\ufeff'+header.map(quote).join(',')+'\r\n'];
  btn.disabled=true;btn.textContent='Preparing…';
  try{
@@ -719,7 +1100,8 @@ async function download(){
          g.research?.[0]||(['Review','Unresolved'].includes(g.status)?'Pending':''),t[12],a['Atlas · Types'],...(g.refinement||(g.skinPass?['Pending',g.research[2],g.skinPass,'']:['','','',''])),
          g.also.filter(n=>T[n][12]).map(n=>n+' '+T[n][12]).join(' | '),
          g.initialHold,g.skinBasis,db.typeNotes[r[0]]?.[0],...(g.skinSource||['','','']),
-         g.deepHold,g.deepBasis,g.need,...(g.deepSource||Array(7).fill(''))
+         g.deepHold,g.round27Basis||g.round29Basis||g.round35Basis||g.round39Basis||g.round49Basis||g.round61Basis||g.deepBasis,g.need,...(g.deepSource||Array(7).fill('')),
+         g.deepBasis,g.round61Hold,g.priorNeed,g.round61Basis,g.locationNote,g.round49Hold,g.need61,g.round49Basis,g.round39Hold,g.need49,g.round39Basis,g.round35Hold,g.need39,g.round35Basis,g.round29Hold,g.need35,g.round29Basis,g.round27Hold,g.need29,g.round27Basis,...(g.lakePrior||['','']),db.dateNotes[r[0]],g.levels.join(' | '),...(g.large||Array(6).fill('')),...(g.priority||Array(6).fill(''))
        ].map(quote).join(',');
      });
      chunks.push(new Blob([lines.join('\r\n')+'\r\n']));

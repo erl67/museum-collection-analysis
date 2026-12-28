@@ -1,0 +1,163 @@
+/* Shared by the four standalone readers. No requests for fonts, icons or scripts. */
+:root {
+  --ink:#1d3531;
+  --teal:#145e51;
+  --forest:#123c37;
+  --paper:#f7f6f0;
+  --line:#ccd8d1;
+  --muted:#516660;
+  --sand:#ffdfa3;
+  --warm:#a06218;
+  --rust:#873b23;
+  --serif:Georgia, "Times New Roman", serif;
+  --gutter:clamp(16px, 4.5vw, 64px);
+  --reading-width:min(1240px, 100% - 2 * var(--gutter));
+}
+* { box-sizing:border-box }
+html { scroll-padding-top:12px }
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:15px/1.5 "Segoe UI",system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+[hidden] { display:none!important }
+button,input,select {
+  font:inherit;
+  color:inherit;
+  border:1px solid #b5c7bf;
+  border-radius:6px;
+  background:white;
+  padding:8px 10px;
+  min-width:0;
+}
+button,select,summary { cursor:pointer }
+button:disabled { cursor:default;opacity:.46 }
+:where(button:hover:not(:disabled)) { border-color:#799d90;background:#edf4ec }
+a { color:var(--teal);text-underline-offset:3px }
+a:hover { color:var(--rust) }
+:focus-visible { outline:3px solid #ca8a31;outline-offset:2px }
+main, .mast .review-width, #about .guide-wrap, .citationBar { width:var(--reading-width);margin-inline:auto }
+.mast { background:var(--forest);color:#fffcf4 }
+.mast .review-heading {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:0 1.5rem;
+  padding:23px 0 21px;
+}
+.mast .brand {
+  color:#c9e1d7;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  text-wrap:balance;
+}
+.mast .brand span { color:var(--sand);margin:0 .45em }
+.mast h1 {
+  display:flex;
+  align-items:center;
+  gap:.32em;
+  margin:9px 0 7px;
+  font:normal clamp(32px,3.65vw,46px)/1.12 var(--serif);
+  letter-spacing:-.025em;
+  text-wrap:balance;
+}
+.mast .mark { width:1em;height:1em;flex:none }
+.mast .subtitle { margin:0;color:#e4efe7;font-size:15px;text-wrap:pretty }
+.mast .subtitle a, .mast #openIndex {
+  color:inherit;
+  background:transparent;
+  border:0;
+  padding:0;
+  font:inherit;
+  text-decoration:underline;
+  text-decoration-color:#96b6a7;
+  text-underline-offset:3px;
+}
+.mast .subtitle a:hover, .mast #openIndex:hover { color:var(--sand) }
+.mast #guide-open {
+  grid-area:1/2/4;
+  display:inline-flex;
+  align-items:center;
+  justify-self:end;
+  gap:8px;
+  background:transparent;
+  border:1px solid #adccc08c;
+  color:#fffce9;
+  padding:9px 14px;
+  min-height:40px;
+  font-size:14px;
+  font-weight:600;
+  white-space:nowrap;
+}
+.mast #guide-open:hover { background:#25534c;border-color:#bdd5cc }
+.mast .qmark { display:inline-grid;place-items:center;border:1.5px solid;border-radius:50%;width:17px;height:17px;font-size:13px;line-height:1 }
+.mast :focus-visible { outline-color:var(--sand) }
+.review-links { margin-top:8px;font-size:.8rem;line-height:2 }
+.review-links a { display:inline-block;color:var(--teal);text-underline-offset:3px }
+.review-links a:hover { color:var(--rust) }
+.record > .review-links { padding:0 16px 8px }
+dialog.specimen-picker { width:min(32rem,94vw);padding:24px;overflow-wrap:anywhere }
+dialog.specimen-picker h2 { font:normal 25px/1.2 var(--serif);margin:0 0 12px }
+dialog.specimen-picker p { margin:0 0 10px }
+dialog.specimen-picker a { display:block;padding:12px 0;border-top:1px solid var(--line) }
+dialog.specimen-picker button { margin-top:12px }
+.mast .tabs, .mast .metrics { border-top:1px solid #ffffff36 }
+.mast .tabs button b, .mast .metrics strong { font:normal 23px/1.15 var(--serif) }
+.mast .metrics { display:flex;justify-content:space-between;gap:14px;padding:13px 0 14px }
+.mast .metrics div { display:flex;align-items:center;gap:10px }
+.mast .metrics span { line-height:1.3;color:#e1eee8;font-weight:500;font-size:14px }
+.mast .metrics strong { color:var(--sand) }
+.citationBar { font-size:13px;color:var(--muted);line-height:1.75;padding:20px 0 24px }
+#about { padding:32px 0 38px;background:#edf1e9;color:#485f56;line-height:1.55;overflow-wrap:anywhere;border-top:1px solid var(--line) }
+#about .guide-wrap { display:grid;grid-template-columns:minmax(16rem,1fr) 1.8fr;gap:2.4rem }
+#about strong { color:#193f36;font-weight:600 }
+#about p { margin:0 }
+#about .guide-contact p { display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .7rem }
+#about .guide-contact p+p { gap:.75rem 1.25rem;margin-top:.87rem }
+#about .independence { max-width:85ch;font-size:14px;text-wrap:pretty }
+#about a { color:#145147;text-underline-offset:.2em;text-decoration-color:#72978c }
+#about a:hover { color:var(--rust);text-decoration-color:currentColor }
+#about .projects-home { display:inline-flex;align-items:center;gap:.35em }
+@media (max-width:1140px) {
+  .mast .metrics { display:grid;grid-template-columns:repeat(4,1fr) }
+  .mast .metrics div { flex-direction:column;align-items:flex-start;gap:4px }
+  .mast .metrics span { font-size:13px }
+}
+@media (max-width:920px) {
+  :root { --gutter:22px }
+  #about .guide-wrap { grid-template-columns:1fr;gap:20px }
+  #about .guide-contact { display:flex;flex-wrap:wrap;gap:12px 24px }
+  #about .guide-contact p+p { margin-top:0 }
+  #about .independence { max-width:none }
+}
+@media (max-width:760px) {
+  :root { --gutter:16px }
+  .mast .review-heading { padding:15px 0 16px;gap:0 12px }
+  .mast .brand { font-size:10.5px;letter-spacing:.08em }
+  .mast #guide-open { grid-area:1/2;font-size:12px;padding:6px 8px;min-height:34px;gap:5px }
+  .mast h1,.mast .subtitle { grid-column:1/-1 }
+  .mast h1 { font-size:clamp(26px,7.1vw,34px);margin:12px 0 7px;line-height:1.14 }
+  .mast .subtitle { font-size:14px }
+  .mast .metrics { grid-template-columns:repeat(2,1fr);gap:12px 16px }
+  .mast .metrics div { gap:2px }
+  .mast .metrics strong { font-size:21px }
+  #about { padding:22px 0 26px }
+  #about .guide-contact p+p { gap:.5rem 1rem }
+}
+@media (max-width:380px) {
+  :root { --gutter:12px }
+  .mast h1 { font-size:24px }
+  .mast .metrics span { font-size:12px }
+}
+@media print {
+  :root { --gutter:0px }
+  .mast, #about { background:white;border:none;color:black }
+  .mast .brand,.mast .subtitle,.mast .metrics strong,.mast .metrics span { color:inherit }
+  .mast h1 { font-size:24pt }
+  .mast #guide-open { display:none }
+  #about { break-inside:avoid }
+}

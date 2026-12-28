@@ -1,0 +1,128 @@
+{
+  "jaw": [
+    [
+      "UCMP 63025",
+      "MNHN MP12",
+      "Right dp4–m2, if Carnegie’s last tooth is m2.",
+      "u25"
+    ],
+    [
+      "UCMP 63026",
+      "MNHN MP19",
+      "Left dp2–m2, opposite side.",
+      "u26"
+    ],
+    [
+      "UCMP 63028",
+      "MNHN MP13",
+      "Right m1–m2, no milk premolar listed.",
+      "u28"
+    ],
+    [
+      "Paris N.P. 10",
+      "",
+      "Lower dp4–m2, side unspecified.",
+      "laut"
+    ]
+  ],
+  "palate": [
+    [
+      "Paris N.P. 10",
+      "Text",
+      "Upper P2–M3 on both sides.",
+      "laut"
+    ],
+    [
+      "La Millette skull",
+      "Drawing",
+      "Six visible positions on the longer row and five on the shorter.",
+      "sud"
+    ],
+    [
+      "UCMP 63022",
+      "MNHN MP10",
+      "Body part unspecified. Check the prefix.",
+      "u22"
+    ],
+    [
+      "UCMP 63023",
+      "MNHN MP11",
+      "Body part unspecified.",
+      "u23"
+    ],
+    [
+      "UCMP 63027",
+      "MNHN MP9",
+      "Body part unspecified.",
+      "u27"
+    ]
+  ],
+  "molar": [
+    [
+      "UW 12566",
+      "Table 3",
+      "Lower m2, 12.4 mm long and 9.4 mm wide.",
+      "tab"
+    ],
+    [
+      "Occurrence 176308",
+      "UW V-77026",
+      "Miocyon at the exact Carnegie site. The occurrence gives no tooth number.",
+      "wy"
+    ]
+  ],
+  "maxilla": [
+    [
+      "USNM 264303",
+      "Figure 1",
+      "Three upper molars. Carnegie lists only a partial upper jaw.",
+      "rep"
+    ],
+    [
+      "USGS M-1481",
+      "Fieldwork",
+      "Walton collected and prepared fossils with Repenning and May.",
+      "wal"
+    ]
+  ],
+  "hayden": [
+    [
+      "ANSP 10656",
+      "1866",
+      "Hayden’s skull with lower jaw and two neck vertebrae.",
+      "ansp"
+    ],
+    [
+      "YPM VPPU 011255",
+      "1895",
+      "Another South Dakota skull with the same historical name.",
+      "yale"
+    ]
+  ],
+  "frick": [
+    [
+      "AMNH 18253",
+      "Quarry B",
+      "Partial skull, sockets for C1–P2 and teeth P3–M2.",
+      "wang"
+    ],
+    [
+      "F:AM 27530",
+      "Lower Green Hills",
+      "Same positions on a crushed front section.",
+      "wang"
+    ],
+    [
+      "F:AM 61039",
+      "Echo Quarry",
+      "The skull in figure 64, panels C–E.",
+      "fig"
+    ],
+    [
+      "AMNH 17203",
+      "Name-bearing type",
+      "A lower jaw, incapable of supplying the skull.",
+      "orig"
+    ]
+  ]
+}
