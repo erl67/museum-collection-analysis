@@ -16,7 +16,9 @@ const lit='research/herps/literature/',tax='research/herps/taxonomy/';
     if(address===site+'assets/contact.js')return r.fulfill({path:path.join(dist,'assets/contact.js')});
     errors.push(address);return r.abort()
    });
-   for(const [cat,id,work] of [['68241','786293825','R29'],['49012','786165927','R12'],['157606','1143471717',null]]){
+   for(const [cat,id,work] of [['68241','786293825','R29'],['49012','786165927','R12'],
+       ['72360','786309041','R18'],['127720','786533880','R18'],['52753','786229084','R95'],
+       ['157606','1143471717',null]]){
     const q='?record='+cat+'&gbif='+id;
     await p.goto(site+lit+q+(work?'&work='+work:''));
     const next=await p.locator('#info[open] .review-links a').getAttribute('href');

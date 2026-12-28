@@ -19,14 +19,15 @@ def run():
     page=SOURCE.read_text('utf8')
     validate(page,c)
     d=json.loads(page.split(MARK)[1].split('</script>',1)[0])
-    assert {p['id'] for p in d['papers'] if p['exact']}=={w for w, in c.execute('select distinct work from confirmed')}
+    assert {p['id'] for p in d['papers'] if p['individual']}=={w for w, in c.execute('select distinct work from confirmed')}
+    assert all(p['exact']==(p['individual'] and p['type'] in ('Journal article','Museum serial')) for p in d['papers'])
     assert all(p['year']==y for y,p in ((c.execute('select year from works where id=?',(p['id'],)).fetchone()[0],p) for p in d['papers']))
     ranges={f'{a}-{b}':calc(c,a,b) for a in range(2005,2027) for b in range(a,2027)}
     for row in d['annual']:
         y=row['year']
         assert [row[f] for f in ['records','links','works','gbif_leads']]==ranges[f'{y}-{y}']['metrics']
     credit={}
-    for mode,clause in [('all',''),('exact','and id in (select work from confirmed)')]:
+    for mode,clause in [('all',''),('exact',"and id in (select work from confirmed) and json_extract(public,'$.type') in ('Journal article','Museum serial')")]:
         credit[mode]=dict(c.execute("select credit,count(*) from works where credit!='Ungraded' "+clause+" group by credit"))
     report={'sha256':sha(SOURCE),'ranges':ranges,'credit':credit}
     (PRIVATE/'expected.json').write_text(json.dumps(report),encoding='utf8')

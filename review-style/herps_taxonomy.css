@@ -92,8 +92,130 @@
  .time .ends{grid-column:1/-1;width:100%}
  .time .timeActions{grid-row:4;grid-column:1/-1;justify-content:center}
  .time .timeActions button{flex:1}
- .pair,.pair section,.member{min-width:0;max-width:100%}
+ .member{min-width:0;max-width:100%}
 }
-@media(max-width:680px){.pair{grid-template-columns:minmax(0,1fr)}}
 .mast h1 .mark {width:44px;height:44px}
 @media (max-width:650px) { .mast h1 .mark {width:32px;height:32px} }
+
+/* Expanded specimen view follows the mammal reader, with separate publisher comparisons. */
+.record{--detail-in:clamp(18px,2.1vw,30px);--left:31%;--link-ink:#195879}
+.record[open]{border-radius:10px;box-shadow:0 2px 6px #173b2d09;margin-block:12px 16px}
+.record[open]>summary{grid-template-columns:var(--left) minmax(0,1fr) 20px;gap:0;padding:0 14px 0 0;background:#fff;border-radius:9px 9px 0 0}
+.record[open]>summary:hover{background:#fafcf9}
+.record[open]>summary>:is(.family,.age,.order,.change-level,.badges){display:none}
+.record[open]>summary .cat,.record[open]>summary .taxon{display:flex;gap:7px 12px;flex-wrap:wrap;align-items:center;padding:18px var(--detail-in);grid-area:auto}
+.record[open]>summary .cat{font:normal 26px/1.2 var(--serif);letter-spacing:-.02em;color:#154a42}
+.record[open]>summary .cat small{font:13px/1.3 "Segoe UI",system-ui,sans-serif;letter-spacing:0}
+.record[open]>summary .cat em{margin:0;color:#734914;background:#f7ebd1;font:600 12.5px/1.4 "Segoe UI",system-ui,sans-serif;letter-spacing:0;padding:4px 9px;text-transform:none;border-radius:5px}
+.record[open]>summary .taxon{font-size:clamp(25px,2.35vw,32px);letter-spacing:-.015em;padding-left:calc(var(--detail-in) + 4px)}
+.record[open]>summary .taxon-name{font-style:italic}
+.record[open]>summary::after{grid-area:auto}
+.details{overflow-wrap:anywhere}
+.comparison-grid{display:grid;grid-template-columns:var(--left) minmax(0,1fr);line-height:1.53}
+.comparison-grid>.entry{min-width:0;background:#f1f5ef;border-right:1px solid var(--line);padding:var(--detail-in)}
+.comparison-grid .findings{padding:var(--detail-in);min-width:0}
+.comparison-grid h3{font:normal 23px/1.23 var(--serif);color:var(--forest);margin:0}
+.sidehead,.q{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap}
+.sidehead{justify-content:space-between;gap:6px;margin-bottom:17px}
+.sidehead h3{font-size:21px}
+.museum dl{display:block;font-size:15px;margin:0}
+.museum dt{color:#48645a;font:600 11px/1.35 "Segoe UI",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.095em}
+.museum dl>div+div{margin-top:12px}
+.museum dd{margin-top:2px;line-height:1.42;color:var(--ink)}
+.sidehead span{display:inline-flex;border-radius:5px;font:600 12.5px/1.4 "Segoe UI",system-ui,sans-serif;color:#395950;background:#e1eae5;padding:3px 8px}
+.museum+.museum{border-top:1px solid #cfdcd2;padding-top:17px;margin-top:17px}
+.member-entry{border-top:0;margin-top:0;padding-top:0;padding-bottom:16px;border-bottom:1px solid #cfdcd2}
+.member-entry h3{font-size:19px;margin-bottom:8px}
+.member-entry :is(input,select){display:block;width:100%;margin-top:6px}
+.museum .relatives,.museum .occurrence{display:block;margin-top:12px;text-align:left;padding-inline:0;font-size:14px}
+.museum .occurrence{width:fit-content;color:#42665c;font-size:13px}
+.q{margin-bottom:12px}
+.q small{margin-left:auto;color:var(--muted);font-size:13px}
+.findings p{max-width:80ch;text-wrap:pretty}
+.findings .note{font-size:14px;color:#4c6259}
+.findings .q+.change-note{margin-top:0}
+.findings>h3{margin-top:17px}
+.report .box h3{font-size:20px}
+.report a{color:var(--link-ink)}
+@media(max-width:1000px){
+ .record{--left:32%;--detail-in:19px}
+ .record[open]>summary .cat{font-size:23px}
+}
+@media(max-width:820px){.q small{margin:0}}
+@media(max-width:760px){
+ .record{--detail-in:16px}
+ .record[open]>summary{grid-template-columns:minmax(0,1fr) 22px;padding:14px 10px 14px var(--detail-in);row-gap:6px}
+ .record[open]>summary .cat,.record[open]>summary .taxon{padding:0;gap:5px 9px}
+ .record[open]>summary .cat{font:600 16px/1.2 "Segoe UI",system-ui,sans-serif;grid-area:1/1/2/2}
+ .record[open]>summary .taxon{grid-area:2/1/3/-1;font-size:25px}
+ .record[open]>summary::after{grid-area:1/2}
+ .comparison-grid{display:block}
+ .comparison-grid>.entry{padding-block:14px;border:0;border-bottom:1px solid var(--line)}
+ .sidehead{margin-bottom:11px}
+ .sidehead h3{font-size:19px}
+ .museum>dl{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+ .museum>dl>div+div{margin-top:0}
+ .museum>dl>div.wide{grid-column:1/-1}
+ .museum dd{font-size:14px}
+ .q h3{font-size:21px}
+}
+@media(max-width:410px){
+ .comparison-grid .findings dl{display:block}
+ .findings dd+dt{margin-top:8px}
+}
+
+/* Specimen references and evidence history, following the VP reader. */
+.details :is(.history,.fold,.locators)>summary{list-style:none;position:relative;color:var(--teal);font-size:14px;font-weight:600;padding:4px 0 4px 17px;line-height:1.42;width:fit-content}
+.details :is(.history,.fold,.locators)>summary::before{position:absolute;content:"";left:2px;top:10px;width:6px;height:6px;border-right:2px solid;border-top:2px solid;transform:rotate(45deg)}
+.details :is(.history,.fold,.locators)[open]>summary::before{transform:rotate(135deg);top:8px}
+.details summary:hover{color:var(--rust)}
+.findings .fold{border:0;padding:0;margin:10px 0 0}
+.history{font-size:14px;padding-top:12px}
+.history-guide{margin-bottom:15px!important}
+.history .finding h3{font-size:20px}
+.findings .history .finding+.finding{padding-top:12px;margin-top:12px}
+.findings .history .note{font-size:13.5px}
+.details .cite{color:#155e8b;position:relative;font-size:.81em;display:inline-block;line-height:1.15;vertical-align:.26em;font-weight:650;text-decoration:none;padding:3px 2px;margin:-3px 0;border-radius:3px;white-space:nowrap;touch-action:manipulation}
+.cite::before{content:"";position:absolute;inset:-3px 0}
+.details .cite:is(:hover,[aria-expanded=true],.returned){background:#d9ecf8;color:#0b527b}
+.cite:focus-visible{outline-offset:0}
+.works{padding:20px var(--detail-in) 12px;border-top:1px solid var(--line);background:#fffefa}
+.ref-head{justify-content:space-between;margin-bottom:9px;gap:5px 12px}
+.ref-head h3{font-size:22px}
+.works ol{list-style:none;padding:0;margin:0}
+.work{padding:13px 6px;display:grid;grid-template-columns:40px minmax(0,1fr);scroll-margin-top:18px;border-radius:6px}
+.work+.work{border-top:1px solid #e1e7df}
+.work.picked{outline:1px solid #c1d9ea;background:#f3f8fb}
+.refno{font-weight:600;color:var(--link-ink)}
+.refrow{gap:5px 16px;line-height:1.45}
+.ref-back{background:none;border:0;color:var(--teal);padding:0 4px;text-decoration:underline;text-underline-offset:2px;font-size:13px}
+.work-title,.locators ul{color:#465e55;max-width:105ch;font-size:14px;margin:3px 0 5px}
+.ref-links{display:flex;gap:5px 18px;flex-wrap:wrap;align-items:center;margin-top:5px}
+.ref-links a,.details .locators>summary{font-size:13.5px;font-weight:600}
+.locators ul{padding-left:16px}
+.locators li+li{margin-top:5px}
+.ref-links a.current-page{color:#113f60;background:#d3e8f7;box-shadow:0 0 0 3px #d3e8f7;border-radius:2px}
+.ref-links a:after{content:" ↗";font-size:11px}
+#ref-preview{position:fixed;width:min(348px,100vw - 24px);padding:16px 18px 13px;background:white;border:1px solid #a8c5bc;box-shadow:0 7px 30px #123c3730;border-radius:9px;z-index:150;max-height:min(390px,100dvh - 24px);overflow:auto;overflow-wrap:anywhere;line-height:1.43;font-size:14px}
+#ref-preview strong{display:block;padding-right:24px;font-size:15px;color:var(--forest)}
+#ref-preview p{margin:6px 0 0;color:#38564a}
+#ref-preview .locator{color:#195879;margin-top:3px;font-size:13px;font-weight:600}
+.preview-close{position:absolute;right:7px;top:7px;display:grid;place-items:center;background:transparent;border:0;padding:2px;width:32px;height:32px;font-size:23px;line-height:1;color:var(--muted)}
+.ref-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;font-size:13px;font-weight:600;flex-wrap:wrap}
+.ref-jump{padding:6px 10px;color:var(--teal)}
+.history,.see-also{border-top:1px solid #d7e0da;padding-top:12px;margin-top:18px}
+.history .finding+.finding{padding-top:10px;margin-top:12px;border-top:1px solid var(--line)}
+.refrow,.ref-head{display:flex;align-items:baseline;flex-wrap:wrap}
+.ref-head h3{font:normal 22px/1.23 var(--serif);color:var(--forest);margin:0}
+.work{overflow-wrap:anywhere}
+.record .details .history p{margin:8px 0}
+.record .details :is(.history,.locators)>summary{cursor:pointer}
+.record .details :is(.history,.locators)>summary::-webkit-details-marker{display:none}
+.works .ref-back[hidden]{display:none}
+@media(max-width:760px){
+ .work{grid-template-columns:29px minmax(0,1fr);padding:12px 3px}
+ .details .cite{padding:4px;font-size:.88em}
+ .ref-jump{padding:8px}
+ .ref-back{padding:6px 0}
+ .ref-links a{padding-block:3px}
+}

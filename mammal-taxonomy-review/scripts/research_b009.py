@@ -17,7 +17,12 @@ ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / "research" / "B009"
 BASE = json.loads((ROOT / "validation_B008.json").read_text("utf-8"))
 SUMMARY = json.loads((ROOT / "summary.json").read_text("utf-8"))
-DB = ROOT / BASE["database"]
+# B009 through B026 are bound to the original B008 pre-decision snapshot.
+from research_b027 import historical_db
+from research_b028 import previous_db
+from research_b029 import previous_db as before_montana
+from research_b030 import previous_db as before_wolves
+DB = historical_db(previous_db(before_montana(before_wolves(ROOT / BASE["database"]))))
 BOOK, = (ROOT / "outputs").rglob(BASE["workbook"])
 OLD_ZIP = ROOT / "transfer" / "CMVP-B008-results.zip"
 ARCHIVE = ROOT / "transfer" / "CMVP-B009-results.zip"

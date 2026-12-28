@@ -6,6 +6,13 @@ const cards = [
  ['types','3312','785967935','Holotype'],
  ['syntypes-paratypes','P1772','786176907','Syntype'],
  ['syntypes-paratypes','3283','785967623','Paratype'],
+ ['syntypes-paratypes','14136','786021644','Paratype'],
+ ['syntypes-paratypes','38978','786123193','Paratype'],
+ ['syntypes-paratypes','53198','786231592','Paratype'],
+ ['alcohol','68241','786293825',undefined],
+ ['alcohol','127720','786533880',undefined],
+ ['alcohol','52753','786229084',undefined],
+ ['alcohol','59651','786258920',undefined],
  ['alcohol','157606','1143471717',undefined],
  ['syntypes-paratypes','P1772','785967623','mismatch']
 ];

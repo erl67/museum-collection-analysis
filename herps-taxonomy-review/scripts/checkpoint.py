@@ -7,13 +7,21 @@ def freeze():
     v=json.loads(VALID.read_bytes())
     test=json.loads((WORK/'hosted.json').read_bytes())
     check(test['sha256']==v['sha256']==digest(OUT) and test['tested']==digest(FILE),'Recheck both builds')
+    checked=WORK/'atlas-links.json'
+    routing=json.loads(checked.read_bytes())
+    check(routing['tested']==test['tested'] and routing['atlas']==v['atlas_manifest']
+          and routing['hosts']==test['hosts'] and {s[2] for s in routing['samples']}==set(v['layers'])
+          and routing['verified']==len(routing['hosts'])*len(routing['samples']),'Recheck hosted Atlas links')
     check(candidate()==FILE.read_bytes(),'Hosted copy changed')
     check(v['exact_companion_links']==len(review_matches.targets('herps_literature')&review_matches.targets(PROJECT)),'Refresh companion links')
     selection()
     folder=WORK/'verified'/v['sha256']
-    material={p.name:p for p in [OUT, VALID, ROOT/'README.md',ROOT/'baseline.json',WORK/'offline.json',WORK/'hosted.json',
+    material={p.name:p for p in [OUT, VALID, ROOT/'README.md',ROOT/'ATLAS_HANDOFF.md',ROOT/'baseline.json',WORK/'offline.json',WORK/'hosted.json',
                WORK/'selection.json',WORK/'assessment.sqlite',WORK/'reader.gz']}
     material['hosted.html']=FILE
+    material[checked.name]=checked
+    for name in ('outside.json','historical-candidates.json','historical-exclusions.json'):
+        if (WORK/name).is_file():material[name]=WORK/name
     for location in [ROOT/'scripts',ROOT/'research',ROOT.parent/'review-style']:
         for p in location.iterdir():
             if p.is_file() and (location.name!='review-style' or p.name.startswith(('herps_taxonomy','herps.py','review_','base.','taxonomy','specimen-','header.','footer.','check_','check-links.cjs','test_review_matches.py'))):

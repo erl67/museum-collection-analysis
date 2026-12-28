@@ -1,0 +1,674 @@
+{
+ "21048": [
+  "EPICRATES EXSUL",
+  2,
+  "Chilabothrus exsul",
+  "Boidae"
+ ],
+ "21656": [
+  "STORERIA DEKAYI TEXANA",
+  23,
+  "Storeria dekayi",
+  "Colubridae"
+ ],
+ "27847": [
+  "OPHEODRYS AESTIVUS CONANTI",
+  10,
+  "Opheodrys aestivus",
+  "Colubridae"
+ ],
+ "32205": [
+  "VIRGINIA VALERIAE PULCHRA",
+  348,
+  "Virginia valeriae",
+  "Colubridae"
+ ],
+ "33511": [
+  "EIRENIS ARABICA",
+  1,
+  "Eirenis coronella",
+  "Colubridae"
+ ],
+ "R109": [
+  "SIPHLOPHIS CERVINUS",
+  2,
+  "Siphlophis cervinus",
+  "Colubridae"
+ ],
+ "R117": [
+  "ATRACTUS BOETTGERI",
+  2,
+  "Atractus emmeli",
+  "Colubridae"
+ ],
+ "R18": [
+  "LIOPHIS STEINBACHI",
+  2,
+  "Baliodryas steinbachi",
+  "Colubridae"
+ ],
+ "R2143": [
+  "BOIGA DENDROPHILA DIVERGENS",
+  1,
+  "Boiga dendrophila",
+  "Colubridae"
+ ],
+ "R2261": [
+  "TROPIDONOPHIS NEGROSENSIS",
+  4,
+  "Tropidonophis negrosensis",
+  "Colubridae"
+ ],
+ "R2571": [
+  "OLIGODON MACULATUS",
+  2,
+  "Oligodon maculatus",
+  "Colubridae"
+ ],
+ "R2575": [
+  "OLIGODON ANCORUS",
+  14,
+  "Oligodon ancorus",
+  "Colubridae"
+ ],
+ "R2606": [
+  "PSEUDORHABDION MCNAMARAE",
+  11,
+  "Pseudorabdion mcnamarae",
+  "Colubridae"
+ ],
+ "R2617": [
+  "AHAETULLA PRASINA PRAEOCULARIS",
+  1,
+  "Ahaetulla prasina",
+  "Colubridae"
+ ],
+ "R264": [
+  "LIOPHIS MILIARIS ORINUS",
+  5,
+  "Erythrolamprus miliaris",
+  "Colubridae"
+ ],
+ "R2808": [
+  "LIOPHIS ANDINUS",
+  10,
+  "Erythrolamprus andinus",
+  "Colubridae"
+ ],
+ "R311": [
+  "TRETANORHINUS VARIABILIS INSULAEPINORUM",
+  3,
+  "Tretanorhinus variabilis",
+  "Colubridae"
+ ],
+ "R32": [
+  "LIOPHIS TYPHLUS",
+  32,
+  "Erythrolamprus typhlus",
+  "Colubridae"
+ ],
+ "R377": [
+  "OXYRHOPUS PETOLA",
+  12,
+  "Oxyrhopus petolarius",
+  "Colubridae"
+ ],
+ "R42": [
+  "SIBYNOMORPHUS TURGIDUS",
+  12,
+  "Dipsas turgida",
+  "Colubridae"
+ ],
+ "S8806": [
+  "CALAMARIA GERVAISI IRIDESCENS",
+  6,
+  "Calamaria gervaisii",
+  "Colubridae"
+ ],
+ "S9512": [
+  "NERODIA RHOMBIFER BLANCHARDI",
+  5,
+  "Nerodia rhombifer",
+  "Colubridae"
+ ],
+ "33320": [
+  "ANOLIS EQUESTRIS PALARDIS",
+  1,
+  "Anolis smallwoodi",
+  "Dactyloidae"
+ ],
+ "P988": [
+  "ANOLIS MERIDIONALIS MERIDIONALIS",
+  2,
+  "Anolis meridionalis",
+  "Dactyloidae"
+ ],
+ "R206": [
+  "MICRURUS DISSOLEUCUS MELANOGENYS",
+  2,
+  "Micrurus dissoleucus",
+  "Elapidae"
+ ],
+ "P1747": [
+  "LEPIDODACTYLUS CHRISTIANI",
+  9,
+  "Lepidodactylus christiani",
+  "Gekkonidae"
+ ],
+ "P2050": [
+  "LEPIDODACTYLUS PLANICAUDUS",
+  3,
+  "Lepidodactylus planicaudus",
+  "Gekkonidae"
+ ],
+ "P2052": [
+  "HEMIPHYLLODACTYLUS TYPUS",
+  3,
+  "Hemiphyllodactylus insularis",
+  "Gekkonidae"
+ ],
+ "P2098": [
+  "GEKKO MINDORENSIS",
+  9,
+  "Gekko mindorensis",
+  "Gekkonidae"
+ ],
+ "S5619": [
+  "PACHYDACTYLUS BIBRONII PULITZERAE",
+  3,
+  "Chondrodactylus pulitzerae",
+  "Gekkonidae"
+ ],
+ "S5634": [
+  "RHOPTROPUS BOULTONI",
+  20,
+  "Rhoptropus boultoni",
+  "Gekkonidae"
+ ],
+ "S5860": [
+  "LYGODACTYLUS ANGOLENSIS",
+  7,
+  "Lygodactylus angolensis",
+  "Gekkonidae"
+ ],
+ "P952": [
+  "EUSPONDYLUS QUADRILINEATUS",
+  1,
+  "Cercosaura schreibersii",
+  "Gymnophthalmidae"
+ ],
+ "P981": [
+  "EUSPONDYLUS BOLIVIANUS",
+  1,
+  "Cercosaura eigenmanni",
+  "Gymnophthalmidae"
+ ],
+ "R1364": [
+  "LEPTOTYPHLOPS COLUMBI",
+  6,
+  "Epictia columbi",
+  "Leptotyphlopidae"
+ ],
+ "33515": [
+  "SCINCUS PHILBYI",
+  8,
+  "Scincus mitranus",
+  "Scincidae"
+ ],
+ "P1722": [
+  "SPHENOMORPHUS JAGORI GRANDIS",
+  2,
+  "Pinoyscincus jagori",
+  "Scincidae"
+ ],
+ "P1734": [
+  "LIPINIA AURICULATA KEMPI",
+  3,
+  "Lipinia auriculata",
+  "Scincidae"
+ ],
+ "P1737": [
+  "LIPINIA AURICULATA AURICULATA",
+  3,
+  "Lipinia auriculata",
+  "Scincidae"
+ ],
+ "P1891": [
+  "SPHENOMORPHUS ARBORENS",
+  16,
+  "Insulasaurus arborens",
+  "Scincidae"
+ ],
+ "P1975": [
+  "BRACHYMELES BONITAE",
+  50,
+  "Brachymeles burksi",
+  "Scincidae"
+ ],
+ "P2202": [
+  "LIPINIA PULCHELLA TAYLORI",
+  2,
+  "Lipinia pulchella",
+  "Scincidae"
+ ],
+ "P2643": [
+  "SPHENOMORPHUS ARBORENS",
+  16,
+  "Insulasaurus arborens",
+  "Scincidae"
+ ],
+ "P962": [
+  "MANICIOLA GUAPORICOLA",
+  1,
+  "Manciola guaporicola",
+  "Scincidae"
+ ],
+ "P1040": [
+  "GONATODES HASEMANI",
+  3,
+  "Gonatodes hasemani",
+  "Sphaerodactylidae"
+ ],
+ "32604": [
+  "TYPHLOPS BIMINIENSIS",
+  3,
+  "Cubatyphlops biminiensis",
+  "Typhlopidae"
+ ],
+ "41216": [
+  "TYPHLOPS DOMINICANUS GUADELOUPENSIS",
+  1,
+  "Antillotyphlops guadeloupensis",
+  "Typhlopidae"
+ ],
+ "R2653": [
+  "TYPHLOPS LUZONENSIS",
+  5,
+  "Malayotyphlops luzonensis",
+  "Typhlopidae"
+ ],
+ "R2665": [
+  "RAMPHOTYPHLOPS CUMINGII",
+  16,
+  "Ramphotyphlops cumingii",
+  "Typhlopidae"
+ ],
+ "R2666": [
+  "TYPHLOPS CANLAONENSIS",
+  1,
+  "Malayotyphlops canlaonensis",
+  "Typhlopidae"
+ ],
+ "R2667": [
+  "RAMPHOTYPHLOPS CUMINGII",
+  16,
+  "Ramphotyphlops cumingii",
+  "Typhlopidae"
+ ],
+ "R2668": [
+  "RAMPHOTYPHLOPS CUMINGII",
+  16,
+  "Ramphotyphlops cumingii",
+  "Typhlopidae"
+ ],
+ "R2671": [
+  "RAMPHOTYPHLOPS CUMINGII",
+  16,
+  "Ramphotyphlops cumingii",
+  "Typhlopidae"
+ ],
+ "S5967": [
+  "VARANUS EXANTHEMATICUS ANGOLENSIS",
+  2,
+  "Varanus albigularis",
+  "Varanidae"
+ ],
+ "17384": [
+  "CROTALUS DURISSUS VEGRANDIS",
+  3,
+  "Crotalus vegrandis",
+  "Viperidae"
+ ],
+ "R2433": [
+  "TROPIDOLAEMUS SUBANNULATUS",
+  6,
+  "Tropidolaemus subannulatus",
+  "Viperidae"
+ ],
+ "R2728": [
+  "BOTHROPS NEUWIEDI BOLIVIANUS",
+  70,
+  "Bothrops mattogrossensis",
+  "Viperidae"
+ ],
+ "65531": [
+  "AMPHISBAENA MINUTA",
+  3,
+  "Amphisbaena plumbea",
+  "Amphisbaenidae"
+ ],
+ "49012": [
+  "GERRHONOTUS LUGOI",
+  1,
+  "Desertum lugoi",
+  "Anguidae"
+ ],
+ "52285": [
+  "CELESTUS COSTATUS SAONAE",
+  1,
+  "Panolopus saonae",
+  "Anguidae"
+ ],
+ "60519": [
+  "EPICRATES FORDII MANOTOTUS",
+  1,
+  "Chilabothrus fordii",
+  "Boidae"
+ ],
+ "45875": [
+  "UROMACER CATESBYI INSULAEVACCARUM",
+  11,
+  "Uromacer catesbyi",
+  "Colubridae"
+ ],
+ "45876": [
+  "UROMACER CATESBYI INCHAUSTEGUII",
+  1,
+  "Uromacer catesbyi",
+  "Colubridae"
+ ],
+ "51741": [
+  "TANTILLA JOHNSONI",
+  2,
+  "Tantilla johnsoni",
+  "Colubridae"
+ ],
+ "52284": [
+  "HYPSIRHYNCHUS FEROX PARACROUSIS",
+  1,
+  "Hypsirhynchus ferox",
+  "Colubridae"
+ ],
+ "53178": [
+  "MACROPROTODON CUCULLATUS IBERICUS",
+  18,
+  "Macroprotodon brevis",
+  "Colubridae"
+ ],
+ "56831": [
+  "UROMACER FRENATUS CHLORAUGES",
+  5,
+  "Uromacer frenatus",
+  "Colubridae"
+ ],
+ "83455": [
+  "ASPIDURA DERANIYAGALAE",
+  9,
+  "Aspidura deraniyagalae",
+  "Colubridae"
+ ],
+ "54104": [
+  "ANOLIS BALEATUS SUBLIMIS",
+  1,
+  "Anolis baleatus",
+  "Dactyloidae"
+ ],
+ "54105": [
+  "ANOLIS BALEATUS SAMANAE",
+  5,
+  "Anolis baleatus",
+  "Dactyloidae"
+ ],
+ "54106": [
+  "ANOLIS BALEATUS SCELESTUS",
+  5,
+  "Anolis baleatus",
+  "Dactyloidae"
+ ],
+ "54131": [
+  "ANOLIS FOWLERI",
+  1,
+  "Anolis fowleri",
+  "Dactyloidae"
+ ],
+ "60514": [
+  "ANOLIS BAHORUCOENSIS SOUTHERLANDI",
+  1,
+  "Anolis bahorucoensis",
+  "Dactyloidae"
+ ],
+ "60515": [
+  "ANOLIS EUGENEGRAHAMI",
+  4,
+  "Anolis eugenegrahami",
+  "Dactyloidae"
+ ],
+ "140201": [
+  "KINOSTERNON CHIMALHUACA",
+  51,
+  "Kinosternon chimalhuaca",
+  "Kinosternidae"
+ ],
+ "92653": [
+  "LEPTOTYPHLOPS GREENWELLI",
+  4,
+  "Tricheilostoma greenwelli",
+  "Leptotyphlopidae"
+ ],
+ "67932": [
+  "LANKASCINCUS GANSI",
+  19,
+  "Lankascincus gansi",
+  "Scincidae"
+ ],
+ "40635": [
+  "SPHAERODACTYLUS CORTICOLA SOTER",
+  10,
+  "Sphaerodactylus corticola",
+  "Sphaerodactylidae"
+ ],
+ "40636": [
+  "SPHAERODACTYLUS CORTICOLA CAMPTER",
+  1,
+  "Sphaerodactylus corticola",
+  "Sphaerodactylidae"
+ ],
+ "40637": [
+  "SPHAERODACTYLUS UNDERWOODI",
+  3,
+  "Sphaerodactylus underwoodi",
+  "Sphaerodactylidae"
+ ],
+ "52251": [
+  "SPHAERODACTYLUS DIFFICILIS LYCAUGES",
+  9,
+  "Sphaerodactylus difficilis",
+  "Sphaerodactylidae"
+ ],
+ "52264": [
+  "SPHAERODACTYLUS DIFFICILIS PERATUS",
+  7,
+  "Sphaerodactylus difficilis",
+  "Sphaerodactylidae"
+ ],
+ "52279": [
+  "SPHAERODACTYLUS DIFFICILIS ANTHRACOMUS",
+  3,
+  "Sphaerodactylus difficilis",
+  "Sphaerodactylidae"
+ ],
+ "52282": [
+  "SPHAERODACTYLUS ZYGAENA",
+  2,
+  "Sphaerodactylus zygaena",
+  "Sphaerodactylidae"
+ ],
+ "54051": [
+  "SPHAERODACTYLUS NIGROPUNCTATUS PORRASI",
+  2,
+  "Sphaerodactylus nigropunctatus",
+  "Sphaerodactylidae"
+ ],
+ "54142": [
+  "SPHAERODACTYLUS DIFFICILIS EUOPTER",
+  6,
+  "Sphaerodactylus difficilis",
+  "Sphaerodactylidae"
+ ],
+ "56782": [
+  "SPHAERODACTYLUS COPEI DEUTERUS",
+  1,
+  "Sphaerodactylus copei",
+  "Sphaerodactylidae"
+ ],
+ "56804": [
+  "SPHAERODACTYLUS NYCTEROPUS",
+  1,
+  "Sphaerodactylus nycteropus",
+  "Sphaerodactylidae"
+ ],
+ "56805": [
+  "SPHAERODACTYLUS STREPTOPHORUS",
+  12,
+  "Sphaerodactylus streptophorus",
+  "Sphaerodactylidae"
+ ],
+ "56816": [
+  "SPHAERODACTYLUS CRYPHIUS",
+  3,
+  "Sphaerodactylus cryphius",
+  "Sphaerodactylidae"
+ ],
+ "60501": [
+  "SPHAERODACTYLUS RANDI METHORIUS",
+  1,
+  "Sphaerodactylus randi",
+  "Sphaerodactylidae"
+ ],
+ "60521": [
+  "SPHAERODACTYLUS ASTERULUS",
+  16,
+  "Sphaerodactylus asterulus",
+  "Sphaerodactylidae"
+ ],
+ "83100": [
+  "SPHAERODACTYLUS STREPTOPHORUS SPHENOPHANES",
+  1,
+  "Sphaerodactylus streptophorus",
+  "Sphaerodactylidae"
+ ],
+ "20440": [
+  "AMEIVA AUBERI FELIS",
+  4,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "34140": [
+  "AMEIVA AUBERI RICHMONDI",
+  34,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "40915": [
+  "AMEIVA AUBERI KINGI",
+  7,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "40985": [
+  "AMEIVA AUBERI BILATERALIS",
+  38,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "41147": [
+  "AMEIVA AUBERI FOCALIS",
+  9,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "41196": [
+  "AMEIVA AUBERI MULTILINEATA",
+  11,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "43976": [
+  "AMEIVA AUBERI OBSOLETA",
+  34,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "60539": [
+  "AMEIVA AUBERI SIDEROXYLON",
+  1,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "60540": [
+  "AMEIVA AUBERI BEHRINGENSIS",
+  1,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "60541": [
+  "AMEIVA AUBERI VULTURNUS",
+  1,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "60542": [
+  "AMEIVA AUBERI PARVINSULAE",
+  13,
+  "Pholidoscelis auberi",
+  "Teiidae"
+ ],
+ "56826": [
+  "TROPIDOPHIS HAETIANUS TIBURONENSIS",
+  5,
+  "Tropidophis haetianus",
+  "Tropidophiidae"
+ ],
+ "40601": [
+  "LEIOCEPHALUS PSAMMODROMUS APROCRINUS",
+  1,
+  "Leiocephalus psammodromus",
+  "Tropiduridae"
+ ],
+ "40602": [
+  "LEIOCEPHALUS PSAMMODROMUS APHRETOR",
+  1,
+  "Leiocephalus psammodromus",
+  "Tropiduridae"
+ ],
+ "40603": [
+  "LEIOCEPHALUS PSAMMODROMUS MOUNAX",
+  1,
+  "Leiocephalus psammodromus",
+  "Tropiduridae"
+ ],
+ "45867": [
+  "LEIOCEPHALUS LUNATUS LEWISI",
+  6,
+  "Leiocephalus lunatus",
+  "Tropiduridae"
+ ],
+ "52287": [
+  "LEIOCEPHALUS PERSONATUS PYRRHOLAEMUS",
+  6,
+  "Leiocephalus personatus",
+  "Tropiduridae"
+ ],
+ "60520": [
+  "LEIOCEPHALUS RHUTIDIRA",
+  1,
+  "Leiocephalus rhutidira",
+  "Tropiduridae"
+ ],
+ "70114": [
+  "LIOLAEMUS CAPILLITAS",
+  34,
+  "Liolaemus capillitas",
+  "Tropiduridae"
+ ]
+}

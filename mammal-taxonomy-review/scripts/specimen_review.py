@@ -12,11 +12,13 @@ import tempfile
 import sys
 from contextlib import closing
 
-from research_b009 import DB, HERE, ROOT, digest, display, require
+from research_b009 import HERE, ROOT, digest, display, require
+from research_b027 import DB
 
 sys.path.insert(0, str(ROOT.parent / 'review-style'))
 from review_layout import taxonomy
 import atlas_links
+import research_b030 as decisions
 
 TEMPLATE = Path(__file__).with_suffix('.html')
 OUT = ROOT / 'review' / 'index.html'
@@ -62,7 +64,7 @@ def make_data(db,ev):
              proposed_genus genus,proposed_family family,proposed_order ord, nature_of_change change,
              taxonomic_status standing,taxonomic_authority authority,confidence,evidence_summary evidence,
              scope_note limits,curator_decision decision from proposal_review order by opinion_id"""):
-        require(row['decision']=='Pending','Review approved opinions before regenerating the page')
+        require(row['decision'] in ('Pending','Approved'),'Reconcile decisions before regenerating the page')
         group=groups[index[row['gid']]]
         if row['scope']=='Alternative':
             group['alt'].append(row['id'])
@@ -74,11 +76,12 @@ def make_data(db,ev):
         order by opinion_id,case role when 'primary' then 0 when 'additional' then 1 else 2 end,reference_id"""):
         require(ref in pubs,'Missing source')
         opinions[op]['refs'].append([ref,role,clean(loc)])
-    require(len(opinions)==5099 and all(o['refs'] for o in opinions.values()),'Opinion coverage')
+    require(len(opinions)==5100 and all(o['refs'] for o in opinions.values()),'Opinion coverage')
     individual=collections.defaultdict(dict)
     for sid,op,note in db.execute('select specimen_id,opinion_id,basis from individual_checks order by specimen_id'):
         individual[sid].update(op=op,basis=clean(note))
     for sid,op in db.execute('select specimen_id,opinion_id from opinion_specimens order by specimen_id,opinion_id'):
+        if op==decisions.OP:continue  # Render the scoped species decision once, in Name review.
         individual[sid].setdefault('limited',[]).append(op)
     for r in query(db,"""select specimen_id,kind,documented_usages usages,comparison,limits,reference_locators locators
                          from type_checks order by specimen_id"""):
@@ -427,6 +430,8 @@ def generate(evidence=EVIDENCE):
         o=selected[k]
         require((x['sid'],x['gid'],x['op'],x['prior'],x['decision'])==(k,o['gid'],o['op'],o['id'],'Pending')
             and set(x['related'])<=known.keys() and all(v[1].startswith('https://')for v in x['refs']),k)
+    decisions.attach(data)
+    stamp.append(digest(decisions.OUT))
     template=TEMPLATE.read_text(encoding='utf-8')
     require(template.count('%PAYLOAD%')==1 and MARKER in template,'Review template')
     for token, filename in [('%CITATIONS%', 'specimen_citations.js'),

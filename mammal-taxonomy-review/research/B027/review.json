@@ -1,0 +1,460 @@
+{
+  "sources": {
+    "mi": [
+      "Püschel and colleagues (2024). A new dentition-based phylogeny of Litopterna and “archaic” South American ungulates.",
+      "Evidence",
+      "https://www.pure.ed.ac.uk/ws/portalfiles/portal/476104305/zlae095.pdf#page=28",
+      "Taxon sampling on p. 25 and separate placements on p. 28. The pooled Promioclaenus sample combined lemuroides and acolytus.",
+      "Püschel and colleagues (2024). A new dentition-based phylogeny of Litopterna and “archaic” South American ungulates.",
+      "10.1093/zoolinnean/zlae095"
+    ],
+    "zack": [
+      "CMVP-B007-R2012",
+      "Evidence",
+      "https://www.app.pan.pl/archive/published/app50/app50-809.pdf#page=17",
+      "Page 825. Mioclaenines within Hyopsodontidae.",
+      "Zack and colleagues (2005). Relationships of early placental mammals.",
+      ""
+    ],
+    "kl": [
+      "CMVP-B007-R2026",
+      "Evidence",
+      "https://www.npshistory.com/publications/paleontology/nmmnhs-bulletin-34.pdf",
+      "Systematic accounts. The separate family supplies the proposed classification.",
+      "Kondrashov & Lucas (2006). Early Paleocene mammals of the San Juan Basin.",
+      ""
+    ],
+    "para": [
+      "CMVP-B003-R2006",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2018/05/9-3-korth-2013a.pdf#page=4",
+      "Pages 112–114, synonymy, tables 2–3 and discussion. The reported indices describe populations, not measurements of the two Carnegie types.",
+      "Korth (2013). Review of Paradjidaumo from the Eocene and Oligocene of North America.",
+      ""
+    ],
+    "minor": [
+      "Annals of Carnegie Museum 38. Paradjidaumo minor type account.",
+      "Evidence",
+      "https://archive.org/details/annalsofcarnegie3819carn",
+      "CM 735, Douglass no. 37. Partial lower jaw, p4–m1.",
+      "Annals of Carnegie Museum 38. Paradjidaumo minor type account.",
+      ""
+    ],
+    "hyp": [
+      "Setoguchi (1978). Badwater Creek, part 16. Cedar Ridge local fauna.",
+      "Evidence",
+      "https://archive.org/details/biostor-216731",
+      "Figure 18b and table 7. CM 33704 is the right upper M1 from locality 19.",
+      "Setoguchi (1978). Badwater Creek, part 16. Cedar Ridge local fauna.",
+      ""
+    ],
+    "pil": [
+      "CMVP-B002-R0009",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=12",
+      "Figure 5M, pp. 62–63 and table 9. CM 51890 is listed as Paradjidaumo sp. Compare CM 51891, listed separately under P. nanus.",
+      "Korth (2017). Rodents from the Pilgrim Creek local fauna.",
+      ""
+    ],
+    "spur": [
+      "CMVP-B002-R0027",
+      "Evidence",
+      "https://palaeo-electronica.org/content/2017/1874-eocene-rodents-from-oregon",
+      "Ischyromyinae discussion. Comparison of Spurimus with other early rodents, using the upper and lower molar crests and cusps.",
+      "Samuels & Korth (2017). The first Eocene rodents from the Pacific Northwest, USA.",
+      "10.26879/717"
+    ],
+    "black": [
+      "CMVP-B002-R0012",
+      "Evidence",
+      "https://archive.org/details/annalsofcarnegi431971carn",
+      "Spurimus scottii, figures 51–64, and S. selbyi, figures 65–73. See especially figure 66.",
+      "Black (1971). Badwater Creek rodent accounts.",
+      "10.5962/p.330497"
+    ],
+    "diamond": [
+      "CMVP-B003-R2010",
+      "Evidence",
+      "https://www.researchgate.net/publication/321279438_Rodents_Mammalia_from_Diamond_O_Ranch_Local_Fauna_Southwestern_Montana",
+      "Pages 303–304, figure 1E–G. CM 71440 is the left upper molar. CM 78898 is the type jaw with p4–m3.",
+      "Korth & Tabrum (2017). Rodents from Diamond O Ranch local fauna, southwestern Montana.",
+      "10.2992/007.084.0404"
+    ],
+    "gun": [
+      "Gunnell (1989). Evolutionary history of Microsyopoidea.",
+      "Evidence",
+      "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/48627/ID491.pdf#page=106",
+      "Microsyops angustidens discussion near figure 33. Indexed text compares the Four Mile sample and discusses a possible earlier species. The illustration itself shows other specimens.",
+      "Gunnell (1989). Evolutionary history of Microsyopoidea.",
+      ""
+    ],
+    "silo": [
+      "CMVP-B002-R3001",
+      "Evidence",
+      "https://www.researchgate.net/publication/285776448_Plesiadapiformes",
+      "Microsyops angustidens species account, including the older combination Cynodontomys alfi.",
+      "Silcox & Gunnell (2008). Plesiadapiformes.",
+      "10.1017/CBO9780511541438.015"
+    ],
+    "mcz": [
+      "Harvard MCZbase. Type and replica register.",
+      "Evidence",
+      "https://mczbase.mcz.harvard.edu/publications/showPublication.cfm?publication_id=36135",
+      "MCZ VPM-21004 is a replica of UCMP 44777. This entry cannot establish the originals of the two Carnegie casts.",
+      "Harvard MCZbase. Type and replica register.",
+      ""
+    ],
+    "ep1": [
+      "CMVP-B005-R1016",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-1-kelly-and-murphey-2016.pdf#page=11",
+      "Pages 16–19. Discussion of Granger’s species distinctions and the later synthesis by MacFadden.",
+      "Kelly & Murphey (2016). New records of Epihippus.",
+      ""
+    ],
+    "ep2": [
+      "Murphey & Kelly (2017). Turtle Bluff Member mammals.",
+      "Evidence",
+      "https://www.palaeo-electronica.org/content/2017/1844-bridger-turtle-bluff-member-mammals",
+      "Epihippus sp., cf. E. gracilis. Includes parvus in gracilis, retains the larger uintensis and qualifies an isolated tooth.",
+      "Murphey & Kelly (2017). Turtle Bluff Member mammals.",
+      ""
+    ],
+    "ep3": [
+      "Badwater Creek, part 19 (1979). Perissodactyla.",
+      "Evidence",
+      "https://field.biodiversitylibrary.org/part/330833",
+      "Original faunal list. Both gracilis and parvus were distinguished in the Badwater treatment.",
+      "Badwater Creek, part 19 (1979). Perissodactyla.",
+      ""
+    ],
+    "orella": [
+      "CMVP-B003-R2014",
+      "Evidence",
+      "https://www.academia.edu/145430632/FOSSIL_MAMMALS_FROM_ANT_MOUNDS_ON_THE_ORELLA_MEMBER_BRULE_FORMATION_IN_SIOUX_COUNTY_NEBRASKA",
+      "Full genus discussion before figure 11 and table 9. Korth and Boyd explicitly follow Flynn’s 2008 assignments. The new species described below that heading is a different animal.",
+      "Korth & Boyd (2025). Fossil mammals from ant mounds on the Orella Member, Brule Formation.",
+      ""
+    ],
+    "later": [
+      "CMVP-B003-R2015",
+      "Evidence",
+      "https://doi.org/10.1017/jpa.2025.10184",
+      "Comparison of SC2013.28.2 with L. douglassi. Continuing usage of Leptodontomys is evidence of a different convention.",
+      "Albright and colleagues (2026). Mammals of the Jones Branch local fauna.",
+      "10.1017/jpa.2025.10184"
+    ],
+    "pilD": [
+      "CMVP-B002-R0009",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=11",
+      "Leptodontomys douglassi, figure 4F–H, referred numbers and table 7.",
+      "Korth (2017). Rodents from the Pilgrim Creek local fauna.",
+      ""
+    ],
+    "ash": [
+      "CMVP-B003-R2002",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2018/05/6-2-korth-et-al-2007.pdf#page=5",
+      "Figure 2C. CM 76296 is a right upper P4 used for comparison.",
+      "Korth (2007). Mammals from the Blue Ash local fauna.",
+      ""
+    ],
+    "burke": [
+      "Burke. Adjidaumo douglassi, original description.",
+      "Evidence",
+      "https://archive.org/details/annalsofcarnegi231934carn",
+      "Annals of Carnegie Museum 23. Holotype and figure 3, CM 1957.",
+      "Burke. Adjidaumo douglassi, original description.",
+      ""
+    ],
+    "wolf1": [
+      "CMVP-B001-R1005",
+      "Evidence",
+      "https://www.nature.com/articles/s41586-020-03082-x",
+      "Ancient genomes support a deeply separated lineage.",
+      "Perri and colleagues (2021). Dire wolves were the last of an ancient New World canid lineage.",
+      "10.1038/s41586-020-03082-x"
+    ],
+    "wolf2": [
+      "CMVP-B001-R1006",
+      "Evidence",
+      "https://pubmed.ncbi.nlm.nih.gov/42508403/",
+      "Abstract. Two genomes and evidence of mixed ancestry. The authors use Aenocyon dirus.",
+      "Gedman and colleagues (2026). Dire wolf genomes.",
+      "10.1016/j.xgen.2026.101306"
+    ],
+    "prev": [
+      "Prevosti (2023). Sistemática de los grandes cánidos fósiles de América del Sur.",
+      "Evidence",
+      "https://peapaleontologica.org.ar/index.php/peapa/article/download/417/768#page=92",
+      "Aenocyon dirus discussion, Talara and Inciarte. Notes limitations on isolated bones and compares the rim of the shoulder socket.",
+      "Prevosti (2023). Sistemática de los grandes cánidos fósiles de América del Sur.",
+      "10.5710/PEAPA.28.10.2022.417"
+    ],
+    "fla": [
+      "Florida Museum. Canis dirus.",
+      "Evidence",
+      "https://www.floridamuseum.ufl.edu/florida-vertebrate-fossils/species/canis-dirus/",
+      "Alternate scientific names include Canis indianensis and Aenocyon dirus. The account retains Canis.",
+      "Florida Museum of Natural History. Canis dirus, Florida Vertebrate Fossils.",
+      ""
+    ],
+    "ted": [
+      "CMVP-B001-R1002",
+      "Evidence",
+      "https://doi.org/10.1206/574.1",
+      "Canis dirus synonymy and historical combinations.",
+      "Tedford, Wang & Taylor (2009). Phylogenetic systematics of North American fossil Caninae.",
+      "10.1206/574.1"
+    ],
+    "leid": [
+      "Leidy (1869). The extinct mammalian fauna of Dakota and Nebraska.",
+      "Evidence",
+      "https://archive.org/download/extinctmammalian00leiduoft/page/n178_w1100.jpg",
+      "Page 173. Original Cosoryx furcatus account based on Niobrara horn material.",
+      "Leidy (1869). The extinct mammalian fauna of Dakota and Nebraska.",
+      ""
+    ],
+    "usnm": [
+      "United States National Museum (1907). Type register.",
+      "Evidence",
+      "https://archive.org/download/bulletinunitedst5321907unit/page/n44_w1100.jpg",
+      "Bulletin 53, part 2, p. 31. Entry 148 explicitly links the two combinations.",
+      "United States National Museum (1907). Type register.",
+      ""
+    ],
+    "pra": [
+      "CMVP-B006-R0020",
+      "Evidence",
+      "https://wafwa.org/wp-content/uploads/2020/09/20th-Biennial-Pronghorn-Workshop-2002.pdf#page=106",
+      "Pages 93–94. Cosoryx furcatus and a comparison of premolar size and crown height.",
+      "Pronghorn Workshop (2002). Cosoryx account.",
+      ""
+    ],
+    "var": [
+      "Marriott & Prothero (2022). Variability of the horns of pronghorns. Implications for pronghorn systematics.",
+      "Evidence",
+      "https://www.researchgate.net/publication/362680559_Variability_of_the_horns_of_pronghorns_Mammalia_Artiodactyla_Antilocapridae_Implications_for_pronghorn_systematics",
+      "Figure 3 and discussion of Voorhies’s population. Different configurations within a population limit the diagnostic value of fork shape alone.",
+      "Marriott & Prothero (2022). Variability of the horns of pronghorns. Implications for pronghorn systematics.",
+      ""
+    ]
+  },
+  "assessments": {
+    "25": {
+      "result": "Separate CM 51890",
+      "text": "Korth includes minor and hypsodus in P. trilophus. The mean crown-height index is 0.35 for both the Montana and Cedar Ridge samples. Their ranges overlap (0.20–0.48 and 0.27–0.49). Wear and variation in the last upper molar weaken the original distinctions. CM 735 is the Montana type. One Wyoming record needs separate treatment. Korth illustrates CM 51890 as a permanent left p4 of Paradjidaumo sp. The catalogue records a deciduous tooth under P. minor.",
+      "action": "Consider the 62 Montana records separately. Check the label and tooth of CM 51890 against figure 5M before assigning a species. CM 51891 is listed separately and provides no reason to swap numbers.",
+      "refs": [
+        "para",
+        "minor",
+        "pil"
+      ]
+    },
+    "64": {
+      "result": "Family still uncertain",
+      "text": "Kondrashov and Lucas recognize Mioclaenidae. Zack and colleagues put these mammals within Hyopsodontidae. A later analysis of teeth groups Promioclaenus with Protoselene and Choeroclaenus, apart from Mioclaenus. Of 91 records, 88 come from Twin Buttes. None has a species identification to test against the two species combined in that analysis.",
+      "action": "Retain the open species designation. Check the Twin Buttes teeth against the named series before applying a narrower family concept. The split in the tree does not establish the historical Arctocyonidae placement.",
+      "refs": [
+        "kl",
+        "zack",
+        "mi"
+      ]
+    },
+    "65": {
+      "result": "Family still uncertain",
+      "text": "Kondrashov and Lucas recognize Mioclaenidae. Zack and colleagues put these mammals within Hyopsodontidae. A later analysis of teeth groups Promioclaenus with Protoselene and Choeroclaenus, apart from Mioclaenus. The study placed M. turgidus near Tiuclaenus with weak support. The three museum records are identified only to genus.",
+      "action": "Evaluate Mioclaenus on its own. A fragmentary premolar cannot establish M. turgidus. The split in the tree does not establish the historical Arctocyonidae placement.",
+      "refs": [
+        "kl",
+        "zack",
+        "mi"
+      ]
+    },
+    "69": {
+      "result": "Supports the change",
+      "text": "Korth and Boyd explicitly follow Flynn in placing douglassi and quartzi in Pseudadjidaumo. Its type species is stirtoni. They restrict North American Leptodontomys to L. oregonensis. CM 1957, the White Butte type, anchors the name douglassi. The other seven entries come from Badwater 19.",
+      "action": "Change the genus only. Keep the type flag and resolve Brule versus Killdeer independently of the generic assignment.",
+      "refs": [
+        "orella",
+        "burke",
+        "later"
+      ]
+    },
+    "90": {
+      "result": "Separate the two changes",
+      "text": "The Florida Museum lists both Canis indianensis and Aenocyon dirus under Canis dirus. This supports the historical synonym and documents two genus choices. The catalogue describes a distal humerus from Rancho La Brea. A species synonym cannot establish which canid this bone represents.",
+      "action": "Separate the historical synonym from the genus choice. Compare the distal humerus of CM 2505 with other large canids from the site before accepting the combined change.",
+      "refs": [
+        "fla",
+        "ted",
+        "wolf1",
+        "wolf2"
+      ]
+    },
+    "114": {
+      "result": "Supports a working synonym",
+      "text": "The Badwater literature separated parvus from gracilis. Later reviews find the original differences insufficient, include parvus in E. gracilis and retain the larger E. uintensis. The change concerns the species name. A worn tooth can still be difficult to assign.",
+      "action": "Start with the associated teeth of CM 3397 A from Chapita Grove. Compare the 52 Wagon Bed entries by tooth position, size and wear. Keep the rabbit jaw reported as CM 18190 separate from the horse premolar with that number.",
+      "refs": [
+        "ep1",
+        "ep2",
+        "ep3"
+      ]
+    },
+    "128": {
+      "result": "Supports the genus",
+      "text": "Ancient DNA supports a distinct lineage. The newer analysis also finds mixed ancestry and uses Aenocyon. Genus rank remains a classification choice. Prevosti identifies A. dirus at Talara and cautions that isolated bones are harder to assign. Of 20 Talara entries, four are jaws or teeth, one is a skull fragment and 15 are other bones.",
+      "action": "Use Aenocyon for the genus. For CM 41254 and 41255 check whether the shoulder socket rim survives. Verify the Talara referrals and the Holocene entry for CM 40400 separately. No DNA match to a Carnegie record was established.",
+      "refs": [
+        "wolf1",
+        "wolf2",
+        "prev",
+        "ted"
+      ]
+    },
+    "244": {
+      "result": "Supports the change",
+      "text": "Samuels and Korth place Spurimus in Ischyromyidae. The enlarged rear inner cusp and connecting ridge on upper molars, together with a strong rear ridge and tiny or absent central cusp on lower molars, distinguish it from the group formerly used for these records, Aplodontidae. Black identifies the type CM 16088 as a right upper molar from the Wood locality.",
+      "action": "Apply the family treatment to S. scottii. The type preserves only the upper part of this comparison.",
+      "refs": [
+        "spur",
+        "black"
+      ]
+    },
+    "245": {
+      "result": "Supports the change",
+      "text": "Samuels and Korth place Spurimus in Ischyromyidae. The enlarged rear inner cusp and connecting ridge on upper molars, together with a strong rear ridge and tiny or absent central cusp on lower molars, distinguish it from the group formerly used for these records, Aplodontidae. Black’s left upper molar CM 15424 anchors S. selbyi at Badwater 5A.",
+      "action": "Adopt the family treatment independently of species boundaries among the Badwater samples.",
+      "refs": [
+        "spur",
+        "black"
+      ]
+    },
+    "273": {
+      "result": "Supports the change",
+      "text": "Korth includes minor and hypsodus in P. trilophus. The mean crown-height index is 0.35 for both the Montana and Cedar Ridge samples. Their ranges overlap (0.20–0.48 and 0.27–0.49). Wear and variation in the last upper molar weaken the original distinctions. The type, CM 33704, is a right upper first molar. All 72 entries share Badwater locality 19. The published averages describe samples, so no individual measurement can be inferred for the type.",
+      "action": "Use trilophus as a working synonym for hypsodus. Keep the original type designation. Recheck tooth wear and individual assignments independently.",
+      "refs": [
+        "para",
+        "hyp"
+      ]
+    },
+    "280": {
+      "result": "Family still uncertain",
+      "text": "Kondrashov and Lucas recognize Mioclaenidae. Zack and colleagues put these mammals within Hyopsodontidae. A later analysis of teeth groups Promioclaenus with Protoselene and Choeroclaenus, apart from Mioclaenus. The study combined P. acolytus and P. lemuroides into one entry. It did not test the 32 Twin Buttes records and two casts separately.",
+      "action": "Seek an analysis that scores the two species separately before applying one family to both genera. The split in the tree does not establish the historical Arctocyonidae placement.",
+      "refs": [
+        "kl",
+        "zack",
+        "mi"
+      ]
+    },
+    "281": {
+      "result": "Family still uncertain",
+      "text": "Kondrashov and Lucas recognize Mioclaenidae. Zack and colleagues put these mammals within Hyopsodontidae. A later analysis of teeth groups Promioclaenus with Protoselene and Choeroclaenus, apart from Mioclaenus. The combined Promioclaenus sample omitted P. pipiringosi. The nine Saddle records therefore depend on extending a result from other species.",
+      "action": "Check P. pipiringosi independently against the genus diagnosis and the Bison Basin material. The split in the tree does not establish the historical Arctocyonidae placement.",
+      "refs": [
+        "kl",
+        "zack",
+        "mi"
+      ]
+    },
+    "284": {
+      "result": "Combination only",
+      "text": "Leidy named Cosoryx furcatus. The national type register links that name to Merycodus furcatus. A later account retains Cosoryx, while other authors use Merycodus. Marriott and Prothero describe four horn forms in one population studied by Voorhies. Horn shape by itself cannot separate the genera.",
+      "action": "Restore the original combination for the recorded name only. Compare premolar proportions and crown height on CM 19661, then the paired horns of CM 19657 with the 43 horn cores in CM 19507. Isolated limb bones and the quarry age require separate evidence.",
+      "refs": [
+        "leid",
+        "usnm",
+        "pra",
+        "var"
+      ]
+    },
+    "319": {
+      "result": "Supports the change",
+      "text": "Korth and Boyd explicitly follow Flynn in placing douglassi and quartzi in Pseudadjidaumo. Its type species is stirtoni. They restrict North American Leptodontomys to L. oregonensis. The placement of stirtoni follows directly from its role as the species that defines the genus. All 11 entries are casts.",
+      "action": "Use Pseudadjidaumo stirtoni for the name. Verify model identities individually before interpreting the casts as separate original fossils.",
+      "refs": [
+        "orella"
+      ]
+    },
+    "391": {
+      "result": "Supports the change",
+      "text": "Korth and Boyd explicitly follow Flynn in placing douglassi and quartzi in Pseudadjidaumo. Its type species is stirtoni. They restrict North American Leptodontomys to L. oregonensis. The discussion names quartzi explicitly, so the transfer applies to that name on the five Quartz Basin casts.",
+      "action": "Use Pseudadjidaumo quartzi. Check each model independently of the genus.",
+      "refs": [
+        "orella"
+      ]
+    },
+    "460": {
+      "result": "Supports the change",
+      "text": "Korth and Boyd explicitly follow Flynn in placing douglassi and quartzi in Pseudadjidaumo. Its type species is stirtoni. They restrict North American Leptodontomys to L. oregonensis. Another recent study still uses Leptodontomys douglassi. Korth lists CM 38676, 38677, 38678, 38683 and 38690 from Pilgrim Creek under that combination.",
+      "action": "Adopt the genus consistently. Keep the 11 White Hills records separate from that numbered evidence. Check the upper molar notation for CM 38678 against the label.",
+      "refs": [
+        "orella",
+        "later",
+        "pilD"
+      ]
+    },
+    "465": {
+      "result": "Supports a working synonym",
+      "text": "The genus field says Cynodontomys and the recorded name says Microsyops alfi. Both combinations refer to alfi. Gunnell found the 22 Four Mile specimens about 10% smaller but found no significant difference at the 1% threshold. He retained them in M. angustidens while allowing that the older sample could represent a distinct species. The later species account follows the synonymy.",
+      "action": "Use the synonym as a working interpretation. The study sample cannot be equated with all 63 Sand Quarry records. Check the models of the two casts separately, CM 46617 from Despair Quarry and CM 55759 with unknown locality.",
+      "refs": [
+        "gun",
+        "silo",
+        "mcz"
+      ]
+    },
+    "491": {
+      "result": "Family still uncertain",
+      "text": "Kondrashov and Lucas recognize Mioclaenidae. Zack and colleagues put these mammals within Hyopsodontidae. A later analysis of teeth groups Promioclaenus with Protoselene and Choeroclaenus, apart from Mioclaenus. The study combined P. lemuroides and P. acolytus. The two museum entries are casts from the same locality.",
+      "action": "Check the original specimens behind the casts and seek a separate analysis of the two species. The split in the tree does not establish the historical Arctocyonidae placement.",
+      "refs": [
+        "kl",
+        "zack",
+        "mi"
+      ]
+    },
+    "500": {
+      "result": "Family still uncertain",
+      "text": "Kondrashov and Lucas recognize Mioclaenidae. Zack and colleagues put these mammals within Hyopsodontidae. A later analysis of teeth groups Promioclaenus with Protoselene and Choeroclaenus, apart from Mioclaenus. P. wilsoni was outside the paired species sample. The museum entry is a cast from the San Juan Basin.",
+      "action": "Verify the model and test the relationship of P. wilsoni before using the proposed family. The split in the tree does not establish the historical Arctocyonidae placement.",
+      "refs": [
+        "kl",
+        "zack",
+        "mi"
+      ]
+    },
+    "537": {
+      "result": "Supports the change",
+      "text": "Samuels and Korth place Spurimus in Ischyromyidae. The enlarged rear inner cusp and connecting ridge on upper molars, together with a strong rear ridge and tiny or absent central cusp on lower molars, distinguish it from the group formerly used for these records, Aplodontidae. All 14 entries are from Badwater 20 and stop at genus.",
+      "action": "Retain Spurimus sp. The family comparison does not supply a species.",
+      "refs": [
+        "spur",
+        "black"
+      ]
+    },
+    "564": {
+      "result": "Supports the change",
+      "text": "Samuels and Korth place Spurimus in Ischyromyidae. The enlarged rear inner cusp and connecting ridge on upper molars, together with a strong rear ridge and tiny or absent central cusp on lower molars, distinguish it from the group formerly used for these records, Aplodontidae. The original account pairs CM 78898, the type left jaw with p4–m3, with CM 71440, a referred upper molar.",
+      "action": "Use the family placement for both specimens. Preserve the two collecting stations and the distinction between type and referred material.",
+      "refs": [
+        "spur",
+        "diamond"
+      ]
+    },
+    "580": {
+      "result": "Retain the qualifier",
+      "text": "Korth and Boyd explicitly follow Flynn in placing douglassi and quartzi in Pseudadjidaumo. Its type species is stirtoni. They restrict North American Leptodontomys to L. oregonensis. CM 76296 is an isolated right upper premolar from Blue Ash. Both the original wording and the published comparison leave the species tentative.",
+      "action": "Transfer the genus only. Retain the comparison as Pseudadjidaumo cf. douglassi, with no new species determination.",
+      "refs": [
+        "orella",
+        "later",
+        "ash"
+      ]
+    }
+  }
+}

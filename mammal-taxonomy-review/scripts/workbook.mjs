@@ -4,7 +4,11 @@ import { Workbook, SpreadsheetFile, FileBlob } from '@oai/artifact-tool';
 import fs from 'node:fs/promises';
 const read = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 const [mode, block] = process.argv.slice(2);
-const consolidated = mode==='consolidated';
+const wolves=mode==='b030';
+const montana=wolves||mode==='b029';
+const newApprovals=montana||mode==='b028';
+const decisionRelease=newApprovals||mode==='b027';
+const consolidated = mode==='consolidated'||decisionRelease;
 const twentysixth = mode==='b026'||consolidated;
 const twentyfifth = twentysixth || mode==='b025';
 const twentyfourth = twentyfifth || mode==='b024';
@@ -25,7 +29,7 @@ const tenth = eleventh || mode==='b010';
 const ninth = tenth || mode==='b009';
 const integrated = ninth || mode==='b008';
 const decisionsTab = ninth?'Decisions':'Curator Review';
-const work = consolidated ? '.work/consolidated' : twentysixth ? '.work/B026/excel' : twentyfifth ? '.work/B025/excel' : twentyfourth ? '.work/B024/excel' : twentythird ? '.work/B023/excel' : twentysecond ? '.work/B022/excel' : twentyfirst ? '.work/B021/excel' : twentieth ? '.work/B020/excel' : nineteenth ? '.work/B019/excel' : eighteenth ? '.work/B018/excel' : seventeenth ? '.work/B017/excel' : sixteenth ? '.work/B016/excel' : fifteenth ? '.work/B015/excel' : fourteenth ? '.work/B014/excel' : thirteenth ? '.work/B013/excel' : twelfth ? '.work/B012/excel' : eleventh ? '.work/B011/excel' : tenth ? '.work/B010/excel' : ninth ? '.work/B009/excel' : integrated ? '.work/B008' : '.work';
+const work = wolves ? '.work/B030' : montana ? '.work/B029' : newApprovals ? '.work/B028' : decisionRelease ? '.work/B027' : consolidated ? '.work/consolidated' : twentysixth ? '.work/B026/excel' : twentyfifth ? '.work/B025/excel' : twentyfourth ? '.work/B024/excel' : twentythird ? '.work/B023/excel' : twentysecond ? '.work/B022/excel' : twentyfirst ? '.work/B021/excel' : twentieth ? '.work/B020/excel' : nineteenth ? '.work/B019/excel' : eighteenth ? '.work/B018/excel' : seventeenth ? '.work/B017/excel' : sixteenth ? '.work/B016/excel' : fifteenth ? '.work/B015/excel' : fourteenth ? '.work/B014/excel' : thirteenth ? '.work/B013/excel' : twelfth ? '.work/B012/excel' : eleventh ? '.work/B011/excel' : tenth ? '.work/B010/excel' : ninth ? '.work/B009/excel' : integrated ? '.work/B008' : '.work';
 const cfg = await read(work+'/workbook.json');
 const m = await read('summary.json');
 const wb = Workbook.create({defaultFont:'Arial'});
@@ -162,7 +166,7 @@ function makeSummary(s) {
   reg('B2:H2').format.font=font(dark,true,14); reg('B2:H2').format.rowHeight=29;
   reg('B2:H2').format.borders={bottom:{style:'thin',color:'#9BB6C5'}};
   set('B3','Summary'); reg('B3').format.font=font('#526573',true);
-  set('C3',twentysixth?'27 Dec 2026     See Teeth and Casts for six checks and a type citation. Summary starts at row 386. All decisions remain pending.':twentyfifth?'27 Dec 2026     See Conflict Review for eight disputed identifications and two cast leads. Summary starts at row 371.':twentyfourth?'27 Dec 2026     Family Review and Family Specimens cover 66 groups and 784 records. See row 346.':twentythird?'27 Dec 2026     Cast Sources covers 6 replicas. See row 333 for the evidence and how to read the name fields.':twentysecond?'27 Dec 2026     See Specimen Evidence for 7 checks and Change Levels for 605 proposals. Counts start at row 315.':twentyfirst?'27 Dec 2026     Specimen Tests covers 10 records. See row 293 for results and the new CM 11748 comparison. All decisions are pending.':twentieth?'27 Dec 2026     Evidence Follow-up covers 10 records. See row 278 for counts. All decisions are pending.':nineteenth?'26 Dec 2026     See Detailed Review for 50 specimen checks. Summary starts at row 261. All decisions are pending.':eighteenth?'26 Dec 2026     See Specimen Rechecks and Verdigre Evidence. Decisions are pending. Current totals start at row 235.':seventeenth?'26 Dec 2026     Further Evidence and Verdigre Age start at Summary row 212. All proposals await approval.':sixteenth?'26 Dec 2026     Priority Records and Unresolved Names start at Summary row 191. All proposals await approval.':fifteenth?'26 Dec 2026     Publication Checks and Other Specimens start at Summary row 158. All decisions are pending.':fourteenth?'26 Dec 2026     See Source Review for 28 findings and Summary row 142 for totals. Every proposal awaits approval.':
+  set('C3',wolves?'28 Dec 2026     See Review guide for 50 approvals including 37 dire wolves. CM 2505 remains open.':montana?'27 Dec 2026     See Review guide for 49 approvals including the 62 Montana records. CM 51890 stays separate.':newApprovals?'27 Dec 2026     See Review guide for 48 approved changes and 12 proposals examined further. Catalogue entries remain as recorded.':decisionRelease?'27 Dec 2026     See Review guide for 38 approved changes and eight taxonomic questions. Catalogue entries remain as recorded.':twentysixth?'27 Dec 2026     See Teeth and Casts for six checks and a type citation. Summary starts at row 386. All decisions remain pending.':twentyfifth?'27 Dec 2026     See Conflict Review for eight disputed identifications and two cast leads. Summary starts at row 371.':twentyfourth?'27 Dec 2026     Family Review and Family Specimens cover 66 groups and 784 records. See row 346.':twentythird?'27 Dec 2026     Cast Sources covers 6 replicas. See row 333 for the evidence and how to read the name fields.':twentysecond?'27 Dec 2026     See Specimen Evidence for 7 checks and Change Levels for 605 proposals. Counts start at row 315.':twentyfirst?'27 Dec 2026     Specimen Tests covers 10 records. See row 293 for results and the new CM 11748 comparison. All decisions are pending.':twentieth?'27 Dec 2026     Evidence Follow-up covers 10 records. See row 278 for counts. All decisions are pending.':nineteenth?'26 Dec 2026     See Detailed Review for 50 specimen checks. Summary starts at row 261. All decisions are pending.':eighteenth?'26 Dec 2026     See Specimen Rechecks and Verdigre Evidence. Decisions are pending. Current totals start at row 235.':seventeenth?'26 Dec 2026     Further Evidence and Verdigre Age start at Summary row 212. All proposals await approval.':sixteenth?'26 Dec 2026     Priority Records and Unresolved Names start at Summary row 191. All proposals await approval.':fifteenth?'26 Dec 2026     Publication Checks and Other Specimens start at Summary row 158. All decisions are pending.':fourteenth?'26 Dec 2026     See Source Review for 28 findings and Summary row 142 for totals. Every proposal awaits approval.':
            thirteenth?'26 Dec 2026     See Evidence Review for 41 reassessments and Summary row 127 for totals. All proposals await approval.':
            twelfth?'26 Dec 2026     See Literature Review for the 64 latest findings. Totals start at row 112. All proposals await approval.':
       eleventh?'CMVP-B011     26 Dec 2026     See Type Follow-up for the 95 checks and seven additional records. Totals start at row 96.':
@@ -826,6 +830,9 @@ function makeDecisions(){
   dim(s,1,1,n,1).format.fill='#F1F8F6';
   dim(s,1,3,n,2).format.fill='#FFF5DE';
   dim(s,1,3,n,2).format.font=font('#754511');
+  if(decisionRelease)rows.forEach((r,i)=>{
+    if(r[3]==='Approved'||(montana&&i===182))dim(s,i+1,0,1,1).format.rowHeight=montana&&i===5099?235:88;
+  });
   const decision=dim(s,1,3,n,1);
   decision.format.horizontalAlignment='center';
   decision.dataValidation={rule:{type:'list',values:['Pending','Approved','Declined','Deferred']}};

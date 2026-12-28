@@ -48,6 +48,12 @@ try{
    }
    assert.equal(await p.locator('link[rel="icon"]').getAttribute('href'),defaultMark);
    assert.equal(await p.locator('header img.mark').getAttribute('src'),defaultMark);
+   assert.ok(await p.locator('header img.mark').evaluate(img=>[16,32].every(size=>{
+     const c=document.createElement('canvas');c.width=c.height=size;
+     const ctx=c.getContext('2d');ctx.drawImage(img,0,0,size,size);
+     const pixels=ctx.getImageData(0,0,size,size).data;
+     return pixels.some((n,i)=>i%4===0&&n>=222)&&pixels.some((n,i)=>i%4===0&&n>=130&&n<=141);
+   })));
    assert.ok(await p.evaluate(()=>document.querySelector('header img.mark').naturalWidth===32 && document.documentElement.scrollWidth<=innerWidth+1));
    if(pre==='/birds/'){
      await p.screenshot({path:'.work/reader-layout/hosted/host'+width+'.png'});
@@ -64,7 +70,9 @@ try{
    assert.equal(await p.locator('footer #contact a').count(),1);
    assert.ok(await p.evaluate(()=>document.querySelector('.projects-home img').naturalWidth>0));
    assert.ok(loaded.has(base+'assets/analytics.js?v=11'));
-   await p.locator('#guide-open').focus();await p.keyboard.press('Enter');await p.locator('#guide').waitFor({state:'visible'});await p.keyboard.press('Escape');
+   await p.locator('#guide-open').focus();await p.keyboard.press('Enter');await p.locator('#guide').waitFor({state:'visible'});
+   assert.match(await p.locator('#guide').textContent(),/Who decides.*project owner.*Proposed change.*Needs review.*further check.*2,017.*3,665/s);
+   await p.keyboard.press('Escape');
    assert.equal(await p.locator('.mast').evaluate(el=>getComputedStyle(el).borderTopWidth),'0px');
    const opened=async(cat,id,suffix='')=>{
      await count('1');
@@ -75,6 +83,42 @@ try{
      assert.equal(await p.locator('.record[open] .rowfoot a:first-of-type').getAttribute('href'),query);
      await p.waitForURL(dest+query);
    };
+   await p.selectOption('#status','Approved change');await count('2,017');
+   await p.selectOption('#changeLevel','Genus');await count('382');
+   await p.click('#clear');await count('66,463');
+   await p.selectOption('#filter','question:Open priority proposals');await count('296');
+   await p.selectOption('#filter','question:Approved priority proposals');await count('286');
+   await p.selectOption('#filter','question:Montana approval');await count('62');
+   assert.equal(await p.locator('.record[data-specimen="CMVP-4455688390"]').count(),0);
+   await p.selectOption('#filter','question:Separate specimen');await count('1');
+   assert.equal(await p.locator('.record[data-specimen="CMVP-4455688390"]').count(),1);
+   await p.selectOption('#filter','question:Dire wolf approval');await count('37');
+   await p.selectOption('#filter','question:Wolf specimen checks');await count('10');
+   await p.selectOption('#filter','question:Two specimens to check');await count('2');
+   await p.selectOption('#filter','question:all');await count('583');
+   await p.selectOption('#filter','question:Paradjidaumo synonymy');await count('135');
+   assert.equal(await p.locator('.record[data-specimen="CMVP-4455688390"]').count(),1);
+   for(const [cat,id,phrase] of [[735,'1271929372',/Approved name.*Paradjidaumo trilophus.*62 Montana/s],[1956,'1271930377',/Approved change.*Altasciurus relictus/s],
+                                  [12625,'1271941416',/Aenocyon dirus.*project owner.*genus/s],
+                                  [2505,'1271931222',/historical label.*1907.*10.12.*8.06.*CM 2505/s],
+                                  [51890,'4455688390',/Specimen exception.*permanent left p4/s]]){
+     await p.goto(dest+'?record='+cat);await opened(cat,id);
+     const box=p.locator('.record[open] .name-study').first();
+     assert.match(await box.innerText(),phrase);
+     if(cat===51890)assert.doesNotMatch(await box.innerText(),/Approved name|Proposed name|Group proposal only/);
+     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+     if(pre==='/birds/')await box.screenshot({path:'.work/B030/CM'+cat+'-'+width+'.png'});
+   }
+   await p.goto(dest+'?record=12625');
+   const wolf=p.locator('.record[open] .record-study').first();
+   await wolf.waitFor();assert.match(await wolf.innerText(),/12625a.*C4.*53.2.*1964.*1965/s);
+   assert.ok(await wolf.locator('.cite').count()>0);
+   assert.match(await p.locator('.record[open] .museum').textContent(),/14TH CERVICAL VERTEBRA.*PROXIMAL HALF R HUMERUS.*Nov 1964/s);
+   const scans=await p.locator('.record[open] a[href*="annalsofcarnegi431971carn.pdf#page="]').evaluateAll(links=>links.map(a=>[a.textContent.trim(),a.hash]));
+   for(const [name,h]of [['Page 249','#page=259'],['Page 274','#page=284'],['Page 281','#page=291']])
+     assert.ok(scans.some(([txt,hash])=>txt===name&&hash===h),JSON.stringify(scans));
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   if(pre==='/birds/')await wolf.screenshot({path:'.work/B030/cave-'+width+'.png'});
    await p.goto(dest+'?record=33');await p.waitForSelector('.record[open] .museum');
    const museum=p.locator('.record[open] .museum');
    assert.equal(await museum.locator('dl').count(),1);
@@ -206,7 +250,7 @@ try{
    await p.focus('[data-sort=change]');await p.keyboard.press('Enter');
    assert.ok((await p.locator('.change-level span').allTextContents()).every(x=>x.includes('Family')));
    await p.selectOption('#changeLevel','Genus');await count('2,121');
-   await p.selectOption('#changeLevel','Species');await count('673');
+   await p.selectOption('#changeLevel','Species');await count('672');
    await p.click('#clear');await count('66,463');
    await p.locator('#lower').focus();await p.keyboard.press('ArrowRight');
    assert.equal(await p.locator('#lower').inputValue(),'1');

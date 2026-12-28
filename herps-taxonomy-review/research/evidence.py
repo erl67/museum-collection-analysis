@@ -4,7 +4,7 @@ A locator in a specialist account refers to that account, not inspection of ever
 from pathlib import Path
 import re
 DATE='2026-12-28'
-VERSION='H002'
+VERSION='H021'
 SOURCES={}
 def cite(key,title,url,where):
     SOURCES[key]=[title,url,where,DATE]
@@ -46,6 +46,45 @@ for key,path in {
          'https://amphibiansoftheworld.amnh.org/Amphibia/'+path,path.split('/')[-1].replace('-',' ')+', name history and references')
 import second
 second.sources(cite)
+import third
+third.sources(cite)
+import series as catalogues, fourth
+catalogues.sources(cite)
+fourth.sources(cite)
+import fifth
+fifth.sources(cite)
+import sixth
+sixth.sources(cite)
+import seventh
+seventh.sources(cite)
+import eighth
+eighth.sources(cite)
+import ninth
+ninth.sources(cite)
+import tenth
+tenth.sources(cite)
+import eleventh
+eleventh.sources(cite)
+import twelfth
+twelfth.sources(cite)
+import thirteenth
+thirteenth.sources(cite)
+import fourteenth
+fourteenth.sources(cite)
+import fifteenth
+fifteenth.sources(cite)
+import sixteenth
+sixteenth.sources(cite)
+import seventeenth
+seventeenth.sources(cite)
+import eighteenth
+eighteenth.sources(cite)
+import nineteenth
+nineteenth.sources(cite)
+import twentieth
+twentieth.sources(cite)
+import twentyfirst
+twentyfirst.sources(cite)
 NO='No change'
 PRO='Proposed change'
 HOLD='Needs review'
@@ -197,6 +236,27 @@ def opinions(groups):
         else:
             result[gid]=opinion(HOLD if e in ('PULCHRA','FLAVIMACULATA','OCULIFERA','OUACHITENSIS') else NO,reason,limit,src,auth,alternative=alt)
     second.names(add,refs,ss,NO,PRO,HOLD,OPEN)
+    third.names(add,refs,ss,NO,PRO,HOLD,OPEN)
+    catalogues.names(catalogues.entries('H004'),add,refs,NO,PRO,HOLD)
+    fourth.names(add,refs,HOLD)
+    catalogues.names(catalogues.entries('H005'),add,refs,NO,PRO,HOLD)
+    sixth.names(add,refs,NO,PRO,HOLD)
+    seventh.names(add,refs,NO,PRO,HOLD)
+    eighth.names(add,refs,NO,PRO,HOLD)
+    ninth.names(add,refs,NO,PRO,HOLD)
+    tenth.names(add,refs,NO,PRO,HOLD)
+    eleventh.names(add,refs,NO,PRO,HOLD)
+    twelfth.names(add,refs,NO,PRO,HOLD)
+    thirteenth.names(add,refs,NO,PRO,HOLD)
+    fourteenth.names(add,refs,NO,PRO,HOLD)
+    fifteenth.names(add,refs,NO,PRO,HOLD)
+    sixteenth.names(add,refs,NO,PRO,HOLD)
+    seventeenth.names(add,refs,NO,PRO,HOLD)
+    eighteenth.names(add,refs,NO,PRO,HOLD)
+    eighteenth.reassess(groups,result,refs)
+    twentieth.names(add,refs,NO,PRO,HOLD)
+    twentieth.reassess(groups,result,refs,opinion,NO,PRO)
+    twentyfirst.names(add,refs,NO,PRO,HOLD)
     return result
 
 def individual():
@@ -310,4 +370,25 @@ def individual():
             if species=='gibbonsi':source.update(refs('gib','tt p. 165'))
             item(c,kind,note,source,orig,(95663 if c==95632 else 95632 if c==95663 else '' if c==holo else holo))
     second.cases(item,refs,opinion,PRO,out,numbers)
+    third.cases(item,refs,opinion,PRO,out,numbers)
+    catalogues.cases(catalogues.entries('H004'),item,refs)
+    fourth.cases(item,refs,opinion,PRO,out,numbers)
+    catalogues.cases(catalogues.entries('H005'),item,refs)
+    fifth.cases(item,refs,out,numbers)
+    sixth.cases(item,refs,out,numbers)
+    seventh.cases(item,refs,out,numbers)
+    eighth.cases(item,refs,out,numbers)
+    ninth.cases(item,refs,out,numbers)
+    tenth.cases(item,refs,out,numbers)
+    eleventh.cases(item,refs,out,numbers)
+    twelfth.cases(item,refs,out,numbers)
+    thirteenth.cases(item,refs,numbers,out)
+    fourteenth.cases(item,refs,numbers,out)
+    fifteenth.cases(item,refs,numbers,out)
+    sixteenth.cases(item,refs,numbers,out)
+    seventeenth.cases(item,refs,numbers,out)
+    eighteenth.cases(item,refs,numbers,out)
+    nineteenth.cases(refs,out)
+    twentieth.cases(item,refs,opinion,HOLD)
+    twentyfirst.cases(item,refs)
     return out

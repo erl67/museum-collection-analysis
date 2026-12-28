@@ -1,0 +1,733 @@
+{
+  "catalogues": {
+    "4.0": {
+      "date": "2016-07-26",
+      "sha256": "fb2fa4ef0480f06ba548fa5f20e0584d70e60c47e0f45d69ac897bcb2698ef70",
+      "matches": [
+        {
+          "catalogNumber": "012625",
+          "occurrenceID": "urn:catalog:CM:VertPaleo:012625",
+          "verbatimLocality": "USA | KENTUCKY | WELCH CAVE",
+          "verbatimEventDate": "",
+          "preparations": "COMPLETE SKULL MINUS C#/ & I#/, ZYGOMATIC ARCHES INCOMPLETE, 14TH CERVICAL VERTEBRA, PROXIMAL HALF R HUMERUS"
+        }
+      ]
+    },
+    "4.1": {
+      "date": "2022-12-22",
+      "sha256": "274eee9aa495e5141234aa6e3f4cdc5a00b4f61a9c8c79b94d5955c0566564c4",
+      "matches": [
+        {
+          "catalogNumber": "12625",
+          "occurrenceID": "urn:catalog:CM:VP:12625",
+          "verbatimLocality": "USA | KENTUCKY | WELCH CAVE",
+          "verbatimEventDate": "Nov 1964",
+          "preparations": ""
+        }
+      ]
+    },
+    "4.2": {
+      "date": "2022-12-23",
+      "sha256": "e3abca6a31185c8961521be1095fb7d7e902bf0f3950d6e9dba9cb167ea0ae3b",
+      "matches": [
+        {
+          "catalogNumber": "12625",
+          "occurrenceID": "urn:catalog:CM:VP:12625",
+          "verbatimLocality": "USA | KENTUCKY | WELCH CAVE",
+          "verbatimEventDate": "Nov 1964",
+          "preparations": ""
+        }
+      ]
+    },
+    "4.3": {
+      "date": "2023-09-07",
+      "sha256": "528bf574602d2ce2cc4e1eaf806885ca7303e1fb12b4219c886135ae044938b5",
+      "matches": [
+        {
+          "catalogNumber": "12625",
+          "occurrenceID": "urn:catalog:CM:VP:12625",
+          "verbatimLocality": "USA | KENTUCKY | WELCH CAVE",
+          "verbatimEventDate": "Nov 1964",
+          "preparations": "COMPLETE SKULL MINUS C#/ & I#/, ZYGOMATIC ARCHES INCOMPLETE, 14TH CERVICAL VERTEBRA, PROXIMAL HALF R HUMERUS | cast: NO"
+        }
+      ]
+    },
+    "4.4": {
+      "date": "2023-12-08",
+      "sha256": "b097688058e01e15a134ec7d9d97a9cba6839e46fae53dd3dd701f694fbd23a8",
+      "matches": [
+        {
+          "catalogNumber": "12625",
+          "occurrenceID": "urn:catalog:CM:VP:12625",
+          "verbatimLocality": "USA | KENTUCKY | WELCH CAVE",
+          "verbatimEventDate": "Nov 1964",
+          "preparations": "COMPLETE SKULL MINUS C#/ & I#/, ZYGOMATIC ARCHES INCOMPLETE, 14TH CERVICAL VERTEBRA, PROXIMAL HALF R HUMERUS | cast: NO"
+        }
+      ]
+    },
+    "4.5": {
+      "date": "2024-09-25",
+      "sha256": "308d15ae7fb79c08c31859131b13d67779f36a955da3bb1a5eb8970317ce0ec5",
+      "matches": [
+        {
+          "catalogNumber": "12625",
+          "occurrenceID": "urn:catalog:CM:VP:12625",
+          "verbatimLocality": "USA | KENTUCKY | WELCH CAVE",
+          "verbatimEventDate": "Nov 1964",
+          "preparations": "COMPLETE SKULL MINUS C#/ & I#/, ZYGOMATIC ARCHES INCOMPLETE, 14TH CERVICAL VERTEBRA, PROXIMAL HALF R HUMERUS | cast: NO"
+        }
+      ]
+    }
+  },
+  "welch_count": 216,
+  "november": [
+    {
+      "catalogue": "12624",
+      "occurrence": "urn:catalog:CM:VP:12624",
+      "name": "Platygonus compressus cf",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "COMPLETE SKULL MINUS C#/ & I#/;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12625",
+      "occurrence": "urn:catalog:CM:VP:12625",
+      "name": "Canis dirus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "COMPLETE SKULL MINUS C#/ & I#/, ZYGOMATIC ARCHES INCOMPLETE, 14TH CERVICAL VERTEBRA, PROXIMAL HALF R HUMERUS;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12626",
+      "occurrence": "urn:catalog:CM:VP:12626",
+      "name": "Arctodus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "1 C/#;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12627",
+      "occurrence": "urn:catalog:CM:VP:12627",
+      "name": "Spermophilus tridecemlineatus cf",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "R JAW, P/4; PARTIAL R JAW, M/1; PARTIAL R JAW EDENTULOUS; PARTIAL L JAW, P/4-M/1-M/2; 2 PARTIAL L JAWS EDENTULOUS;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12628",
+      "occurrence": "urn:catalog:CM:VP:12628",
+      "name": "Mammuthus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "3 PARTIAL RIBS, 2 THORACIC VERTEBRAE FRAGS, TOOTH FRAG, 6 OTHER FRAGS;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12629",
+      "occurrence": "urn:catalog:CM:VP:12629",
+      "name": "Equus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "2ND PHALANX;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12630",
+      "occurrence": "urn:catalog:CM:VP:12630",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "R FRONTAL, JUVENILE;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12631",
+      "occurrence": "urn:catalog:CM:VP:12631",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "PARTIAL SKULL;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12632",
+      "occurrence": "urn:catalog:CM:VP:12632",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "JAWS MINUS I/# & C/#, ADULT, MODERATE TOOTH WEAR;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12633",
+      "occurrence": "urn:catalog:CM:VP:12633",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "JAWS, L P/3-M/3, R P/4-M/3, ADVANCED TOOTH WEAR;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12634",
+      "occurrence": "urn:catalog:CM:VP:12634",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "JAWS, L P/2-M/3, R P/3-M/3, ADVANCED TOOTH WEAR;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12635",
+      "occurrence": "urn:catalog:CM:VP:12635",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "JAWS, L P/2-M/3, R P/3-M/3, MODERATE TOOTH WEAR;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12636",
+      "occurrence": "urn:catalog:CM:VP:12636",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "JAWS, L P/2-M/1, R P/3-M/3;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12637",
+      "occurrence": "urn:catalog:CM:VP:12637",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "JAW, L P/3-M/2, R P/3-P/4;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12638",
+      "occurrence": "urn:catalog:CM:VP:12638",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "R JAW, P/3-M/3, BROKEN AT DIASTEMA;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12639",
+      "occurrence": "urn:catalog:CM:VP:12639",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "PARTIAL L JAW, DP/4-M/2, DP/3 BROKEN AT DIASTEMA;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12642",
+      "occurrence": "urn:catalog:CM:VP:12642",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "PARTIAL SKULL, R P3/-P4/, L P2-P3/, L M2/-M3/;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12643",
+      "occurrence": "urn:catalog:CM:VP:12643",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "OCCIPITAL;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12644",
+      "occurrence": "urn:catalog:CM:VP:12644",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "SKULL POSTERIOR HALF;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12645",
+      "occurrence": "urn:catalog:CM:VP:12645",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "L MAX WITH DP4/-M1/, MISCELLANEOUS SKULL FRAGS;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12646",
+      "occurrence": "urn:catalog:CM:VP:12646",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "PALATE WITH L DP2/-M2/, R DP2/-M2/;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12647",
+      "occurrence": "urn:catalog:CM:VP:12647",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "R JAW BROKEN AT DIASTEMA WITH DP/4-M/3;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    },
+    {
+      "catalogue": "12648",
+      "occurrence": "urn:catalog:CM:VP:12648",
+      "name": "Platygonus compressus",
+      "date": "Nov 1964",
+      "credit": "HAMILTON & MCCRADY",
+      "preparation": "PARTIAL L JAW WITH M/2-M/3, 13 C#/, 6 C/#, 2 DI/#, L DP/4, R DP/4, 2 L M/2, L P/4, R P/2, L DP/2-DP/3, L M/1, L DP/3;cast: NO",
+      "formation": "CAVE DEPOSIT"
+    }
+  ],
+  "gift": [
+    {
+      "catalogue": "2505",
+      "occurrence": "urn:catalog:CM:VP:2505",
+      "name": "Canis indianensis",
+      "date": "1910",
+      "credit": "ANDREW CARNEGIE: GIFT",
+      "preparation": "DISTAL HUMERUS;cast: NO",
+      "formation": "TAR PITS"
+    },
+    {
+      "catalogue": "2506",
+      "occurrence": "urn:catalog:CM:VP:2506",
+      "name": "Artiodactyla",
+      "date": "1910",
+      "credit": "ANDREW CARNEGIE: GIFT",
+      "preparation": "LIMB & FOOT BONE FRAGS;cast: NO",
+      "formation": "TAR PITS"
+    },
+    {
+      "catalogue": "2507",
+      "occurrence": "urn:catalog:CM:VP:2507",
+      "name": "Ursus",
+      "date": "1910",
+      "credit": "ANDREW CARNEGIE: GIFT",
+      "preparation": "R ASTRAGALUS;cast: NO",
+      "formation": "TAR PITS"
+    }
+  ],
+  "stein": [
+    {
+      "catalogue": "4965",
+      "occurrence": "urn:catalog:CM:VP:4965",
+      "name": "Phenacolemur",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "L M1/-M2/;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "9351",
+      "occurrence": "urn:catalog:CM:VP:9351",
+      "name": "Hyracotherium",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "ASTRAGALUS;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11446",
+      "occurrence": "urn:catalog:CM:VP:11446",
+      "name": "Vulpavus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "SKULL, JAW & LIMB BONE FRAGS;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11447",
+      "occurrence": "urn:catalog:CM:VP:11447",
+      "name": "Hyracotherium angustidens",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW RAMUS FRAGS WITH T/#, JUVENILE;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11448",
+      "occurrence": "urn:catalog:CM:VP:11448",
+      "name": "Homogalax protapirinus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "MAX & JAW FRAGS;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11450",
+      "occurrence": "urn:catalog:CM:VP:11450",
+      "name": "Coryphodon",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAWS;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11456",
+      "occurrence": "urn:catalog:CM:VP:11456",
+      "name": "Mioclaenus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "ASTRAGALUS;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11456 A",
+      "occurrence": "urn:catalog:CM:VP:11456A",
+      "name": "Mioclaenus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW FRAG, P/3-P/4, M/1;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11457",
+      "occurrence": "urn:catalog:CM:VP:11457",
+      "name": "Microsyops",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, R P/4-M/2;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11458",
+      "occurrence": "urn:catalog:CM:VP:11458",
+      "name": "Mioclaenus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, R M/3;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11459",
+      "occurrence": "urn:catalog:CM:VP:11459",
+      "name": "Creodonta",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, L P/3-4; JAW WITH 2 P/# FRAGS;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11460",
+      "occurrence": "urn:catalog:CM:VP:11460",
+      "name": "Hyopsodus loomisi",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, L M/3;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11461",
+      "occurrence": "urn:catalog:CM:VP:11461",
+      "name": "Hyopsodus loomisi",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "MAX, M1/-M2/;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11462",
+      "occurrence": "urn:catalog:CM:VP:11462",
+      "name": "Hyopsodus loomisi",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, M/3;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11463",
+      "occurrence": "urn:catalog:CM:VP:11463",
+      "name": "Pelycodus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "R P3/-M3/, MAX;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11464",
+      "occurrence": "urn:catalog:CM:VP:11464",
+      "name": "Hyopsodus paulus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, L P/4 & M/2; M/1;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11465",
+      "occurrence": "urn:catalog:CM:VP:11465",
+      "name": "Hyracotherium angustidens",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, M/3 IN PLACE WITH ALL ENAMEL SCALED OFF;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11466",
+      "occurrence": "urn:catalog:CM:VP:11466",
+      "name": "Hyopsodus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "M/1-M/2;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11467",
+      "occurrence": "urn:catalog:CM:VP:11467",
+      "name": "Hyopsodus paulus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, L M/1-M/3;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11468",
+      "occurrence": "urn:catalog:CM:VP:11468",
+      "name": "Hyopsodus paulus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "MAX, L P4/-M2/;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11469",
+      "occurrence": "urn:catalog:CM:VP:11469",
+      "name": "Didymictis",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "JAW, R P/4 & M/2-M/3;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11470",
+      "occurrence": "urn:catalog:CM:VP:11470",
+      "name": "Hyopsodus paulus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "P/4-M/2;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11471",
+      "occurrence": "urn:catalog:CM:VP:11471",
+      "name": "Tetonius",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "L JAW FRAG, P/3-M/3;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11472",
+      "occurrence": "urn:catalog:CM:VP:11472",
+      "name": "Esthonyx",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "L JAW, I/#-P/4; R JAW FRAGS; 1 M#/;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "11473 A",
+      "occurrence": "urn:catalog:CM:VP:11473A",
+      "name": "Pantolestes",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "R/;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "12007",
+      "occurrence": "urn:catalog:CM:VP:12007",
+      "name": "Paramys copei",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "L M/1 OR M/2;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "12008",
+      "occurrence": "urn:catalog:CM:VP:12008",
+      "name": "Paramys copei",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "R & L JAWS, P/4-M/2;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "28974",
+      "occurrence": "urn:catalog:CM:VP:28974",
+      "name": "Diacodexis secans-primus",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "M1/ OR M2/;cast: NO",
+      "formation": "WILLWOOD"
+    },
+    {
+      "catalogue": "70186",
+      "occurrence": "urn:catalog:CM:VP:70186",
+      "name": "Microsyops",
+      "date": "1927",
+      "credit": "J LEROY KAY",
+      "preparation": "L P/4-M/1;cast: NO",
+      "formation": "WILLWOOD"
+    }
+  ],
+  "bunm": [
+    {
+      "catalogue": "43874",
+      "occurrence": "urn:catalog:CM:VP:43874",
+      "name": "Mixodectes pungens",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "L P/#, R M/1 OR M/2;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "43875",
+      "occurrence": "urn:catalog:CM:VP:43875",
+      "name": "Mixodectes pungens",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "L M/#;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "43877",
+      "occurrence": "urn:catalog:CM:VP:43877",
+      "name": "Ptilodus mediaevus",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "M#/;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "43878",
+      "occurrence": "urn:catalog:CM:VP:43878",
+      "name": "Multituberculata",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "INCISOR FRAG;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "43895",
+      "occurrence": "urn:catalog:CM:VP:43895",
+      "name": "Promioclaenus lemuroides",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "L M#/;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "43896",
+      "occurrence": "urn:catalog:CM:VP:43896",
+      "name": "Promioclaenus acolytus",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "R M/1 OR M/2;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "43897",
+      "occurrence": "urn:catalog:CM:VP:43897",
+      "name": "Promioclaenus lemuroides",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "M/# FRAG;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "43898",
+      "occurrence": "urn:catalog:CM:VP:43898",
+      "name": "Hyopsodontidae",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "L M/1 OR M/2;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "43899",
+      "occurrence": "urn:catalog:CM:VP:43899",
+      "name": "Pantolambda",
+      "date": "",
+      "credit": "NEW MEXICO U",
+      "preparation": "TOOTH FRAG;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "46519",
+      "occurrence": "urn:catalog:CM:VP:46519",
+      "name": "Litomylus osceolae",
+      "date": "",
+      "credit": "UNM",
+      "preparation": "R M/1-M/3;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "46533",
+      "occurrence": "urn:catalog:CM:VP:46533",
+      "name": "Chriacus subtrigonus",
+      "date": "",
+      "credit": "",
+      "preparation": "L M/#;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "69579",
+      "occurrence": "urn:catalog:CM:VP:69579",
+      "name": "Eucosmodon",
+      "date": "",
+      "credit": "UNIV OF NEW MEXICO",
+      "preparation": "INCISOR;cast: YES",
+      "formation": "NACIMIENTO"
+    },
+    {
+      "catalogue": "69581",
+      "occurrence": "urn:catalog:CM:VP:69581",
+      "name": "Goniacodon levisianus",
+      "date": "",
+      "credit": "UNIV OF NEW MEXICO",
+      "preparation": "L M/#;cast: YES",
+      "formation": "NACIMIENTO"
+    }
+  ],
+  "jaw_mentions": [
+    "19506",
+    "19650",
+    "19656",
+    "19661"
+  ],
+  "isolated_m2": [
+    "38825",
+    "38826",
+    "41526",
+    "41527",
+    "41539",
+    "41540",
+    "41541"
+  ],
+  "upper_P4": [
+    "42864"
+  ],
+  "interpreted_family": [
+    [
+      "",
+      "GENUS",
+      137
+    ],
+    [
+      "Hyopsodontidae",
+      "FAMILY",
+      3
+    ]
+  ]
+}

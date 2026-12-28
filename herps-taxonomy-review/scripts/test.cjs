@@ -78,17 +78,70 @@ if(require.main===module)(async()=>{
  const pick=p.locator('.member').first();await pick.waitFor();
  await pick.selectOption({index:1});const chosen=await pick.locator('option:checked').textContent();
  await p.waitForFunction(c=>location.href.includes(c),chosen.slice(3));
+ const grouped=p.locator('.record[open]').first();
+ assert.equal(await grouped.locator('.rowfoot a').first().getAttribute('href'),new URL(p.url()).search);
+ assert.equal(new URL(await grouped.locator('.globe').getAttribute('href')).searchParams.get('record'),chosen.slice(3));
+ assert.ok((await grouped.locator('.cat').textContent()).startsWith(chosen));
  await p.goBack();await p.waitForFunction(c=>!location.href.includes(c),chosen.slice(3));await p.goForward();await p.waitForFunction(c=>location.href.includes(c),chosen.slice(3));
  for(const [cat,id,layer,status] of examples){
   await p.goto(url+'?record='+cat+'&gbif='+id);await p.locator('.record[open] .globe').waitFor();
   const link=p.locator('.record[open] .globe');
-  assert.equal(await link.getAttribute('href'),(base||'https://cmbirds.org/')+'atlas/?layer=herps-'+layer+'&record='+cat+'&gbif='+id);
-  assert.ok((await p.locator('.record[open]').innerText()).toLowerCase().includes(status.toLowerCase()));
+  assert.equal(await link.getAttribute('href'),(base||'https://cmbirds.org/')+'atlas/herps?layer=herps-'+layer+'&record='+cat);
+  const specimen=p.locator('.record[open]'),foot=specimen.locator('.rowfoot');
+  assert.equal((await foot.innerText()).trim(),'Link to record');
+  assert.equal(await foot.locator('a').first().getAttribute('href'),'?record='+cat+'&gbif='+id);
+  assert.equal(await foot.locator('a.globe svg').getAttribute('viewBox'),'0 0 48 48');
+  assert.equal(await foot.locator('a.globe rect').getAttribute('fill'),'#21473f');
+  assert.equal(await specimen.locator('.museum .occurrence').getAttribute('href'),'https://www.gbif.org/occurrence/'+id);
+  assert.ok((await specimen.innerText()).toLowerCase().includes(status.toLowerCase()));
  }
  if(report.exact_companion_links){
   await p.goto(url+'?record=135531&gbif=786467978');await p.locator('.record[open] .review-links a').waitFor();
   assert.match(await p.innerText('.record[open]'),/2010 reidentification/);
   assert.equal(await p.locator('.record[open] .review-links a').getAttribute('href'),(base||'https://cmbirds.org/')+'research/herps/literature/?record=135531&gbif=786467978');
+ }
+ for(const [number,words] of [['39890',/blank class/],['71806',/Jar O accounts for CM 71806–71816/],['71823',/illegible/],['70495',/recording temperature/],['70496',/recording note belongs to CM 70495/],['157393',/conjoined triplet embryos/],['30267',/16 animals/],['39955',/Marshall University/],['145220',/two partly articulated/],['149166',/4\.26 cm/],['143869',/CMFS 68391/],['32664',/Mitchell/],['26238',/58\.62 mm/],['748',/Species only/],['144071',/Fisher/],['83892',/Reported hybrid/],['145300',/Mixed preparation/],['14276',/UF 167776/],['S5829',/UMMZ 76697/],['S4380',/R-18600/],['83051',/12–13 July/],['76257',/FML 00683/],['112377',/paratopotypes/],['41160',/Outside type series/],['20451',/Eleutherodactylus rogersi/],['R101',/407 mm/],['R93',/11860/],['3308',/detached/],['3300',/A3300\/F319/],['P2220',/22561/],['18116',/109226/],['20387',/90348/],['40319',/154773/],['R313',/17699/],['3301',/3394/],['S8113',/1294/],['147717',/REE 201/],['53948',/paratopotypes/],['3297',/22515/],['45851',/45821/],['37811',/ten untagged/],['52265',/18 July 1968/],['54140',/52300/],['45933',/35751/],['38800',/57325/],['R2291',/printed range/],['S7371',/121206/],['8679',/59\.5 mm/],['39612',/Antillotyphlops naugus/],['39445',/24 July 1962/],['37806',/7140/],['40592',/direction/],['56790',/ASFS V25884/],['83302',/RT 7685/],['S5724',/51\.5 mm/],['S5932',/46\.6 mm/],['P1947',/juvenile/],['P2504',/R559/],['39991',/UIMNH 20672/],['S5655',/62 mm/],['6754',/72\.1 mm/],['S5646',/38384/],['41595',/17 June 1968/],['36085',/12 paratypes/],['37433',/20 mm adult female/],['50406',/CJG 2317/],['38696',/A-36155/],['52882',/MCZ 43360/],['115565',/63263/],['53198',/63198/],['S8801',/limb skeleton/],['29291',/JCN 1022/],['26263',/Plethodon dixi/],['135235',/45\.5 mm/],['R216',/180 mm/],['14101',/Unflagged paratype/],['5294',/plate XXX/i],['34854',/18597/],['3279',/A-10483/],['36118',/LACM 92096/],['112087',/CJG 2280/],['140202',/137.8 mm/],['140246',/JFB 15235/],['40637',/1961/],['52285',/Panolopus saonae/],['P1975',/This record only/],['P1987',/loose/i],['65203',/DEH 6644/],['R198',/508 mm/],['R2321',/R152/],['53884',/a–d/],['3496',/Platymantis laticeps/],['130371',/35\.6 mm/]]){
+  // Exercise both shared addresses and the keyboard search with prefixed and plain catalogue numbers.
+  if(['8679','39612','S5724','P2504','R198','3496'].includes(number)){
+   await p.goto(url+'?record='+number);
+  }else{
+   await p.fill('#search','CM '+number);
+   await p.press('#search','Enter');
+   const row=p.locator('.record summary');
+   await row.waitFor();
+   assert.equal((await row.locator('.cat').evaluate(e=>e.firstChild.textContent)).trim(),'CM '+number);
+   await row.focus();await p.keyboard.press('Enter');
+  }
+  await p.locator('.record[open] .globe').waitFor();
+  const detail=await p.innerText('.record[open]');
+  assert.match(detail,words);
+  if(number==='P2220'){
+    assert.match(detail,/Hold the group proposal/);
+    assert.equal(await p.locator('.record[open] .change-note').count(),0);
+    assert.match(await p.innerText('.record[open] .report .chip'),/Needs review/);
+  }
+  if(number==='R198'){
+    const d=p.locator('.record[open]');
+    assert.equal(await d.locator('.history[open]').count(),0);
+    assert.equal(await d.locator('details.history > summary').innerText(),'Research history and scope');
+    await d.locator('.history > summary').press('Enter');
+    assert.equal(await d.locator('.history[open]').count(),1);
+    assert.equal(await d.locator('.work').count(),await d.locator('.refno').count());
+    const urls=await d.locator('.ref-links a').evaluateAll(a=>a.map(x=>x.href));
+    assert.equal(new Set(urls).size,urls.length);
+    const cite=d.locator('.cite').first();
+    await cite.focus();await p.locator('#ref-preview').waitFor();
+    await cite.press('Enter');await d.locator('.work.picked').waitFor();
+    await d.locator('.picked .ref-back').press('Enter');
+    assert.ok(await cite.evaluate(e=>e===document.activeElement));
+    assert.equal(await d.locator('.work.picked').count(),0);
+    assert.equal(await d.locator('.work').filter({hasText:/A catalog of the Ophidia/}).count(),1);
+    assert.equal(await d.locator('.ref-links a[href*="34484"]').count(),1);
+    assert.match(await d.innerText(),/Paratype evidence/);
+  }
+  if(number==='R198') assert.ok((await p.locator('.record[open] .globe').getAttribute('href')).includes('herps-types&record=R198'));
+  if(number==='20451') assert.match(detail,/Unflagged paratype/);
+  if(number==='3496'||number==='20451') assert.match(detail,/This record only/);
  }
  await p.goto(url+'?record=9511');await p.locator('.record[open] .globe').waitFor();
  assert.match(await p.innerText('.record[open]'),/This record only/);
@@ -141,7 +194,7 @@ exports.check=async (browser,base)=>{
   for(const [cat,id,layer] of examples){
    const query='?record='+cat+'&gbif='+id;
    await page.goto(url+query);const item=page.locator('.record[open]');await item.waitFor();
-   assert.equal(await item.locator('.globe').getAttribute('href'),(base||'https://cmbirds.org/')+'atlas/?layer=herps-'+layer+'&record='+cat+'&gbif='+id);
+   assert.equal(await item.locator('.globe').getAttribute('href'),(base||'https://cmbirds.org/')+'atlas/herps?layer=herps-'+layer+'&record='+cat);
    const links=item.locator('.review-links a');
    if(await page.evaluate(k=>reviewTarget.matches.includes(k),id+'/'+cat)){
     assert.equal(await links.getAttribute('href'),(base||'https://cmbirds.org/')+'research/herps/literature/'+query)

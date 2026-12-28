@@ -12,9 +12,9 @@ function start(D){
  for(const a of D.rows){
   const r={};
   for(let j=0;j<a.length;j++)r[D.keys[j]]=a[j];
-  const g=groups[r.g],note=D.notes[r.gbif],op=note?.specific||g.op;
+  const g=groups[r.g],basis=r.portion?g.portion:g,note=D.notes[r.gbif],op=note?.specific||basis.op;
   r.note=note;r.op=op;r.name=g.name;
-  r.changes=note?.specific?note.changes:g.changes;
+  r.changes=note?.specific?note.changes:basis.changes;
   r.levels=Object.keys(r.changes); r.change=r.levels.join(', ');
   if(r.levels.length>1)r.levels.push('Multiple ranks');
   if(!r.levels.length)r.levels.push('None');
@@ -46,8 +46,8 @@ function start(D){
  const searchIndex=new Array(records.length);
  const home=document.querySelector('#about .projects-home').href;
  const atlas=r=>{
-  const u=new URL('atlas/',home);
-  u.search=new URLSearchParams({layer:'herps-'+r.layer,record:r.cat,gbif:r.gbif});return u.href;
+  const u=new URL('atlas/herps',home);
+  u.search=new URLSearchParams({layer:'herps-'+r.layer,record:r.cat});return u.href;
  };
  function search(text){
   const raw=norm(text),exact=raw.replace(/^cm(?:nh)?[\s:-]*(?:herps?[\s:-]*)?/,'').toUpperCase();
@@ -185,52 +185,80 @@ function start(D){
  function listOf(obj){
   return '<dl>'+Object.entries(obj).filter(([k,v])=>v).map(([k,v])=>'<dt>'+html(k)+'</dt><dd>'+html(v)+'</dd>').join('')+'</dl>';
  }
+ function museumFields(obj){
+  return '<dl>'+Object.entries(obj).filter(([,v])=>v).map(([k,v])=>
+   '<div'+(v.length>17?' class="wide"':'')+'><dt>'+html(k)+'</dt><dd>'+html(v)+'</dd></div>'
+  ).join('')+'</dl>';
+ }
  function changes(r){
   const op=r.op,g=groups[r.g];
   if(!r.change)return '';
   const pairs=Object.entries(r.changes).map(([label,[from,to]])=>'<dt>'+html(label)+'</dt><dd>'+html(from)+' <span class="arrow">→</span> <strong>'+html(to)+'</strong></dd>').join('');
-  return '<div class="change-note"><h3>'+(r.note?.specific?'This record only':'Proposed change')+'</h3><p>'+html(g.name)+' → <strong>'+html(op.name)+'</strong></p><dl>'+pairs+'</dl></div>';
+  const name=g.name===op.name?'':'<p>'+html(g.name)+' → <strong>'+html(op.name)+'</strong></p>';
+  return '<div class="change-note"><h3>'+(r.note?.specific?'This record only':'Proposed change')+'</h3>'+name+'<dl>'+pairs+'</dl></div>';
  }
- function report(r){
+ const dismissReference=installReferenceReader($('list'));
+ function report(r,book){
   const g=groups[r.g],o=r.op,n=r.note;
-  const ref={...g.op?.refs,...o?.refs,...n?.refs};
-  let block='<section class="report">'+changes(r);
-  if(n)block+='<div class="box new-note"><h3>'+html(n.kind)+'</h3>'+(n.original?'<p><b>Original type name</b> · '+html(n.original)+'</p>':'')+'<p>'+html(n.text)+'</p></div>';
-  if(r.sourceFlag&&!n)block+='<div class="box specific"><h3>'+html(r.sourceFlag)+'</h3><p>'+(r.sourceFlag==='Later type lead'?'The later publisher record includes type wording absent from this download. The designation and original series need independent verification.':'A screening rule flagged the wording of this record. Check its documentation before drawing a conclusion.')+'</p></div>';
-  block+='<h3>Name review · '+html(r.status)+'</h3>';
-  if(!o)block+='<p>This determination awaits independent assessment. Interpreted and later names are shown for comparison.</p>';
-  else{
-   block+='<p>'+html(o.why)+'</p>'+listOf({'Name author':o.author,'Earlier usage':o.history});
-   if(n?.specific)block+='<h3>Other records under this name</h3><p>'+html(g.op.why)+'</p>';
-   if(o.alternative)block+='<h3>Other treatment</h3><p>'+html(o.alternative)+'</p>';
-   block+='<h3>Scope and next check</h3><p>'+html(o.limit)+'</p><p><b>'+html(o.confidence)+' confidence</b> · '+(o.confidence==='High'?'The original publication identifies the voucher and the available record supports the association.':o.confidence==='Low'?'The determination lacks species-level support.':'The cited treatment supports the comparison. Individual identifications still depend on the evidence described above.')+'</p>';
+  const tone={'Proposed change':'green','Needs review':'amber','Unresolved':'red','No change':'blue'}[r.status]||'gray';
+  const prior=[],seen=new Set();
+  function once(text){
+   if(!text)return '';
+   const key=norm(text);
+   if(seen.has(key))return '';
+   seen.add(key);return html(text);
   }
+  function background(label,text,refs){
+   const body=once(text);
+   if(body)prior.push('<div class="finding"><h3>'+label+'</h3><p>'+body+book.cite(refs,label)+'</p></div>');
+  }
+  let block='<section class="report findings"><div class="q"><h3>Name review</h3><span class="chip '+tone+'">'+html(r.status)+'</span>'+
+    (o?'<small>'+html(o.confidence)+' confidence</small>':'')+'</div>'+changes(r);
+  if(n){
+    const refs=Object.fromEntries(Object.entries(n.refs).filter(([k,l])=>!n.specific?.why||n.specific.refs[k]!==l));
+    block+='<div class="box new-note"><h3>'+html(n.kind)+'</h3>'+(n.original?'<p><b>Original type name</b> · '+html(n.original)+'</p>':'')+
+     '<p>'+once(n.text)+book.cite(refs,n.kind)+'</p></div>';
+  }
+  if(r.sourceFlag&&!n)block+='<div class="box specific"><h3>'+html(r.sourceFlag)+'</h3><p>'+(r.sourceFlag==='Later type lead'?'The later publisher record adds a possible designation. Check the original series.':'Check this record against the original register.')+'</p></div>';
+  if(o){
+   if(o.why)block+='<p>'+once(o.why)+book.cite(o.refs,'Name review')+'</p>'+listOf({'Name author':o.author});
+   if(r.portion)background('Other records under this name',g.op.why,g.op.refs);
+   if(n?.specific)background('Other records under this name',g.op.why,g.op.refs);
+   background('Earlier usage',o.history);
+   background('Other treatment',o.alternative);
+   if(['Needs review','Unresolved'].includes(o.status)){
+    const limit=once(o.limit);
+    if(limit)block+='<p><b>Next check</b> · '+limit+'</p>';
+   }else background('Scope and next check',o.limit);
+  }
+  if(prior.length)block+='<details class="history"><summary>Research history and scope</summary>'+prior.join('')+'</details>';
   if(n?.related&&catalog.get(n.related)?.length===1){
-   const i=catalog.get(n.related)[0];block+='<p>Related record · <a href="'+html(nav.href(i))+'" data-jump="'+i+'">CM '+html(n.related)+'</a></p>';
+   const i=catalog.get(n.related)[0];block+='<div class="see-also"><b>Related record</b> <a href="'+html(nav.href(i))+'" data-jump="'+i+'">CM '+html(n.related)+'</a></div>';
   }
-  if(Object.keys(ref).length)block+='<div class="block"><h3>Sources</h3><ol>'+Object.entries(ref).map(([k,l])=>{
-   const [title,url,,accessed]=D.sources[k];
-   return '<li>'+exactLink(url,title)+'<small>'+html(l)+' · Accessed '+html(accessed)+'</small></li>';
-  }).join('')+'</ol></div>';
   return block+'</section>';
  }
  function details(i,items){
-  const r=records[i],g=groups[r.g];
-  const link='<a class="globe" title="Open Museum Atlas" aria-label="Open CM '+html(r.cat)+' in Museum Atlas" target="_blank" rel="noopener noreferrer" href="'+html(atlas(r))+'"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.5" ry="9"/><path d="M3 12h18M5 6.5Q12 10 19 6.5M5 17.5Q12 14 19 17.5"/></svg></a>';
+  const r=records[i],g=groups[r.g],book=bibliography(i,D.sources);
+  const link='<a class="outlink globe" title="Herps Atlas" aria-label="Open CM '+html(r.cat)+' in the Herps Atlas" target="_blank" rel="noopener noreferrer" href="'+html(atlas(r))+'">%ATLASICON%</a>';
+  const gbif=exactLink('https://www.gbif.org/occurrence/'+r.gbif,'GBIF occurrence ↗','occurrence');
   const member=items.length>1?'<div class="member-entry"><h3>Choose a catalogue number</h3><input class="find-number" aria-label="Find in this comparison" type="search" placeholder="'+num(items.length)+' records"><select class="member" aria-label="Catalogue number in this comparison">'+items.map(j=>opt(j,'CM '+records[j].cat,j===i)).join('')+'</select></div>':'';
-  return '<div class="pair"><section class="entry">'+member+'<h3>CM '+html(r.cat)+'</h3>'+
-    listOf({'Identification':g.scientificName||'Not supplied','Qualifier':g.identificationQualifier,'Rank':g.taxonRank,'Classification':g.higherClassification,
+  return '<div class="comparison-grid"><section class="entry">'+member+'<div class="museum"><div class="sidehead"><h3>Museum record</h3><span>2026</span></div>'+
+    museumFields({'Identification':g.scientificName||'Not supplied','Qualifier':g.identificationQualifier,'Rank':g.taxonRank,'Classification':g.higherClassification,
       'Authorship as filed':g.scientificNameAuthorship,'Previous name':r.previous,'Type status':r.type,'Collected':r.date||r.year||'Undated','Place':[r.region,r.country].filter(Boolean).join(', '),
       'Collector':r.collector,'Field number':r.field,'Other number':r.other,'Count as filed':r.count,'Sex':r.sex,'Life stage':r.stage,'Preparation':r.prep||'Unspecified'})+
-    '<h3>GBIF interpretation</h3>'+listOf({'Name matched':r.gbifName,'Accepted name':r.gbifAccepted!==r.gbifName?r.gbifAccepted:'','Rank':r.gbifRank,'Classification':[r.gbifClass,r.gbifOrder,r.gbifFamily].filter(Boolean).join(' · ')})+
-    '<h3>Later CM release · 18 December</h3><p>'+html(r.laterName||'No name supplied')+'</p>'+
-    '<button class="plain" data-group="'+r.g+'">All records under this identification ('+num(g.n)+')</button></section>'+report(r)+'</div>'+
-    '<div class="rowfoot"><span>'+html(r.type==='No type flag'?'CM '+r.cat:r.type+' · CM '+r.cat)+'</span>'+exactLink('https://www.gbif.org/occurrence/'+r.gbif,'GBIF occurrence ↗','outlink')+link+'</div>'+nav.related(i);
+    '<button class="plain relatives" data-group="'+r.g+'">All records under this identification ('+num(g.n)+')</button></div>'+
+    '<div class="museum"><div class="sidehead"><h3>GBIF interpretation</h3></div>'+museumFields({'Name matched':r.gbifName,'Accepted name':r.gbifAccepted!==r.gbifName?r.gbifAccepted:'','Rank':r.gbifRank,'Classification':[r.gbifClass,r.gbifOrder,r.gbifFamily].filter(Boolean).join(' · ')})+gbif+'</div>'+
+    '<div class="museum"><div class="sidehead"><h3>Later CM release</h3><span>18 Dec 2026</span></div><p>'+html(r.laterName||'No name supplied')+'</p></div></section>'+report(r,book)+'</div>'+book.works()+
+    '<div class="rowfoot"><a href="'+html(nav.href(i))+'">Link to record</a>'+link+'</div>'+nav.related(i);
  }
  const entry=d=>displayed[Number(d.dataset.slot)];
  function member(d,i){
+  dismissReference();
   const a=entry(d);
   d.dataset.index=i;
+  if(a.items.length>1){
+   d.querySelector('.cat').innerHTML='CM '+html(records[i].cat)+'<small>'+many(a.items.length,'record')+'</small>';
+  }
   d.querySelector('.details').innerHTML=details(i,a.items);
   const box=d.querySelector('.find-number');
   if(box){
@@ -242,6 +270,7 @@ function start(D){
   }
  }
  function render(anchor=null){
+  dismissReference();
   $('expand').textContent='Expand page';
   const start=page*size,end=Math.min(displayed.length,start+size),pages=Math.ceil(displayed.length/size);
   const pager=pages?'<span class="range">'+num(start+1)+'–'+num(end)+' of '+num(displayed.length)+'</span><button aria-label="Previous page" data-page="-1" '+(page?'':'disabled')+'>‹</button><select aria-label="Page">'+Array.from({length:pages},(_,j)=>opt(j,'Page '+num(j+1),j===page)).join('')+'</select><button aria-label="Next page" data-page="1" '+(page+1>=pages?'disabled':'')+'>›</button>':'';
@@ -253,20 +282,25 @@ function start(D){
    const r=records[i],g=groups[r.g],multi=a.items.length>1;
    const color=r.conflict?'red':r.status==='Proposed change'?'green':r.status==='Needs review'?'amber':r.status==='Unresolved'?'red':r.status==='No change'?'blue':'';
    const cat=multi?many(a.items.length,'record')+'<small>CM '+html(r.cat)+' …</small>':'CM '+html(r.cat)+(r.type==='No type flag'?'':'<em>'+r.type+'</em>');
-   const original=html(r.name)+(g.identificationQualifier&&!norm(r.name).includes(norm(g.identificationQualifier).replace(/\.$/,''))?' <small>· '+html(g.identificationQualifier)+'</small>':'');
+   const original='<span class="taxon-name">'+html(r.name)+'</span>'+(g.identificationQualifier&&!norm(r.name).includes(norm(g.identificationQualifier).replace(/\.$/,''))?' <small>· '+html(g.identificationQualifier)+'</small>':'');
    return '<details class="record '+color+'" data-comparison="'+r.cmp+'" data-slot="'+(start+n)+'" data-index="'+i+'"><summary><span class="cat">'+cat+'</span><span class="taxon">'+original+'</span><span class="family">'+html(g.family||'—')+'</span><span class="order">'+html(g.order||'—')+'</span><span class="age">'+html(a.material)+'</span><span class="badges"><span class="chip '+(color||'gray')+'">'+html(r.result)+'</span></span><span class="change-level '+(r.change?'':'empty')+'"><b>Proposed change</b>'+html(r.change||'—')+'</span></summary><div class="details"></div></details>';
   }).join('');
   if(anchor!==null){
    const d=$('list').querySelector('[data-index="'+anchor+'"]');
-   if(d){member(d,anchor);d.open=true;d.scrollIntoView({block:'start'});d.querySelector('summary').focus({preventScroll:true})}
+   if(d){member(d,anchor);d.open=true;d.scrollIntoView({block:'start'});if(document.activeElement!==document.body)d.querySelector('summary').focus({preventScroll:true})}
   }
  }
  const nav=specimenLinks({keys:idx,number:i=>records[i].cat,identity:i=>records[i].gbif,describe:i=>records[i].name+' · '+(records[i].year||'undated'),
   show(i){reset(false);$('search').value='CM '+records[i].cat;selected=i;refresh();render(i);return true},reset(){reset(false);refresh()}});
  $('list').addEventListener('toggle',e=>{
   const d=e.target;if(!d.matches('details.record'))return;
+  if(!d.open)dismissReference();
   if(d.open&&!d.querySelector('.details').firstChild)member(d,+d.dataset.index);
-  if(!d.open)d.querySelector('.details').replaceChildren();
+  if(!d.open){
+   d.querySelector('.details').replaceChildren();
+   const a=entry(d);
+   if(a.items.length>1)d.querySelector('.cat').innerHTML=many(a.items.length,'record')+'<small>CM '+html(records[d.dataset.index].cat)+' …</small>';
+  }
  },true);
  bindSpecimenRows($('list'),d=>selected=+d.dataset.index,nav);
  $('list').onclick=e=>{

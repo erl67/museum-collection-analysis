@@ -37,6 +37,41 @@ async function check(browser,base,full=false){
  });
  try{
   await go();await fit();
+  const highlights=loc('#examples > section > article');
+  assert.equal(await highlights.count(),3);
+  assert.deepEqual(await highlights.locator('h3').allTextContents(),['How long was the snake?','The fifteenth salamander','Inside an alligator lizard’s skull']);
+  const more=loc('#moreExamples > summary'),rest=loc('#moreExamples article');
+  assert.equal(await text('#moreExamples > summary'),'Explore '+await rest.count()+' more examples from the collections');
+  assert.equal(await rest.count(),25);assert(!await rest.first().isVisible());
+  if(full)await loc('#examples').screenshot({path:local('highlights-'+(base===parent?'mobile':'desktop')+'.png')});
+  await more.press('Enter');assert(await rest.last().isVisible());await fit();
+  await more.press('Space');assert(!await rest.first().isVisible());
+  await loc('#personLabel').press('Enter');
+  const roster=await loc('#roster > div > b').allTextContents();
+  assert.deepEqual(roster,['Stephen D. Busack','Ellen J. Censky','Amy Henrici','Stevie Kennedy-Gold','Mariana P. Marques','Kaylin Martin','C. J. McCoy','Chase D. Mendenhall','David J. Morafka','M. Moya','M. Graham Netting','José M. Padial','Stephen P. Rogers','Jennifer A. Sheridan','John J. Wiens']);
+  const staff=(await loc('#staff option').allTextContents()).slice(1);
+  assert.deepEqual(staff,roster.filter(name=>!['David J. Morafka','M. Moya'].includes(name)));
+  const names=await loc('#who option').allTextContents();
+  assert.deepEqual(names.filter(n=>roster.includes(n)),roster);
+  assert.equal(new Set(names).size,names.length);
+  assert(!names.some(x=>/Rodgers|Warhol/.test(x)));
+  assert(!await page.evaluate(()=>document.documentElement.textContent.includes('Valerie Warhol')));
+  for(const name of ['Stephen P. Rogers','Mariana P. Marques','Jennifer A. Sheridan']){
+    const card=loc('#roster > div').filter({hasText:name});
+    assert.equal(await card.locator('small a').count(),2);
+  }
+  await fit();
+  if(full&&base!==parent)await loc('#personGuide').screenshot({path:local('roster.png')});
+  await loc('#roster > div').filter({hasText:'Chase D. Mendenhall'}).locator('button').click();
+  assert.equal(await loc('#who').inputValue(),'Chase D. Mendenhall');
+  assert.equal(await loc('#table tbody tr').count(),1);
+  assert.equal(await loc('#table a[data-do="p:R21"]').count(),1);
+  await click('#clear');await click('#personLabel');
+  for(const [name,study] of [['Amy Henrici','R07'],['Chase D. Mendenhall','R21']]){
+    await loc('#staff').selectOption(name);
+    assert.equal(await loc('#table a[data-do="p:'+study+'"]').count(),1);
+  }
+  await click('#clear');await page.evaluate(()=>window.scrollTo(0,0));
   if(full){
    const expected=JSON.parse(fs.readFileSync(local('expected.json'),'utf8'));
    assert.equal(expected.sha256,hash(src));
@@ -49,7 +84,10 @@ async function check(browser,base,full=false){
    await page.evaluate(url=>{const s=document.createElement('div');s.id='icon-test';s.style='position:fixed;top:0;left:0;z-index:9999;display:flex;gap:6px;background:white;padding:4px;align-items:center';
      for(let px of [16,32,44]){const img=new Image(px,px);img.src=url;s.append(img)}document.body.append(s)},icon);
    await loc('#icon-test').screenshot({path:local('icons.png')});await loc('#icon-test').evaluate(x=>x.remove());
-   await loc('#guide-open').press('Enter');assert.equal(await text('#dkey'),'Review guide');await page.keyboard.press('Escape');
+   assert.doesNotMatch(await loc('.citationBar,footer').evaluateAll(els=>els.map(el=>el.outerHTML).join(' ')),/Mariana|Marques|GBIF|10\.15468|in progress|working edition/i);
+   await loc('#guide-open').press('Enter');assert.equal(await text('#dkey'),'Review guide');
+   for(const doi of ['lxe6h4','dl.rdcpx2'])assert.ok(await loc('#details a[href="https://doi.org/10.15468/'+doi+'"]').isVisible());
+   await page.keyboard.press('Escape');
    assert.equal(await page.evaluate(()=>document.activeElement.id),'guide-open');
    assert.equal(await loc('#series').inputValue(),'works');assert.equal(await loc('#hist button').count(),22);
    const totals=async key=>{
@@ -64,6 +102,13 @@ async function check(browser,base,full=false){
    }
    await click('#gradeBar [data-do="credit:Partial"]');assert((await text('#summary')).endsWith('of '+expected.credit.all.Partial));await click('#creditClear');
    assert.equal(await loc('#classify').inputValue(),'');
+   const thesisCount=await page.evaluate(()=>A.filter(p=>p.individual&&!p.exact).length);
+   if(thesisCount){
+    await loc('#extra').selectOption('Other specimen works');
+    assert((await text('#summary')).endsWith('of '+thesisCount));
+    await click('#clear');
+   }
+   assert((await text('#ylive')).includes((await page.evaluate(()=>A.filter(p=>p.individual).length))+' works with confirmed use'));
    assert.match(await text('#pairsLabel'),new RegExp('^'+expected.ranges['2005-2026'].repeats+' '));
    await click('#pairsLabel');assert.equal(await loc('#repeat [data-specimen]').count(),expected.ranges['2005-2026'].repeats);await click('#pairsLabel');
    await click('#topNav [data-do=next]');assert.match(await text('#summary'),/^21/);await click('#topNav [data-do=prev]');
@@ -93,6 +138,10 @@ async function check(browser,base,full=false){
    await action('t:2');await download('leads','2005-2026');await click('#table [data-do^="q:"]');await loc('#info[open]').waitFor();await click('#close');
    await action('t:3');await download('index','2005-2026');
    await loc('#term').fill('WCAB 38032');await loc('#table [data-specimen="786088924"]').waitFor();await click('#clear');
+   await loc('#term').fill('UF Herp 167776');await loc('#table [data-specimen="786025244"]').first().waitFor();await click('#clear');
+   for(const [alias,id] of [['USNM 121191','786207105'],['REE 150','786492571'],['MVZ 31842','785979109']]){
+    await loc('#term').fill(alias);await loc('#table [data-specimen="'+id+'"]').first().waitFor();await click('#clear');
+   }
    await loc('#extra').selectOption('Syntype');assert.match(await text('#summary'),/of 22$/);await click('#clear');
    await loc('#ys').selectOption('2021');await loc('#ye').selectOption('2021');await totals('2021-2021');
    await download('index','2021-2021');await action('t:1');await download('evidence','2021-2021');
@@ -129,7 +178,71 @@ async function check(browser,base,full=false){
   await page.goBack();await loc('#details [data-do^="e:E11-"]').waitFor();assert.equal(await text('#dkey'),'Specimen review');
   await page.goForward();await loc('#details [data-copy-review*="work=R12"]').waitFor();
   await go(q);await share(q);await click('#close');
-  await click('#examples a[href="?study=R03"]');assert.equal(await loc('#details h2').getAttribute('data-study-id'),'R03');
+  if(full){
+   for(const [cat,id,study,proof] of [
+     ['14276','786025244','R28','UF Herp 167776'],
+     ['5985','785979109','R28','MVZ 31842'],
+     ['72360','786309041','R18','H29'],
+     ['127720','786533880','R18','1277720'],
+     ['59651','786258920','R23','S. clarkii boulengeri'],
+     ['52753','786229084','R95','3 of the 5'],
+     ['13118','786018145','R95','Archive listing only'],
+     ['135732','786468540','R02','topotype'],
+     ['24129','786069042','R51','1999 split'],
+     ['23496','786067737','R51','24396'],
+     ['14136','786021644','R28','original Plethodon richmondi'],
+     ['38978','786123193','R02','28978'],
+     ['53198','786231592','R38','63198-53199'],
+     ['114331','786433647','R51','11431'],
+     ['45224','786150087','R51','Field Museum'],
+     ['68241','786293825','R51','Appendix 3'],
+     ['53884','786235080','R01','53884a–d'],
+     ['20131','786052116','R01','20131b'],
+     ['53178','786232446','R94','brevis'],
+     ['54270','786237106','R94','female'],
+     ['S7268','786207105','R87','USNM 121191'],
+     ['R117','786178535','R82','152'],
+     ['92607','786369012','R88','Rogers'],
+     ['R32','786178183','R74','Fig. 33'],
+     ['147859','786492571','R91','AY046461'],
+     ['14101','786021473','R28','Citation only'],
+     ['S6565','786204449','R37','Netting'],
+     ['R3093','786191137','R67','newt'],
+     ['71989','786306993','R58','R34'],
+     ['62162','786268730','R36','Photograph']
+   ]){
+     const address='?record='+cat+'&gbif='+id+'&work='+study;
+     await go(address);
+     assert.equal(await loc('#info[open] h2 [data-specimen]').getAttribute('data-specimen'),id);
+     assert((await text('#details')).includes(proof),cat);
+     if(cat==='14276')assert(await loc('#details a[href="https://www.gbif.org/occurrence/1324149060"]').isVisible());
+     await fit();await share(address);await click('#close');
+   }
+   await go('?study=R34');assert.equal(await loc('#details [data-do^="e:E34-"]').count(),341);
+   await fit();await click('#close');
+   await go('?study=R94');assert.equal(await loc('#details [data-do^="e:E94-"]').count(),260);
+   await fit();await click('#close');
+   for(const work of ['18','95']){
+     await go('?study=R'+work);
+     assert.equal(await loc('#details [data-do^="e:E'+work+'-"]').count(),176);
+     await fit();await click('#close');
+   }
+   await go('?study=R51');assert.equal(await loc('#details [data-do^="e:E51-"]').count(),511);
+   assert((await text('#details')).includes('1,262'));
+   await fit();await click('#close');
+  }
+  for(const [id,person,term] of [['R14','Mariana P. Marques','Collection manager'],['R21','Chase D. Mendenhall','visualization'],['R22','Stevie Kennedy-Gold','Author'],['R25','Jennifer A. Sheridan','Author'],['R74','Stephen P. Rogers','Type photographs']]){
+    await go('?study='+id);
+    const rows=loc('#details .study-person');
+    const shown=await rows.locator('b').allTextContents();
+    assert.equal(shown.length,new Set(shown).size);
+    const credit=rows.filter({hasText:person});assert.equal(await credit.count(),1);
+    assert((await credit.innerText()).includes(term));
+    if(id==='R74')assert((await credit.innerText()).includes('Morphometric analysis'));
+    await fit();await click('#close');
+  }
+  await more.press('Enter');
+  await click('#moreExamples a[href="?study=R03"]');assert.equal(await loc('#details h2').getAttribute('data-study-id'),'R03');
   await page.keyboard.press('Escape');assert.deepEqual(errors,[]);assert.equal(sourceHash,hash(file));
   if(full)fs.writeFileSync(local((base?(base===parent?'parent':'root'):'portable')+'-qa.json'),JSON.stringify({sha256:sourceHash,at:new Date().toISOString()}));
   console.log('Passed Herps literature',base||'file',sourceHash);

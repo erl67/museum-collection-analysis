@@ -25,7 +25,7 @@ def render():
     assert payload==jd(build_data(c)), 'The register or current Atlas changed. Revalidate the portable build.'
     assert styles('literature', (STYLE/'herps_literature.css').read_text('utf8').strip()) in head
     for name in ['specimen-links.js','literature-links.js']:assert js.count(link_script(PROJECT,name))==1
-    assert f'Working edition {VERSION} · {DATE}' in head
+    assert f'<div class="citationBar">Edition {VERSION} · {DATE}</div>' in head
     head,n=re.subn(r'<script id="embedded-contact">.*?</script>\s*','',head,flags=re.S)
     assert n==1
     for suffix in ['','licensing/']:

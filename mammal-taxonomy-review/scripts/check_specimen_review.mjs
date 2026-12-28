@@ -33,11 +33,51 @@ try{
  assert.equal(await p.locator('.record').count(),50);
  await savePreview('all');
  assert.equal(await p.isChecked('#consolidate'),true);
- assert.equal(await p.innerText('#count'),'66,463 records · 7,374 comparisons · 4,128 identification groups');
+ assert.equal(await p.innerText('#count'),'66,463 records · 7,383 comparisons · 4,128 identification groups');
  const optionFor=async(id,value)=>p.locator('#'+id+' option[value="'+value+'"]');
  const assertMenu=async(id,v,label)=>assert.equal(await (await optionFor(id,v)).textContent(),label);
  await assertMenu('type','yes','Holotype (336)');
  await assertMenu('changeLevel','Family','Family (3,110)');
+ await assertMenu('status','Approved change','Approved change (2,017)');
+ await assertMenu('changeLevel','proposed','Still proposed (3,665)');
+ await pick('status','Approved change');await count(2017,50);
+ await assertMenu('changeLevel','Family','Family (1,501)');
+ await pick('changeLevel','Genus');await count(382,7);
+ await p.locator('.record>summary').first().click();
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Approved change.*(Altasciurus|Pseudadjidaumo|Aenocyon)/s);
+ await reset();
+ await pick('changeLevel','proposed');await count(3665,556);
+ await pick('filter','question:all');await count(296,10);
+ await reset();
+ await pick('filter','question:Open priority proposals');await count(296,10);
+ await pick('filter','question:Approved priority proposals');await count(286,12);
+ await pick('filter','question:Montana approval');await count(62,1);
+ await pick('filter','question:Dire wolf approval');await count(37,1);
+ await pick('filter','question:Wolf specimen checks');await count(10,1);
+ await pick('filter','question:Separate specimen');await count(1,1);
+ await pick('filter','question:Two specimens to check');await count(2,2);
+ await pick('filter','question:all');await count(583,22);
+ for(const [name,n,g] of [['Mioclaenid family',140,6],['Paradjidaumo synonymy',135,2],['Spurimus family',74,4],
+   ['Epihippus synonymy',53,1],['Microsyops synonymy',65,1],['Pseudadjidaumo',41,5],['Dire wolf',38,2],['Verdigre pronghorns',37,1]]){
+    await pick('filter','question:'+name);await count(n,g);
+ }
+ await reset();
+ await p.goto(url+'?record=2505');
+ await p.locator('.record[open] .name-study .cite').first().waitFor();
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/historical label.*1907.*10.12.*8.06.*CM 2505/s);
+ await p.goto(url+'?record=51890');
+ await p.locator('.record[open] .name-study .cite').first().waitFor();
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Specimen exception.*permanent left p4/s);
+ assert.doesNotMatch(await p.locator('.record[open] .name-study').first().innerText(),/Approved name|Proposed name|Group proposal only/);
+ await p.goto(url+'?record=735');
+ await p.locator('.record[open] .name-study .cite').first().waitFor();
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Approved name.*Paradjidaumo trilophus.*62 Montana/s);
+ await p.goto(url+'?record=12625');
+ await p.locator('.record[open] .name-study .cite').first().waitFor();
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Aenocyon dirus.*project owner.*genus/s);
+ await p.locator('.record[open] .record-study').first().waitFor();
+ assert.match(await p.locator('.record[open] .record-study').first().innerText(),/12625a.*C4.*53.2.*1964.*1965/s);
+ await p.goto(url);await count(66463,4128);
  await p.fill('#search','CMI-710874269726eb4ab2ea');await count(38,1);
  assert.equal(await p.locator('.record').count(),1);
  assert.equal(await p.innerText('.record .age'),'3 ages');
@@ -127,8 +167,8 @@ try{
  assert.deepEqual(await p.locator('.filters select').evaluateAll(els=>els.map(x=>x.id)),['type','status','changeLevel','material','filter','age']);
  for(const id of ['status','material','filter'])assert.ok(await p.locator('#'+id).isVisible());
  for(const id of ['group','order','family'])assert.ok(await p.locator('#'+id).isHidden());
- for(const [key,n,g] of [['any',5683,606],['Order',401,70],['Family',3110,263],['Subfamily',2,2],['Genus',2121,267],
-    ['Species',673,158],['Subspecies',25,8],['Higher placement',1,1],['Record type',1,1],['Qualifier',2,1],['Multiple ranks',638,152]]){
+ for(const [key,n,g] of [['any',5682,606],['Order',401,70],['Family',3110,263],['Subfamily',2,2],['Genus',2121,267],
+    ['Species',672,158],['Subspecies',25,8],['Higher placement',1,1],['Record type',1,1],['Qualifier',2,1],['Multiple ranks',638,152]]){
    await pick('changeLevel',key);await count(n,g);
    const labels=await p.locator('.record>summary .change-level span').allTextContents();
    assert.ok(labels.length && labels.every(t=>key==='any'?!!t:key==='Multiple ranks'?t.includes(' · '):t.split(' · ').includes(key)),key);
@@ -277,7 +317,7 @@ try{
  }
  await pick('filter','');await count(66463,4128);
  await pick('material','Teeth');await count(43436,2153);await pick('material','');
- await pick('status','Proposed change');await count(5678,605);await reset();
+ await pick('status','Proposed change');await count(3660,555);await reset();
 
  await p.click('#guide-open');assert.ok(await p.locator('#guide').isVisible());
  await checkWording('#guide');
@@ -438,7 +478,7 @@ try{
  await reset();await p.click('#more');await pick('rock','WHITE RIVER');await count(4781);
  await pick('rock','');await pick('formation','WIND RIVER');await count(9789);
  await pick('formation','');await pick('material','Teeth');await count(43436,2153);
- await pick('material','');await pick('status','Proposed change');await count(5678,605);
+ await pick('material','');await pick('status','Proposed change');await count(3660,555);
  await pick('status','');
  for(const [v,n] of [['screened',726],['nameset',753],['screenonly',64593],['exception',670],['individual',5084],['candidate',32],['cast',8],['age',95],['other',235],
                     ['period',143],['interval',47],['mixed',49],['geo',330],['extra',10],['broad',4676]]) {

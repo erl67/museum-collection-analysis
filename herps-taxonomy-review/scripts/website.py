@@ -22,6 +22,7 @@ def candidate():
     check(v['version']==ev.VERSION and v['size']==OUT.stat().st_size and v['sha256']==digest(OUT)==test['sha256']==test['tested'],'Validate and test the current portable file first')
     check(v['atlas_manifest']==digest(ATLAS/'dist/data/records.json'),'Revalidate current Atlas')
     check(v['icon']==digest(TURTLE),'Turtle changed')
+    check(v['atlas_icon']==digest(ATLAS/'dist/art/atlas-icon.svg'),'Atlas artwork changed')
     raw=OUT.read_text(encoding='utf8')
     check(v['payload']==sha256(base64.b64decode(payload(raw),validate=True)).hexdigest(),'unvalidated payload')
     check(raw.count(review_matches.component(PROJECT))==1,'Refresh the companion index')

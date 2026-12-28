@@ -9,7 +9,51 @@ The project uses Python, SQLite, the shared `../review-style` components, and No
 - `private/audit.sqlite` is cumulative. The immutable input tables are `snapshot`, `headers`, `occurrence`, `verbatim`, `records` and the original `atlas` comparison. The current builder reads the live local Atlas manifest again. Never overwrite the database with a fresh import. `scripts/baseline.py` documents the initial load and refuses to replace an existing database.
 - Local source retrieval and evidence extraction are in `private/collect.py`, `private/extract.py` and the named URL lists. The original sources, query outcomes and access log stay private. The dated roster is in `appointments` and individual credits are in `roles`. Search terms and failures live in `searches`, `sources` and `exclusions`.
 - Append adjudications in `private/works.py`, `private/decisions.py` and their source-specific modules. Retain the printed number and all contradictions. Use `python -B private/register.py` to merge after review. Run `python -B scripts/coverage.py` to refresh the local screening tables. The year, class, family, taxon, person and source summaries are stored in `coverage`. Candidate strings, field numbers and surname hits are discovery aids. They cannot create a confirmed link.
-- `works`, `evidence`, `confirmed`, `leads` and `yearly` drive the reader. The download queue and exact matched input rows stay in `gbif_raw` and `download_rows`. Use `outside_records` for traceable additions beyond this snapshot. There are no accepted outside additions in edition 0.2. Review the public field selection before exposing any such addition.
+- `works`, `evidence`, `confirmed`, `leads` and `yearly` drive the reader. The download queue and exact matched input rows stay in `gbif_raw` and `download_rows`. Use `outside_records` for traceable additions beyond this snapshot. There are no accepted outside additions in edition 0.6. Review the public field selection before exposing any such addition.
+
+### Reader revision 0.6.1
+
+This is a presentation update to the 0.6 research. To rebuild it, start with the intact 0.6 database and cached sources and use the validation sequence below. Do not merge research or regenerate coverage for this presentation change. The first three entries in `scripts/build.py` are the featured examples. The remaining entries go in the same expandable section as the Paleo review. Its count comes from the list.
+
+`scripts/people.py` builds one entry per person from the dated sources and documented study roles. It also supplies the sort order for both person filters and the study dialogs. Keep the original bylines in citations. The R21 contributor entry depends on the affiliation and contribution statement in the existing article XML. Printed names with an unverified identity remain searchable within the study. The work counts open the full range with the All people filter selected. A person’s All people count can exceed their count as a Carnegie contributor when they published with other affiliations.
+
+For future research use 0.6.1 as the previous reader and 0.6 as the latest research cutoff. Retain both sealed copies. New study IDs still begin at R96.
+
+### Reproduce edition 0.6 from 0.5
+
+Start with the current working database and the preserved source files. Keep the sealed 0.5 register intact. R18 and R23 retain their supporting files under the original study IDs. R95 is a separate study that reused measurements from R18. The next available IDs are R96 and G03.
+
+- The private replay uses Python 3.14.2, openpyxl 3.1.5 and NumPy 2.4.2. The `refs06-*.json` lists, `fetch06.py`, `queries06.json` and `access.jsonl` record source discovery and HTTP outcomes. Use the saved copies for comparison. Repeating the network requests is unnecessary. `extract06.py` verifies the archive and extracts only the paper. `pdf03.py` handles text extraction. No code from the article deposit is run.
+- `private/archive06.py` verifies both deposits and joins the printed voucher cells to all 190 individually identified Carnegie animals. The `loan_animals` rows retain suffixes, measurement and photo dates, row numbers, the input stage and the original number or range. A blank printed token for CM 72360 is intentional. Use `loan_species` for R18 worksheet cells, CSV rows, foot shape positions and complete trait checks. Rows include headers and start at one. Examine `bibliography` for the R23 supplement and `number_tests` for R02 and R51. The latter stores all one-edit alternatives within the printed species or historical genus before 2009, including undated records. No suggested alternate number is linked automatically.
+- The R18 checks compare only traits with complete observations. Testing one omission at a time identifies the two non-Carnegie rows that account for the difference between the larger archive and the published total. There is no reverse calculation of unreported animal measurements. The R95 check calculates volumes and surface areas from all eleven input dimensions. It integrates the cone axis analytically and uses 48-point Gauss quadrature for the remaining angle, preserving the authors’ head formula. The ratio is calculated per animal before averaging. `ratio_check` holds 305 species results. Each must agree with the deposit within relative tolerance 10⁻⁹. Membership in the main analysis requires the deposited strict habitat, climate, region and tree intersection to agree exactly with the included species file.
+- Run `python -B private/decisions.py`, `python -B private/register.py` and `python -B scripts/coverage.py` before the release checks below. These verify the older adjudications and the 213 additional December provider comparisons. The continuity test checks all 3,188 prior evidence IDs, the fourteen promotions, the 352 new rows and the distinction between calculated, retained and archived measurements. Preserve the original 7 December 2026 catalogue in every build.
+
+### Earlier 0.5 evidence
+
+The sealed 0.5 register added the 2009 supplement under R51. R02, R28, R32 and R38 retained their original IDs.
+
+- `private/refs05-*.json`, `private/fetch05.py`, `private/queries05.json` and the access log identify the retrievals, searches and negative checks. Use the frozen source digests to distinguish this evidence from later versions at the same URLs. No network access is needed to replay the register.
+- `private/esm05.py` indexes the 37 public page images with Tesseract and Pillow. The original images, OCR and spelling checks stay private. `private/adams05.tsv` records the visually checked CM groups in printed order. The page break within Eurycea junaluska follows the first two numbers. `python -B private/table05.py` verifies the 190 sample sizes from Appendix 4 against a second reading. Its total must be 1,262.
+- `private/history05.py` reconciles the original lists, repeats, lots, other museums and two later spellings. It also checks the older descriptions and all 168 later provider records. Each later row must match dataset, GBIF ID, occurrence ID and full catalogue value. `provider_checks` keeps these rows distinct from the immutable input. `appendix_tokens` preserves all 571 entries in R51, including the three Field Museum alternatives without Carnegie evidence IDs.
+- Run `python -B private/decisions.py` to check the research assertions. Then run `python -B private/register.py`, `python -B scripts/coverage.py` and the build and tests below. The continuity check verifies preserved IDs, grade changes, excluded tokens, the 471 confirmed records shared by R02 and R51, and the priority type histories. The sealed 0.4 reader is the comparison input.
+
+### Earlier 0.4 evidence
+
+Keep the sealed 0.3 folder read-only. The 0.4 additions are R69–R94 and the evidence refinements in R01, R02, R13, R28, R35 and R39. No new GBIF leads were promoted.
+
+- The research files are local. The 0.4 URL batches are in `refs04-*.json`. `fetch04.py` records retrieval attempts in `access.jsonl`. Read `queries04.json`, `queries04b.json` and `queries04c.json` for search terms and outcomes. The cached PDFs and extracted text, the two original accessions, comparison catalogues and ledger images are under `private/sources/`. PDF page indices in the assertions use PDFium text separated by form feeds. `pdf03.py` also reads the later batches. An unavailable file may have been read through a public text or browser copy. R69 and R93 retain the identifiers and page references from those checks. Their full texts are not required to replay the decisions.
+- `studies04.py` and `links04.py` retain bibliographic data, printed forms, local checks, exceptions and the exchange crosswalk. `teius04.py` checks the independent field number, accession and original specimen lists. `gibraltar04.py` groups the CM entries and sex symbols on printed pages 455–457 of R94. It reconciles two earlier lettered lots at record level. `history04.py` adds recipient catalogue evidence, including one change of confidence for a citation. The 32 histories in `type_trails` include uncertain recipient assignments. Only documented identifiers belong in `public_aliases`.
+- Run `python -B private/decisions.py` to check the source assertions before merging. Run `python -B private/register.py` and `python -B scripts/coverage.py` before the build below. The screening tables include overlapping texts and out-of-period historical sources. Their row counts are independent of the number of reviewed outputs.
+- `individual` means at least one confirmed use in any reviewed output. `exact` adds the article or museum serial condition for the first credit display. Search all outputs or select **Other specimen works** to find R74 and R92. R91 remains its own article even though the dissertation reproduces it.
+- `continuity.py 0.3` compares the sealed files, catalogue triples, evidence and identifiers with the new page and register. Check the expected R01 and R28 changes, aliases, repeated records and focal-year counts before preparing the website.
+
+### Earlier 0.3 evidence
+
+The private `refs03-*.json` files identify the public sources. Use the cached files under `private/sources/` to reproduce the register offline. A failed request can have an independent successful source in another batch. The request history is in `access.jsonl`. The query batches are in `queries*.json`. The collection baseline remains the same.
+
+- The frozen source inventory records SHA-256 for every private input. `pdf03.py` uses PDFium with form feeds between pages. The scan of Taylor’s article uses the library OCR text and a visual check of PDF page 425, printed p. 422. `folio03.py` reproduces page details. Rendered images stay private.
+- `studies03.py`, `serial03.py` and `follow03.py` supply the new works and role credits. `series03.py`, `links03.py`, `rattlesnakes03.py`, `testudines03.py` and `notes03.py` retain the original series and per-record tests. `history03.py` applies the later evidence to R28 without modifying its earlier checkpoint. `trails03.py` keeps the Mindoro and Florida histories in `type_trails`. Only the Florida aliases are confirmed by reciprocal numbers.
+- Run `python -B private/decisions.py` before merging to check the source text and catalogue assertions. After building, run `python -B scripts/continuity.py 0.2` to verify the previous private manifest, original evidence IDs, full catalogue triples, study identities, earlier uses and the specific R28 changes. For a later edition pass its predecessor as the argument. Keep prior manifests and their files unchanged.
 
 ## Validate and prepare one edition
 
@@ -17,10 +61,12 @@ Read the analysis and website instructions and check both working trees before e
 
 ```powershell
 python -B scripts/build.py
+python -B scripts/continuity.py 0.6
 python -B scripts/verify.py
 node scripts/check.cjs
 node scripts/atlas.cjs
 python -B scripts/website.py
+python -B scripts/website.py --apply
 python -B scripts/website.py --apply
 python -B scripts/website.py --check
 node scripts/check.cjs --hosted
@@ -36,4 +82,4 @@ The browser checks block outside requests. The directory test uses only the site
 
 When the prepared taxonomy partner also has current literature links, run `node scripts/return_links.cjs` to check both directions on each host. A page can be prepared before its partner exists. Only run this extra check when both are available.
 
-After validation run `python -B scripts/checkpoint.py` once for the new edition. Private, versioned folders contain exact HTML copies, inputs, mutable register rows, proof of both browser layouts and file hashes. Retain earlier versions. The canonical website command belongs to the owner. Nothing here runs publication.
+After validation run `python -B scripts/checkpoint.py` once for the new edition. Private, versioned folders contain exact HTML copies, inputs, mutable register rows, proof of both browser layouts and file hashes. From 0.4 onward the study sitemap also travels with the copies. Immediately run `python -B scripts/check_seal.py 0.6.1 --current` with the new version to compare the archive and the working tables in export order. Omit `--current` for an older edition once the database has moved on. Retain earlier versions. The canonical website command belongs to the owner. Nothing here runs publication.

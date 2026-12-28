@@ -1,0 +1,373 @@
+{
+  "sources": {
+    "cave": [
+      "Hubbard & Grady (2025). Virginia cave deposits. Journal of Cave and Karst Studies 87.",
+      "Evidence",
+      "https://www.caves.org/wp-content/uploads/Publications/JCKS/v87/87_4_246.pdf#page=5",
+      "Page 250. Strait Canyon Fissure, Highland County. Radiocarbon age of deposits, not a direct date for the museum teeth.",
+      "Hubbard & Grady (2025). Virginia cave deposits. Journal of Cave and Karst Studies 87.",
+      ""
+    ],
+    "eberle": [
+      "Eberle (2003). Puercan mammalian systematics and biostratigraphy in the Denver Formation.",
+      "Evidence",
+      "https://web.corral.tacc.utexas.edu/arctos-s3/jvanveldhuizen/2025-04-09/Eberle_2003.pdf#page=18",
+      "Discussion of Valenia and the upper and lower dentition of KU 9446.",
+      "Eberle (2003). Puercan mammalian systematics and biostratigraphy in the Denver Formation.",
+      ""
+    ],
+    "ep1": [
+      "CMVP-B005-R1016",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-1-kelly-and-murphey-2016.pdf#page=11",
+      "Table 6. Upper M2 lengths in mm, three observations for each species. See also the discussion of E. parvus.",
+      "Kelly & Murphey (2016). New records of Epihippus.",
+      ""
+    ],
+    "ep2": [
+      "Murphey & Kelly (2017). Turtle Bluff Member mammals.",
+      "Evidence",
+      "https://www.palaeo-electronica.org/content/2017/1844-bridger-turtle-bluff-member-mammals",
+      "Epihippus sp., cf. E. gracilis. Includes parvus in gracilis, retains the larger uintensis and qualifies an isolated tooth.",
+      "Murphey & Kelly (2017). Turtle Bluff Member mammals.",
+      ""
+    ],
+    "goler": [
+      "Lofgren and colleagues (2014). New records of eutherian mammals from the Goler Formation.",
+      "Evidence",
+      "https://bioone.org/journals/american-museum-novitates/volume-2014/issue-3797/3797.1/New-Records-of-Eutherian-Mammals-from-the-Goler-Formation-Tiffanian/10.1206/3797.1.pdf#page=30",
+      "Page 30. Bison Basin material, USNM 21020 and discussion of P. pipiringosi.",
+      "Lofgren and colleagues (2014). New records of eutherian mammals from the Goler Formation.",
+      "10.1206/3797.1"
+    ],
+    "gun": [
+      "Gunnell (1989). Evolutionary history of Microsyopoidea.",
+      "Evidence",
+      "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/48627/ID491.pdf#page=106",
+      "Microsyops angustidens discussion near figure 33. Indexed text compares the Four Mile sample and discusses a possible earlier species. The illustration itself shows other specimens.",
+      "Gunnell (1989). Evolutionary history of Microsyopoidea.",
+      ""
+    ],
+    "ipt40": [
+      "Carnegie Museum of Natural History. Vertebrate Paleontology, version 4.0 (26 July 2016).",
+      "Evidence",
+      "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.0",
+      "Darwin Core occurrence archive. Matched by occurrence identifier or publisher equivalence, with catalogue number checked separately.",
+      "Carnegie Museum of Natural History. Vertebrate Paleontology, version 4.0 (26 July 2016).",
+      ""
+    ],
+    "ipt41": [
+      "Carnegie Museum of Natural History. Vertebrate Paleontology, version 4.1 (22 December 2022).",
+      "Evidence",
+      "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.1",
+      "Darwin Core occurrence archive. Matched by occurrence identifier or publisher equivalence, with catalogue number checked separately.",
+      "Carnegie Museum of Natural History. Vertebrate Paleontology, version 4.1 (22 December 2022).",
+      ""
+    ],
+    "ipt43": [
+      "Carnegie Museum of Natural History. Vertebrate Paleontology, version 4.3 (7 September 2023).",
+      "Evidence",
+      "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.3",
+      "Darwin Core occurrence archive. Matched by occurrence identifier or publisher equivalence, with catalogue number checked separately.",
+      "Carnegie Museum of Natural History. Vertebrate Paleontology, version 4.3 (7 September 2023).",
+      ""
+    ],
+    "ipt45": [
+      "Carnegie Museum of Natural History. Vertebrate Paleontology, version 4.5 (25 September 2024).",
+      "Evidence",
+      "https://ipt.vertnet.org/resource?r=cm_vertpaleo&v=4.5",
+      "Darwin Core occurrence archive. Matched by occurrence identifier or publisher equivalence, with catalogue number checked separately.",
+      "Carnegie Museum of Natural History. Vertebrate Paleontology, version 4.5 (25 September 2024).",
+      ""
+    ],
+    "kl": [
+      "CMVP-B007-R2026",
+      "Evidence",
+      "https://www.npshistory.com/publications/paleontology/nmmnhs-bulletin-34.pdf",
+      "Systematic accounts. The separate family supplies the proposed classification.",
+      "Kondrashov & Lucas (2006). Early Paleocene mammals of the San Juan Basin.",
+      ""
+    ],
+    "leid": [
+      "Leidy (1869). The extinct mammalian fauna of Dakota and Nebraska.",
+      "Evidence",
+      "https://archive.org/download/extinctmammalian00leiduoft/page/n178_w1100.jpg",
+      "Page 173. Original Cosoryx furcatus account based on Niobrara horn material.",
+      "Leidy (1869). The extinct mammalian fauna of Dakota and Nebraska.",
+      ""
+    ],
+    "leidy": [
+      "Leidy (1869). The extinct mammalian fauna of Dakota and Nebraska.",
+      "Evidence",
+      "https://archive.org/download/extinctmammalian00leiduoft/extinctmammalian00leiduoft.pdf#page=374",
+      "Printed page 368. Canis indianensis, the earlier use of primaevus and the Ohio River jaw from near Evansville.",
+      "Leidy (1869). The extinct mammalian fauna of Dakota and Nebraska.",
+      ""
+    ],
+    "mcz": [
+      "Harvard MCZbase. Type and replica register.",
+      "Evidence",
+      "https://mczbase.mcz.harvard.edu/publications/showPublication.cfm?publication_id=36135",
+      "MCZ VPM-21004 is a replica of UCMP 44777. This entry cannot establish the originals of the two Carnegie casts.",
+      "Harvard MCZbase. Type and replica register.",
+      ""
+    ],
+    "mi": [
+      "Püschel and colleagues (2024). A new dentition-based phylogeny of Litopterna and “archaic” South American ungulates.",
+      "Evidence",
+      "https://www.pure.ed.ac.uk/ws/portalfiles/portal/476104305/zlae095.pdf#page=28",
+      "Taxon sampling on p. 25 and separate placements on p. 28. The pooled Promioclaenus sample combined lemuroides and acolytus.",
+      "Püschel and colleagues (2024). A new dentition-based phylogeny of Litopterna and “archaic” South American ungulates.",
+      "10.1093/zoolinnean/zlae095"
+    ],
+    "nowak": [
+      "Nowak (1979). North American Quaternary Canis.",
+      "Evidence",
+      "https://www.researchgate.net/publication/34483341_North_American_Quaternary_Canis",
+      "Pages 113–114. Indiana record and historical combinations for the same maxillary fragment, ANSP 11614.",
+      "Nowak (1979). North American Quaternary Canis.",
+      ""
+    ],
+    "para": [
+      "CMVP-B003-R2006",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2018/05/9-3-korth-2013a.pdf#page=4",
+      "Pages 112–114, synonymy, tables 2–3 and discussion. The reported indices describe populations, not measurements of the two Carnegie types.",
+      "Korth (2013). Review of Paradjidaumo from the Eocene and Oligocene of North America.",
+      ""
+    ],
+    "pil": [
+      "CMVP-B002-R0009",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-2-korth-2017.pdf#page=12",
+      "Pages 62–64. Figure 5M, list of Paradjidaumo sp., table 9 and discussion of why no species is assigned.",
+      "Korth (2017). Rodents from the Pilgrim Creek local fauna.",
+      ""
+    ],
+    "pra": [
+      "CMVP-B006-R0020",
+      "Evidence",
+      "https://wafwa.org/wp-content/uploads/2020/09/20th-Biennial-Pronghorn-Workshop-2002.pdf#page=106",
+      "Pages 93–94. Cosoryx furcatus and a comparison of premolar size and crown height.",
+      "Pronghorn Workshop (2002). Cosoryx account.",
+      ""
+    ],
+    "prev": [
+      "Prevosti (2023). Sistemática de los grandes cánidos fósiles de América del Sur.",
+      "Evidence",
+      "https://peapaleontologica.org.ar/index.php/peapa/article/download/417/768#page=92",
+      "Aenocyon dirus discussion, Talara and Inciarte. Notes limitations on isolated bones and compares the rim of the shoulder socket.",
+      "Prevosti (2023). Sistemática de los grandes cánidos fósiles de América del Sur.",
+      "10.5710/PEAPA.28.10.2022.417"
+    ],
+    "shot": [
+      "US Geological Survey. Geology of the Shotgun Butte area, Wyoming. Bulletin 1157.",
+      "Evidence",
+      "https://pubs.usgs.gov/bul/1157/report.pdf#page=42",
+      "Page 34. Gazin’s tentative faunal list for the lower Shotgun Member near Twin Buttes.",
+      "US Geological Survey. Geology of the Shotgun Butte area, Wyoming. Bulletin 1157.",
+      ""
+    ],
+    "silo": [
+      "CMVP-B002-R3001",
+      "Evidence",
+      "https://www.researchgate.net/publication/285776448_Plesiadapiformes",
+      "Microsyops angustidens species account, including the older combination Cynodontomys alfi.",
+      "Silcox & Gunnell (2008). Plesiadapiformes.",
+      "10.1017/CBO9780511541438.015"
+    ],
+    "tera": [
+      "Hodnett and colleagues (2009). Dire wolf from the late Pleistocene of east-central Sonora, Mexico.",
+      "Evidence",
+      "https://www.researchgate.net/publication/232686079_Dire_Wolf_Canis_dirus_Mammalia_Carnivora_Canidae_from_the_Late_Pleistocene_Rancholabrean_of_East-Central_Sonora_Mexico",
+      "Figure 1c and table 2, pp. 76–77. TERA-155, distal humerus, and limitations of comparisons with the gray wolf.",
+      "Hodnett and colleagues (2009). Dire wolf from the late Pleistocene of east-central Sonora, Mexico.",
+      ""
+    ],
+    "tex": [
+      "The Cretaceous–Paleogene contact in the Tornillo Group of Big Bend. Geosphere 18 (2022).",
+      "Evidence",
+      "https://pubs.geoscienceworld.org/gsa/geosphere/article/18/6/1851/617786/The-Cretaceous-Paleogene-contact-in-the-Tornillo?searchresult=1",
+      "Illustrations of Mioclaenus turgidus, TxVP 42327-12, views H–J. A comparative jaw from Texas.",
+      "The Cretaceous–Paleogene contact in the Tornillo Group of Big Bend. Geosphere 18 (2022).",
+      ""
+    ],
+    "val": [
+      "De Muizon & Cifelli (2000). The “condylarths” of the early Palaeocene of Tiupampa, Bolivia.",
+      "Evidence",
+      "https://www.researchgate.net/publication/258998033_The_condylarths_archaic_Ungulata_Mammalia_from_the_early_Palaeocene_of_Tiupampa_Bolivia_Implications_on_the_origin_of_the_South_American_ungulates",
+      "Valenia wilsoni. Comparison with Promioclaenus and discussion of the family.",
+      "De Muizon & Cifelli (2000). The “condylarths” of the early Palaeocene of Tiupampa, Bolivia.",
+      ""
+    ],
+    "var": [
+      "Marriott & Prothero (2022). Variability of the horns of pronghorns. Implications for pronghorn systematics.",
+      "Evidence",
+      "https://www.researchgate.net/publication/362680559_Variability_of_the_horns_of_pronghorns_Mammalia_Artiodactyla_Antilocapridae_Implications_for_pronghorn_systematics",
+      "Figure 3 and discussion of Voorhies’s population. Different configurations within a population limit the diagnostic value of fork shape alone.",
+      "Marriott & Prothero (2022). Variability of the horns of pronghorns. Implications for pronghorn systematics.",
+      ""
+    ],
+    "wolf1": [
+      "CMVP-B001-R1005",
+      "Evidence",
+      "https://www.nature.com/articles/s41586-020-03082-x",
+      "Ancient genomes support a deeply separated lineage.",
+      "Perri and colleagues (2021). Dire wolves were the last of an ancient New World canid lineage.",
+      "10.1038/s41586-020-03082-x"
+    ],
+    "wolf2": [
+      "CMVP-B001-R1006",
+      "Evidence",
+      "https://pubmed.ncbi.nlm.nih.gov/42508403/",
+      "Abstract. Two genomes and evidence of mixed ancestry. The authors use Aenocyon dirus.",
+      "Gedman and colleagues (2026). Dire wolf genomes.",
+      "10.1016/j.xgen.2026.101306"
+    ],
+    "zack": [
+      "CMVP-B007-R2012",
+      "Evidence",
+      "https://www.app.pan.pl/archive/published/app50/app50-809.pdf#page=17",
+      "Page 825. Mioclaenines within Hyopsodontidae.",
+      "Zack and colleagues (2005). Relationships of early placental mammals.",
+      ""
+    ]
+  },
+  "assessments": {
+    "25": {
+      "result": "Separate CM 51890",
+      "text": "Korth lists and illustrates CM 51890 as a permanent left p4, the fourth lower premolar of a large Paradjidaumo left unnamed. The catalogue calls it a baby tooth (DP/4) of P. minor. The catalogue first shows that tooth code in 2023 among the editions checked. The three other p4s in the list are recorded as permanent. Table 9 reports three measured p4s for four listed teeth, with no individual values. CM 51891 is a separate deciduous tooth of P. nanus.",
+      "action": "Consider P. trilophus for the 62 Montana records only. Keep CM 51890 separate as Paradjidaumo sp. in the literature comparison. Check the crown against figure 5M, the roots and the original label before changing either the species or the tooth code.",
+      "refs": [
+        "pil",
+        "para",
+        "ipt41",
+        "ipt43",
+        "ipt45"
+      ]
+    },
+    "64": {
+      "result": "Locality supports the genus",
+      "text": "The USGS account lists Promioclaenus sp. tentatively near Twin Buttes, consistent with the level of identification on 88 records. The locality also has 32 separate entries assigned to P. acolytus. An overlap in locality is consistent with more than one species. CM 1680, the cast CM 46514 and CM 82308 come from three other sites. The published tree separates Promioclaenus from Mioclaenus.",
+      "action": "Keep the species open. Compare the third lower molars CM 34200–34202 with the same position on CM 18114. Separate the three other sites. Choose a family convention only after accounting for the two branches of the tree.",
+      "refs": [
+        "shot",
+        "mi",
+        "kl",
+        "zack",
+        "ipt45"
+      ]
+    },
+    "65": {
+      "result": "Check the jaw and age",
+      "text": "CM 11458 is the only entry with a named molar position, a right third lower molar in a jaw. It is labelled early Eocene, Willwood. The two Montana records are labelled Paleocene and consist of a very small premolar and an unspecified tooth. The published comparison for M. turgidus includes a right jaw with all three molars. Its position in the family tree has weak support.",
+      "action": "Check the age and locality of CM 11458 against its label. Compare the third molar with TxVP 42327-12. Keep all three at the recorded species resolution and evaluate the family independently of Promioclaenus.",
+      "refs": [
+        "tex",
+        "mi",
+        "ipt45"
+      ]
+    },
+    "90": {
+      "result": "The name is a synonym",
+      "text": "Leidy’s Canis indianensis and the earlier C. dirus refer to the same fossil upper jaw from Indiana, ANSP 11614. CM 2505 is a different fossil, the lower end of an upper arm bone from Rancho La Brea. Its name persists across six catalogue editions. CM 2506 and 2507 share the 1910 gift credit but represent other animals. A published width of 44.6 mm belongs to a Mexican dire wolf humerus, TERA-155. It is neither a measurement of CM 2505 nor a diagnostic cutoff.",
+      "action": "Recognize the historical synonym in the name history. Hold the combined proposal. Obtain scaled front and end views, record the side and distal width, and compare the elbow joint with dire wolf and gray wolf material. Decide the genus separately.",
+      "refs": [
+        "leidy",
+        "nowak",
+        "prev",
+        "tera",
+        "ipt40",
+        "ipt45"
+      ]
+    },
+    "114": {
+      "result": "Test the upper tooth rows",
+      "text": "The synonymy with E. gracilis has support. For the upper second molar, Kelly and Murphey report lengths of 7.0–8.0 mm for E. gracilis and 9.0–9.3 mm for E. uintensis, just three teeth in each sample. CM 3397 A includes upper molars on both sides. CM 15273 has the left upper molar series and gives a second comparison in the 52 Wagon Bed records. The catalogue supplies positions but no measurements.",
+      "action": "Consider the name synonym separately. Measure the two series by position and wear. Keep the baby teeth CM 14531 and 18190 out of the permanent molar comparison. Do not use the rabbit record for CM 18190.",
+      "refs": [
+        "ep1",
+        "ep2",
+        "ipt45"
+      ]
+    },
+    "128": {
+      "result": "Genus choice only",
+      "text": "Aenocyon is defensible for the dire wolf lineage. Of 37 records, 20 are from Talara and 17 from the United States. A genus decision cannot verify the isolated bones or the models behind three casts. CM 40400 has carried a Holocene age since 2016. A radiocarbon result of 29,870 years before present (+1,800/−1,400) supports late Pleistocene deposits at Strait Canyon Fissure. The date is for the site, with no demonstrated link to these three teeth.",
+      "action": "Consider Aenocyon only as a genus convention. Verify the source layer of CM 40400 and the shoulder sockets of CM 41254 and 41255 independently. Keep CM 2505 outside this set.",
+      "refs": [
+        "wolf1",
+        "wolf2",
+        "prev",
+        "cave",
+        "ipt40",
+        "ipt45"
+      ]
+    },
+    "280": {
+      "result": "Family depends on classification",
+      "text": "The published tree combines P. acolytus and P. lemuroides. Among the 32 Twin Buttes entries of P. acolytus, CM 18114 preserves two adjacent molars for comparison. The two New Mexico records are casts. One, CM 43896, comes from the same locality as two casts marked P. lemuroides. Its tooth position is itself uncertain between first and second lower molar.",
+      "action": "Compare the Twin Buttes jaw and isolated teeth by position. Check the source numbers for CM 43896 and 46599. The combined entry in the tree cannot establish one placement independently for both species.",
+      "refs": [
+        "mi",
+        "kl",
+        "ipt45"
+      ]
+    },
+    "281": {
+      "result": "Check the second lower molar",
+      "text": "The published tree omits P. pipiringosi. Lofgren and colleagues discuss a possible larger second species at Bison Basin, based on USNM 21020. Its identity remains uncertain. Eight records explicitly mention the Saddle locality in Bison Basin. CM 89470 lists Saddle Cairn separately. Tooth series are more informative than assigning every isolated tooth by locality.",
+      "action": "Compare the second lower molars of CM 76957, 76958 and 82362 with CM 20973 and the published material. No size for these Carnegie teeth is established here. Keep the family open.",
+      "refs": [
+        "goler",
+        "mi",
+        "ipt45"
+      ]
+    },
+    "284": {
+      "result": "Name history confirmed",
+      "text": "Leidy described forked horn material from the Niobrara River as Cosoryx furcatus. His account does not identify the Verdigre specimens. Of the 37 records, five explicitly mention horn cores, including 43 cores under CM 19507 and a pair on CM 19657. CM 19661 and the crushed CM 19656 have jaws attached to skulls. They offer better dental comparisons than loose horn cores or limb bones.",
+      "action": "Keep Cosoryx as the original combination in the history. Hold the blanket transfer. Compare crown height and relative premolar length in CM 19661 and 19656, then check horn form in CM 19657. Treat the quarry age independently.",
+      "refs": [
+        "leid",
+        "pra",
+        "var",
+        "ipt45"
+      ]
+    },
+    "465": {
+      "result": "Working synonym only",
+      "text": "Gunnell’s comparison supports M. angustidens as a working name, with a distinct early population still possible. Of 63 Sand Quarry records, 16 use P/5 for a lower premolar in both 2016 and 2024. Match the numbering convention before comparing teeth. The cast CM 46617 gained a Colorado, Wasatch and early Eocene attribution by 2022. CM 55759 still has no locality. Neither cast has a source number in these entries.",
+      "action": "Compare equivalent tooth positions before extending the published result to all 63 records. Retain the literal P/5 codes. Trace the Despair Quarry and UCMP casts separately from the Sand Quarry material.",
+      "refs": [
+        "gun",
+        "silo",
+        "mcz",
+        "ipt40",
+        "ipt41",
+        "ipt45"
+      ]
+    },
+    "491": {
+      "result": "Two casts need source numbers",
+      "text": "CM 43895 and 43897 are an upper molar and a lower molar fragment. Both share the New Mexico locality BUNM-77-199A with CM 43896, assigned to P. acolytus. The catalogue gives no original fossil numbers. The published tree combines these two species to improve sampling, so it cannot independently resolve the family of either one.",
+      "action": "Look for the original numbers on all three casts. Compare upper and lower teeth separately. The common locality does not establish a common individual or species.",
+      "refs": [
+        "mi",
+        "ipt40",
+        "ipt45"
+      ]
+    },
+    "500": {
+      "result": "Check the genus first",
+      "text": "De Muizon and Cifelli separated this species as Valenia wilsoni. Eberle explains that the diagnosis relies mainly on the upper teeth of KU 9446 because its lower teeth are poorly preserved. The museum records CM 46515 as a cast of upper and lower jaws from the San Juan Basin. This description is compatible with several possibilities and supplies no model number.",
+      "action": "Check the cast against the upper teeth of KU 9446 and any cast label. Record Valenia as a competing interpretation. Resolve the genus before considering the family.",
+      "refs": [
+        "val",
+        "eberle",
+        "mi",
+        "ipt45"
+      ]
+    }
+  }
+}

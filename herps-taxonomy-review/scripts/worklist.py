@@ -9,8 +9,14 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def run():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('scope', choices=['groups', 'missing', 'revisit', 'flagged'], nargs='?', default='missing',
-                   help='All unassessed groups, all individually unchecked records, checked follow-ups, or flagged unchecked records')
+    focused = {'paratypes': "f.kind='Paratype to check'",
+               'partial_transfers': "f.kind='Transfer evidence'",
+               'transfers': "f.kind='Transfer to check'",
+               'flagged_transfers': "f.kind='Transfer to check' and b.typ<>''",
+               'disputes': "f.kind like '%conflict' and b.typ<>''",
+               'type_disputes': "f.kind in ('Type conflict','Type-series conflict')"}
+    p.add_argument('scope', choices=['groups', 'missing', 'revisit', 'flagged', *focused], nargs='?', default='missing',
+                   help='Unassessed groups, unchecked records, repeat checks, open transfers, or disputed findings')
     p.add_argument('--type', choices=['holotype', 'syntype', 'paratype', 'unflagged'])
     p.add_argument('--group', help='Exact CMHI key')
     p.add_argument('--limit', type=int, default=12)
@@ -38,16 +44,24 @@ def run():
     else:
         sql = """select coalesce(q.priority,case when g.qualifier<>'' then 4 else 5 end) as priority,
                         r.gid, r.sid, r.cat, r.gbif, coalesce(nullif(b.typ,''),'unflagged') as designation,
-                        g.name, c.status, coalesce(f.kind,'') as finding, c.n
+                        g.name, coalesce(json_extract(f.restricted_opinion,'$.status'),json_extract(p.opinion,'$.status'),c.status) as status,
+                        coalesce(f.kind,'') as finding, c.n
                  from record r join baseline.records b on (r.sid,r.gid,r.cat,r.gbif,r.occ)=(b.sid,b.gid,b.cat,b.gbif,b.occ)
                  join baseline.groups g on g.gid=r.gid join crosswalk c on c.gid=r.gid
-                 left join finding f on f.sid=r.sid left join queue q on q.sid=r.sid
+                 left join finding f on f.sid=r.sid left join included i on i.sid=r.sid
+                 left join portion p on p.gid=i.gid left join queue q on q.sid=r.sid
                  where """
         sql += {'missing': 'f.sid is null', 'revisit': "q.scope='follow-up' and f.sid is not null",
-                'flagged': "q.scope='record' and f.sid is null"}[args.scope]
-        order = 'priority,c.n desc,r.gid,r.sid'
-        expected = (v['records'] - sum(v['individual_checks'].values()) if args.scope == 'missing'
-                    else v['queue']['record' if args.scope == 'flagged' else 'follow-up'])
+                'flagged': "q.scope='record' and f.sid is null", **focused}[args.scope]
+        if args.scope in focused:
+            order = """case b.typ when 'holotype' then 0 when 'syntype' then 1 when 'paratype' then 2 else 3 end,
+                       case f.kind when 'Type conflict' then 0 when 'Type-series conflict' then 1 else 2 end,
+                       c.n desc,r.gid,r.cat,r.sid"""
+            expected = v['focused_worklist'][args.scope]
+        else:
+            order = 'priority,c.n desc,r.gid,r.sid'
+            expected = (v['records'] - sum(v['individual_checks'].values()) if args.scope == 'missing'
+                        else v['queue']['record' if args.scope == 'flagged' else 'follow-up'])
     params = []
     if args.type:
         sql += ' and b.typ=?'

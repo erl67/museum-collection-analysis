@@ -76,7 +76,7 @@ function periods(a,b,trigger=''){
  slice=[A.filter(within),E.filter(e=>within(P[e.work])),Q.filter(within),showAll?X:X.filter(x=>relevant(x[0]).length)];
  const c=slice[1].filter(ok),rec=unique(c.map(e=>e.record)),repeat=rec.filter(g=>refs[g].filter(e=>ok(e)&&within(P[e.work])).length>1),overlap=slice[0].filter(p=>G[p.id]).length;
  [$('mb'),$('me'),$('ma'),$('mq')].forEach((el,i)=>el.textContent=n([rec.length,c.length,slice[0].length,slice[2].length][i]));
- $('ylive').textContent=rangeLabel()+' · '+countWord(slice[0].filter(p=>p.exact).length,'work')+' with confirmed use · '+countWord(repeat.length,'record')+' used more than once · Partial coverage through 27 December 2026';
+ $('ylive').textContent=rangeLabel()+' · '+countWord(slice[0].filter(p=>p.individual).length,'work')+' with confirmed use · '+countWord(repeat.length,'record')+' used more than once · Partial coverage through 28 December 2026';
  document.querySelectorAll('.quick button').forEach(el=>el.classList.toggle('active',el.dataset.do==='yr:'+lo+'-'+hi));
  $('pairsGuide').hidden=!repeat.length;$('pairsLabel').textContent=countWord(repeat.length,'record')+' used in more than one work';
  $('repeat').innerHTML=repeat.sort((a,b)=>refs[b].length-refs[a].length).map(g=>'<div>'+catalogue(g)+'<br>'+refs[g].filter(e=>ok(e)&&within(P[e.work])).map(e=>act('e:'+e.id,tag(e.work))).join(' &nbsp; ')+'</div>').join('');
@@ -92,7 +92,8 @@ function change(m,k=''){
  mode=m;page=0;$('term').value='';$('order').value='';$('byStudy').value='';$('info').close();
  syncTabs();studyFilter();$('byStudy').value=k;
  const people=m<2?A.flatMap(w=>w.roles):[];
- opts('staff',m<2?D.staff:[],'All Carnegie contributors');opts('who',people.map(r=>r.name),'All people');
+ options($('staff'),pairs(m<2?D.staff:[]),'All Carnegie contributors');
+ options($('who'),pairs(m<2?D.names:[]),'All people');
  opts('role',people.map(r=>r.role),'All roles');opts('use',m<2?E.flatMap(uses):[],'All uses');
  opts('section',m===1?E.map(e=>e.section):m===0?A.flatMap(sections):[],'All animal groups');
  opts('classify',[A.map(p=>p.credit),E.map(e=>e.status),Q.map(q=>q.stage),X.map(x=>x[6])][m],['All attribution grades','All confidence levels','All review stages','All Atlas groups'][m]);
@@ -166,25 +167,41 @@ function restoreStudy(){
  else modal('Study not found','<h2 data-study-id="">Study not found</h2><p>Check the study link or search the reviewed works in this edition.</p>');
  return true;
 }
+// One visible credit per person. The individual role rows still drive filtering.
+function creditsByPerson(p){
+ const grouped=new Map();
+ for(const r of p.roles){
+   if(!grouped.has(r.name))grouped.set(r.name,[]);
+   grouped.get(r.name).push(r);
+ }
+ return Array.from(grouped,([name,rows])=>{
+   const roles=unique(rows.map(r=>r.role));
+   const combined=roles.some(v=>v!=='Author'&&/\b(?:co)?author\b/i.test(v));
+   const description=roles.filter(v=>v!=='Author'||!combined).join(' · ');
+   const sources=unique(rows.map(r=>anchor(r.url||p.url,r.at))).join(sep);
+   const affiliation=rows.some(r=>r.uncertain)?'Carnegie · Identity unverified':rows.some(r=>r.cm)?'Carnegie':'';
+   return {name,description,sources,affiliation};
+ });
+}
 function study(p,restoring=false){
  if(!restoring)studyAddress(p.id);
  modal(p.id+' · '+p.year+' · '+p.taxon,'<h2 data-study-id="'+h(p.id)+'">'+h(p.title)+'</h2>'+(p.citation.includes(p.authors)||p.citation.includes(p.title)?'':'<p>'+h(p.authors)+' ('+h(p.year)+')</p>')+'<p>'+h(p.citation)+'</p><p class="outlinks">'+anchor(p.url,'Primary source')+(p.doi?anchor('https://doi.org/'+p.doi,'DOI'):'')+ (G[p.id]?act('q:'+p.id,'GBIF trail'):'')+'</p><p>'+h(p.summary)+'</p><div class="grid">'+label('Institutional credit · '+p.credit,p.credit_at)+label('Coverage',p.coverage)+label('Online',p.online)+label('Issue',p.issue)+'</div>'+(p.collection_note?'<p>'+h(p.collection_note)+'</p>':'')+
  (p.evidence.length?'<h3>Specimen evidence</h3>'+p.evidence.map(e=>'<p>'+catalogue(e.record)+sep+act('e:'+e.id,e.status+' · '+e.use.replaceAll('|',' · '))+'<small>'+anchor(e.url||p.url,e.at)+'</small></p>').join(''):'')+
- (p.roles.length?'<h3>People and roles</h3>'+p.roles.map(r=>'<p><b>'+h(r.name)+'</b>'+cond(r.role)+cond(r.cm?'Carnegie':'')+'<small>'+anchor(r.url||p.url,r.at)+'</small></p>').join(''):'')+
+ (p.roles.length?'<h3>People and roles</h3>'+creditsByPerson(p).map(r=>'<p class="study-person"><b>'+h(r.name)+'</b>'+cond(r.description)+cond(r.affiliation)+'<small>'+r.sources+'</small></p>').join(''):'')+
  (p.sources.length?'<h3>Additional sources</h3>'+p.sources.map(s=>'<p>'+anchor(s.url,s.kind||'Source')+cond(s.at)+cond(s.note)+'</p>').join(''):'')+
  specimenNav.share('study', '?study='+encodeURIComponent(p.id)))
 }
 function compare(e){
  let g=e.record,x=O[g];
  specimenNav.select(g,e.work);
- modal(e.status+' · '+tag(e.work),'<h2>'+catalogue(g)+'</h2><p>'+act('p:'+e.work,P[e.work].title)+'</p><div class="grid">'+label('As printed',e.printed)+label('Use',e.use.replaceAll('|',' · '))+(x?label('Catalogue identification',x[3])+label('GBIF interpretation',x[4])+label('Occurrence ID',x[2])+label('Type field',x[5]||'Blank')+label('Preparation',D.detail[g]?.[0])+label('Catalogue count',D.detail[g]?.[1])+label('GBIF identifier',g):'')+'</div><p>'+anchor(e.url||P[e.work].url,e.at)+'</p><p>'+h(e.why)+notice(e)+'</p><p>'+h(e.status!=='Confirmed'?'The link to this record is unconfirmed.':e.use==='Mention only'?'Citation only. Excluded from confirmed use totals.':e.analysis?'Analytical use documented.':'No separate analytical claim.')+'</p><h3>Evidence for this record across all years</h3>'+refs[g].map(v=>'<p>'+act('e:'+v.id,tag(v.work)+' · '+v.use.replaceAll('|',' · '))+cond(v.status)+'</p>').join('')+(x?'<p>'+anchor(gb(g),'GBIF '+g)+'</p>':'')+specimenNav.related(g)+specimenNav.share('comparison',specimenNav.href(g,e.work)))
+ modal(e.status+' · '+tag(e.work),'<h2>'+catalogue(g)+'</h2><p>'+act('p:'+e.work,P[e.work].title)+'</p><div class="grid">'+label('As printed',e.printed)+label('Use',e.use.replaceAll('|',' · '))+(x?label('Catalogue identification',x[3])+label('GBIF interpretation',x[4])+label('Occurrence ID',x[2])+label('Type field',x[5]||'Blank')+label('Preparation',D.detail[g]?.[0])+label('Catalogue count',D.detail[g]?.[1])+label('GBIF identifier',g):'')+'</div><p>'+anchor(e.url||P[e.work].url,e.at)+'</p><p>'+h(e.why)+notice(e)+(e.support?' '+anchor(e.support.url,e.support.label):'')+'</p><p>'+h(e.status!=='Confirmed'?'The link to this record is unconfirmed.':e.use==='Mention only'?(e.work==='R95'?'Archive listing only. Excluded from confirmed use totals.':'Citation only. Excluded from confirmed use totals.'):e.analysis?'Analytical use documented.':'No separate analytical claim.')+'</p><h3>Evidence for this record across all years</h3>'+refs[g].map(v=>'<p>'+act('e:'+v.id,tag(v.work)+' · '+v.use.replaceAll('|',' · '))+cond(v.status)+'</p>').join('')+(x?'<p>'+anchor(gb(g),'GBIF '+g)+'</p>':'')+specimenNav.related(g)+specimenNav.share('comparison',specimenNav.href(g,e.work)))
 }
 function trail(q){
  if(studyId())studyAddress(null);
  modal(q.id+' · GBIF · '+q.year,paperLink(q,true)+'<p>'+h(q.basis)+'</p>'+q.proof.map(([stage,why,where,url])=>'<h3>'+h(stage)+'</h3><p>'+h(why)+'</p>'+anchor(url,where)).join(''));
 }
 function csv(){
- const data=filtered.map(x=>mode===0?{id:x.id,year:x.year,title:x.title,authors:x.authors,citation:x.citation,doi:x.doi,section:x.section,use:x.summary,status:x.scope,attribution:x.credit,credit_at:x.credit_at,confirmed:x.howMany,people:x.roles.map(r=>r.name+' ('+r.role+')').join(' | ')}:
+ const data=filtered.map(x=>mode===0?{id:x.id,year:x.year,title:x.title,authors:x.authors,citation:x.citation,doi:x.doi,section:x.section,use:x.summary,status:x.scope,attribution:x.credit,credit_at:x.credit_at,confirmed:x.howMany,people:creditsByPerson(x).map(r=>r.name+' ('+r.description+')').join(' | ')}:
  mode===1?{id:x.id,work:x.work,year:P[x.work].year,record:x.record,catalogue:x.cat,printed:x.printed,source:x.url||P[x.work].url,locator:x.at,use:x.use,confidence:x.status,confirmed_use:ok(x)?'Yes':'No',basis:x.why,discrepancy:x.discrepancy}:
  mode===2?{id:x.id,year:x.year,title:x.title,authors:x.authors,doi:x.doi,stage:x.stage,reason:x.basis,trail:x.proof.map(t=>t.join(' · ')).join(' | ')}:
  {gbif:x[0],catalogue:x[1],occurrence:x[2],identification:x[3],gbif_name:x[4],type:x[5],linked_number:D.aliases[x[0]]||'',layer:x[6],class:x[7],family:x[8],mapped:x[9]?'Yes':'No',works:relevant(x[0]).join(' | ')});
@@ -207,6 +224,11 @@ document.addEventListener('click',e=>{
  }
  if(k==='p')return study(P[v]);if(k==='e')return compare(V[v]);if(k==='q')return trail(G[v]);
  if(k==='reset')return reset();
+ if(k==='person'){
+   const name=D.people[Number(v)].name;
+   creditScope='exact';change(0);periods(first,last);
+   $('who').value=name;render();$('who').focus({preventScroll:true});
+ }
  if(k==='t'){change(+v);$('tabs').children[mode].focus({preventScroll:true})}
  if(k==='v')change(1,v);if(k==='i')change(3,v);
  if(k==='next'||k==='prev'){page+=k==='next'?1:-1;render(false)}
@@ -225,8 +247,13 @@ $('hist').innerHTML=D.annual.map(v=>{const msg=v.year+' · '+countWord(v.combine
 for(const [i,b] of [...$('hist').children].entries())b.classList.toggle('in',first+i>=lo&&first+i<=hi)
 }
 $('series').addEventListener('change',plotYears);plotYears();
-$('personLabel').textContent='People and roles · '+unique(D.people.map(r=>r.name)).length+' people with dated sources';
-$('roster').innerHTML=D.people.map(r=>'<div><b>'+h(r.name)+'</b>'+cond(r.section)+cond(r.kind)+'<p>'+h(r.role)+cond(r.period||[r.start,r.end].filter(Boolean).join('–'))+'</p><small>'+anchor(r.url,r.locator)+'</small></div>').join('');
+$('personLabel').textContent='People and roles · '+D.people.length+' people with dated sources';
+$('roster').innerHTML=D.people.map((r,i)=>{
+ const count=A.filter(p=>p.roles.some(x=>x.name===r.name)).length;
+ const button=count?' &nbsp; <button type="button" class="action" data-do="person:'+i+'" aria-label="Show '+countWord(count,'work')+' for '+h(r.name)+'">'+countWord(count,'work')+'</button>':'';
+ return '<div><b>'+h(r.name)+'</b>'+button+'<p>'+h(r.role)+'</p><small>'+
+    r.sources.map(x=>anchor(x.url,x.locator)+cond(x.period)).join('<br>')+'</small></div>';
+}).join('');
 const specimenNav=literatureLinks({
  keys:[...Object.keys(O),...Object.keys(D.outside)],number:num,identity:g=>g,
  describe:g=>O[g]?full(O[g])+' · GBIF '+g:D.outside[g][0]+' · Outside this Herps snapshot',
@@ -237,7 +264,7 @@ const specimenNav=literatureLinks({
    +'<br>'+pill(e.status)+' '+h(e.use.replaceAll('|',' · '))+' · '+act('e:'+e.id,'Compare →')+'</p>').join('');
 
   return recordSources(g)
-    +(x?'<p><i>'+h(full(x))+'</i><br>'+h(x[2])+'<small>'+h(x[5]||'No type designation')+cond(x[6])+cond(x[9]?'':'Unmapped')+cond(D.notes[g])+cond(D.aliases[g]?'Linked number in R28 · '+D.aliases[g]:'')+cond(D.detail[g]?.[0])+cond(D.detail[g]?.[1]?'Catalogue count '+D.detail[g][1]:'')+'</small></p>':'')
+    +(x?'<p><i>'+h(full(x))+'</i><br>'+h(x[2])+'<small>'+h(x[5]||'No type designation')+cond(x[6])+cond(x[9]?'':'Unmapped')+cond(D.notes[g])+cond(D.aliases[g]?'Linked catalogue or field number · '+D.aliases[g]:'')+cond(D.detail[g]?.[0])+cond(D.detail[g]?.[1]?'Catalogue count '+D.detail[g][1]:'')+'</small></p>':'')
     +'<h3>Specimen evidence</h3>'+(records||'<p>No individual study evidence is recorded for this number in this review.</p>')
     ;
  }

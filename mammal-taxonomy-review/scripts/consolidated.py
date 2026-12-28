@@ -27,6 +27,35 @@ OUTPUT = source.BOOK.with_name(source.BOOK.stem + '_Consolidated.xlsx')
 REPORT = ROOT / 'validation_consolidated.json'
 NEW = ['Review guide', 'Consolidated findings', 'Proposed changes', 'Finding details', 'References', 'Specimen finder']
 BATCH = json.loads(source.REPORT.read_text('utf8'))
+B030 = '--b030' in sys.argv
+B029 = B030 or '--b029' in sys.argv
+B028 = B029 or '--b028' in sys.argv
+B027 = B028 or '--b027' in sys.argv
+COMPARISONS = 7383 if B030 else 7381 if B029 else 7375 if B027 else 7374
+APPROVED = {}
+if B027:
+    if B030:
+        import research_b030 as latest
+    elif B029:
+        import research_b029 as latest
+    elif B028:
+        import research_b028 as latest
+    else:
+        import research_b027 as latest
+    WORK = latest.WORK
+    OUTPUT = source.BOOK.with_name('CM_Mammal_Taxonomy_Review_B027.xlsx')
+    REPORT = ROOT/'validation_B027.json'
+    APPROVED = {m['pid']:m for m in latest.read(latest.REGISTER)['items'] if m['decision']=='Approved'}
+    if B028:
+        OUTPUT = source.BOOK.with_name('CM_Mammal_Taxonomy_Review_B028.xlsx')
+        REPORT = ROOT/'validation_B028.json'
+    if B029:
+        OUTPUT = source.BOOK.with_name('CM_Mammal_Taxonomy_Review_B029.xlsx')
+        REPORT = ROOT/'validation_B029.json'
+    if B030:
+        OUTPUT = source.BOOK.with_name('CM_Mammal_Taxonomy_Review_B030.xlsx')
+        REPORT = ROOT/'validation_B030.json'
+    assert len(APPROVED)==(50 if B030 else 49 if B029 else 48 if B028 else 38)
 
 
 def sha(path):
@@ -57,6 +86,12 @@ def ledger():
                 key = rec[column][0]
                 assert key and key not in owners and rec['D'][0]=='Pending' and not rec.get('E',('',))[0]
                 owners[key] = dict(sheet=title, column=column, row=n, decision=rec['D'][0])
+    if B029:
+        owners[latest.OP]=dict(sheet='Decisions',column='U',row=5101,decision='Pending')
+    for pid,item in APPROVED.items():
+        entry=owners[pid]
+        assert entry['sheet']=='Decisions' and item['cell']=='Decisions!D'+str(entry['row'])
+        entry['decision']='Approved'
     return owners
 
 
@@ -92,6 +127,12 @@ def prepare():
         person = current.get(sid,{})
         specific = bool(person.get('proposed'))
         ranked = [k for k in d['changeLevels'] if k in d['changes'].get(gid,{})]
+        held=B029 and sid==latest.EXCEPT
+        subset=B029 and sid in d['restrictedApproval']
+        if B029 and gid==latest.GID:
+            assert all((rows[i][0] in d['restrictedApproval'])==subset for i,_ in items)
+            assert held!=subset
+        if held:ranked=[]
         if specific:
             assert len(items)==1 and not ranked
             ranked = ['Genus'] if person['level']=='Genus' else ['Genus','Species']
@@ -104,6 +145,8 @@ def prepare():
             assert delta==[[k,d['changes'][gid][k][0] or 'Not recorded',d['changes'][gid][k][1]] for k in ranked], (key,delta)
         def owner(f):
             kind, topic = f['kind'].strip().split(' ')[-1],f['topic']
+            if topic=='Name review' and subset:return latest.OP
+            if topic=='Name review' and held:return None
             if f.get('key'):
                 return f['key']
             if kind=='trace-study' or topic in ['Tooth measurements','Tooth position','Published figures','Accession 4985','Cast source']:
@@ -144,11 +187,11 @@ def prepare():
             if specific:
                 assert owners[pid]['sheet']==('Conflict Review' if sid in d['conflictReview'] else 'Family Specimens')
             else:
-                assert pid==g['opinion'] and owners[pid]['sheet']=='Decisions'
+                assert pid==(latest.OP if subset else g['opinion']) and owners[pid]['sheet']=='Decisions'
             proposed_name = person['proposed'] if specific else d['opinions'][g['opinion']].get('name')
             if not specific and (not set(ranked).intersection(['Genus','Species','Subspecies']) or proposed_name==g['name']):
                 proposed_name = ''
-            main = [original,key,'Specimen only' if specific else 'Group',1 if specific else g['n'],level,
+            main = [original,key,'Montana only' if subset else 'Specimen only' if specific else 'Group',62 if subset else 1 if specific else g['n'],level,
                     join(f'{rank} · {before}' for rank,before,_ in delta),join(f'{rank} · {after}' for rank,_,after in delta),
                     owners[pid]['decision'],owners[pid]['sheet'],proposed_name,narrative(primary),join(primary['cites'],' '),
                     primary['scope'],gid,pid]
@@ -186,8 +229,22 @@ def prepare():
                     'History only' if all(m[0] for m in marks) else 'Current and history' if any(m[0] for m in marks) else 'Current']
             references.append(refs)
     assert len(finder)==len(rows)==66463 and len(set(x[0] for x in finder.values()))==len(rows)
-    assert len(proposals)==610 and sum(visits.values())==5683 and all(x[3]==visits[k] for k,x in proposals.items())
-    assert len(references)==bundle['works'] and subjects==bundle['markers'] and len(indexed)==7374
+    assert len(proposals)==610 and sum(visits.values())==(5682 if B029 else 5683) and all(x[3]==visits[k] for k,x in proposals.items())
+    assert len(references)==bundle['works'] and subjects==bundle['markers'] and len(indexed)==COMPARISONS
+    if B027:
+        latest.inputs()
+        assert {k for k,x in d['opinions'].items() if x['decision']=='Approved'}==APPROVED.keys()
+        items={x['pid']:x for x in latest.read(latest.REGISTER)['items']}
+        for pid,row in proposals.items():
+            q=d['priorityReview'].get(row[13])
+            if pid in items:
+                x=items[pid]
+                assert [row[j]for j in (3,4,5,6,7,13)]==[x[k]for k in ('count','level','before','after','decision','gid')],pid
+            assert bool(q)==(pid in items and (items[pid]['action']!='Retain' if B028 else pid not in APPROVED))
+            row.extend([q['title'],q['result'],q['action']] if q else ['','',''])
+        assert sum(bool(row[15])for row in proposals.values())==22
+        assert sum(row[3]for row in proposals.values()if row[15])==(582 if B029 else 583)
+        assert next(row[1] for row in finder.values() if row[0]=='51890')=='CM 51890'
     assert len({r[11]for r in indexed})==4128
     data = dict(index=indexed,proposals=list(proposals.values()),details=details,refs=references,
                 finder=[finder[r[0]]for r in rows],owners=owners)
@@ -195,7 +252,27 @@ def prepare():
     (WORK/'tables.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf8')
     # Use the last completed version's inputs in a separate workspace.
     cfg = source.STAGE/'workbook.json'
-    if cfg.exists():
+    if B027:
+        payload=latest.read(cfg) if cfg.exists() else source.prepare()
+        if B029:
+            choices=payload['choices']
+            assert len(choices)==5099 and choices[182][20]==latest.PARENT
+            scoped=choices[182].copy()
+            choices[182][4]=latest.ARCHIVE
+            members=latest.read(latest.REGISTER)['members']
+            scoped[5:8]=['Specimen only',None,'Montana only']
+            scoped[13:16]=[len(members),1,', '.join(r['cat'] for r in members)]
+            scoped[18:21]=[latest.SCOPE,latest.EVIDENCE,latest.OP]
+            scoped[22:24]=[', '.join(r['sid'] for r in members),latest.PARENT]
+            scoped[27]=latest.prior.DATE if B030 else latest.DATE
+            choices.append(scoped)
+        for pid,item in APPROVED.items():
+            control=payload['choices'][owners[pid]['row']-2]
+            assert control[20:22]==[pid,item['gid']] and control[3]=='Pending' and not control[4]
+            control[3:5]=['Approved',item['note']]
+        assert Counter(row[3] for row in payload['choices'])=={'Approved':len(APPROVED),'Pending':5099+int(B029)-len(APPROVED)}
+        (WORK/'workbook.json').write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':')),encoding='utf8')
+    elif cfg.exists():
         shutil.copyfile(cfg,WORK/'workbook.json')
     else:
         (WORK/'workbook.json').write_text(json.dumps(source.prepare(),ensure_ascii=False,separators=(',',':')),encoding='utf8')
@@ -239,13 +316,44 @@ def workbook_report(path):
     tables={k:len(model[k]) for k in keys}
     tables.update(current_findings=sum(x[2]=='Current' for x in model['details']),
                   history=sum(x[2]=='History' for x in model['details']),
-                  pending_decisions=len(model['owners']),approved_decisions=0,
+                  pending_decisions=len(model['owners'])-len(APPROVED),approved_decisions=len(APPROVED),
                   records_with_rank_proposals=sum(r[3]for r in model['proposals']),
                   group_proposals=sum(r[2]=='Group' for r in model['proposals']),
                   specimen_proposals=sum(r[2]=='Specimen only' for r in model['proposals']),
                   source_links=sum(isinstance(v,list)for r in model['refs']for v in r),
                   citation_markers=bundle['markers'],unlinked_references=sum(not r[3]for r in model['refs']))
     stats['counts']=tables
+    if B027:
+        stats.update(database_sha256=sha(latest.DB),inputs=latest.inputs())
+        stats['B030_sha256' if B030 else 'B029_sha256' if B029 else 'B028_sha256' if B028 else 'B027_sha256']=sha(latest.OUT)
+        if B029:
+            tables.update(new_approvals=1,new_approvals_records=37 if B030 else 62,restricted_proposals=1,exceptions=1,
+                          individual_wolf_checks=len(set(d['wolfIds'])&d['recordChecks'].keys()) if B030 else len(d['recordChecks']),
+                          open_priorities=10 if B030 else 11,open_priorities_records=296 if B030 else 333)
+            assert len(d['restrictedApproval'])==62 and latest.EXCEPT not in d['restrictedApproval']
+            assert len(d['recordChecks'])==(11 if B030 else 8)
+            if B030:
+                assert tables['individual_wolf_checks']==10 and model['proposals'][126][14]==latest.WOLF
+                assert model['owners'][latest.WOLF]['row']==2126
+            assert model['proposals'][23][2:4]==['Montana only',62] and model['proposals'][23][14]==latest.OP
+            assert set(row[14]for row in model['proposals'] if row[7]=='Approved')==set(APPROVED)
+            for status,scope in [('Approved',(12,286) if B030 else (11,249)),('Pending',(10,296) if B030 else (11,333))]:
+                selection=[x for x in model['proposals']if x[15] and x[7]==status]
+                assert (len(selection),sum(x[3]for x in selection))==scope
+        elif B028:
+            for name,status,scope in [('new_approvals','Approved',(10,187)),('open_priorities','Pending',(12,396))]:
+                selection=[x for x in model['proposals']if x[15] and x[7]==status]
+                tables[name]=len(selection)
+                tables[name+'_records']=sum(x[3]for x in selection)
+                assert (tables[name],tables[name+'_records'])==scope
+        tables.update(approved_records=sum(x[3] for x in model['proposals'] if x[7]=='Approved'),
+                      pending_proposals=sum(x[7]=='Pending'for x in model['proposals']),
+                      pending_records=sum(x[3]for x in model['proposals'] if x[7]=='Pending'),
+                      priority_questions=len({x[15]for x in model['proposals']if x[15]}),
+                      priority_proposals=sum(bool(x[15]) for x in model['proposals']),
+                      priority_records=sum(x[3]for x in model['proposals']if x[15]))
+        assert [tables[k]for k in ('approved_records','pending_proposals','pending_records','priority_questions',
+                 'priority_proposals','priority_records')]==([2017,560,3665,8,22,582] if B030 else [1980,561,3702,8,22,582] if B029 else [1918,562,3765,8,22,583] if B028 else [1731,572,3952,8,22,583])
     tabs=source.TABS[:1]+NEW+source.TABS[1:]
     def xml(z,slot):
         return z.read(f'xl/worksheets/sheet{slot}.xml')
@@ -274,39 +382,81 @@ def workbook_report(path):
             # The layout can assign different style indexes, especially when
             # the runtime version changes. Check values, formulas and controls.
             spacers=(69,) if oldpos==4 else ()
-            for old,new in zip(sheet_rows(previous,oldpos,spacers=spacers),
-                               sheet_rows(Part(z,now),oldpos,spacers=spacers),strict=True):
-                assert old[0]==new[0] and read_cells(old[1])==read_cells(new[1]),(title,old[0])
+            current=iter(sheet_rows(Part(z,now),oldpos,spacers=spacers))
+            extra=B029 and title=='Decisions'
+            for old in sheet_rows(previous,oldpos,spacers=spacers):
+                new=next(current)
+                a,b=read_cells(old[1]),read_cells(new[1])
+                if extra and old[0]==184:
+                    assert a['U'][0]==latest.PARENT and not a.get('E',('',))[0]
+                    a['E']=(latest.ARCHIVE,None)
+                if B027 and title=='Decisions' and a.get('U',('',))[0] in APPROVED:
+                    item=APPROVED[a['U'][0]]
+                    assert a['D'][0]=='Pending' and not a.get('E',('',))[0] and item['cell']=='Decisions!D'+str(old[0])
+                    a['D']=('Approved',None)
+                    a['E']=(item['note'],None)
+                if B027 and title=='Summary':
+                    if old[0]==3:
+                        a['C']=(latest.SUMMARY,None)
+                    if B029:
+                        a={col:(v,f.replace('$5100','$5101') if f else f)for col,(v,f)in a.items()}
+                        if old[0]==60:a['H']=('5100',a['H'][1])
+                    if old[0] in (56,57):
+                        group_approved=len(APPROVED)-int(B029)
+                        for col,v in zip('GH',([4128-group_approved,5099+int(B029)-len(APPROVED)] if old[0]==56 else [group_approved,len(APPROVED)])):
+                            a[col]=(str(v),a[col][1])
+                assert old[0]==new[0] and a==b,(title,old[0],[(k,a.get(k),b.get(k))for k in a.keys()|b.keys() if a.get(k)!=b.get(k)][:3])
+            if extra:
+                from datetime import date
+                n,row=next(current)
+                control=read_cells(row)
+                assert n==5101 and control['U'][0]==latest.OP
+                vals=latest.read(WORK/'workbook.json')['choices'][-1]
+                columns=list('ABCDEFGHIJKLMNOPQRSTUVWXYZ')+['AA','AB','AC','AD','AE']
+                vals[27]=(date.fromisoformat(latest.prior.DATE if B030 else latest.DATE)-date(1899,12,30)).days
+                for k,v in zip(columns,vals,strict=True):
+                    assert control.get(k,('',None))==('' if v is None else str(v),None), (k,control.get(k),v)
+                assert control['W'][0].split(', ')==[x['sid'] for x in latest.read(latest.REGISTER)['members']]
+            assert next(current,None) is None
             for el in ['dataValidations','sheetViews','cols','mergeCells','sheetPr']:
                 def piece(part):
                     return [ET.tostring(x) for x in ET.fromstring(part).findall(NS+el)]
-                assert piece(oldxml)==piece(newxml),(title,el)
+                expected=piece(oldxml)
+                if extra and el=='dataValidations':
+                    expected=[v.replace(b'D2:D5100',b'D2:D5101')for v in expected]
+                assert expected==piece(newxml),(title,el)
             assert oldxml.count(b'<x:conditionalFormatting ')==newxml.count(b'<x:conditionalFormatting '),title
-        stats['unchanged_worksheets']=len(source.TABS)
+        stats['unchanged_worksheets']=len(source.TABS)-(2 if B027 else 0)
         print('Confirmed all earlier sheets and decisions',flush=True)
         def tables_in(book):
             return {t.get('name'):t for t in (ET.fromstring(book.read(n)) for n in book.namelist() if n.startswith('xl/tables/') and n.endswith('.xml'))}
         filtered=tables_in(z)
         for name,t in tables_in(previous).items():
             u=filtered[name]
-            assert t.get('ref')==u.get('ref')==u.find(NS+'autoFilter').get('ref')
+            expected=t.get('ref')
+            if B029 and expected=='A1:AE5100':expected='A1:AE5101'
+            assert expected==u.get('ref')==u.find(NS+'autoFilter').get('ref')
             assert [x.get('name') for x in t.find(NS+'tableColumns')]==[x.get('name') for x in u.find(NS+'tableColumns')]
         assert len(filtered)==35
         page=ET.fromstring(xml(z,2))
         assert page.find('.//'+NS+'pane').get('topLeftCell')=='A3'
         summary={k+str(row.get('r')):v for row in page.find(NS+'sheetData')for k,v in read_cells(row).items()}
-        for address,value in dict(A4=66463,B4=7374,C4=610,D4=5683,E4=610,C6='CM 12048',D6='Open findings',E6='Open sources').items():
+        for address,value in dict(A4=66463,B4=COMPARISONS,C4=610,D4=5682 if B029 else 5683,E4=610-len(APPROVED),C6='CM 12048',D6='Open findings',E6='Open sources').items():
             actual,formula=summary[address]
             assert formula and actual==str(value),(address,value,actual,formula)
         assert summary['B6'][0]=='12048'
+        if B027:
+            assert [summary['B'+str(j)][0]for j in range(25,33)]==list(map(str,[140,134 if B029 else 135,74,65,53,41,38,37]))
+            assert [summary[k][0]for k in ['A22','B22','C22','D22','E22']]==(['50','2017','3665','10','296'] if B030 else ['49','1980','3702','11','333'] if B029 else ['48','1918','3765','12','396'] if B028 else ['38','1731','3952','22','583'])
         for actual,formula in summary.values():
             if formula and formula.startswith('HYPERLINK('):
-                assert any("#'"+x+"'!A1" in formula for x in tabs),formula
+                assert any("#'"+x+"'!A1" in formula for x in tabs) or (B027 and "#'Proposed changes'!A" in formula and
+                       "MATCH(" in formula and "'Proposed changes'!$P$2:$P$611" in formula),formula
         targets={'refs':{r[0] for r in model['refs']},'details':{r[0] for r in model['details']},
                  'index':{r[0] for r in model['index']},'proposals':{r[14]for r in model['proposals']}}
         assert targets['index']==targets['refs']==targets['details']=={r[1]for r in model['finder']}
         assert targets['proposals']=={r[12] for r in model['index'] if r[12]}
-        assert len(targets['index'])==7374 and len(targets['proposals'])==610
+        assert len(targets['index'])==COMPARISONS and len(targets['proposals'])==610
         starts={}
         for name,field,position in [('Finding details','details',0),('References','refs',0),
                                     ('Proposed changes','proposals',14),('Consolidated findings','index',0)]:
@@ -345,7 +495,7 @@ def workbook_report(path):
                     if k=='proposals':
                         dest={'B':'Consolidated findings','I':text,'L':'References'}.get(col)
                         if col=='H':
-                            assert formula and 'INDEX('in formula and 'MATCH('in formula and text=='Pending' and expected[8]in formula
+                            assert formula and 'INDEX('in formula and 'MATCH('in formula and text==model['owners'][expected[14]]['decision'] and expected[8]in formula
                     if dest:
                         assert formula and formula.startswith('HYPERLINK(')and "#'"+dest+"'!" in formula and 'MATCH(' in formula,(k,n,col,formula)
                         if (k,col) in [('details','H'),('proposals','I')]:
@@ -366,7 +516,7 @@ def workbook_report(path):
                         assert not any(error in formula for error in ['#REF!','#VALUE!','#DIV/0!','#NAME?','#N/A'])
             assert nr==len(rows)
             print('Verified',k,nr,flush=True)
-        assert tables['records_with_rank_proposals']==5683
+        assert tables['records_with_rank_proposals']==(5682 if B029 else 5683)
         tables['internal_row_links']=jumps
         assert tables['source_links']==sum(len(r['links']) for c in bundle['comparisons'] for r in c['works'])
     return stats
@@ -388,6 +538,8 @@ def finish(install=False):
 
 
 if __name__=='__main__':
+    if B027:
+        sys.argv.remove('--b030' if B030 else '--b029' if B029 else '--b028' if B028 else '--b027')
     if sys.argv[1:]==['prepare']:
         prepare()
     elif sys.argv[1:]==['assemble']:

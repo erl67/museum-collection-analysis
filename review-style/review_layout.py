@@ -1,4 +1,5 @@
 """Build-time components only. All resources used on load stay inside the HTML."""
+from base64 import b64encode
 from pathlib import Path
 import json
 import re
@@ -25,7 +26,7 @@ PAGES = {
         "Birds", "Bird specimens in published research",
         "2005–2026 · How researchers used and credited Carnegie’s bird collection"),
     "paleo": (
-        "Vertebrate Paleontology", "Fossil specimens in published research",
+        "Vertebrate Paleontology", "Vertebrate paleontology specimens in published research",
         "2005–2026 · How researchers used and credited Carnegie’s paleontology collections"),
 }
 
@@ -58,6 +59,11 @@ def favicon(page):
     if not tag:
         raise ValueError("Missing inline review icon")
     return tag[1]
+
+
+def paleo_icon():
+    svg = (read("triceratops.svg") + "\n").encode("utf-8")
+    return "data:image/svg+xml;base64," + b64encode(svg).decode("ascii")
 
 
 def taxonomy(template, project):
@@ -95,6 +101,10 @@ def literature(html, project):
         raise ValueError("Missing literature dialog helper")
     before, rest = head.split("<style>")
     _, rest = rest.split("</style>")
+    if project == "paleo":
+        # Older reader shells still carry the ammonite and the former collection label.
+        before = before.replace(favicon(before), paleo_icon())
+        before = before.replace("Carnegie fossil specimens", "Carnegie vertebrate paleontology specimens")
     before = re.sub(r'<script id="embedded-contact">.*?</script>\s*', '', before, flags=re.S)
     lead, body = rest.split("<header>")
     lead = re.sub(r'<script id="embedded-contact">.*?</script>\s*', '', lead, flags=re.S)

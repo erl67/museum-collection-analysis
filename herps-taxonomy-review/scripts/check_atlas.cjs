@@ -1,0 +1,92 @@
+/** Check the local Museum Atlas build against addresses emitted by this reader.
+ * Local files only. Both deployment paths are intercepted, including scripts.
+ */
+const { chromium } = require('playwright');
+const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
+const dist = path.resolve(__dirname, '../../../museum-atlas/dist');
+const hosted = process.argv.includes('--hosted');
+const review = path.resolve(__dirname, hosted ? '../../../ericlaslo-website/dist/research/herps/taxonomy/index.html' : '../review/index.html');
+const sha=file=>require('node:crypto').createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+const manifest=path.join(dist,'data/records.json');
+const original=sha(review),atlas=sha(manifest);
+const hosts=['https://cmbirds.org/','https://ericlaslo.com/birds/'];
+const samples = [
+ ['3312','785967935','types'], ['P1772','786176907','syntypes-paratypes'],
+ ['3283','785967623','syntypes-paratypes'], ['157606','1143471717','alcohol'],
+ ['157098','1143472177','skeleton'], // unmapped
+ ['158061','1143472904','formalin'], ['30132','786092330','shell'],
+ ['158189','1143472988','partial'], ['6256','785980463','cleared'],
+ ['16515','786032735','skull'], ['157696','1143471722','dry'],
+ ['5014','785974571','mount'], ['P2504','786181778','other'],
+ ['R198','786178940','types'], ['S5724','786201004','alcohol'],
+ ['39612','786125653','syntypes-paratypes'], ['21462','786058180','alcohol']
+];
+async function verify(browser,base) {
+ const context=await browser.newContext({serviceWorkers:'block',viewport:{width:base.includes('/birds/')?375:1280,height:840}});
+ context.setDefaultTimeout(25000);
+ const p=await context.newPage();
+ const errors=[],misses=new Set();
+ p.on('pageerror',e=>errors.push(e.message));
+ const tax = base+'research/herps/taxonomy/';
+ await context.route(/^https?:/,async r=>{
+  const u=new URL(r.request().url()), resource=u.origin+u.pathname;
+  if (resource===tax) return r.fulfill({path:review});
+  if ([base+'assets/analytics.js',base+'assets/contact.js'].includes(resource))
+   return r.fulfill({body:'',contentType:'application/javascript'});
+  if (resource.startsWith(base+'atlas/')) {
+   const name=decodeURIComponent(resource.slice((base+'atlas/').length));
+   const file=path.resolve(dist,name==='herps'?'index.html':name);
+   if (file.startsWith(dist+path.sep) && fs.existsSync(file) && fs.statSync(file).isFile())
+    return r.fulfill({path:file});
+   misses.add(name);
+  }
+  return r.abort();
+ });
+ try {
+  // The standalone sets the canonical home. Hosted mode reads the prepared file verbatim.
+  await p.goto(tax,{waitUntil:'domcontentloaded'});
+  for (const [cat,id,layer] of samples) {
+   await p.fill('#search','CM '+cat);
+   await p.press('#search','Enter');
+   await p.locator('.record summary').click();
+   const globe=p.locator('.record[open] .rowfoot a.globe');
+   const target=new URL(await globe.getAttribute('href'));
+   const route='atlas/herps?layer=herps-'+layer+'&record='+cat;
+   assert.equal(target.href,(hosted?base:'https://cmbirds.org/')+route);
+   let card;
+   if (hosted) {
+    [card]=await Promise.all([context.waitForEvent('page'),globe.click()]);
+   }else{
+    card=await context.newPage();
+    await card.goto(base+route,{waitUntil:'domcontentloaded'});
+   }
+   card.on('pageerror',e=>errors.push(e.message));
+   const occurrence=card.locator('.record-links a.occurrence-link:visible');
+   await occurrence.waitFor();
+   assert.equal(await occurrence.getAttribute('href'),'https://www.gbif.org/occurrence/'+id);
+   if(hosted)assert.equal(new URL(card.url()).pathname,new URL(base+route).pathname);
+   await card.close();
+   console.log(base,cat,layer,'OK');
+  }
+  assert.equal(new Set(samples.map(s=>s[2])).size,12);
+  assert.deepEqual(errors,[]);
+ } catch(err) {
+  console.error(errors.slice(0,3),Array.from(misses).slice(0,5),(await p.locator('body').innerText()).slice(0,310));
+  throw err;
+ } finally {await context.close()}
+}
+(async()=>{
+ const browser=await chromium.launch({channel:'msedge',headless:true,args:['--host-resolver-rules=MAP * ~NOTFOUND','--enable-unsafe-swiftshader']});
+ try {for (const base of hosts) await verify(browser,base)}
+ finally {await browser.close()}
+ assert.equal(sha(review),original);
+ assert.equal(sha(manifest),atlas);
+ if (hosted) {
+  const v=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../validation.json')));
+  assert.equal(v.atlas_manifest,atlas);
+  assert.deepEqual(new Set(samples.map(s=>s[2])),new Set(Object.keys(v.layers)));
+  const receipt={tested:original,atlas,hosts,samples,verified:hosts.length*samples.length};
+  fs.writeFileSync(path.resolve(__dirname,'../private',v.version,'atlas-links.json'),JSON.stringify(receipt,null,2)+'\n');
+ }
+})().catch(err=>{console.error(err);process.exitCode=1});
+

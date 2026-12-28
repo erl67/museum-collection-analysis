@@ -15,7 +15,7 @@ def main():
         names[person].add(person.split()[-1].replace('-','[- ]'))
     for person,pattern in [('Mariana P. Marques',r'Mariann?a\s+(?:P\.?\s+)?Marques'),
       ('Jennifer A. Sheridan',r'Jen(?:nifer)?\s+(?:A\.?\s+)?Sheridan'),('Stephen P. Rogers',r'S(?:teve|tephen)?\.?\s+(?:P\.?\s+)?Rogers'),
-      ('C. J. McCoy',r'C\.?\s*J\.?\s*McCoy'),('M. Graham Netting',r'(?:M\.?\s*)?(?:G\.?|Graham)\s*Netting')]:
+      ('S. Rodgers',r'S\.?\s+Rodgers'),('C. J. McCoy',r'C\.?\s*J\.?\s*McCoy'),('M. Graham Netting',r'(?:M\.?\s*)?(?:G\.?|Graham)\s*Netting')]:
         names[person].add(pattern)
     key=re.compile(r'(?<![A-Za-z0-9])([A-Z]{2,9})(?:[-.:\s]+)(\d{3,7}[a-zA-Z]?)(?![a-zA-Z0-9])')
     def tokens(s):

@@ -1,0 +1,2747 @@
+{
+  "10279": [
+    "CMH-785997245",
+    "urn:catalog:CM:Herps:10279",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "105865": [
+    "CMH-786410495",
+    "urn:catalog:CM:Herps:105865",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "105900": [
+    "CMH-786410693",
+    "urn:catalog:CM:Herps:105900",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "10615": [
+    "CMH-786000489",
+    "urn:catalog:CM:Herps:10615",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "10937": [
+    "CMH-786006616",
+    "urn:catalog:CM:Herps:10937",
+    "CMHI-78edf7efdf2f923cc1d14106"
+  ],
+  "10998": [
+    "CMH-786006965",
+    "urn:catalog:CM:Herps:10998",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "10999": [
+    "CMH-786006969",
+    "urn:catalog:CM:Herps:10999",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "11006": [
+    "CMH-786006903",
+    "urn:catalog:CM:Herps:11006",
+    "CMHI-6dff192503983128b1df90d5"
+  ],
+  "11008": [
+    "CMH-786006912",
+    "urn:catalog:CM:Herps:11008",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "113363": [
+    "CMH-786432703",
+    "urn:catalog:CM:Herps:113363",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "113364": [
+    "CMH-786432705",
+    "urn:catalog:CM:Herps:113364",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "113527": [
+    "CMH-786513182",
+    "urn:catalog:CM:Herps:113527",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "113988": [
+    "CMH-786514488",
+    "urn:catalog:CM:Herps:113988",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "113997": [
+    "CMH-786514512",
+    "urn:catalog:CM:Herps:113997",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "116128": [
+    "CMH-786439684",
+    "urn:catalog:CM:Herps:116128",
+    "CMHI-fd99c46e7a44bafc43aa056c"
+  ],
+  "116319": [
+    "CMH-786440748",
+    "urn:catalog:CM:Herps:116319",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "117018": [
+    "CMH-786442111",
+    "urn:catalog:CM:Herps:117018",
+    "CMHI-f775658f1291ee65d9d13309"
+  ],
+  "117431": [
+    "CMH-786444268",
+    "urn:catalog:CM:Herps:117431",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117432": [
+    "CMH-786444275",
+    "urn:catalog:CM:Herps:117432",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117433": [
+    "CMH-786444280",
+    "urn:catalog:CM:Herps:117433",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117434": [
+    "CMH-786444283",
+    "urn:catalog:CM:Herps:117434",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117435": [
+    "CMH-786444287",
+    "urn:catalog:CM:Herps:117435",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117436": [
+    "CMH-786444291",
+    "urn:catalog:CM:Herps:117436",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117437": [
+    "CMH-786444293",
+    "urn:catalog:CM:Herps:117437",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117438": [
+    "CMH-786444295",
+    "urn:catalog:CM:Herps:117438",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117439": [
+    "CMH-786444298",
+    "urn:catalog:CM:Herps:117439",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117440": [
+    "CMH-786443770",
+    "urn:catalog:CM:Herps:117440",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117441": [
+    "CMH-786443773",
+    "urn:catalog:CM:Herps:117441",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117442": [
+    "CMH-786443775",
+    "urn:catalog:CM:Herps:117442",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117443": [
+    "CMH-786444301",
+    "urn:catalog:CM:Herps:117443",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117444": [
+    "CMH-786444304",
+    "urn:catalog:CM:Herps:117444",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117445": [
+    "CMH-786444307",
+    "urn:catalog:CM:Herps:117445",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117446": [
+    "CMH-786444375",
+    "urn:catalog:CM:Herps:117446",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117447": [
+    "CMH-786444378",
+    "urn:catalog:CM:Herps:117447",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117448": [
+    "CMH-786444381",
+    "urn:catalog:CM:Herps:117448",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117449": [
+    "CMH-786444384",
+    "urn:catalog:CM:Herps:117449",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117450": [
+    "CMH-786444386",
+    "urn:catalog:CM:Herps:117450",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117451": [
+    "CMH-786444390",
+    "urn:catalog:CM:Herps:117451",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117452": [
+    "CMH-786444392",
+    "urn:catalog:CM:Herps:117452",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117453": [
+    "CMH-786444395",
+    "urn:catalog:CM:Herps:117453",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117454": [
+    "CMH-786444398",
+    "urn:catalog:CM:Herps:117454",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117455": [
+    "CMH-786444399",
+    "urn:catalog:CM:Herps:117455",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117456": [
+    "CMH-786444402",
+    "urn:catalog:CM:Herps:117456",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117457": [
+    "CMH-786444407",
+    "urn:catalog:CM:Herps:117457",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117458": [
+    "CMH-786444410",
+    "urn:catalog:CM:Herps:117458",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117459": [
+    "CMH-786444413",
+    "urn:catalog:CM:Herps:117459",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117460": [
+    "CMH-786444415",
+    "urn:catalog:CM:Herps:117460",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117461": [
+    "CMH-786444418",
+    "urn:catalog:CM:Herps:117461",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117462": [
+    "CMH-786444422",
+    "urn:catalog:CM:Herps:117462",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117463": [
+    "CMH-786444424",
+    "urn:catalog:CM:Herps:117463",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117464": [
+    "CMH-786444427",
+    "urn:catalog:CM:Herps:117464",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117465": [
+    "CMH-786444430",
+    "urn:catalog:CM:Herps:117465",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117466": [
+    "CMH-786444109",
+    "urn:catalog:CM:Herps:117466",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117467": [
+    "CMH-786444112",
+    "urn:catalog:CM:Herps:117467",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117468": [
+    "CMH-786444115",
+    "urn:catalog:CM:Herps:117468",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117469": [
+    "CMH-786444118",
+    "urn:catalog:CM:Herps:117469",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117470": [
+    "CMH-786444121",
+    "urn:catalog:CM:Herps:117470",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117471": [
+    "CMH-786444124",
+    "urn:catalog:CM:Herps:117471",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117472": [
+    "CMH-786444126",
+    "urn:catalog:CM:Herps:117472",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117473": [
+    "CMH-786444129",
+    "urn:catalog:CM:Herps:117473",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117474": [
+    "CMH-786444132",
+    "urn:catalog:CM:Herps:117474",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117475": [
+    "CMH-786444135",
+    "urn:catalog:CM:Herps:117475",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117476": [
+    "CMH-786444136",
+    "urn:catalog:CM:Herps:117476",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117477": [
+    "CMH-786444138",
+    "urn:catalog:CM:Herps:117477",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117478": [
+    "CMH-786444441",
+    "urn:catalog:CM:Herps:117478",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117479": [
+    "CMH-786444443",
+    "urn:catalog:CM:Herps:117479",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117480": [
+    "CMH-786444446",
+    "urn:catalog:CM:Herps:117480",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117481": [
+    "CMH-786444449",
+    "urn:catalog:CM:Herps:117481",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117482": [
+    "CMH-786444452",
+    "urn:catalog:CM:Herps:117482",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117698": [
+    "CMH-786445615",
+    "urn:catalog:CM:Herps:117698",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117699": [
+    "CMH-786445620",
+    "urn:catalog:CM:Herps:117699",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117700": [
+    "CMH-786445622",
+    "urn:catalog:CM:Herps:117700",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "117809": [
+    "CMH-786446179",
+    "urn:catalog:CM:Herps:117809",
+    "CMHI-47125a55297ec64a79d7d127"
+  ],
+  "11809": [
+    "CMH-786004306",
+    "urn:catalog:CM:Herps:11809",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "11810": [
+    "CMH-786004312",
+    "urn:catalog:CM:Herps:11810",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "11811": [
+    "CMH-786004318",
+    "urn:catalog:CM:Herps:11811",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "11812": [
+    "CMH-786004324",
+    "urn:catalog:CM:Herps:11812",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "11813": [
+    "CMH-786004329",
+    "urn:catalog:CM:Herps:11813",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "11814": [
+    "CMH-786004336",
+    "urn:catalog:CM:Herps:11814",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "118772": [
+    "CMH-786449543",
+    "urn:catalog:CM:Herps:118772",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "118775": [
+    "CMH-786449551",
+    "urn:catalog:CM:Herps:118775",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "11900": [
+    "CMH-786011242",
+    "urn:catalog:CM:Herps:11900",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "11901": [
+    "CMH-786011247",
+    "urn:catalog:CM:Herps:11901",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "12175": [
+    "CMH-786012385",
+    "urn:catalog:CM:Herps:12175",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "12176": [
+    "CMH-786011751",
+    "urn:catalog:CM:Herps:12176",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "122339": [
+    "CMH-786451331",
+    "urn:catalog:CM:Herps:122339",
+    "CMHI-bcd16d36195ee4a9fa9775ed"
+  ],
+  "122340": [
+    "CMH-786451333",
+    "urn:catalog:CM:Herps:122340",
+    "CMHI-bcd16d36195ee4a9fa9775ed"
+  ],
+  "122341": [
+    "CMH-786452449",
+    "urn:catalog:CM:Herps:122341",
+    "CMHI-bcd16d36195ee4a9fa9775ed"
+  ],
+  "122403": [
+    "CMH-786452435",
+    "urn:catalog:CM:Herps:122403",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122404": [
+    "CMH-786452438",
+    "urn:catalog:CM:Herps:122404",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122405": [
+    "CMH-786452440",
+    "urn:catalog:CM:Herps:122405",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122406": [
+    "CMH-786452444",
+    "urn:catalog:CM:Herps:122406",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122407": [
+    "CMH-786452484",
+    "urn:catalog:CM:Herps:122407",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122408": [
+    "CMH-786452488",
+    "urn:catalog:CM:Herps:122408",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122409": [
+    "CMH-786452492",
+    "urn:catalog:CM:Herps:122409",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122410": [
+    "CMH-786452493",
+    "urn:catalog:CM:Herps:122410",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122411": [
+    "CMH-786452496",
+    "urn:catalog:CM:Herps:122411",
+    "CMHI-f89c74f283c2754aada2d4e7"
+  ],
+  "122493": [
+    "CMH-786451097",
+    "urn:catalog:CM:Herps:122493",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "126331": [
+    "CMH-786529636",
+    "urn:catalog:CM:Herps:126331",
+    "CMHI-b415646ba40946a29ff2c36e"
+  ],
+  "126952": [
+    "CMH-786531530",
+    "urn:catalog:CM:Herps:126952",
+    "CMHI-b415646ba40946a29ff2c36e"
+  ],
+  "126953": [
+    "CMH-786531534",
+    "urn:catalog:CM:Herps:126953",
+    "CMHI-b415646ba40946a29ff2c36e"
+  ],
+  "126956": [
+    "CMH-786531542",
+    "urn:catalog:CM:Herps:126956",
+    "CMHI-b415646ba40946a29ff2c36e"
+  ],
+  "126958": [
+    "CMH-786531547",
+    "urn:catalog:CM:Herps:126958",
+    "CMHI-b415646ba40946a29ff2c36e"
+  ],
+  "126959": [
+    "CMH-786531553",
+    "urn:catalog:CM:Herps:126959",
+    "CMHI-b415646ba40946a29ff2c36e"
+  ],
+  "126960": [
+    "CMH-786531955",
+    "urn:catalog:CM:Herps:126960",
+    "CMHI-b415646ba40946a29ff2c36e"
+  ],
+  "13000": [
+    "CMH-786017611",
+    "urn:catalog:CM:Herps:13000",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "130371": [
+    "CMH-786457151",
+    "urn:catalog:CM:Herps:130371",
+    "CMHI-f7ee9dcac67163a0be783d03"
+  ],
+  "134525": [
+    "CMH-786465281",
+    "urn:catalog:CM:Herps:134525",
+    "CMHI-f582f1dfca2e2d527e663e1a"
+  ],
+  "134527": [
+    "CMH-786465288",
+    "urn:catalog:CM:Herps:134527",
+    "CMHI-f582f1dfca2e2d527e663e1a"
+  ],
+  "134532": [
+    "CMH-786466164",
+    "urn:catalog:CM:Herps:134532",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "134575": [
+    "CMH-786466028",
+    "urn:catalog:CM:Herps:134575",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "134582": [
+    "CMH-786466107",
+    "urn:catalog:CM:Herps:134582",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "134592": [
+    "CMH-786466394",
+    "urn:catalog:CM:Herps:134592",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "134594": [
+    "CMH-786466329",
+    "urn:catalog:CM:Herps:134594",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "134613": [
+    "CMH-786466525",
+    "urn:catalog:CM:Herps:134613",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "134618": [
+    "CMH-786466540",
+    "urn:catalog:CM:Herps:134618",
+    "CMHI-64bf8ff8829dd5804cd4d63e"
+  ],
+  "134998": [
+    "CMH-786468216",
+    "urn:catalog:CM:Herps:134998",
+    "CMHI-bcd16d36195ee4a9fa9775ed"
+  ],
+  "135530": [
+    "CMH-786467977",
+    "urn:catalog:CM:Herps:135530",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "135531": [
+    "CMH-786467978",
+    "urn:catalog:CM:Herps:135531",
+    "CMHI-78edf7efdf2f923cc1d14106"
+  ],
+  "135532": [
+    "CMH-786467980",
+    "urn:catalog:CM:Herps:135532",
+    "CMHI-78edf7efdf2f923cc1d14106"
+  ],
+  "139402": [
+    "CMH-786476355",
+    "urn:catalog:CM:Herps:139402",
+    "CMHI-a6c38a2e86a611e1ad73d735"
+  ],
+  "139403": [
+    "CMH-786476357",
+    "urn:catalog:CM:Herps:139403",
+    "CMHI-a6c38a2e86a611e1ad73d735"
+  ],
+  "139404": [
+    "CMH-786476954",
+    "urn:catalog:CM:Herps:139404",
+    "CMHI-a6c38a2e86a611e1ad73d735"
+  ],
+  "14189": [
+    "CMH-786017059",
+    "urn:catalog:CM:Herps:14189",
+    "CMHI-c0a17ef2e2779d598cf962e2"
+  ],
+  "14220": [
+    "CMH-786021936",
+    "urn:catalog:CM:Herps:14220",
+    "CMHI-60b43cddc89c4c9f52894101"
+  ],
+  "143133": [
+    "CMH-786480678",
+    "urn:catalog:CM:Herps:143133",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "143134": [
+    "CMH-786480682",
+    "urn:catalog:CM:Herps:143134",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "143149": [
+    "CMH-786480414",
+    "urn:catalog:CM:Herps:143149",
+    "CMHI-a6c38a2e86a611e1ad73d735"
+  ],
+  "143595": [
+    "CMH-786482666",
+    "urn:catalog:CM:Herps:143595",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "143717": [
+    "CMH-786481693",
+    "urn:catalog:CM:Herps:143717",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "144195": [
+    "CMH-786483152",
+    "urn:catalog:CM:Herps:144195",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "144613": [
+    "CMH-786486254",
+    "urn:catalog:CM:Herps:144613",
+    "CMHI-88be02f9112e07f00f660dc6"
+  ],
+  "15399": [
+    "CMH-786028355",
+    "urn:catalog:CM:Herps:15399",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "15400": [
+    "CMH-786028359",
+    "urn:catalog:CM:Herps:15400",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "157433": [
+    "CMH-1143472406",
+    "urn:catalog:CM:Herps:157433",
+    "CMHI-4a6fbe22beb895fb5d47c2ef"
+  ],
+  "157522": [
+    "CMH-1143472242",
+    "urn:catalog:CM:Herps:157522",
+    "CMHI-60487c4ace8719b3cf8fb8a4"
+  ],
+  "157523": [
+    "CMH-1143472257",
+    "urn:catalog:CM:Herps:157523",
+    "CMHI-60487c4ace8719b3cf8fb8a4"
+  ],
+  "157606": [
+    "CMH-1143471717",
+    "urn:catalog:CM:Herps:157606",
+    "CMHI-c0669c1d807762394435214a"
+  ],
+  "157643": [
+    "CMH-1143471813",
+    "urn:catalog:CM:Herps:157643",
+    "CMHI-60487c4ace8719b3cf8fb8a4"
+  ],
+  "157644": [
+    "CMH-1143471822",
+    "urn:catalog:CM:Herps:157644",
+    "CMHI-60487c4ace8719b3cf8fb8a4"
+  ],
+  "16809": [
+    "CMH-786035516",
+    "urn:catalog:CM:Herps:16809",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "16835": [
+    "CMH-786035746",
+    "urn:catalog:CM:Herps:16835",
+    "CMHI-be3fede66a8a19b6ab8f613c"
+  ],
+  "16850": [
+    "CMH-786035818",
+    "urn:catalog:CM:Herps:16850",
+    "CMHI-eda8e22aef59334696eed25c"
+  ],
+  "16851": [
+    "CMH-786035827",
+    "urn:catalog:CM:Herps:16851",
+    "CMHI-eda8e22aef59334696eed25c"
+  ],
+  "16852": [
+    "CMH-786035832",
+    "urn:catalog:CM:Herps:16852",
+    "CMHI-eda8e22aef59334696eed25c"
+  ],
+  "16853": [
+    "CMH-786035838",
+    "urn:catalog:CM:Herps:16853",
+    "CMHI-eda8e22aef59334696eed25c"
+  ],
+  "16967": [
+    "CMH-786038723",
+    "urn:catalog:CM:Herps:16967",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "17482": [
+    "CMH-786036481",
+    "urn:catalog:CM:Herps:17482",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "17559": [
+    "CMH-786036011",
+    "urn:catalog:CM:Herps:17559",
+    "CMHI-60b43cddc89c4c9f52894101"
+  ],
+  "17575": [
+    "CMH-786036067",
+    "urn:catalog:CM:Herps:17575",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "17577": [
+    "CMH-786036089",
+    "urn:catalog:CM:Herps:17577",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "17696": [
+    "CMH-786036937",
+    "urn:catalog:CM:Herps:17696",
+    "CMHI-f582f1dfca2e2d527e663e1a"
+  ],
+  "18082": [
+    "CMH-786042917",
+    "urn:catalog:CM:Herps:18082",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "18116": [
+    "CMH-786042983",
+    "urn:catalog:CM:Herps:18116",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18117": [
+    "CMH-786042989",
+    "urn:catalog:CM:Herps:18117",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18184": [
+    "CMH-786043331",
+    "urn:catalog:CM:Herps:18184",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18185": [
+    "CMH-786043337",
+    "urn:catalog:CM:Herps:18185",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18186": [
+    "CMH-786043340",
+    "urn:catalog:CM:Herps:18186",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18187": [
+    "CMH-786043346",
+    "urn:catalog:CM:Herps:18187",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18188": [
+    "CMH-786043353",
+    "urn:catalog:CM:Herps:18188",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18189": [
+    "CMH-786043362",
+    "urn:catalog:CM:Herps:18189",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18190": [
+    "CMH-786043367",
+    "urn:catalog:CM:Herps:18190",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18191": [
+    "CMH-786042574",
+    "urn:catalog:CM:Herps:18191",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18192": [
+    "CMH-786042580",
+    "urn:catalog:CM:Herps:18192",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18193": [
+    "CMH-786042586",
+    "urn:catalog:CM:Herps:18193",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18194": [
+    "CMH-786042589",
+    "urn:catalog:CM:Herps:18194",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18195": [
+    "CMH-786042595",
+    "urn:catalog:CM:Herps:18195",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18196": [
+    "CMH-786042600",
+    "urn:catalog:CM:Herps:18196",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18197": [
+    "CMH-786042602",
+    "urn:catalog:CM:Herps:18197",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "18525": [
+    "CMH-786044652",
+    "urn:catalog:CM:Herps:18525",
+    "CMHI-bcd16d36195ee4a9fa9775ed"
+  ],
+  "18730": [
+    "CMH-786046501",
+    "urn:catalog:CM:Herps:18730",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "19078": [
+    "CMH-786045831",
+    "urn:catalog:CM:Herps:19078",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "19079": [
+    "CMH-786045837",
+    "urn:catalog:CM:Herps:19079",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "19080": [
+    "CMH-786045839",
+    "urn:catalog:CM:Herps:19080",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "19081": [
+    "CMH-786045844",
+    "urn:catalog:CM:Herps:19081",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "19124": [
+    "CMH-786045886",
+    "urn:catalog:CM:Herps:19124",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "19238": [
+    "CMH-786047225",
+    "urn:catalog:CM:Herps:19238",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "19401": [
+    "CMH-786048120",
+    "urn:catalog:CM:Herps:19401",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "19407": [
+    "CMH-786048152",
+    "urn:catalog:CM:Herps:19407",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "19448": [
+    "CMH-786049370",
+    "urn:catalog:CM:Herps:19448",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "20129": [
+    "CMH-786052100",
+    "urn:catalog:CM:Herps:20129",
+    "CMHI-eda8e22aef59334696eed25c"
+  ],
+  "20130": [
+    "CMH-786052110",
+    "urn:catalog:CM:Herps:20130",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "20131": [
+    "CMH-786052116",
+    "urn:catalog:CM:Herps:20131",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "20132": [
+    "CMH-786052121",
+    "urn:catalog:CM:Herps:20132",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "20142": [
+    "CMH-786051918",
+    "urn:catalog:CM:Herps:20142",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20143": [
+    "CMH-786051925",
+    "urn:catalog:CM:Herps:20143",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20144": [
+    "CMH-786051931",
+    "urn:catalog:CM:Herps:20144",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20145": [
+    "CMH-786051640",
+    "urn:catalog:CM:Herps:20145",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20146": [
+    "CMH-786051644",
+    "urn:catalog:CM:Herps:20146",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20147": [
+    "CMH-786051646",
+    "urn:catalog:CM:Herps:20147",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20148": [
+    "CMH-786052146",
+    "urn:catalog:CM:Herps:20148",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20149": [
+    "CMH-786052153",
+    "urn:catalog:CM:Herps:20149",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20150": [
+    "CMH-786052158",
+    "urn:catalog:CM:Herps:20150",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20151": [
+    "CMH-786052162",
+    "urn:catalog:CM:Herps:20151",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20152": [
+    "CMH-786052166",
+    "urn:catalog:CM:Herps:20152",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20153": [
+    "CMH-786052171",
+    "urn:catalog:CM:Herps:20153",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20154": [
+    "CMH-786052177",
+    "urn:catalog:CM:Herps:20154",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20155": [
+    "CMH-786052183",
+    "urn:catalog:CM:Herps:20155",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "20160": [
+    "CMH-786052208",
+    "urn:catalog:CM:Herps:20160",
+    "CMHI-c7e0ae837247bfaf2d1437d1"
+  ],
+  "20275": [
+    "CMH-786052803",
+    "urn:catalog:CM:Herps:20275",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "20339": [
+    "CMH-786053157",
+    "urn:catalog:CM:Herps:20339",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "20524": [
+    "CMH-786054232",
+    "urn:catalog:CM:Herps:20524",
+    "CMHI-f582f1dfca2e2d527e663e1a"
+  ],
+  "21017": [
+    "CMH-786056666",
+    "urn:catalog:CM:Herps:21017",
+    "CMHI-2438817a0cc396e54b32979c"
+  ],
+  "21440": [
+    "CMH-786058070",
+    "urn:catalog:CM:Herps:21440",
+    "CMHI-c7e0ae837247bfaf2d1437d1"
+  ],
+  "21441": [
+    "CMH-786058073",
+    "urn:catalog:CM:Herps:21441",
+    "CMHI-c7e0ae837247bfaf2d1437d1"
+  ],
+  "21462": [
+    "CMH-786058180",
+    "urn:catalog:CM:Herps:21462",
+    "CMHI-84b6b272417efb18f27d5c23"
+  ],
+  "21466": [
+    "CMH-786058198",
+    "urn:catalog:CM:Herps:21466",
+    "CMHI-c7e0ae837247bfaf2d1437d1"
+  ],
+  "21735": [
+    "CMH-786059703",
+    "urn:catalog:CM:Herps:21735",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "21736": [
+    "CMH-786059706",
+    "urn:catalog:CM:Herps:21736",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "21737": [
+    "CMH-786059714",
+    "urn:catalog:CM:Herps:21737",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "21738": [
+    "CMH-786059739",
+    "urn:catalog:CM:Herps:21738",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "21739": [
+    "CMH-786059745",
+    "urn:catalog:CM:Herps:21739",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "21946": [
+    "CMH-786060430",
+    "urn:catalog:CM:Herps:21946",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21947": [
+    "CMH-786060433",
+    "urn:catalog:CM:Herps:21947",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21950": [
+    "CMH-786060445",
+    "urn:catalog:CM:Herps:21950",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21951": [
+    "CMH-786060456",
+    "urn:catalog:CM:Herps:21951",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21952": [
+    "CMH-786060462",
+    "urn:catalog:CM:Herps:21952",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21953": [
+    "CMH-786060466",
+    "urn:catalog:CM:Herps:21953",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21954": [
+    "CMH-786060471",
+    "urn:catalog:CM:Herps:21954",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21955": [
+    "CMH-786060477",
+    "urn:catalog:CM:Herps:21955",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21956": [
+    "CMH-786060481",
+    "urn:catalog:CM:Herps:21956",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21957": [
+    "CMH-786060485",
+    "urn:catalog:CM:Herps:21957",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21958": [
+    "CMH-786060713",
+    "urn:catalog:CM:Herps:21958",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "21959": [
+    "CMH-786060717",
+    "urn:catalog:CM:Herps:21959",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "23291": [
+    "CMH-786063753",
+    "urn:catalog:CM:Herps:23291",
+    "CMHI-60b43cddc89c4c9f52894101"
+  ],
+  "23358": [
+    "CMH-786063626",
+    "urn:catalog:CM:Herps:23358",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "25839": [
+    "CMH-786077906",
+    "urn:catalog:CM:Herps:25839",
+    "CMHI-a0a6825c8e183895de0b8fef"
+  ],
+  "26607": [
+    "CMH-786079531",
+    "urn:catalog:CM:Herps:26607",
+    "CMHI-6d39ab3dd974818621f44943"
+  ],
+  "27517": [
+    "CMH-786083394",
+    "urn:catalog:CM:Herps:27517",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "27924": [
+    "CMH-786084158",
+    "urn:catalog:CM:Herps:27924",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "28505": [
+    "CMH-786086339",
+    "urn:catalog:CM:Herps:28505",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "29015": [
+    "CMH-786088775",
+    "urn:catalog:CM:Herps:29015",
+    "CMHI-c7e0ae837247bfaf2d1437d1"
+  ],
+  "29137": [
+    "CMH-786088535",
+    "urn:catalog:CM:Herps:29137",
+    "CMHI-c79b9f756095c8fc529a7035"
+  ],
+  "29138": [
+    "CMH-786088901",
+    "urn:catalog:CM:Herps:29138",
+    "CMHI-c79b9f756095c8fc529a7035"
+  ],
+  "29139": [
+    "CMH-786088905",
+    "urn:catalog:CM:Herps:29139",
+    "CMHI-c79b9f756095c8fc529a7035"
+  ],
+  "29140": [
+    "CMH-786088908",
+    "urn:catalog:CM:Herps:29140",
+    "CMHI-c79b9f756095c8fc529a7035"
+  ],
+  "29141": [
+    "CMH-786088915",
+    "urn:catalog:CM:Herps:29141",
+    "CMHI-c79b9f756095c8fc529a7035"
+  ],
+  "29142": [
+    "CMH-786088921",
+    "urn:catalog:CM:Herps:29142",
+    "CMHI-c79b9f756095c8fc529a7035"
+  ],
+  "29143": [
+    "CMH-786088924",
+    "urn:catalog:CM:Herps:29143",
+    "CMHI-c79b9f756095c8fc529a7035"
+  ],
+  "29144": [
+    "CMH-786088927",
+    "urn:catalog:CM:Herps:29144",
+    "CMHI-c79b9f756095c8fc529a7035"
+  ],
+  "29886": [
+    "CMH-786092013",
+    "urn:catalog:CM:Herps:29886",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "29957": [
+    "CMH-786090220",
+    "urn:catalog:CM:Herps:29957",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "32528": [
+    "CMH-786099741",
+    "urn:catalog:CM:Herps:32528",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "3271": [
+    "CMH-785967864",
+    "urn:catalog:CM:Herps:3271",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3272": [
+    "CMH-785967868",
+    "urn:catalog:CM:Herps:3272",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3273": [
+    "CMH-785967870",
+    "urn:catalog:CM:Herps:3273",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3274": [
+    "CMH-785967874",
+    "urn:catalog:CM:Herps:3274",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3275": [
+    "CMH-785967878",
+    "urn:catalog:CM:Herps:3275",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3276": [
+    "CMH-785967886",
+    "urn:catalog:CM:Herps:3276",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3277": [
+    "CMH-785967890",
+    "urn:catalog:CM:Herps:3277",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3278": [
+    "CMH-785967893",
+    "urn:catalog:CM:Herps:3278",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3279": [
+    "CMH-785967896",
+    "urn:catalog:CM:Herps:3279",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3280": [
+    "CMH-785967899",
+    "urn:catalog:CM:Herps:3280",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3281": [
+    "CMH-785967902",
+    "urn:catalog:CM:Herps:3281",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3282": [
+    "CMH-785967620",
+    "urn:catalog:CM:Herps:3282",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3283": [
+    "CMH-785967623",
+    "urn:catalog:CM:Herps:3283",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3306": [
+    "CMH-785969548",
+    "urn:catalog:CM:Herps:3306",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3307": [
+    "CMH-785969556",
+    "urn:catalog:CM:Herps:3307",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3308": [
+    "CMH-785969560",
+    "urn:catalog:CM:Herps:3308",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3309": [
+    "CMH-785969564",
+    "urn:catalog:CM:Herps:3309",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3310": [
+    "CMH-785967929",
+    "urn:catalog:CM:Herps:3310",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3311": [
+    "CMH-785967932",
+    "urn:catalog:CM:Herps:3311",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3312": [
+    "CMH-785967935",
+    "urn:catalog:CM:Herps:3312",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3313": [
+    "CMH-785967940",
+    "urn:catalog:CM:Herps:3313",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3314": [
+    "CMH-785967907",
+    "urn:catalog:CM:Herps:3314",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3315": [
+    "CMH-785967912",
+    "urn:catalog:CM:Herps:3315",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3316": [
+    "CMH-785967914",
+    "urn:catalog:CM:Herps:3316",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3317": [
+    "CMH-785967917",
+    "urn:catalog:CM:Herps:3317",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3318": [
+    "CMH-785967923",
+    "urn:catalog:CM:Herps:3318",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3319": [
+    "CMH-785967105",
+    "urn:catalog:CM:Herps:3319",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3323": [
+    "CMH-785967253",
+    "urn:catalog:CM:Herps:3323",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3324": [
+    "CMH-785967111",
+    "urn:catalog:CM:Herps:3324",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "3325": [
+    "CMH-785967115",
+    "urn:catalog:CM:Herps:3325",
+    "CMHI-338a5fb3024b59944ea431cb"
+  ],
+  "33917": [
+    "CMH-786106342",
+    "urn:catalog:CM:Herps:33917",
+    "CMHI-b545db172d99a6c540b9243f"
+  ],
+  "3394": [
+    "CMH-785968631",
+    "urn:catalog:CM:Herps:3394",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "3395": [
+    "CMH-785968635",
+    "urn:catalog:CM:Herps:3395",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "3396": [
+    "CMH-786572881",
+    "urn:catalog:CM:Herps:3396",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "3397": [
+    "CMH-786572884",
+    "urn:catalog:CM:Herps:3397",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "3398": [
+    "CMH-785968639",
+    "urn:catalog:CM:Herps:3398",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "3399": [
+    "CMH-785968644",
+    "urn:catalog:CM:Herps:3399",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "3420": [
+    "CMH-785968722",
+    "urn:catalog:CM:Herps:3420",
+    "CMHI-415bb668f2987b8ef34819b5"
+  ],
+  "3421": [
+    "CMH-785968727",
+    "urn:catalog:CM:Herps:3421",
+    "CMHI-9963f3d793a2a9322e91148e"
+  ],
+  "3422": [
+    "CMH-785968732",
+    "urn:catalog:CM:Herps:3422",
+    "CMHI-9963f3d793a2a9322e91148e"
+  ],
+  "3423": [
+    "CMH-785968735",
+    "urn:catalog:CM:Herps:3423",
+    "CMHI-9963f3d793a2a9322e91148e"
+  ],
+  "3426": [
+    "CMH-785968748",
+    "urn:catalog:CM:Herps:3426",
+    "CMHI-b984a08495917e27b6ec6a3e"
+  ],
+  "3427": [
+    "CMH-785968757",
+    "urn:catalog:CM:Herps:3427",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3428": [
+    "CMH-785968760",
+    "urn:catalog:CM:Herps:3428",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3429": [
+    "CMH-785968765",
+    "urn:catalog:CM:Herps:3429",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3432": [
+    "CMH-785969674",
+    "urn:catalog:CM:Herps:3432",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3433": [
+    "CMH-785969677",
+    "urn:catalog:CM:Herps:3433",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3434": [
+    "CMH-785968773",
+    "urn:catalog:CM:Herps:3434",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3435": [
+    "CMH-785968778",
+    "urn:catalog:CM:Herps:3435",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3436": [
+    "CMH-785968782",
+    "urn:catalog:CM:Herps:3436",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3438": [
+    "CMH-785968790",
+    "urn:catalog:CM:Herps:3438",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3441": [
+    "CMH-785968803",
+    "urn:catalog:CM:Herps:3441",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "3442": [
+    "CMH-785968806",
+    "urn:catalog:CM:Herps:3442",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "34437": [
+    "CMH-786108858",
+    "urn:catalog:CM:Herps:34437",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "3445": [
+    "CMH-785968819",
+    "urn:catalog:CM:Herps:3445",
+    "CMHI-1eda72122966cdea965c06f6"
+  ],
+  "34711": [
+    "CMH-786109661",
+    "urn:catalog:CM:Herps:34711",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "3496": [
+    "CMH-785969165",
+    "urn:catalog:CM:Herps:3496",
+    "CMHI-c9086ea400051afd2a1b5946"
+  ],
+  "3497": [
+    "CMH-785969169",
+    "urn:catalog:CM:Herps:3497",
+    "CMHI-c9086ea400051afd2a1b5946"
+  ],
+  "3498": [
+    "CMH-785969172",
+    "urn:catalog:CM:Herps:3498",
+    "CMHI-c9086ea400051afd2a1b5946"
+  ],
+  "3499": [
+    "CMH-785969175",
+    "urn:catalog:CM:Herps:3499",
+    "CMHI-c9086ea400051afd2a1b5946"
+  ],
+  "34992": [
+    "CMH-786564888",
+    "urn:catalog:CM:Herps:34992",
+    "CMHI-daa54793a89e0972997fd72c"
+  ],
+  "3500": [
+    "CMH-785969180",
+    "urn:catalog:CM:Herps:3500",
+    "CMHI-c9086ea400051afd2a1b5946"
+  ],
+  "3501": [
+    "CMH-785969185",
+    "urn:catalog:CM:Herps:3501",
+    "CMHI-14add2ae7599f7d359391490"
+  ],
+  "3502": [
+    "CMH-785969189",
+    "urn:catalog:CM:Herps:3502",
+    "CMHI-14add2ae7599f7d359391490"
+  ],
+  "3503": [
+    "CMH-785969193",
+    "urn:catalog:CM:Herps:3503",
+    "CMHI-14add2ae7599f7d359391490"
+  ],
+  "3504": [
+    "CMH-785969197",
+    "urn:catalog:CM:Herps:3504",
+    "CMHI-14add2ae7599f7d359391490"
+  ],
+  "3505": [
+    "CMH-785969199",
+    "urn:catalog:CM:Herps:3505",
+    "CMHI-14add2ae7599f7d359391490"
+  ],
+  "3724": [
+    "CMH-785970159",
+    "urn:catalog:CM:Herps:3724",
+    "CMHI-deaf22347374549713168703"
+  ],
+  "37433": [
+    "CMH-786117675",
+    "urn:catalog:CM:Herps:37433",
+    "CMHI-d14f84c9d36c696a009f7130"
+  ],
+  "38053": [
+    "CMH-786119020",
+    "urn:catalog:CM:Herps:38053",
+    "CMHI-b545db172d99a6c540b9243f"
+  ],
+  "38054": [
+    "CMH-786120228",
+    "urn:catalog:CM:Herps:38054",
+    "CMHI-b545db172d99a6c540b9243f"
+  ],
+  "38055": [
+    "CMH-786120232",
+    "urn:catalog:CM:Herps:38055",
+    "CMHI-b545db172d99a6c540b9243f"
+  ],
+  "38056": [
+    "CMH-786120235",
+    "urn:catalog:CM:Herps:38056",
+    "CMHI-b545db172d99a6c540b9243f"
+  ],
+  "38057": [
+    "CMH-786120239",
+    "urn:catalog:CM:Herps:38057",
+    "CMHI-b545db172d99a6c540b9243f"
+  ],
+  "38058": [
+    "CMH-786120242",
+    "urn:catalog:CM:Herps:38058",
+    "CMHI-b545db172d99a6c540b9243f"
+  ],
+  "38809": [
+    "CMH-786122703",
+    "urn:catalog:CM:Herps:38809",
+    "CMHI-a6c38a2e86a611e1ad73d735"
+  ],
+  "38875": [
+    "CMH-786122715",
+    "urn:catalog:CM:Herps:38875",
+    "CMHI-2d13af3db5f55780cac2bdc0"
+  ],
+  "39877": [
+    "CMH-786126065",
+    "urn:catalog:CM:Herps:39877",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "39878": [
+    "CMH-786126069",
+    "urn:catalog:CM:Herps:39878",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "39879": [
+    "CMH-786126071",
+    "urn:catalog:CM:Herps:39879",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "39880": [
+    "CMH-786126075",
+    "urn:catalog:CM:Herps:39880",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "39881": [
+    "CMH-786126077",
+    "urn:catalog:CM:Herps:39881",
+    "CMHI-6226ea15a4ed27e866651432"
+  ],
+  "39989": [
+    "CMH-786126534",
+    "urn:catalog:CM:Herps:39989",
+    "CMHI-61bf601ead11e9b1f6fc7e8a"
+  ],
+  "39990": [
+    "CMH-786126538",
+    "urn:catalog:CM:Herps:39990",
+    "CMHI-61bf601ead11e9b1f6fc7e8a"
+  ],
+  "39992": [
+    "CMH-786126552",
+    "urn:catalog:CM:Herps:39992",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "39993": [
+    "CMH-786126557",
+    "urn:catalog:CM:Herps:39993",
+    "CMHI-2bac1ad4d291a1b36d42c65c"
+  ],
+  "39994": [
+    "CMH-786126664",
+    "urn:catalog:CM:Herps:39994",
+    "CMHI-8d16821da98f931f8fc6fc11"
+  ],
+  "4223": [
+    "CMH-785968394",
+    "urn:catalog:CM:Herps:4223",
+    "CMHI-81a153d3380485fca87a3624"
+  ],
+  "4224": [
+    "CMH-785968397",
+    "urn:catalog:CM:Herps:4224",
+    "CMHI-81a153d3380485fca87a3624"
+  ],
+  "4225": [
+    "CMH-785968460",
+    "urn:catalog:CM:Herps:4225",
+    "CMHI-81a153d3380485fca87a3624"
+  ],
+  "4226": [
+    "CMH-785968463",
+    "urn:catalog:CM:Herps:4226",
+    "CMHI-81a153d3380485fca87a3624"
+  ],
+  "42420": [
+    "CMH-786137940",
+    "urn:catalog:CM:Herps:42420",
+    "CMHI-bcd16d36195ee4a9fa9775ed"
+  ],
+  "44218": [
+    "CMH-786146368",
+    "urn:catalog:CM:Herps:44218",
+    "CMHI-0b98d5d279a8eada16e9526d"
+  ],
+  "45889": [
+    "CMH-786153006",
+    "urn:catalog:CM:Herps:45889",
+    "CMHI-2d0c71a19f3eeda7766eb887"
+  ],
+  "4944": [
+    "CMH-785974288",
+    "urn:catalog:CM:Herps:4944",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "52126": [
+    "CMH-786226279",
+    "urn:catalog:CM:Herps:52126",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "52128": [
+    "CMH-786226289",
+    "urn:catalog:CM:Herps:52128",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "52129": [
+    "CMH-786226294",
+    "urn:catalog:CM:Herps:52129",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "52475": [
+    "CMH-786230058",
+    "urn:catalog:CM:Herps:52475",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "52476": [
+    "CMH-786230975",
+    "urn:catalog:CM:Herps:52476",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "53087": [
+    "CMH-786230705",
+    "urn:catalog:CM:Herps:53087",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "53119": [
+    "CMH-786230843",
+    "urn:catalog:CM:Herps:53119",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "53324": [
+    "CMH-786234246",
+    "urn:catalog:CM:Herps:53324",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "53884": [
+    "CMH-786235080",
+    "urn:catalog:CM:Herps:53884",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "5407": [
+    "CMH-785975900",
+    "urn:catalog:CM:Herps:5407",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "54074": [
+    "CMH-786235565",
+    "urn:catalog:CM:Herps:54074",
+    "CMHI-84abd555525ce7d08e99bc28"
+  ],
+  "5408": [
+    "CMH-785975905",
+    "urn:catalog:CM:Herps:5408",
+    "CMHI-597a2e8fbbbd7c34b32c129f"
+  ],
+  "54091": [
+    "CMH-786236969",
+    "urn:catalog:CM:Herps:54091",
+    "CMHI-1ce0a78aae9c4734c8c555a9"
+  ],
+  "54092": [
+    "CMH-786236972",
+    "urn:catalog:CM:Herps:54092",
+    "CMHI-4d3f6db027c9f9480ba9ddad"
+  ],
+  "54093": [
+    "CMH-786236976",
+    "urn:catalog:CM:Herps:54093",
+    "CMHI-e93fe077c4a87cda394fc34e"
+  ],
+  "54138": [
+    "CMH-786235589",
+    "urn:catalog:CM:Herps:54138",
+    "CMHI-73c78df5069660f2c80490b9"
+  ],
+  "54244": [
+    "CMH-786237489",
+    "urn:catalog:CM:Herps:54244",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "54455": [
+    "CMH-786236537",
+    "urn:catalog:CM:Herps:54455",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "54458": [
+    "CMH-786236549",
+    "urn:catalog:CM:Herps:54458",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "54581": [
+    "CMH-786237894",
+    "urn:catalog:CM:Herps:54581",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "54582": [
+    "CMH-786237897",
+    "urn:catalog:CM:Herps:54582",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "54608": [
+    "CMH-786237349",
+    "urn:catalog:CM:Herps:54608",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "54609": [
+    "CMH-786237354",
+    "urn:catalog:CM:Herps:54609",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "54610": [
+    "CMH-786237358",
+    "urn:catalog:CM:Herps:54610",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "54657": [
+    "CMH-786236851",
+    "urn:catalog:CM:Herps:54657",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "54704": [
+    "CMH-786238338",
+    "urn:catalog:CM:Herps:54704",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "55742": [
+    "CMH-786243547",
+    "urn:catalog:CM:Herps:55742",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "55743": [
+    "CMH-786243553",
+    "urn:catalog:CM:Herps:55743",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "55744": [
+    "CMH-786243557",
+    "urn:catalog:CM:Herps:55744",
+    "CMHI-4ca071a8403e88bd9d0efced"
+  ],
+  "56833": [
+    "CMH-786245759",
+    "urn:catalog:CM:Herps:56833",
+    "CMHI-3f9a7927ad45b5a38d7189e3"
+  ],
+  "56837": [
+    "CMH-786245776",
+    "urn:catalog:CM:Herps:56837",
+    "CMHI-cf9706c05153af9f71871f78"
+  ],
+  "60537": [
+    "CMH-786260866",
+    "urn:catalog:CM:Herps:60537",
+    "CMHI-95ff0cfe8b5656fe188c85f6"
+  ],
+  "60538": [
+    "CMH-786260871",
+    "urn:catalog:CM:Herps:60538",
+    "CMHI-329572d598794a7892f55ad5"
+  ],
+  "6171": [
+    "CMH-785979832",
+    "urn:catalog:CM:Herps:6171",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "6172": [
+    "CMH-785979837",
+    "urn:catalog:CM:Herps:6172",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "62162": [
+    "CMH-786268730",
+    "urn:catalog:CM:Herps:62162",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "62163": [
+    "CMH-786268733",
+    "urn:catalog:CM:Herps:62163",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "62295": [
+    "CMH-786268947",
+    "urn:catalog:CM:Herps:62295",
+    "CMHI-a0a6825c8e183895de0b8fef"
+  ],
+  "62296": [
+    "CMH-786268949",
+    "urn:catalog:CM:Herps:62296",
+    "CMHI-a0a6825c8e183895de0b8fef"
+  ],
+  "6345": [
+    "CMH-785980797",
+    "urn:catalog:CM:Herps:6345",
+    "CMHI-f582f1dfca2e2d527e663e1a"
+  ],
+  "6542": [
+    "CMH-785981609",
+    "urn:catalog:CM:Herps:6542",
+    "CMHI-f582f1dfca2e2d527e663e1a"
+  ],
+  "6559": [
+    "CMH-785981413",
+    "urn:catalog:CM:Herps:6559",
+    "CMHI-f582f1dfca2e2d527e663e1a"
+  ],
+  "67438": [
+    "CMH-786291219",
+    "urn:catalog:CM:Herps:67438",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67439": [
+    "CMH-786291222",
+    "urn:catalog:CM:Herps:67439",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67440": [
+    "CMH-786291226",
+    "urn:catalog:CM:Herps:67440",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67441": [
+    "CMH-786290613",
+    "urn:catalog:CM:Herps:67441",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67442": [
+    "CMH-786290618",
+    "urn:catalog:CM:Herps:67442",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67443": [
+    "CMH-786290626",
+    "urn:catalog:CM:Herps:67443",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67444": [
+    "CMH-786290635",
+    "urn:catalog:CM:Herps:67444",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67455": [
+    "CMH-786290681",
+    "urn:catalog:CM:Herps:67455",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67456": [
+    "CMH-786291229",
+    "urn:catalog:CM:Herps:67456",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67457": [
+    "CMH-786291232",
+    "urn:catalog:CM:Herps:67457",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67458": [
+    "CMH-786291236",
+    "urn:catalog:CM:Herps:67458",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67459": [
+    "CMH-786291240",
+    "urn:catalog:CM:Herps:67459",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67460": [
+    "CMH-786291244",
+    "urn:catalog:CM:Herps:67460",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67461": [
+    "CMH-786291246",
+    "urn:catalog:CM:Herps:67461",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67462": [
+    "CMH-786291248",
+    "urn:catalog:CM:Herps:67462",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "67473": [
+    "CMH-786291285",
+    "urn:catalog:CM:Herps:67473",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67474": [
+    "CMH-786291339",
+    "urn:catalog:CM:Herps:67474",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67475": [
+    "CMH-786291936",
+    "urn:catalog:CM:Herps:67475",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67476": [
+    "CMH-786291943",
+    "urn:catalog:CM:Herps:67476",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67477": [
+    "CMH-786291947",
+    "urn:catalog:CM:Herps:67477",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67478": [
+    "CMH-786291950",
+    "urn:catalog:CM:Herps:67478",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67479": [
+    "CMH-786291955",
+    "urn:catalog:CM:Herps:67479",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67480": [
+    "CMH-786291961",
+    "urn:catalog:CM:Herps:67480",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67481": [
+    "CMH-786291342",
+    "urn:catalog:CM:Herps:67481",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "67482": [
+    "CMH-786291346",
+    "urn:catalog:CM:Herps:67482",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "7459": [
+    "CMH-785985167",
+    "urn:catalog:CM:Herps:7459",
+    "CMHI-6b039268342b3ae20ce67b7a"
+  ],
+  "7580": [
+    "CMH-785987042",
+    "urn:catalog:CM:Herps:7580",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "7581": [
+    "CMH-785986531",
+    "urn:catalog:CM:Herps:7581",
+    "CMHI-2abd445db0f5ce70cf1439c1"
+  ],
+  "84517": [
+    "CMH-786572917",
+    "urn:catalog:CM:Herps:84517",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "84518": [
+    "CMH-786342911",
+    "urn:catalog:CM:Herps:84518",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "84519": [
+    "CMH-786342914",
+    "urn:catalog:CM:Herps:84519",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "84520": [
+    "CMH-786342917",
+    "urn:catalog:CM:Herps:84520",
+    "CMHI-dd315e2b836f87e3c6148b10"
+  ],
+  "84521": [
+    "CMH-786342920",
+    "urn:catalog:CM:Herps:84521",
+    "CMHI-244c0428664b457f36680215"
+  ],
+  "84522": [
+    "CMH-786342925",
+    "urn:catalog:CM:Herps:84522",
+    "CMHI-244c0428664b457f36680215"
+  ],
+  "84523": [
+    "CMH-786342929",
+    "urn:catalog:CM:Herps:84523",
+    "CMHI-14add2ae7599f7d359391490"
+  ],
+  "86023": [
+    "CMH-786348829",
+    "urn:catalog:CM:Herps:86023",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "86382": [
+    "CMH-786349803",
+    "urn:catalog:CM:Herps:86382",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "86385": [
+    "CMH-786349813",
+    "urn:catalog:CM:Herps:86385",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "86399": [
+    "CMH-786349939",
+    "urn:catalog:CM:Herps:86399",
+    "CMHI-ff92761f7eacfe0017b1f8de"
+  ],
+  "86402": [
+    "CMH-786349949",
+    "urn:catalog:CM:Herps:86402",
+    "CMHI-daa54793a89e0972997fd72c"
+  ],
+  "86404": [
+    "CMH-786349957",
+    "urn:catalog:CM:Herps:86404",
+    "CMHI-daa54793a89e0972997fd72c"
+  ],
+  "8679": [
+    "CMH-785992061",
+    "urn:catalog:CM:Herps:8679",
+    "CMHI-18e772be0ff1b6a537d4ccba"
+  ],
+  "88256": [
+    "CMH-786354892",
+    "urn:catalog:CM:Herps:88256",
+    "CMHI-1af3872a0774e4d338d48d7b"
+  ],
+  "9399": [
+    "CMH-785993550",
+    "urn:catalog:CM:Herps:9399",
+    "CMHI-11da73a780885c7959b75647"
+  ],
+  "94883": [
+    "CMH-786376367",
+    "urn:catalog:CM:Herps:94883",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94903": [
+    "CMH-786377138",
+    "urn:catalog:CM:Herps:94903",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94904": [
+    "CMH-786376848",
+    "urn:catalog:CM:Herps:94904",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94905": [
+    "CMH-786376851",
+    "urn:catalog:CM:Herps:94905",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94906": [
+    "CMH-786377388",
+    "urn:catalog:CM:Herps:94906",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94909": [
+    "CMH-786377418",
+    "urn:catalog:CM:Herps:94909",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94916": [
+    "CMH-786377434",
+    "urn:catalog:CM:Herps:94916",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94917": [
+    "CMH-786377438",
+    "urn:catalog:CM:Herps:94917",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94919": [
+    "CMH-786377446",
+    "urn:catalog:CM:Herps:94919",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94920": [
+    "CMH-786377451",
+    "urn:catalog:CM:Herps:94920",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94935": [
+    "CMH-786377494",
+    "urn:catalog:CM:Herps:94935",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94936": [
+    "CMH-786377498",
+    "urn:catalog:CM:Herps:94936",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94938": [
+    "CMH-786377503",
+    "urn:catalog:CM:Herps:94938",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94939": [
+    "CMH-786377506",
+    "urn:catalog:CM:Herps:94939",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94940": [
+    "CMH-786377509",
+    "urn:catalog:CM:Herps:94940",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94941": [
+    "CMH-786377512",
+    "urn:catalog:CM:Herps:94941",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94946": [
+    "CMH-786377527",
+    "urn:catalog:CM:Herps:94946",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "94948": [
+    "CMH-786377535",
+    "urn:catalog:CM:Herps:94948",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94949": [
+    "CMH-786377539",
+    "urn:catalog:CM:Herps:94949",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94966": [
+    "CMH-786377690",
+    "urn:catalog:CM:Herps:94966",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94967": [
+    "CMH-786377693",
+    "urn:catalog:CM:Herps:94967",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94970": [
+    "CMH-786377700",
+    "urn:catalog:CM:Herps:94970",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94971": [
+    "CMH-786377703",
+    "urn:catalog:CM:Herps:94971",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94972": [
+    "CMH-786377704",
+    "urn:catalog:CM:Herps:94972",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94973": [
+    "CMH-786377707",
+    "urn:catalog:CM:Herps:94973",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94976": [
+    "CMH-786377395",
+    "urn:catalog:CM:Herps:94976",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94977": [
+    "CMH-786377151",
+    "urn:catalog:CM:Herps:94977",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94978": [
+    "CMH-786377154",
+    "urn:catalog:CM:Herps:94978",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94979": [
+    "CMH-786377155",
+    "urn:catalog:CM:Herps:94979",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94980": [
+    "CMH-786377158",
+    "urn:catalog:CM:Herps:94980",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94981": [
+    "CMH-786377162",
+    "urn:catalog:CM:Herps:94981",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "94983": [
+    "CMH-786377903",
+    "urn:catalog:CM:Herps:94983",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95015": [
+    "CMH-786377889",
+    "urn:catalog:CM:Herps:95015",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95050": [
+    "CMH-786376429",
+    "urn:catalog:CM:Herps:95050",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95055": [
+    "CMH-786376444",
+    "urn:catalog:CM:Herps:95055",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95056": [
+    "CMH-786376446",
+    "urn:catalog:CM:Herps:95056",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95057": [
+    "CMH-786376451",
+    "urn:catalog:CM:Herps:95057",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95058": [
+    "CMH-786376453",
+    "urn:catalog:CM:Herps:95058",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95059": [
+    "CMH-786376456",
+    "urn:catalog:CM:Herps:95059",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "9511": [
+    "CMH-785997729",
+    "urn:catalog:CM:Herps:9511",
+    "CMHI-831960946ec636a2f9db6c74"
+  ],
+  "9512": [
+    "CMH-785997733",
+    "urn:catalog:CM:Herps:9512",
+    "CMHI-831960946ec636a2f9db6c74"
+  ],
+  "9513": [
+    "CMH-785997739",
+    "urn:catalog:CM:Herps:9513",
+    "CMHI-831960946ec636a2f9db6c74"
+  ],
+  "9514": [
+    "CMH-785997745",
+    "urn:catalog:CM:Herps:9514",
+    "CMHI-831960946ec636a2f9db6c74"
+  ],
+  "9515": [
+    "CMH-785997749",
+    "urn:catalog:CM:Herps:9515",
+    "CMHI-831960946ec636a2f9db6c74"
+  ],
+  "9516": [
+    "CMH-785997755",
+    "urn:catalog:CM:Herps:9516",
+    "CMHI-831960946ec636a2f9db6c74"
+  ],
+  "9517": [
+    "CMH-785997760",
+    "urn:catalog:CM:Herps:9517",
+    "CMHI-831960946ec636a2f9db6c74"
+  ],
+  "95361": [
+    "CMH-786377029",
+    "urn:catalog:CM:Herps:95361",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95362": [
+    "CMH-786377031",
+    "urn:catalog:CM:Herps:95362",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95553": [
+    "CMH-786378399",
+    "urn:catalog:CM:Herps:95553",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95559": [
+    "CMH-786378418",
+    "urn:catalog:CM:Herps:95559",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95561": [
+    "CMH-786378423",
+    "urn:catalog:CM:Herps:95561",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95563": [
+    "CMH-786378427",
+    "urn:catalog:CM:Herps:95563",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95570": [
+    "CMH-786378446",
+    "urn:catalog:CM:Herps:95570",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95571": [
+    "CMH-786377604",
+    "urn:catalog:CM:Herps:95571",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95572": [
+    "CMH-786377607",
+    "urn:catalog:CM:Herps:95572",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95577": [
+    "CMH-786377847",
+    "urn:catalog:CM:Herps:95577",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95632": [
+    "CMH-786378519",
+    "urn:catalog:CM:Herps:95632",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95634": [
+    "CMH-786378525",
+    "urn:catalog:CM:Herps:95634",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95645": [
+    "CMH-786378560",
+    "urn:catalog:CM:Herps:95645",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95646": [
+    "CMH-786378562",
+    "urn:catalog:CM:Herps:95646",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95647": [
+    "CMH-786378565",
+    "urn:catalog:CM:Herps:95647",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95650": [
+    "CMH-786378575",
+    "urn:catalog:CM:Herps:95650",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95663": [
+    "CMH-786378615",
+    "urn:catalog:CM:Herps:95663",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95664": [
+    "CMH-786378618",
+    "urn:catalog:CM:Herps:95664",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95674": [
+    "CMH-786378743",
+    "urn:catalog:CM:Herps:95674",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95688": [
+    "CMH-786378782",
+    "urn:catalog:CM:Herps:95688",
+    "CMHI-212dd05c700a744c2b2e066d"
+  ],
+  "95875": [
+    "CMH-786379301",
+    "urn:catalog:CM:Herps:95875",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "95879": [
+    "CMH-786379314",
+    "urn:catalog:CM:Herps:95879",
+    "CMHI-b4974a740d75d9ba0a2a878c"
+  ],
+  "9651": [
+    "CMH-785993992",
+    "urn:catalog:CM:Herps:9651",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9652": [
+    "CMH-785994075",
+    "urn:catalog:CM:Herps:9652",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9653": [
+    "CMH-785994081",
+    "urn:catalog:CM:Herps:9653",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9654": [
+    "CMH-785994086",
+    "urn:catalog:CM:Herps:9654",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9655": [
+    "CMH-785994090",
+    "urn:catalog:CM:Herps:9655",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9656": [
+    "CMH-785994093",
+    "urn:catalog:CM:Herps:9656",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9657": [
+    "CMH-785994097",
+    "urn:catalog:CM:Herps:9657",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9658": [
+    "CMH-785994101",
+    "urn:catalog:CM:Herps:9658",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9659": [
+    "CMH-785994106",
+    "urn:catalog:CM:Herps:9659",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9660": [
+    "CMH-785994110",
+    "urn:catalog:CM:Herps:9660",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9661": [
+    "CMH-785994115",
+    "urn:catalog:CM:Herps:9661",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9662": [
+    "CMH-785994119",
+    "urn:catalog:CM:Herps:9662",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "9663": [
+    "CMH-785994122",
+    "urn:catalog:CM:Herps:9663",
+    "CMHI-bee66ed529e6cdada2504a6b"
+  ],
+  "P1758": [
+    "CMH-786177302",
+    "urn:catalog:CM:Herps:P1758",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1759": [
+    "CMH-786177307",
+    "urn:catalog:CM:Herps:P1759",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1760": [
+    "CMH-786177315",
+    "urn:catalog:CM:Herps:P1760",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1761": [
+    "CMH-786178999",
+    "urn:catalog:CM:Herps:P1761",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1762": [
+    "CMH-786179002",
+    "urn:catalog:CM:Herps:P1762",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1763": [
+    "CMH-786179007",
+    "urn:catalog:CM:Herps:P1763",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1764": [
+    "CMH-786179010",
+    "urn:catalog:CM:Herps:P1764",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1765": [
+    "CMH-786179018",
+    "urn:catalog:CM:Herps:P1765",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1766": [
+    "CMH-786179021",
+    "urn:catalog:CM:Herps:P1766",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1767": [
+    "CMH-786179025",
+    "urn:catalog:CM:Herps:P1767",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1768": [
+    "CMH-786179028",
+    "urn:catalog:CM:Herps:P1768",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1769": [
+    "CMH-786179032",
+    "urn:catalog:CM:Herps:P1769",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1770": [
+    "CMH-786176898",
+    "urn:catalog:CM:Herps:P1770",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1771": [
+    "CMH-786176902",
+    "urn:catalog:CM:Herps:P1771",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1772": [
+    "CMH-786176907",
+    "urn:catalog:CM:Herps:P1772",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1773": [
+    "CMH-786179036",
+    "urn:catalog:CM:Herps:P1773",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1774": [
+    "CMH-786179042",
+    "urn:catalog:CM:Herps:P1774",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1775": [
+    "CMH-786179046",
+    "urn:catalog:CM:Herps:P1775",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1776": [
+    "CMH-786179049",
+    "urn:catalog:CM:Herps:P1776",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1777": [
+    "CMH-786179053",
+    "urn:catalog:CM:Herps:P1777",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "P1778": [
+    "CMH-786179056",
+    "urn:catalog:CM:Herps:P1778",
+    "CMHI-78902be39a59bc02877caa54"
+  ],
+  "R197": [
+    "CMH-786178932",
+    "urn:catalog:CM:Herps:R197",
+    "CMHI-cfdd8e8ce8bb388d9a31d73a"
+  ],
+  "R198": [
+    "CMH-786178940",
+    "urn:catalog:CM:Herps:R198",
+    "CMHI-cfdd8e8ce8bb388d9a31d73a"
+  ],
+  "R2031": [
+    "CMH-786186825",
+    "urn:catalog:CM:Herps:R2031",
+    "CMHI-cfdd8e8ce8bb388d9a31d73a"
+  ],
+  "R2033": [
+    "CMH-786186830",
+    "urn:catalog:CM:Herps:R2033",
+    "CMHI-cfdd8e8ce8bb388d9a31d73a"
+  ],
+  "R2318": [
+    "CMH-786192325",
+    "urn:catalog:CM:Herps:R2318",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2319": [
+    "CMH-786192328",
+    "urn:catalog:CM:Herps:R2319",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2320": [
+    "CMH-786192332",
+    "urn:catalog:CM:Herps:R2320",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2321": [
+    "CMH-786192336",
+    "urn:catalog:CM:Herps:R2321",
+    "CMHI-ac0b23fcd33db564831c0fbe"
+  ],
+  "R2322": [
+    "CMH-786192340",
+    "urn:catalog:CM:Herps:R2322",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2323": [
+    "CMH-786192344",
+    "urn:catalog:CM:Herps:R2323",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2324": [
+    "CMH-786192350",
+    "urn:catalog:CM:Herps:R2324",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2325": [
+    "CMH-786192352",
+    "urn:catalog:CM:Herps:R2325",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2326": [
+    "CMH-786192355",
+    "urn:catalog:CM:Herps:R2326",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2327": [
+    "CMH-786192358",
+    "urn:catalog:CM:Herps:R2327",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2329": [
+    "CMH-786192364",
+    "urn:catalog:CM:Herps:R2329",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2330": [
+    "CMH-786192368",
+    "urn:catalog:CM:Herps:R2330",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2331": [
+    "CMH-786192373",
+    "urn:catalog:CM:Herps:R2331",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2332": [
+    "CMH-786192377",
+    "urn:catalog:CM:Herps:R2332",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2333": [
+    "CMH-786192380",
+    "urn:catalog:CM:Herps:R2333",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2334": [
+    "CMH-786192382",
+    "urn:catalog:CM:Herps:R2334",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2335": [
+    "CMH-786192384",
+    "urn:catalog:CM:Herps:R2335",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "R2625": [
+    "CMH-786193591",
+    "urn:catalog:CM:Herps:R2625",
+    "CMHI-1f3344b8d25d6108c4209ced"
+  ],
+  "S5724": [
+    "CMH-786201004",
+    "urn:catalog:CM:Herps:S5724",
+    "CMHI-31a34a1f1cf96175458df762"
+  ]
+}

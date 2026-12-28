@@ -5,7 +5,7 @@ import re
 import sys
 from types import SimpleNamespace
 
-from review_layout import HERE, favicon, read, styles, link_script
+from review_layout import HERE, favicon, paleo_icon, read, styles, link_script
 from review_matches import PARTNER, ROUTES, component
 
 
@@ -46,6 +46,11 @@ def check(project, source, website):
     family = "literature" if project in ("birds", "paleo", "herps_literature") else "taxonomy"
     css = styles(family, read(project + ".css"))
     icon = favicon(offline)
+    if project == "paleo":
+        require(icon == paleo_icon(), "Expected the Triceratops icon for vertebrate paleontology")
+        for directory in ("index.html", "research/index.html", "research/vp/index.html"):
+            card = (dist / directory).read_text(encoding="utf-8")
+            require(card.count(icon) == 1, f"Check the Triceratops icon in {directory}")
     if project == "herps_taxonomy":
         from base64 import b64decode
         from hashlib import sha256

@@ -31,6 +31,7 @@ function checkSources(r,targets){
     if(x)marker(k==='CMVP-B004-R0009'&&x.url.endsWith('1337506105.pdf')?'https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/':x.url,x.doi);
  };
  for(const op of [g.opinion,...g.alt,...(ind.limited||[])])for(const [k] of data.opinions[op].refs)pub(k);
+ for(const study of [data.separateCheck[sid]?null:data.priorityReview[g.id],data.intermediateQuestions[g.id],data.recentQuestions[g.id],data.recordChecks[sid],data.previousRecords[sid],data.previousQuestions[g.id]])for(const ref of study?.refs||[])marker(ref[2],ref[5]);
  for(const line of (ind.check?.locators||'').split(' | '))pub(line.split(' ')[0]);
  for(const set of ['cases','ages','companions','followups','updates','evidence','rechecks','publications','revisit','further','reinvestigated','quarry','verdigre','detailed','focused','tests','investigations','castSources','conflictReview','traceReview']){
   for(const ref of data[set][sid]?.refs||[])if(ref.length===6)marker(ref[2],ref[5]);else add(ref[1]);
@@ -173,7 +174,7 @@ try{
           assert.equal(id,groups[row[col.gid]].id);
           assert.equal(first[col.gid],row[col.gid]);
           assert.deepEqual(data.individual[first[col.sid]],data.individual[s]);
-          assert.ok(!row[col.type]&&!row[col.warning]&&!data.individual[s]?.check&&!data.individual[s]?.limited);
+          assert.ok(!row[col.type]&&!row[col.warning]&&!data.individual[s]?.check&&!data.individual[s]?.limited&&!data.recordChecks[s]&&!data.separateCheck[s]);
           for(const study of [data.cases,data.ages,data.companions,data.followups,data.other.held,data.other.matches,
               data.revisit,data.quarry,data.detailed,data.familyStudy.records,data.conflictReview,data.traceReview]){
             assert.ok(!study[s],'Independent finding hidden for '+s);
@@ -184,12 +185,12 @@ try{
     if(!page.more)break;
     assert.ok(pages<=(individually?1330:148));
   }while(true);
-  assert.deepEqual([seen.size,types,n,groups.length],[66463,336,individually?66463:7374,4128]);
+  assert.deepEqual([seen.size,types,n,groups.length],[66463,336,individually?66463:7383,4128]);
   assert.deepEqual(errors,[]);
   console.log(JSON.stringify({pages,comparisons:n,combined,singles,markers,works,targets,unmarked,duplicateLinks,issueCount,biggest,types,records:seen.size,shared}));
   assert.deepEqual([issueCount,unmarked,duplicateLinks],[0,0,0]);
   if(exporting){
-    const work=new URL('../.work/consolidated/',import.meta.url);
+    const work=new URL('../.work/B030/',import.meta.url);
     mkdirSync(work,{recursive:true});
     writeFileSync(new URL('comparisons.json',work),JSON.stringify({
       reader:createHash('sha256').update(readFileSync(source)).digest('hex'),comparisons,markers,targets,works

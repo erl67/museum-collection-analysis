@@ -85,7 +85,7 @@ function detail(i){
     '</tr></thead><tbody>'+values.map(([name,...cells])=>'<tr'+(name===cat||name==='CM '+cat?' class="here"':'')+'><th scope="row">'+txt(name)+'</th>'+
        cells.map(v=>'<td>'+txt(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
  };
- const tone=v=>/^(Agreement|Specimen matches|Supported|No change|Published referral|Numbered specimen|Keep period|Family supported)$/.test(v)?'green':
+ const tone=v=>/^(Approved change|Agreement|Specimen matches|Supported|No change|Published referral|Numbered specimen|Keep period|Family supported)$/.test(v)?'green':
    /^(Proposed change|Name proposal|Synonym proposal|Restore wording)$/.test(v)?'blue':'gold';
  const section=(title,status,style,body,confidence='',cls='',attrs='')=>body?
    '<section class="finding '+cls+'" '+attrs+'><div class="q"><h3>'+html(title)+'</h3>'+
@@ -94,7 +94,7 @@ function detail(i){
  const add=(earlier,...args)=>(earlier?history:head).push(section(...args));
  const rankBox=changesList=>'<dl class="change-note">'+changesList.map(([rank,[old,after]])=>
     '<div><dt>'+html(rank)+'</dt><dd><span><small>Recorded</small>'+html(old||no)+'</span><i aria-hidden="true">→</i>'+
-    '<span><small>Proposed</small><strong>'+html(after)+'</strong></span></dd></div>').join('')+'</dl>';
+    '<span><small>'+(g.approved?'Approved':'Proposed')+'</small><strong>'+html(after)+'</strong></span></dd></div>').join('')+'</dl>';
  const change=(old,to,text)=>section('Name review','Proposed change','blue',rankBox([['Family',[old,to]]])+text,main.confidence+' confidence');
  const connect=x=>{for(const id of x?.related||[])if(id!==sid)related.add(id)};
  const specimenLink=id=>{
@@ -123,25 +123,47 @@ function detail(i){
      (early&&o.confidence?'<p class="note">Confidence · '+txt(o.confidence)+'</p>':'');
  };
  const groupRefs=refsFor(main);
- const mainMarks=mark(groupRefs,'Name review');
+ const review=g.approvalHeld?D.intermediateQuestions[g.id]:D.priorityReview[g.id];
+ const newMarks=review?mark(review.refs,'Name review'):'';
+ const mainMarks=mark(groupRefs,review?'Earlier name assessment':'Name review');
  const suppressGroup=special||!!family;
  const typeChecked=cases[sid]&&(cases[sid].result==='Agreement'||f?.result==='Supported');
  const stale=typeChecked&&/(?:remain(?:s)? unchecked|not (?:yet )?(?:checked|traced|examined|verified|consulted)|check (?:the )?(?:original|type number|type description)|verify (?:the )?(?:type|number|description|formation))/i.test(main.evidence);
  const mainClaim=one(main.evidence,'',mainMarks);
  if(!suppressGroup){
-   let body=(rankRows.length?rankBox(rankRows):'')+(stale?
+   const held=D.separateCheck[sid];
+   let body=(rankRows.length?rankBox(rankRows):'')+(review?
+     (held?one(held,'next-step','','Specimen exception'):'')+
+     one(review.text,'',newMarks,review.result+' ·')+one(held?'Check the crown against figure 5M, the roots and the original label before changing the species or tooth code.':review.action,'next-step','',g.approved?'Scope and limits':'Recommendation') :stale?
      '<p>'+txt(main.standing)+'. '+txt(main.change)+'.'+mainMarks+'</p>':mainClaim);
-   if(stale)add(true,'Earlier name assessment',main.standing,'grey',mainClaim);
+   const recent=D.recentQuestions[g.id];
+   if(recent&&!held)add(true,'Prior findings',recent.result,'grey',
+      one(recent.text,'',mark(recent.refs,'Prior findings'))+one(recent.action,'next-step','','Earlier recommendation'),'','name-study');
+   const interim=D.intermediateQuestions[g.id];
+   if(interim&&!held)add(true,'Earlier comparison',interim.result,'grey',
+      one(interim.text,'',mark(interim.refs,'Earlier comparison'))+one(interim.action,'next-step','','Earlier recommendation'),'','name-study');
+   const earlier=D.previousQuestions[g.id];
+   if(earlier)add(true,'Previous comparison',earlier.result,'grey',
+      one(earlier.text,'',mark(earlier.refs,'Previous comparison'))+one(earlier.action,'next-step','','Earlier recommendation'),'','name-study');
+   if(stale||review)add(true,'Earlier name assessment',main.standing,'grey',mainClaim,'','name-study');
    const revised=rankRows.some(([key])=>['Genus','Species','Subspecies'].includes(key))&&main.name&&norm(main.name)!==norm(g.name);
-   if(revised&&main.name.includes(' '))body='<p class="proposed-taxon"><b>Proposed name</b> <i>'+txt(main.name)+'</i></p>'+body;
+   if(revised&&main.name.includes(' '))body='<p class="proposed-taxon"><b>'+(held?'Group proposal only':g.approved?'Approved name':'Proposed name')+'</b> <i>'+txt(main.name)+'</i></p>'+body;
    const historyNote=one(g.history,'note','','Name history');
    const extra=guidance(main,!rankRows.length);
-   body+=(g.n>1?'<p class="note">Applies to the identification shared by '+many(g.n,'record')+'.</p>':'')+
+   body+=(g.approved?'<p class="note">The project owner approved this change for this review at the '+txt(rankRows[0][0].toLowerCase())+' level only. The museum record and any qualifiers are unchanged.</p>':'')+
+         (g.subset?'<p class="note">Only the 62 listed Montana specimens are included.</p>':g.n>1&&!held?'<p class="note">Applies to the identification shared by '+many(g.n,'record')+'.</p>':'')+
          fold('Scope and name history',historyNote+extra);
-   add(false,'Name review',status,'',body,main.confidence?main.confidence+' confidence':'','name-study');
+   add(false,'Name review',status,'',body,review?review.title:main.confidence?main.confidence+' confidence':'','name-study');
  }else{
    add(true,scope,g.status,'',mainClaim+one(g.history,'note','','Name history')+guidance(main,false),main.confidence+' confidence','name-study');
  }
+ const specific=D.recordChecks[sid];
+ if(specific)add(false,'Specimen comparison',specific.result,'',one(specific.text,'',mark(specific.refs,'Specimen comparison'))+
+     one(specific.action,'next-step','','Next check'),'','record-study');
+ const earlierCheck=D.previousRecords[sid];
+ if(earlierCheck)add(true,'Earlier specimen comparison',earlierCheck.result,'grey',
+     one(earlierCheck.text,'',mark(earlierCheck.refs,'Earlier specimen comparison'))+
+     one(earlierCheck.action,'next-step','','Earlier recommendation'),'','record-study');
  const noteRefs=(op,label,alternative)=>{
    const o=opinions[op],citations=mark(refsFor(o),label);
    const vs=alternative?main:{name:g.name,family:g.family,ord:g.ord,genus:g.label};

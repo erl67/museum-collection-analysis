@@ -2,7 +2,23 @@
 
 **[Open the mammal specimen review](review/index.html)** · 66,463 catalogue records in 4,128 identification groups. The page works offline as a single file in modern browsers. The **Review guide** explains the findings and how to use the filters. The small globe at the bottom of an expanded record opens the Paleo Atlas. All 66,463 records have a direct card link, including the 18 restored cards. The reader sends the GBIF occurrence ID for every number shared anywhere in the Paleo Atlas. The small literature link appears only for occurrences indexed in the companion review.
 
-**[Current workbook · consolidated review](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B026_Consolidated.xlsx)** · [Workbook checks](validation_consolidated.json)
+**[Current workbook · B030](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B030.xlsx)** · [Dire wolves and ten open proposals](research/B030/README.md) · [SQLite supplement](research/B030/CMVP-B030-evidence.sqlite) · [Workbook checks](validation_B030.json)
+
+**28 December 2026 local time.** The project owner approved the genus change from *Canis dirus* to *Aenocyon dirus* for 37 records. Only the genus changes. [CM 12625](review/index.html?record=12625) is included. Its bone list, collection date and cast history need separate checks. [CM 2505](review/index.html?record=2505) was catalogued as *Canis indianensis* and remains a separate proposal. The 2024 catalogue stays intact.
+
+**Name review** reports the status of the identification. **Approved change** records the project owner’s choice of the indicated rank in this independent review. **Proposed change** awaits a decision. **Needs review** calls for more research and may have no specific change to decide. Evidence strength and museum endorsement cannot be inferred from an approval. Age, type and material findings are independent.
+
+**Name review → Approved change** covers 50 decisions for 2,017 records, with 41 family, seven genus and two species decisions. **Change level → Still proposed** covers 560 proposals affecting 3,665 records including five individual proposals. Under **Finding**, the eight research questions cover 583 records. Twelve approved changes cover 286 specimens and ten open proposals cover 296. [CM 51890](review/index.html?record=51890) remains separate from the 62 Montana specimens. **Dire wolf approval** selects the 37. **Wolf specimen checks** selects ten individual comparisons.
+
+In Excel, enter a catalogue number in **Review guide** B6. Rows 20–33 summarize the eight original questions. Filter **Proposed changes** H to Pending and P to nonblank for the ten priorities. Q and R give the conclusions and next checks. Find the numbered sources and all earlier assessments by comparison in **References** and **Finding details**. **Proposed changes** row 128 reads **Decisions** D2126. Row 90 keeps CM 2505 open. Row 25 covers only the 62 specimens listed in **Decisions** row 5101. These row numbers refer to the original sort.
+
+**[Earlier workbook · B029](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B029.xlsx)** · [Montana decision and eleven open proposals](research/B029/README.md) · [SQLite supplement](research/B029/CMVP-B029-evidence.sqlite) · [Workbook checks](validation_B029.json)
+
+**[Earlier workbook · B028](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B028.xlsx)** · [Ten approvals and twelve open proposals](research/B028/README.md) · [SQLite supplement](research/B028/CMVP-B028-evidence.sqlite) · [Workbook checks](validation_B028.json)
+
+**Earlier decision set** · [B027 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B027.xlsx) · [38 approvals and eight questions](research/B027/README.md) · [Original assessment](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Proposal_Assessment.xlsx) · [Checks](validation_B027.json)
+
+[Previous consolidated workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B026_Consolidated.xlsx) · [Previous checks](validation_consolidated.json)
 
 **B026 · 27 December 2026 UTC** · [Original research workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B026.xlsx) · [Findings and sources](research/B026/README.md) · [SQLite supplement](research/B026/CMVP-B026-evidence.sqlite) · [Original validation](validation_B026.json)
 
@@ -10,18 +26,18 @@
 
 Start with **Review guide**, next to **Specimens**. Enter the catalogue number in **B6** without CM. Use the full entry from **Specimen finder** for a shared number, for example `1159 / 1271968507`. CM 2261 opens the 38-record *Cainotherium commune* comparison under CM 406 + 37. Clear any filters on the destination sheet before following links.
 
-* **Consolidated findings** has one row for each of the 7,374 comparisons on the unfiltered page. The comparison opens **Finding details**. Filter that sheet by comparison and stage for the current evidence or earlier accounts. A holotype match and a family proposal address different questions.
-* **Proposed changes** has one row for each of the 605 group and five individual decisions in the reader’s change-level filter. These cover 5,683 records. The blue columns show which values would change. The example comparison supplies the numbered evidence. Other comparisons linked to the same proposal retain their own evidence. Separate age, type and material recommendations appear under their own subjects in **Finding details**.
-* **References** uses the same numbers as the page, starting at [1] for each comparison. Look up the comparison and the number together. The 20,904 entries include earlier research. They do not represent 20,904 different publications. A blank link is appropriate for a catalogue citation without a URL.
+* **Consolidated findings** has one row for each of the 7,383 comparisons on the unfiltered page. The comparison opens **Finding details**. Filter that sheet by comparison and stage for the current evidence or earlier accounts. A holotype match and a family proposal address different questions.
+* **Proposed changes** has one row for each of the 604 group, one Montana subset and five individual decisions in the reader’s change-level filter. These cover 5,682 records. The blue columns show which values would change. The example comparison supplies the numbered evidence. Other comparisons linked to the same proposal retain their own evidence. Separate age, type and material recommendations appear under their own subjects in **Finding details**.
+* **References** uses the same numbers as the page, starting at [1] for each comparison. Look up the comparison and the number together. The 21,206 entries include earlier research. A publication can appear under more than one comparison. A blank link is appropriate for a catalogue citation without a URL.
 * Keep all decisions in their original cells. Column H of **Proposed changes** reads the existing decision. Column I opens its source. Use D there for the decision and E for notes. The same approach applies to linked evidence in **Finding details**. Approval of a finding leaves other questions independent. Nothing in this workbook writes to the database or to the museum record.
 
 [Teeth and casts](review/index.html#teethcasts) contains seven pending evidence notes. Four address teeth, two trace possible cast originals and one explains the holotype comparison for [CM 12005](review/index.html#CMVP-1271940756). Accession 4985 does not give the original numbers of the casts. On CM 12005 the type description matches the jaw, but the measurements in table 2 need checking. The proposed transfer from Ischyromyidae to Eutypomyidae is a separate decision. No names, type flags, numbers or preparations were changed.
 
-The reader defaults to **Consolidate records**. Its 7,374 comparisons cover all 66,463 specimens. Choose a number inside a comparison for its individual record and links. Turn off consolidation for one row per specimen. Counts in parentheses reflect the other filters, search and time range. They always count specimens. The **Finding** column distinguishes type agreement from the separate **Proposed change** column. The workbook keeps one row per specimen. Its new **Teeth and Casts** tab uses column D for the evidence decision and E for notes. See **Summary** rows 386–401.
+The reader defaults to **Consolidate records**. Its 7,383 comparisons cover all 66,463 specimens. Choose a number inside a comparison for its individual record and links. Turn off consolidation for one row per specimen. Counts in parentheses reflect the other filters, search and time range. They always count specimens. The **Finding** column distinguishes type agreement from the separate **Change level** column. The workbook keeps one row per specimen. Its new **Teeth and Casts** tab uses column D for the evidence decision and E for notes. See **Summary** rows 386–401.
 
 ### Reading the evidence
 
-Open a record or select a catalogue number in a comparison to see the 2024 museum fields together. **Show exact wording** switches the same list to its source text and codes. **Show formatted record** restores readable capitalization and separators. Neither view expands anatomical shorthand or removes locality components. Cast status appears only when the preparation explicitly records it. A blue panel shows only the ranks under consideration. The workbook holds all decisions.
+Open a record or select a catalogue number in a comparison to see the 2024 museum fields together. **Show exact wording** switches the same list to its source text and codes. **Show formatted record** restores readable capitalization and separators. Neither view expands anatomical shorthand or removes locality components. Cast status appears only when the preparation explicitly records it. The change panel compares only the affected ranks and labels each value as approved or proposed. The workbook records each decision in its original worksheet.
 
 Hover over a citation number, focus it with the keyboard or tap it to see the source and relevant passage. Click the number or choose **See reference** to highlight the matching link in the list below. **Back to text** returns to the same sentence. **Source notes** preserves the other page, figure and comparison details for each work. When a finding cites several works together, the numbers apply to that finding as a whole. Earlier comparisons and alternatives remain available under **Research history and scope**.
 
@@ -35,7 +51,7 @@ For example, [CM 12048](review/index.html?record=12048) separates a family propo
 
 **Conflict Review** rows 2–11 hold ten pending decisions. Column D is the decision and E is for notes. F describes its scope. Only rows 2 and 3 contain a new proposal in H. M shows an earlier name when one exists. Use Y to find its opinion ID in **Decisions** column U. The remaining eight decisions here cover evidence only. See **Summary** rows 370–385.
 
-Under **Family review**, the **Name proposal** filter now returns all five specimen-level proposals. Under **Conflict review** it returns the two new teeth. The full Change level filter covers 5,683 records. Earlier group decisions, the 66,463 source rows and all earlier evidence sheets are preserved.
+Under **Family review**, the **Name proposal** filter now returns all five specimen-level proposals. Under **Conflict review** it returns the two new teeth. The full Change level filter now covers 5,682 records after separating CM 51890. Earlier group decisions, the 66,463 source rows and all earlier evidence sheets are preserved.
 
 ### B024 history
 
@@ -61,7 +77,7 @@ Open a record to get a shareable link such as `?record=26`. A duplicate catalogu
 
 The [seven earlier checks](review/index.html#specimenevidence) cover seven specimens in five identification groups. [CM 11748](review/index.html#CMVP-1271940558) could copy AMNH 18253. No source number or transfer entry was found. The two Verdigre jaw discrepancies and the four catalogue-only records remain open. All seven evidence notes are pending. The original names, type flags, ages and earlier decisions are unchanged.
 
-Use **Change level** to filter and sort the proposed changes on the page. **Change Levels** in Excel shows the recorded and proposed values together for all 605 primary group proposals covering 5,678 records. A proposal affecting multiple ranks is listed once per relevant filter. **Specimen Evidence** holds the seven individual notes, with independent decisions in D and comments in E. See Summary rows 315–332. The **Decisions** sheet remains the place for name decisions.
+Use **Change level** to filter and sort the proposed changes on the page. **Change Levels** in Excel retains the original 605 primary group proposals covering 5,678 records. For current scope, consult **Proposed changes**, which separates CM 51890. A proposal affecting multiple ranks is listed once per relevant filter. **Specimen Evidence** holds the seven individual notes, with independent decisions in D and comments in E. See Summary rows 315–332. The **Decisions** sheet remains the place for name decisions.
 
 ### B021 history
 
@@ -185,26 +201,31 @@ The main filters are **Type**, **Name review**, **Change level**, **Material cat
 
 The slider follows the dual handles, bars and drop-down controls of the [birds research page](https://ericlaslo.com/birds/research/literature/). The default scale runs from oldest to youngest in named intervals, with equal spacing rather than elapsed duration. Ordering follows the [International Chronostratigraphic Chart](https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf). The viewer uses the recorded epoch first, then period and era. It keeps 4,512 Quaternary-only and 164 Cenozoic-only records when their entire span fits the selection. The 233 records with no geologic age in the GBIF download and the 10,325 with no collection year are available under **All time** and **Undated** on the respective scales. Choose **Age conflicts** to see the original 95, the two subsets or the other 235 checks. Under **More filters → Record checks**, choose all 330 age checks to search across both sets. The slider still uses GBIF values. The age menu also searches the museum’s original epoch and age wording.
 
-The reader embeds the [shared review layout](../review-style/README.md) at build time. From this directory, run `python scripts/specimen_review.py` with Python 3.11 or newer to rebuild just the standalone page. It reads the research through B026 in read-only mode, embeds the data in [the template](scripts/specimen_review.html) and verifies the decoded records against source values. Use `python scripts/specimen_review.py --verify` to check without writing. The browser test `node scripts/check_specimen_review.mjs` uses Playwright with Chromium or Edge. The single output is [review/index.html](review/index.html). Keep this path for future updates. The historical copy under research/B009 is frozen. The reader needs no companion data files. External links require internet access.
+The reader embeds the [shared review layout](../review-style/README.md) at build time. From this directory, run `python scripts/specimen_review.py` with Python 3.11 or newer to rebuild just the standalone page. It reads the research through B030 in read-only mode, embeds the data in [the template](scripts/specimen_review.html) and verifies the decoded records against source values. Use `python scripts/specimen_review.py --verify` to check without writing. The browser test `node scripts/check_specimen_review.mjs` uses Playwright with Chromium or Edge. The single output is [review/index.html](review/index.html). Keep this path for future updates. The historical copy under research/B009 is frozen. The reader needs no companion data files. External links require internet access.
 
 The builder embeds [record layout](scripts/specimen_details.js), [reference handling](scripts/specimen_citations.js) and [edited summaries](scripts/specimen_summaries.js). Keep the three scripts with the template. When new evidence arrives, revisit the edited summaries for CM 12048, 12005, 3001 and 91674 and the shared Cainotherium commune account. These summaries use the same catalogue, references and history as the other records. Reference numbering starts at one in each expanded comparison. Occurrence and group IDs remain available for exact searches and data integration.
 
-Use the same Python environment for generation and byte-for-byte verification. Run `node scripts/check_consolidation.mjs` to audit all consolidated comparisons and add `--individual` for all 66,463 records separately. The tests compare cited URLs with the saved evidence, check citation destinations and inspect the visible wording. After local website preparation, `node scripts/check_hosted_specimens.mjs` checks both site paths. The offline checks do not test online availability of papers.
+Use the same Python environment for generation and byte-for-byte verification. Run `node scripts/check_consolidation.mjs` to audit all consolidated comparisons and add `--individual` for all 66,463 records separately. The tests compare cited URLs with the saved evidence, check citation destinations and inspect the visible wording. After local website preparation, `node scripts/check_hosted_specimens.mjs` checks both site paths. Use `python -B scripts/check_mammal_links.py --report` to verify all Atlas destinations and refresh the [current reader checksums](review_links_validation.json). The offline checks do not test online availability of papers.
 
 ### Reproduce the consolidated workbook
 
-Use the original validated B026 book and the completed reader. The browser export captures citation numbering after the page has combined sources. `prepare` checks the release hash and matches the decisions by ID. The workbook builder uses the original worksheet definitions with six additional views. The standard assembly step preserves the verified Specimens block. Keep the working files under `.work/consolidated/` private.
+Keep the validated B026 base workbook, B027, B028 and B029 decision workbooks, all sealed research inputs and the completed reader together. The browser export captures citation numbering after the page has combined sources. `prepare` checks the release hash and matches the decisions by ID. The workbook builder uses the original worksheet definitions with six additional views. The standard assembly step preserves the verified Specimens block. Keep the working files under `.work/B030/` private. The assessment and earlier releases retain their own decision states. The B030 script enforces the approved identifiers, counts and database hashes. It reads existing decisions on a repeat run.
 
 ```powershell
+python -B scripts/research_b030.py
+python -B scripts/specimen_review.py
+node scripts/check_specimen_review.mjs
+node scripts/check_consolidation.mjs --individual
 node scripts/check_consolidation.mjs --workbook
-python -B scripts/consolidated.py prepare
-node --expose-gc --max-old-space-size=11520 scripts/workbook.mjs consolidated
-node --max-old-space-size=8192 scripts/review_sheets.mjs --check-views
-python -B scripts/consolidated.py assemble
-& 'C:\Program Files\LibreOffice\program\python.exe' -B scripts/check_office.py --consolidated
+python -B scripts/consolidated.py --b030 prepare
+python -B scripts/check_b030.py
+node --expose-gc --max-old-space-size=11520 scripts/workbook.mjs b030
+node --max-old-space-size=8192 scripts/review_sheets.mjs --check-views --b030
+python -B scripts/consolidated.py --b030 assemble
+& 'C:\Program Files\LibreOffice\program\python.exe' -B scripts/check_office.py --b030
 ```
 
-For a first installation use `python -B scripts/consolidated.py install` after the checks. Use `python -B scripts/consolidated.py verify` for the unchanged release. Keep a separate copy of later decisions before any future research update. Installation refuses to overwrite a different workbook. A newer standalone build requires a new comparison export and its own checks.
+For a first installation use `python -B scripts/consolidated.py --b030 install` after the checks. Use `python -B scripts/consolidated.py --b030 verify` for the unchanged release. Keep a separate copy of later decisions before any future research update. Installation refuses to overwrite a different workbook. A newer standalone build requires a new comparison export and its own checks.
 
 The B009 ZIP retains the historical holotype-only report. Its validation checks the archived report separately. Rebuilding the standalone viewer leaves the original HTML, ZIP, workbooks and databases untouched.
 
@@ -222,7 +243,7 @@ Open **Decisions**. The first 2,629 entries follow the research team's priority 
 | No change | 1,499 | 37,077 |
 | Total | 4,128 | 66,463 |
 
-Filter column C for **Proposed change**. Record the decision in D and notes in E. Check the scope in F, the original qualifier in I and the scope and evidence in S–T. P and W list the catalogue numbers and specimen IDs for restricted opinions. U holds the opinion ID and V the group ID. X lists competing opinion IDs. A blank proposed name can reflect uncertainty. Group counts in N–O repeat for related opinions. Sum only rows with Group in F.
+Column C keeps the initial research assessment. Filter **Proposed change** there and **Pending** in D for the remaining 567 group proposals. Record the decision in D and notes in E. Check the scope in F, the original qualifier in I and the scope and evidence in S–T. P and W list the catalogue numbers and specimen IDs for restricted opinions. U holds the opinion ID and V the group ID. X lists competing opinion IDs. A blank proposed name can reflect uncertainty. Group counts in N–O repeat for related opinions. Sum only rows with Group in F.
 
 **Pending** is the initial state for each opinion, including assessments of no change. Approved, Declined and Deferred apply to that opinion alone. Summary rows 55–61 recalculate as you edit. Excel does not write to SQLite automatically. Retain the edited workbook and use the opinion ID and identification ID to reconcile explicit decisions in this thread. Neither a research status nor a decision edits a museum record.
 
@@ -268,7 +289,15 @@ All 65,921 GBIF Mammalia records are accounted for, with 65,860 included and 61 
 | File | Contents |
 | --- | --- |
 | [Standalone review](review/index.html) | All mammal specimens, catalogue evidence, filters and links to the publications. |
-| [B014 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B014.xlsx) | Current workbook with 28 source checks and all previous worksheets. |
+| [B030 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B030.xlsx) | Current decisions and consolidated evidence for all specimens. |
+| [B030 sources and decisions](research/B030/README.md) | Exact dire wolf membership, CM 12625 and ten open proposals. |
+| [B029 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B029.xlsx) | Earlier snapshot through the Montana decision. |
+| [B029 sources and decisions](research/B029/README.md) | Exact membership of the Montana approval and eleven open proposals. |
+| [B028 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B028.xlsx) | Forty-eight prior approvals and earlier findings. |
+| [B028 sources and decisions](research/B028/README.md) | Ten further approvals and twelve rechecked proposals, with the publisher edition history. |
+| [B027 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B027.xlsx) | First 38 decisions, eight priority questions, links to the evidence and all earlier research tabs. |
+| [B027 sources and decisions](research/B027/README.md) | Scope and evidence for the 38 approvals and the 22 priority proposals. |
+| [B014 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B014.xlsx) | Historical workbook with 28 source checks and all previous worksheets. |
 | [B013 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B013.xlsx) | The 41 earlier evidence assessments with independent decisions. |
 | [B012 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B012.xlsx) | The 64 literature assessments and all earlier worksheets. |
 | [B011 workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B011.xlsx) | The 102 follow-ups, separate decisions and all earlier comparisons. |
@@ -332,7 +361,7 @@ The [B008 migration](scripts/b008.sql) adds the views below. The imported `opini
 | `proposal_review` | All 5,099 opinions, including 723 alternatives and 248 specimen-specific opinions. |
 | `specimen_exceptions` | Only the 681 explicit links between restricted opinions and 670 distinct specimens. |
 
-The seven normalized tables retain all 738 conflict pairs, 1,256 publications and resources, 1,711 historical name entries and their links. Use `individual_checks`, `independent_checks` and `type_checks` for recorded comparisons. The last distinguishes 336 flagged holotypes, 32 unflagged candidates and eight cast annotations. The research team's additional working notes remain in the original ZIP. The import manifest and checksums are in `research_imports`.
+The active review records 49 authorized group decisions and one restricted decision in `curator_decisions`. Use `current_name_review` for the effective name decision by specimen and the [B030 checks](scripts/check_b030.py) to reconcile the 37 dire wolves, 62 individual Montana links and unchanged earlier data. The group opinion alone cannot identify the approved subset. The seven normalized tables retain all 738 conflict pairs, 1,256 publications and resources, 1,711 historical name entries and their links. Use `individual_checks`, `independent_checks` and `type_checks` for recorded comparisons. The last distinguishes 336 flagged holotypes, 32 unflagged candidates and eight cast annotations. The research team's additional working notes remain in the original ZIP. The import manifest and checksums are in `research_imports`.
 
 ## Reproduce and validate B008
 
@@ -349,7 +378,7 @@ These steps create a staged copy in `.work/B008/`. The script `python scripts/ve
 
 ## Reproduce Phase 1 separately
 
-Run in a fresh copy of this folder with the original CSV and an archived copy of the 84,284-card Paleo Atlas used at extraction. The historical checks expect that snapshot. Use the [current workflow](research/B024/README.md) to rebuild the reader with restored cards. Python 3.11 or newer uses only its standard library for the data build. Workbook generation needs Node with `@oai/artifact-tool` available under `node_modules`. This build used the bundled Codex runtime 26.1218.11356. The optional Atlas browser test uses Playwright and Edge on Windows. The optional independent reader test uses LibreOffice's bundled Python.
+Run in a fresh copy of this folder with the original CSV and an archived copy of the 84,284-card Paleo Atlas used at extraction. The historical checks expect that snapshot. Use the [current workflow](#reproduce-the-consolidated-workbook) to rebuild the reader with restored cards. Python 3.11 or newer uses only its standard library for the data build. Workbook generation needs Node with `@oai/artifact-tool` available under `node_modules`. This build used the bundled Codex runtime 26.1218.11356. The optional Atlas browser test uses Playwright and Edge on Windows. The optional independent reader test uses LibreOffice's bundled Python.
 
 On a Windows machine with the bundled runtime, set up the Node dependency folder once if it is missing. The junction points to the runtime's packages. Keep the runtime itself outside the project and archives.
 

@@ -21,8 +21,15 @@ def save():
     assert (PRIVATE/'selection.txt').read_text('utf8').splitlines().count(NAME)==1
     folder=PRIVATE/'checkpoints'/VERSION
     folder.mkdir(parents=True,exist_ok=False)
-    for filename in ['works.py','decisions.py','register.py','a1.py','tighe.py','type_evidence.py','queries.json','expected.json','selection.txt','baseline.json','access.jsonl']:
+    for name in ('README.md','CHECKPOINT.md'):
+        shutil.copyfile(HOME/name,folder/name)
+    core=['works.py','decisions.py','register.py','a1.py','tighe.py','type_evidence.py','collect.py','extract.py',
+          'expected.json','selection.txt','baseline.json','access.jsonl']
+    for filename in core+[p.name for pattern in ('queries*.json','*03.py','refs03-*.json','*04.py','refs04-*.json','*05.py','refs05-*.json','*05.tsv','*06.py','refs06-*.json','*06.tsv') for p in sorted(PRIVATE.glob(pattern))]:
         shutil.copyfile(PRIVATE/filename,folder/filename)
+    # Hash the private reference material in place. No second copy of source documents.
+    inventory={p.name:sha(p) for p in sorted((PRIVATE/'sources').iterdir()) if p.is_file()}
+    (folder/'sources.json').write_text(json.dumps(inventory,indent=2),encoding='utf8')
     shutil.copytree(HOME/'scripts',folder/'scripts',ignore=shutil.ignore_patterns('__pycache__'))
     components=folder/'review-style'
     components.mkdir()
@@ -34,6 +41,7 @@ def save():
     shutil.copyfile(ICON,components/'snake.svg')
     shutil.copyfile(SOURCE,folder/'portable.html')
     shutil.copyfile(TARGET,folder/'hosted.html')
+    shutil.copyfile(DIST/MAP,folder/MAP)
     # Immutable snapshot tables are shared. Save every mutable row for this edition.
     with gzip.open(folder/'audit.jsonl.gz','wt',encoding='utf8') as out:
         for t, in c.execute("select name from sqlite_master where type='table' and name not in ('snapshot','headers','occurrence','verbatim','records','atlas') order by name"):

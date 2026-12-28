@@ -12,7 +12,7 @@ The [review layout](review-style/README.md) is embedded by the review builders.
 Webpage needs no shared stylesheet or data files for these readers. Keep bird
 literature at `/research/literature/` and Paleo literature at `/research/vp/literature/`.
 Both now cover 2005–2026. The passenger pigeon belongs to bird literature,
-the ammonite to Paleo, the dodo to AviList and the mammoth to mammal taxonomy.
+the Triceratops to Paleo, the dodo to AviList and the mammoth to mammal taxonomy.
 The homepage Research heading links to `./research/`. Keep one primary link per
 review on the homepage. Show the AviList Eggs, Fluids and Types shortcuts only
 on the Research directory page. The bird taxonomy reader lives at
@@ -42,7 +42,7 @@ chat. Use the historical examples below only for the versions they describe.
 
 | Source under the analysis checkout | Website destination | Source bytes at reference release |
 | --- | --- | ---: |
-| [AviList Taxonomy Review/review/index.html](AviList%20Taxonomy%20Review/review/index.html) | `dist/research/avilist/index.html` | 8,221,006 |
+| [AviList Taxonomy Review/review/index.html](AviList%20Taxonomy%20Review/review/index.html) | `dist/research/avilist/index.html` | 8,227,088 |
 | [mammal-taxonomy-review/review/index.html](mammal-taxonomy-review/review/index.html) | `dist/research/vp/mammals/index.html` | 4,441,376 (B018 baseline) |
 
 Use the current validation for your own page. The mammal B018 example is a
@@ -79,5 +79,5 @@ preparation of your own page.
 
 Use these to identify this snapshot. Recheck current source bytes for later updates.
 
-- Birds `7a8f7058fd8e589aadb03b9ea34eb5061643e62e6a1fb8e2668637dd478c23f6`
+- Birds `c413cf6bf56d33c196d41f3a488cef79d7e670e1c67c70ffb818429462fdb431`
 - Mammals B018 `a7487501531b31d47841ec9c3957d8efd78dcafc3591a357af4796030c720dc8`

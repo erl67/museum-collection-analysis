@@ -82,7 +82,7 @@ Invent a distinct subject for each new project. Use the correspondence
 style reference. Draw a 32 × 32 SVG with a rounded rust tile (`#873b23`),
 warm ivory (`#fff0d6`) linework and a recognizable, simple silhouette.
 Keep the mammoth for mammal taxonomy and the selected dodo for AviList.
-The literature reviews use a passenger pigeon for birds and an ammonite for Paleo.
+The literature reviews use a passenger pigeon for birds and a Triceratops for Paleo.
 The AviList importer's legacy `flamingo.svg` filename currently contains the
 dodo. Check the artwork before assigning or replacing an icon. Reuse the
 project's icon for the standalone favicon, page header where present, hosted

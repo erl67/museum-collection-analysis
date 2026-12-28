@@ -5,8 +5,9 @@ STYLE=HOME.parent/'review-style'
 sys.path.insert(0,str(STYLE))
 from review_layout import literature
 from review_matches import component
-VERSION='0.2'
-DATE='27 December 2026'
+from people import people_index
+VERSION='0.6.1'
+DATE='28 December 2026'
 SOURCE=HOME/'deliverables/Carnegie_Herps_Audit_2005-2026.html'
 SITE=ATLAS.parent/'ericlaslo-website'
 ICON=SITE/'dist/assets/snake.svg'
@@ -24,8 +25,8 @@ def build_data(c):
     for p in papers:
         p['evidence']=get("select public from evidence where work=? order by grade!='Confirmed',length(printed),printed",p['id'])
     queue=get('select public from leads order by year desc,id')
-    staff=sorted({r['name'] for p in papers for r in p['roles'] if r['cm']})
-    people=get('select public from appointments order by name,period')
+    appointments=get('select public from appointments order by name,period')
+    staff,names,people=people_index(papers,appointments,PRIVATE/'sources')
     # Re-read only chunks referenced by the current manifest. Never use formerGroups or glob stale chunks.
     routes={}
     for g,cat,layer,mapped in atlas():
@@ -52,15 +53,34 @@ def build_data(c):
         annual.append(dict(year=y,works=w,records=r,links=l,gbif_leads=q,combined=w+q-both))
     totals=[*c.execute('select count(distinct g),count(*) from confirmed').fetchone(),len(papers),len(queue)]
     aliases=dict(c.execute('select g,value from public_aliases order by g'))
-    return dict(papers=papers,queue=queue,staff=staff,people=people,annual=annual,ix=ix,detail=detail,outside={},notes={},aliases=aliases,totals=totals)
+    return dict(papers=papers,queue=queue,staff=staff,names=names,people=people,annual=annual,ix=ix,detail=detail,outside={},notes={},aliases=aliases,totals=totals)
 def findings(d):
     cases=[
-    ('A missing type flag','A paratype under another name','68241','A 2008 description names this salamander as a paratype of Oedipina quadra. The catalogue gives Oedipina cyclocauda and leaves the type field blank.','29 28'),
+    ('A shed skin','How long was the snake?','157696','The shed skin measured two metres. By comparing a seam between its head scales with those of preserved snakes, researchers estimated that the living Montpellier snake was 1.28 to 1.79 metres long.','06'),
+    ('A missing number','The fifteenth salamander','72360','The workbook lists 14 salamanders. A later archive adds CM 72360. Only with all 15 animals do the measurements reproduce the four published averages that can be checked directly.','18 95'),
+    ('Skull anatomy','Inside an alligator lizard’s skull','49012','A CT scan revealed the bones of the specimen that defines the species. Two teams used this same lizard to compare skulls and trace evolutionary relationships.','11 12'),
+    ('A number in dispute','An extra seven','127720','The workbook lists 1277720. Both the loan tracker and the individual measurements give 127720. The later Carnegie entry also agrees with the authors on the species.','18 95'),
+    ('A loan used twice','Five animals, one record','52753','The first study measured five animals in one Carnegie lot. Three of them entered a later calculation of surface area relative to volume. Each study counts once for the lot.','18 95'),
+    ('A historical name','Five salamanders from one volcano','135732','All five Carnegie numbers in the appendix trace to a 1959 series from Volcán San Martín. The study uses the older species name. The catalogue uses the name once given to the local subspecies.','02'),
+    ('A 2009 supplement','Four numbers, two museums','45224','The appendix lists four numbers after CM for Bolitoglossa yucatana. Carnegie holds a matching salamander under the first. The other three match salamanders at the Field Museum and reptiles at Carnegie. Only the first counts here.','51'),
+    ('A paratype citation','One salamander, two places','14136','The 1938 description and the Smithsonian catalogue both list this number. Carnegie names the same original type series under a later species name. The collecting places disagree. The later citation adds no new use.','28'),
+    ('A lizard paratype','Which digit changed?','53198','The authors described the scales of CM 53198 and 53199 together. A later type catalogue starts the pair with 63198, a frog. The original description confirms the lizard’s use. The later reading remains open.','32'),
+    ('A lettered paratype','Where did 5985b go?','5985','The 1938 description lists two salamanders as 5985a and b. Berkeley’s record for MVZ 31842 gives the former number 5985b. That accounts for one animal. The label on the remaining animal still needs checking.','28'),
+    ('A field number','One lizard, two sequences','147859','A paper and a dissertation give the field number REE 150 for two sequences. The original voucher list ties both to this lizard. A later study lists the animal by its Carnegie number.','91 92 93'),
+    ('Diagnostic data','A cobra outside the type series','92607','Steve Rogers supplied diagnostic data for a Nigerian cobra. The authors list it after the paratypes of Naja senegalensis. The catalogue still calls it Naja haje haje.','88'),
+    ('A paratype lot','Four frogs, two sets of letters','53884','The description labels the four frogs a–d. A later paper lists a, b, e and g. Both refer to the same lot. The records of three exchanges help explain the different labels, but the identity of frog C remains uncertain.','01 94'),
+    ('A type without a number','Which snake had 152 ventrals?','R117','A 2010 paper gives counts for the holotype of Atractus taeniatus without its museum number. Griffin’s original description and the catalogue agree on 152 ventral and 24 subcaudal scales.','82'),
+    ('An exchange','Two numbers for one whiptail','S7268','A 2009 appendix includes this lizard in both the Carnegie and Smithsonian lists. A 1945 exchange connects S7268 to USNM 121191. The two entries count as one use.','87'),
+    ('A paratype traced','Where did CM 14276 go?','14276','The Smithsonian catalogue traced this salamander to a gift in 1938. Florida’s catalogue lists UF Herp 167776 and gives CM 14276 as its former number. The date and collector agree.','28'),
+    ('A photographic comparison','Two lizards in one photograph','65052','A 2009 description compares this lizard with CM 55381. The caption credits S. Rogers and T. Beauvais. The museum entry for CM 65052 cites the paper in turn.','49'),
+    ('Repeat use','One rattlesnake, two questions','71989','A study of body form lists this timber rattlesnake among the animals examined. Eleven years later it supplied a point of comparison for a new observation.','34 58'),
+    ('An omitted letter','Skink or salamander?','S6565','The skink description prints 6565. Netting collected both animals, but only the skink with the S prefix matches the date and place in the paratype list.','37'),
+    ('A turtle holotype','What did the authors photograph?','62162','The 2010 description illustrates the new species and lists the same turtle in its morphological comparison. A later review cites that photograph. Only the first paper counts as a use.','36 39'),
+    ('A lettered lot','The two lizards called c and d','53045','The appendix distinguishes two lizards within a lot of eight. The museum remarks preserve both letters and cite the authors and year. The pair counts as one catalogue record.','32'),
+    ('A missing type flag','A paratype under another name','68241','Two measurement lists call this salamander Oedipina cyclocauda. A 2008 description designates it a paratype of Oedipina quadra. The Smithsonian catalogue repeats that designation. The Carnegie type field is blank.','02 29 51 28'),
     ('A changing lot','Where did two animals go?','26263','The type series listed 29 salamanders in this lot. A later catalogue reports 27. Carnegie’s record documents an exchange of two animals.','28'),
     ('A first record','A date in a species count','69071','A snake collected in 1972 supplied the earliest record for its species in a checklist. The researchers used first-record years to chart how the list grew.','27'),
-    ('Skull anatomy','One holotype, two studies','49012','A CT scan reveals the bones of an alligator lizard. Two teams used the same type in studies of skull variation and evolutionary relationships.','11 12'),
-    ('A distribution record','What does CMNH mean here?','59651','A Mexican checklist spells out the museum’s name in a supplement. The collection date and collector connect the lizard to a record under a different name.','23'),
-    ('A shed skin','How long was the snake?','157696','A donated skin helped researchers estimate a Montpellier snake’s length. Their list of museum specimens appears on the page where the next article begins.','06'),
+    ('A distribution record','One lizard, three names','59651','The checklist and two Carnegie exports give three different names. The museum key, collector, date and locality tie the checklist to a single record. The species identification still needs review.','23'),
     ('Sequences','Two accessions, one paratype','156870','The description of a palm-pitviper links two sequences to one type. Both GenBank entries carry the same voucher number.','03'),
     ('Anatomical comparisons','An anaconda returns','145331','A regression used measurements from this snake in 2018. Seven years later a different paper cited the shape of its vertebrae.','08 15'),
     ('Historical collections','Sixty records from one collector','150796','A supplementary table credits Ellen J. Censky for six groups of amphibians. The museum gives only the month for six dates in the table.','22')]
@@ -70,13 +90,18 @@ def findings(d):
         works=[by['R'+i] for i in ids.split()]
         g=next(e['record'] for e in works[0]['evidence'] if e['cat']==cat)
         assert all(any(e['record']==g and e['status']=='Confirmed' for e in p['evidence']) for p in works)
-        dates='–'.join(dict.fromkeys(str(p['year']) for p in works))
+        dates=', '.join(sorted({str(p['year']) for p in works}))
         links=[]
         for p in works:
             hint=html.escape(f'{p["id"]} · {p["year"]} · {p["title"]}',quote=True)
             links.append(f'<a data-do="p:{p["id"]}" href="?study={p["id"]}" title="{hint}" aria-label="{hint}">{p["id"]} ↗</a>')
         panels.append(f'<article><div class="over">{label} &nbsp; / &nbsp; {dates}</div><h3>{title}</h3><p>{text}</p><div class="detail"><span data-catalogue="{g}">CM {cat}</span>{"".join(links)}</div></article>')
-    return '<section id="examples" class="highlights">'+'\n'.join(panels)+'</section>'
+    def grid(items):
+        return '<section class="highlights">'+'\n'.join(items)+'</section>'
+    featured,more=panels[:3],panels[3:]
+    extra=(f'<details class="guide" id="moreExamples"><summary>Explore {len(more)} more examples from the collections</summary>'
+           +grid(more)+'</details>') if more else ''
+    return '<div id="examples">'+grid(featured)+extra+'</div>'
 def build():
     c=database()
     d=build_data(c)
@@ -92,9 +117,7 @@ def build():
     shell+=''.join(f'<div><strong id="{k}">{v:,}</strong><span>{label}</span></div>' for k,v,label in zip(('mb','me','ma','mq'),d['totals'],('Confirmed records','Confirmed links','Reviewed works','GBIF research leads')) )+'</section>'
     static=''.join(f'<p><a href="?study={p["id"]}">{p["id"]}</a> · {p["year"]} · {html.escape(p["title"])}</p>' for p in d['papers'])
     shell+=inp('shell.html').replace('%LIST%',static).replace('%HIGHLIGHTS%',findings(d)).replace('%GUIDE%',inp('guide.html'))
-    shell+=f'''<footer>Working edition {VERSION} · {DATE} · Research in progress<br>
-Marques M (2026). <a href="https://doi.org/10.15468/lxe6h4">CM Herps Collection</a>. Carnegie Museums. CC0 1.0.
-<a href="https://doi.org/10.15468/dl.rdcpx2">GBIF occurrence download, 7 December 2026</a>.</footer>'''
+    shell+=f'<footer>Edition {VERSION} · {DATE}</footer>'
     page=literature(shell+MARK+jd(d)+'</script>\n<script>\n'+inp('app.js')+'\n</script></body></html>',PROJECT)
     validate(page,c)
     tmp=PRIVATE/'portable.tmp'
@@ -104,7 +127,16 @@ Marques M (2026). <a href="https://doi.org/10.15468/lxe6h4">CM Herps Collection<
 def validate(page,c):
     payload=page.split(MARK)[1].split('</script>',1)[0]
     data=json.loads(payload)
+    head=page.split(MARK)[0]
+    assert f'<div class="citationBar">Edition {VERSION} · {DATE}</div>' in head
+    assert not re.search(r'(?i)\b(?:work|research) in progress\b',head)
+    guide=head.split('id="methodsGuide"',1)[1].split('</details>',1)[0]
+    assert all(f'https://doi.org/10.15468/{code}' in guide for code in ['lxe6h4','dl.rdcpx2'])
     assert component(PROJECT,data) in page
+    assert 'Valerie Warhol' not in page
+    assert len(data['people'])==len({r['name'] for r in data['people']})
+    assert set(data['staff'])<={r['name'] for r in data['people']}<=set(data['names'])
+    assert set(data['staff'])=={r['name'] for p in data['papers'] for r in p['roles'] if r['cm'] and not r.get('uncertain')}
     assert not re.search(r'(?i)/ornis/|vertpaleo|research/vp/|atlas/paleo|paleontology-|research/avilist/|decimalLatitude|decimalLongitude|verbatimLocality|[A-Z]:\\\\Users\\\\|\\Users\\x5769',page.split(MARK)[0]+page.split(MARK)[1].split('</script>',1)[1])
     assert not re.search(r'(?i)"(?:locality|verbatimLocality|decimalLatitude|decimalLongitude|collector|remarks|fieldNumber|coordinates|recordedBy)"\s*:',payload)
     assert len(data['ix'])==170040 and len(data['annual'])==22 and len(set(p['id'] for p in data['papers']))==len(data['papers'])

@@ -32,6 +32,10 @@ opens the reader's own methods text from **Review guide**. The register stays
 inside the existing `script#data` element. Update the date range in the header
 together with the register, chart and directory labels when coverage changes.
 
+The Paleo builder embeds [triceratops.svg](triceratops.svg) in the favicon and
+header. Include the SVG in build archives. The website check compares the
+same artwork on the homepage, Research directory and vertebrate paleontology overview.
+
 ## Linking to a specimen
 
 Append `?record=` and the catalogue number to the reader path on either
