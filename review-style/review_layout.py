@@ -12,6 +12,12 @@ PAGES = {
         "Birds", "Bird specimen review",
         'ORNIS and <a href="https://www.avilist.org/checklist/v2026/">AviList v2026</a>'
         ' · <button id="openIndex" aria-haspopup="dialog" aria-controls="library" disabled>Source index</button>'),
+    "herps_taxonomy": (
+        "Herpetology", "Amphibian and reptile specimen review",
+        "Catalogue identifications, type specimens and proposed name changes"),
+    "herps_literature": (
+        "Herpetology", "Amphibian and reptile specimens in published research",
+        "2005–2026 · Specimen evidence from the herpetology collection"),
     "mammals": (
         "Vertebrate Paleontology", "Mammal specimen review",
         "Fossil mammal identifications, type specimens and geologic ages"),
@@ -28,6 +34,13 @@ def read(name):
     return (HERE / name).read_text(encoding="utf-8").strip()
 
 
+def link_script(project, name):
+    if project.startswith("herps_"):
+        import herps
+        return herps.script(name, read(name))
+    return read(name)
+
+
 def styles(family, extra=""):
     return "\n".join([read("base.css"), read(family + ".css"), extra.strip()]).strip()
 
@@ -37,7 +50,7 @@ def mast(project, icon, summary):
     return Template(read("header.html")).substitute(
         collection=collection, title=title, subtitle=subtitle, icon=icon, summary=summary,
         icon_class=" dodo" if project == "avilist" else "",
-        dialog="info" if project in ("birds", "paleo") else "guide")
+        dialog="info" if project in ("birds", "paleo", "herps_literature") else "guide")
 
 
 def favicon(page):
@@ -51,7 +64,7 @@ def taxonomy(template, project):
     """Keep the page's own working tab bar, including its original control IDs."""
     start, rest = template.split("%HEADER%")
     tabs, end = rest.split("%ENDHEADER%")
-    routes = ('<script id="specimen-links">\n' + embedded(project) + "\n" + read("specimen-links.js")
+    routes = ('<script id="specimen-links">\n' + embedded(project) + "\n" + link_script(project, "specimen-links.js")
               + "\n" + read("taxonomy-links.js") + "\n</script>")
     return (start.replace("%STYLE%", styles("taxonomy", read(project + ".css")))
             + mast(project, favicon(start), tabs.strip())
@@ -72,7 +85,7 @@ document.getElementById('guide-open').addEventListener('click', () => {
 
 def literature(html, project):
     """Unify the two audit shells without rewriting any register or study links."""
-    if project not in ("birds", "paleo"):
+    if project not in ("birds", "paleo", "herps_literature"):
         raise ValueError(project)
     # Manipulate only the shell. In particular never search/replace in the JSON.
     marker = '<script type="application/json" id="data">'
@@ -95,7 +108,7 @@ def literature(html, project):
               .replace("GBIF-linked studies", "GBIF research leads"))
     heading = mast(project, favicon(before), totals)
     body = body[:metrics.start()] + body[metrics.end():]
-    if project == "paleo":
+    if project in ("paleo", "herps_literature"):
         body = body.replace("<footer>", '<div class="citationBar">').replace("</footer>", "</div>")
     else:
         body = re.sub(r'<footer id="about">.*?</footer>', '', body, flags=re.S)
@@ -105,5 +118,5 @@ def literature(html, project):
     return (layout + lead + heading + body.rstrip() + "\n" + read("footer.html")
             + "\n" + marker + data + "</script>"
             + script.replace("function modal(k,v){", "\n" + embedded(project, json.loads(data)) + "\n"
-                             + read("specimen-links.js") + "\n"
-                             + read("literature-links.js") + "\n" + GUIDE + "function modal(k,v){", 1))
+                             + link_script(project, "specimen-links.js") + "\n"
+                             + link_script(project, "literature-links.js") + "\n" + GUIDE + "function modal(k,v){", 1))

@@ -7,6 +7,8 @@ const { pathToFileURL } = require('node:url');
 const repo = path.resolve(__dirname,'..');
 const dist = path.resolve(repo,'../ericlaslo-website/dist');
 const projects = {
+  herps_taxonomy:['research/herps/taxonomy/', 'herps-taxonomy-review/review/index.html','157606'],
+  herps_literature:['research/herps/literature/', 'Carnegie-Herps-Audit/deliverables/Carnegie_Herps_Audit_2005-2026.html','157606'],
   mammals:['research/vp/mammals/', 'mammal-taxonomy-review/review/index.html','37'],
   avilist:['research/avilist/', 'AviList Taxonomy Review/review/index.html','S11606'],
   birds:['research/literature/', 'Carnegie-Birds-Audit/deliverables/Carnegie_Birds_Audit_2005-2026.html','S11606'],
@@ -14,6 +16,8 @@ const projects = {
 };
 const bases = {file:null,root:'https://cmbirds.org/',parent:'https://ericlaslo.com/birds/'};
 async function check(browser, project, base) {
+  if(project==='herps_taxonomy') return require('../herps-taxonomy-review/scripts/test.cjs').check(browser,base);
+  if(project==='herps_literature') return require('../Carnegie-Herps-Audit/scripts/check.cjs').check(browser,base);
   const [route, source, cat]=projects[project];
   const tax=project==='mammals'||project==='avilist';
   const vp=project==='paleo'||project==='mammals';

@@ -1,0 +1,31 @@
+<main>
+<section class="years onlyjs" aria-label="Filter by publication year">
+<div class="yearhead"><strong>Publication years</strong><span class="bounds"><select id="ys" aria-label="First publication year"><option>2005</option><option>2006</option><option>2007</option><option>2008</option><option>2009</option><option>2010</option><option>2011</option><option>2012</option><option>2013</option><option>2014</option><option>2015</option><option>2016</option><option>2017</option><option>2018</option><option>2019</option><option>2020</option><option>2021</option><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option>2026</option></select> <span aria-hidden="true">–</span> <select id="ye" aria-label="Last publication year"><option>2005</option><option>2006</option><option>2007</option><option>2008</option><option>2009</option><option>2010</option><option>2011</option><option>2012</option><option>2013</option><option>2014</option><option>2015</option><option>2016</option><option>2017</option><option>2018</option><option>2019</option><option>2020</option><option>2021</option><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option>2026</option></select></span></div>
+<div class="axis" title="Number of works by publication year. Select a bar to isolate a year."><div id="hist" role="group" aria-label="Works by year"></div><div class="rail" id="rail"><div class="track"><div id="activeRange"></div></div><input type="range" id="lower" min="2005" max="2026" value="2005" step="1" aria-label="Start publication year">
+<input type="range" id="upper" min="2005" max="2026" value="2026" step="1" aria-label="End publication year"></div><div class="ticks" aria-hidden="true"><span>2005</span><span>2010</span><span>2015</span><span>2020</span><span>2026</span></div></div><div class="quick"><button data-do="yr:2005-2009">2005–2009</button><button data-do="yr:2010-2016">2010–2016</button><button data-do="yr:2017-2026">2017–2026</button><button id="all" data-do="yr:2005-2026">All years</button></div>
+</section>
+<div class="onlyjs statusline"><label for="series">Annual bars &nbsp;</label><select id="series"><option value="works">Reviewed works</option><option value="combined">Reviewed works and GBIF leads</option></select> <span id="seriesHint" style="display:inline-block;margin:4px 0 0 4px">Leads show possible data use. Select a year to explore it.</span></div><p class="statusline onlyjs" id="ylive" aria-live="polite"></p>
+<section id="creditPanel" class="onlyjs" aria-labelledby="creditHead">
+<div class="creditHeading"><div><h2 id="creditHead">Attribution</h2> <span id="gradeTotal"></span></div>
+<div class="creditToggle" role="group" aria-label="Works included in attribution totals"><button id="creditExact" data-do="scope:exact" aria-pressed="true">Articles with specimens</button><button id="creditAll" data-do="scope:all" aria-pressed="false">All graded works</button></div></div>
+<div id="gradeBar" role="group" aria-label="Filter studies by attribution"></div>
+<div id="gradeKey"></div>
+<div class="creditBottom"><span id="gradeCaption" aria-live="polite"></span><button class="plain" id="creditClear" data-do="credit:clear" hidden>Clear attribution ×</button></div>
+</section>
+%HIGHLIGHTS%
+<details class="guide onlyjs" id="pairsGuide"><summary id="pairsLabel"></summary><div class="twice" id="repeat"></div></details>
+%GUIDE%
+<details class="guide onlyjs" id="personGuide"><summary id="personLabel">People and roles</summary><p>Dates reflect the cited evidence. A single appearance does not establish continuous employment. The register filters below cover contributions to individual works.</p><div id="roster" class="grid"></div></details>
+<div id="interactive" class="onlyjs">
+<nav aria-label="Register views" id="tabs"></nav><div id="intro" class="intro"></div>
+<div class="options">
+<input id="term" type="search" aria-label="Search this view" placeholder="Search title, people, taxon or number">
+<select id="byStudy" aria-label="Limit by study"></select>
+<select id="staff" aria-label="Carnegie contributors"></select><select id="classify" aria-label="Classification"></select><select id="extra" aria-label="Evidence category"></select><select id="who" aria-label="All people"></select><select id="role" aria-label="Contribution role"></select><select id="use" aria-label="Specimen use"></select><select id="section" aria-label="Section"></select>
+<select id="order" aria-label="Sort results"><option value="">Default order</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="cat">Catalogue number</option></select><button id="clear" title="Reset years, search and filters">Reset</button><button class="act" id="download">Export CSV</button></div>
+<div class="bar"><span id="summary" role="status"></span><span class="pager" id="topNav"></span></div>
+<div class="wrap" id="table"></div><div class="bar"><span id="bottomText"></span><span id="bottomNav" class="pager"></span></div></div>
+<div id="static"><h2>Reviewed outputs</h2><p>Enable JavaScript to open the catalogue and study details.</p>%LIST%</div>
+<dialog id="info" aria-labelledby="dkey"><div class="top"><span class="ref" id="dkey"></span><button id="close">Close ×</button></div><div id="details"></div></dialog>
+</main>
+

@@ -12,6 +12,8 @@ DIST = HERE.parent.parent / "ericlaslo-website/dist"
 ROUTES = {"avilist": "research/avilist/", "birds": "research/literature/",
           "mammals": "research/vp/mammals/", "paleo": "research/vp/literature/"}
 PARTNER = {"avilist": "birds", "birds": "avilist", "mammals": "paleo", "paleo": "mammals"}
+ROUTES.update(herps_taxonomy="research/herps/taxonomy/", herps_literature="research/herps/literature/")
+PARTNER.update(herps_taxonomy="herps_literature", herps_literature="herps_taxonomy")
 PREFIX = "const reviewTarget = "
 
 
@@ -52,6 +54,9 @@ def occurrence(gbif, cat):
 @lru_cache(maxsize=4)
 def _targets(project, dist, stamp):
     data = payload(project, dist)
+    if project.startswith("herps_"):
+        import herps
+        return herps.targets(project, data)
     if project == "avilist":
         return {bird(r[0]) for r in data["rows"]}
     if project == "mammals":
@@ -71,6 +76,8 @@ def _targets(project, dist, stamp):
 
 
 def targets(project, dist=DIST):
+    if project.startswith("herps_") and not page(project, dist).is_file():
+        return set()
     stat = page(project, dist).stat()
     return _targets(project, dist, (stat.st_mtime_ns, stat.st_size))
 
@@ -80,13 +87,16 @@ def component(project, data=None, dist=DIST):
     partner = PARTNER[project]
     allowed = targets(partner, dist)
     target = {"path": ROUTES[partner], "label": "Literature review", "matches": [], "index": ""}
-    if project in ("avilist", "mammals"):
+    if project in ("avilist", "mammals", "herps_taxonomy"):
         target["matches"] = sorted(allowed)
     else:
         target["label"] = "Taxonomy review"
         if data is None:
             data = payload(project, dist)
-        if project == "birds":
+        if project == "herps_literature":
+            import herps
+            keys = (herps.identity(r[0], r[1]) for r in data["ix"])
+        elif project == "birds":
             target["matches"] = sorted(data["birds"].keys() & allowed)
             column = data["fields"].index("catalog")
             target["column"] = column
@@ -120,6 +130,9 @@ def main():
     dist = args.website / "dist"
     stale = []
     for key in ROUTES:
+        if key.startswith("herps_") and not page(key, dist).is_file():
+            print(key, "not prepared")
+            continue
         source = page(key, dist).read_text(encoding="utf8")
         fresh = component(key, dist=dist)
         if source.count(fresh) != 1:

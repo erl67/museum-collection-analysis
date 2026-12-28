@@ -429,6 +429,12 @@ def generate(evidence=EVIDENCE):
             and set(x['related'])<=known.keys() and all(v[1].startswith('https://')for v in x['refs']),k)
     template=TEMPLATE.read_text(encoding='utf-8')
     require(template.count('%PAYLOAD%')==1 and MARKER in template,'Review template')
+    for token, filename in [('%CITATIONS%', 'specimen_citations.js'),
+                            ('%SUMMARIES%', 'specimen_summaries.js'),
+                            ('%DETAILS%', 'specimen_details.js')]:
+        part = TEMPLATE.with_name(filename).read_text(encoding='utf-8')
+        require(template.count(token) == 1 and '</script' not in part.lower(), filename)
+        template = template.replace(token, part)
     return taxonomy(template, 'mammals').replace('%RELEASE%',','.join(stamp)).replace('%PAYLOAD%',encoded(data)).encode('utf-8')
 
 

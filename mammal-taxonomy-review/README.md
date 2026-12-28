@@ -2,11 +2,30 @@
 
 **[Open the mammal specimen review](review/index.html)** · 66,463 catalogue records in 4,128 identification groups. The page works offline as a single file in modern browsers. The **Review guide** explains the findings and how to use the filters. The small globe at the bottom of an expanded record opens the Paleo Atlas. All 66,463 records have a direct card link, including the 18 restored cards. The reader sends the GBIF occurrence ID for every number shared anywhere in the Paleo Atlas. The small literature link appears only for occurrences indexed in the companion review.
 
-**B026 · 27 December 2026 UTC** · [Current workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B026.xlsx) · [Findings and sources](research/B026/README.md) · [SQLite supplement](research/B026/CMVP-B026-evidence.sqlite) · [Validation](validation_B026.json)
+**[Current workbook · consolidated review](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B026_Consolidated.xlsx)** · [Workbook checks](validation_consolidated.json)
+
+**B026 · 27 December 2026 UTC** · [Original research workbook](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B026.xlsx) · [Findings and sources](research/B026/README.md) · [SQLite supplement](research/B026/CMVP-B026-evidence.sqlite) · [Original validation](validation_B026.json)
+
+### Using the consolidated workbook
+
+Start with **Review guide**, next to **Specimens**. Enter the catalogue number in **B6** without CM. Use the full entry from **Specimen finder** for a shared number, for example `1159 / 1271968507`. CM 2261 opens the 38-record *Cainotherium commune* comparison under CM 406 + 37. Clear any filters on the destination sheet before following links.
+
+* **Consolidated findings** has one row for each of the 7,374 comparisons on the unfiltered page. The comparison opens **Finding details**. Filter that sheet by comparison and stage for the current evidence or earlier accounts. A holotype match and a family proposal address different questions.
+* **Proposed changes** has one row for each of the 605 group and five individual decisions in the reader’s change-level filter. These cover 5,683 records. The blue columns show which values would change. The example comparison supplies the numbered evidence. Other comparisons linked to the same proposal retain their own evidence. Separate age, type and material recommendations appear under their own subjects in **Finding details**.
+* **References** uses the same numbers as the page, starting at [1] for each comparison. Look up the comparison and the number together. The 20,904 entries include earlier research. They do not represent 20,904 different publications. A blank link is appropriate for a catalogue citation without a URL.
+* Keep all decisions in their original cells. Column H of **Proposed changes** reads the existing decision. Column I opens its source. Use D there for the decision and E for notes. The same approach applies to linked evidence in **Finding details**. Approval of a finding leaves other questions independent. Nothing in this workbook writes to the database or to the museum record.
 
 [Teeth and casts](review/index.html#teethcasts) contains seven pending evidence notes. Four address teeth, two trace possible cast originals and one explains the holotype comparison for [CM 12005](review/index.html#CMVP-1271940756). Accession 4985 does not give the original numbers of the casts. On CM 12005 the type description matches the jaw, but the measurements in table 2 need checking. The proposed transfer from Ischyromyidae to Eutypomyidae is a separate decision. No names, type flags, numbers or preparations were changed.
 
 The reader defaults to **Consolidate records**. Its 7,374 comparisons cover all 66,463 specimens. Choose a number inside a comparison for its individual record and links. Turn off consolidation for one row per specimen. Counts in parentheses reflect the other filters, search and time range. They always count specimens. The **Finding** column distinguishes type agreement from the separate **Proposed change** column. The workbook keeps one row per specimen. Its new **Teeth and Casts** tab uses column D for the evidence decision and E for notes. See **Summary** rows 386–401.
+
+### Reading the evidence
+
+Open a record or select a catalogue number in a comparison to see the 2024 museum fields together. **Show exact wording** switches the same list to its source text and codes. **Show formatted record** restores readable capitalization and separators. Neither view expands anatomical shorthand or removes locality components. Cast status appears only when the preparation explicitly records it. A blue panel shows only the ranks under consideration. The workbook holds all decisions.
+
+Hover over a citation number, focus it with the keyboard or tap it to see the source and relevant passage. Click the number or choose **See reference** to highlight the matching link in the list below. **Back to text** returns to the same sentence. **Source notes** preserves the other page, figure and comparison details for each work. When a finding cites several works together, the numbers apply to that finding as a whole. Earlier comparisons and alternatives remain available under **Research history and scope**.
+
+For example, [CM 12048](review/index.html?record=12048) separates a family proposal from the type match and the interpretation of the rock unit. [CM 12005](review/index.html?record=12005) uses different pages of Dawson’s paper to distinguish the holotype from the conflicting measurements.
 
 ### B025 history
 
@@ -162,11 +181,30 @@ In the B009 workbook, **Holotype Review** presents one finding per selected reco
 
 ### Specimen viewer
 
-The main filters are **Type**, **Name review**, **Material category**, **Finding** and **Geologic age**. Open **More filters** for order, family, original identification group, rock group, formation and record checks. The collection map classifies holotypes separately. The Finding menu on All specimens distinguishes the 336 original comparisons from the 102 type follow-ups, including seven additional paratypes. Search by specimen ID to distinguish records that share a catalogue number. Selecting a new starting set clears the previous filters.
+The main filters are **Type**, **Name review**, **Change level**, **Material category**, **Finding** and **Geologic age**. Open **More filters** for order, family, original identification group, rock group, formation and record checks. The collection map classifies holotypes separately. The Finding menu on All specimens distinguishes the 336 original comparisons from the 102 type follow-ups, including seven additional paratypes. Search by specimen ID to distinguish records that share a catalogue number. Selecting a new starting set clears the previous filters.
 
 The slider follows the dual handles, bars and drop-down controls of the [birds research page](https://ericlaslo.com/birds/research/literature/). The default scale runs from oldest to youngest in named intervals, with equal spacing rather than elapsed duration. Ordering follows the [International Chronostratigraphic Chart](https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf). The viewer uses the recorded epoch first, then period and era. It keeps 4,512 Quaternary-only and 164 Cenozoic-only records when their entire span fits the selection. The 233 records with no geologic age in the GBIF download and the 10,325 with no collection year are available under **All time** and **Undated** on the respective scales. Choose **Age conflicts** to see the original 95, the two subsets or the other 235 checks. Under **More filters → Record checks**, choose all 330 age checks to search across both sets. The slider still uses GBIF values. The age menu also searches the museum’s original epoch and age wording.
 
-The reader embeds the [shared review layout](../review-style/README.md) at build time. From this directory, run `python scripts/specimen_review.py` with Python 3.11 or newer to rebuild just the standalone page. It reads the B008 through B014 SQLite files in read-only mode, embeds the data in [the template](scripts/specimen_review.html) and verifies the decoded records against source values. Use `python scripts/specimen_review.py --verify` to check without writing. The browser test `node scripts/check_specimen_review.mjs` uses Playwright with Chromium or Edge. The single output is [review/index.html](review/index.html). Keep this path for future updates. The historical copy under research/B009 is frozen. The reader needs no companion data files. External links require internet access.
+The reader embeds the [shared review layout](../review-style/README.md) at build time. From this directory, run `python scripts/specimen_review.py` with Python 3.11 or newer to rebuild just the standalone page. It reads the research through B026 in read-only mode, embeds the data in [the template](scripts/specimen_review.html) and verifies the decoded records against source values. Use `python scripts/specimen_review.py --verify` to check without writing. The browser test `node scripts/check_specimen_review.mjs` uses Playwright with Chromium or Edge. The single output is [review/index.html](review/index.html). Keep this path for future updates. The historical copy under research/B009 is frozen. The reader needs no companion data files. External links require internet access.
+
+The builder embeds [record layout](scripts/specimen_details.js), [reference handling](scripts/specimen_citations.js) and [edited summaries](scripts/specimen_summaries.js). Keep the three scripts with the template. When new evidence arrives, revisit the edited summaries for CM 12048, 12005, 3001 and 91674 and the shared Cainotherium commune account. These summaries use the same catalogue, references and history as the other records. Reference numbering starts at one in each expanded comparison. Occurrence and group IDs remain available for exact searches and data integration.
+
+Use the same Python environment for generation and byte-for-byte verification. Run `node scripts/check_consolidation.mjs` to audit all consolidated comparisons and add `--individual` for all 66,463 records separately. The tests compare cited URLs with the saved evidence, check citation destinations and inspect the visible wording. After local website preparation, `node scripts/check_hosted_specimens.mjs` checks both site paths. The offline checks do not test online availability of papers.
+
+### Reproduce the consolidated workbook
+
+Use the original validated B026 book and the completed reader. The browser export captures citation numbering after the page has combined sources. `prepare` checks the release hash and matches the decisions by ID. The workbook builder uses the original worksheet definitions with six additional views. The standard assembly step preserves the verified Specimens block. Keep the working files under `.work/consolidated/` private.
+
+```powershell
+node scripts/check_consolidation.mjs --workbook
+python -B scripts/consolidated.py prepare
+node --expose-gc --max-old-space-size=11520 scripts/workbook.mjs consolidated
+node --max-old-space-size=8192 scripts/review_sheets.mjs --check-views
+python -B scripts/consolidated.py assemble
+& 'C:\Program Files\LibreOffice\program\python.exe' -B scripts/check_office.py --consolidated
+```
+
+For a first installation use `python -B scripts/consolidated.py install` after the checks. Use `python -B scripts/consolidated.py verify` for the unchanged release. Keep a separate copy of later decisions before any future research update. Installation refuses to overwrite a different workbook. A newer standalone build requires a new comparison export and its own checks.
 
 The B009 ZIP retains the historical holotype-only report. Its validation checks the archived report separately. Rebuilding the standalone viewer leaves the original HTML, ZIP, workbooks and databases untouched.
 

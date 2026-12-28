@@ -4,7 +4,8 @@ import { Workbook, SpreadsheetFile, FileBlob } from '@oai/artifact-tool';
 import fs from 'node:fs/promises';
 const read = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 const [mode, block] = process.argv.slice(2);
-const twentysixth = mode==='b026';
+const consolidated = mode==='consolidated';
+const twentysixth = mode==='b026'||consolidated;
 const twentyfifth = twentysixth || mode==='b025';
 const twentyfourth = twentyfifth || mode==='b024';
 const twentythird = twentyfourth || mode==='b023';
@@ -24,7 +25,7 @@ const tenth = eleventh || mode==='b010';
 const ninth = tenth || mode==='b009';
 const integrated = ninth || mode==='b008';
 const decisionsTab = ninth?'Decisions':'Curator Review';
-const work = twentysixth ? '.work/B026/excel' : twentyfifth ? '.work/B025/excel' : twentyfourth ? '.work/B024/excel' : twentythird ? '.work/B023/excel' : twentysecond ? '.work/B022/excel' : twentyfirst ? '.work/B021/excel' : twentieth ? '.work/B020/excel' : nineteenth ? '.work/B019/excel' : eighteenth ? '.work/B018/excel' : seventeenth ? '.work/B017/excel' : sixteenth ? '.work/B016/excel' : fifteenth ? '.work/B015/excel' : fourteenth ? '.work/B014/excel' : thirteenth ? '.work/B013/excel' : twelfth ? '.work/B012/excel' : eleventh ? '.work/B011/excel' : tenth ? '.work/B010/excel' : ninth ? '.work/B009/excel' : integrated ? '.work/B008' : '.work';
+const work = consolidated ? '.work/consolidated' : twentysixth ? '.work/B026/excel' : twentyfifth ? '.work/B025/excel' : twentyfourth ? '.work/B024/excel' : twentythird ? '.work/B023/excel' : twentysecond ? '.work/B022/excel' : twentyfirst ? '.work/B021/excel' : twentieth ? '.work/B020/excel' : nineteenth ? '.work/B019/excel' : eighteenth ? '.work/B018/excel' : seventeenth ? '.work/B017/excel' : sixteenth ? '.work/B016/excel' : fifteenth ? '.work/B015/excel' : fourteenth ? '.work/B014/excel' : thirteenth ? '.work/B013/excel' : twelfth ? '.work/B012/excel' : eleventh ? '.work/B011/excel' : tenth ? '.work/B010/excel' : ninth ? '.work/B009/excel' : integrated ? '.work/B008' : '.work';
 const cfg = await read(work+'/workbook.json');
 const m = await read('summary.json');
 const wb = Workbook.create({defaultFont:'Arial'});
@@ -933,6 +934,8 @@ function supplementary(name,tableName,rows,links,labels,widths){
 async function main() {
   fillRecords(spec,specKeys,cfg.first,0);
   table(spec,specKeys,m.count.included,'CMspecimens');
+  const views=consolidated?await import('./review_sheets.mjs'):null;
+  if(views)views.reserve(wb);
   const n=m.count.included+1;
   spec.getRange('A2:A'+n).conditionalFormats.addCustom('=$M2="GBIF fallback"',{fill:'#FFF0CF',font:{color:'#7D4D05',bold:true}});
   spec.getRange('M2:M'+n).conditionalFormats.addCustom('=$M2="GBIF fallback"',{fill:'#FFF0CF',font:{color:'#7D4D05',bold:true}});
@@ -1163,13 +1166,24 @@ async function main() {
     dim(sh,1,26,values.length,1).format.fill='#ECF4F8';
   }
   makeSummary(summary);
+  if(views)await views.populate({wb,work,read,dim,table,font,hyperlink,linkFont,dark,blue,teal,ink,gold});
   await fs.writeFile(integrated?work+'/columns.json':'workbook_columns.json',
       JSON.stringify({specKeys,ambKeys,reviewKeys,decisionKeys:cfg.decisions},null,2)+'\n');
   wb.recalculate();
   console.log('Summary values',JSON.stringify(summary.getRange('B6:D11').values),
     JSON.stringify(summary.getRange('B25:H25').values));
+  if(views){
+    globalThis.gc?.();
+    console.log('Exporting checked layout',new Date().toISOString());
+    await views.checkBeforeExport(wb);
+  }
   const out=await SpreadsheetFile.exportXlsx(wb);
+  if(views){
+    globalThis.gc?.();
+    console.log('Saving checked layout',new Date().toISOString());
+  }
   await out.save(work+'/layout.xlsx');
+  if(views)return console.log('Review layout saved. Run the independent reopen checks before assembly.');
   const check=await SpreadsheetFile.importXlsx(await FileBlob.load(work+'/layout.xlsx'));
   for(const [s,r] of [['Specimens','A1:H8'],['Taxonomy Review','A1:G7'],['Ambiguous Records','A1:F6'],
       ['Summary','A1:H25'],['Summary','A26:H53'],...(integrated?[['Summary','A54:H68'],[decisionsTab,'A1:H5'],

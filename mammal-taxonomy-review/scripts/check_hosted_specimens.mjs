@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 // Run from mammal-taxonomy-review. Only the website's loopback preview may receive requests.
 const site=path.resolve('../../ericlaslo-website');
-fs.mkdirSync('.work/B026/layout',{recursive:true});
+fs.mkdirSync('.work/reader-layout/hosted',{recursive:true});
 const proc=spawn('python',['-B','preview.py','--port','0'],{cwd:site,windowsHide:true,stdio:['ignore','pipe','pipe']});
 let browser;
 try{
@@ -43,16 +43,16 @@ try{
      assert.equal(await cardImage.getAttribute('src'),defaultMark);
      assert.equal(await cardImage.evaluate(i=>i.naturalWidth),32);
      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-     if(pre==='/birds/')await card.screenshot({path:'.work/B026/layout/'+(dir==='research/'?'research':'vp')+width+'.png'});
+     if(pre==='/birds/')await card.screenshot({path:'.work/reader-layout/hosted/'+(dir==='research/'?'research':'vp')+width+'.png'});
      await anchor.focus();await p.keyboard.press('Enter');await count('66,463');assert.equal(p.url(),dest);
    }
    assert.equal(await p.locator('link[rel="icon"]').getAttribute('href'),defaultMark);
    assert.equal(await p.locator('header img.mark').getAttribute('src'),defaultMark);
    assert.ok(await p.evaluate(()=>document.querySelector('header img.mark').naturalWidth===32 && document.documentElement.scrollWidth<=innerWidth+1));
    if(pre==='/birds/'){
-     await p.screenshot({path:'.work/B026/layout/host'+width+'.png'});
+     await p.screenshot({path:'.work/reader-layout/hosted/host'+width+'.png'});
      await p.click('#guide-open');await p.locator('#guide').waitFor({state:'visible'});
-     await p.screenshot({path:'.work/B026/layout/guide'+width+'.png'});
+     await p.screenshot({path:'.work/reader-layout/hosted/guide'+width+'.png'});
      await p.keyboard.press('Escape');
    }
 
@@ -69,11 +69,22 @@ try{
    const opened=async(cat,id,suffix='')=>{
      await count('1');
      await p.waitForSelector('.record[open] .rowfoot');
-     assert.ok((await p.innerText('.record[open] .rowfoot')).includes('CMVP-'+id));
+     assert.equal(await p.locator('.record[open]').getAttribute('data-specimen'),'CMVP-'+id);
+     assert.doesNotMatch(await p.locator('.record[open] .details').textContent(),/CMVP-|CMI-|Pending approval/i);
      const query='?record='+cat+suffix;
      assert.equal(await p.locator('.record[open] .rowfoot a:first-of-type').getAttribute('href'),query);
      await p.waitForURL(dest+query);
    };
+   await p.goto(dest+'?record=33');await p.waitForSelector('.record[open] .museum');
+   const museum=p.locator('.record[open] .museum');
+   assert.equal(await museum.locator('dl').count(),1);
+   assert.match(await museum.innerText(),/Skeleton with jaws · Cast[\s\S]*Darling Down, Australia/);
+   assert.equal(await p.locator('.ref-head span,.museum details').count(),0);
+   await museum.locator('[data-wording]').press('Enter');
+   assert.match(await museum.innerText(),/SKELETON WITH JAWS;cast: YES[\s\S]*AUSTRALIA \| DARLING DOWN/);
+   await museum.locator('[data-wording]').press('Enter');
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await museum.screenshot({path:'.work/reader-layout/hosted/record'+width+'.png'});
    for(const query of ['?37','?CM37','?record=37']){
      await p.goto(dest+query);await opened(37,'1271928605');assert.equal(await p.locator('.record .review-links a').count(),0);
    }
@@ -81,7 +92,7 @@ try{
    assert.equal(await p.locator('dialog.specimen-picker a').count(),2);
    assert.deepEqual((await p.locator('dialog.specimen-picker a').evaluateAll(a=>a.map(x=>x.search))).sort(),
      ['?record=1159&gbif=1271929670','?record=1159&gbif=1271968507']);
-   if(pre==='/birds/')await p.screenshot({path:'.work/B026/layout/picker'+width+'.png'});
+   if(pre==='/birds/')await p.screenshot({path:'.work/reader-layout/hosted/picker'+width+'.png'});
    await p.locator('dialog.specimen-picker a[href$="1271968507"]').click();
    await opened(1159,'1271968507','&gbif=1271968507');assert.equal(await p.locator('.record .review-links a').evaluate(a=>a.href),base+'research/vp/literature/?record=1159&gbif=1271968507');
    await p.reload();await opened(1159,'1271968507','&gbif=1271968507');assert.equal(await p.locator('.record .review-links a').evaluate(a=>a.href),base+'research/vp/literature/?record=1159&gbif=1271968507');
@@ -107,44 +118,50 @@ try{
    await p.waitForURL(dest+'?record=2261');
    assert.equal(await p.locator('.member-detail .globe').evaluate(a=>a.href),base+'atlas/paleo?layer=paleontology-jaw&record=2261');
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   if(pre==='/birds/')await p.screenshot({path:'.work/B026/layout/group'+width+'.png'});
+   if(pre==='/birds/')await p.screenshot({path:'.work/reader-layout/hosted/group'+width+'.png'});
    await p.reload();await opened(2261,'1271930899');await p.click('#clear');
    await p.goto(dest+'#teethcasts');await count('7');
    await p.click('#expand');
    assert.equal(await p.locator('.trace-study').count(),7);
-   assert.equal(await p.locator('.trace-study ol a').count(),40);
+   assert.equal(await p.locator('.record[open] .works').count(),7);
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1&&
      [...document.querySelectorAll('.trace-study,.trace-study table,.record>summary')].every(el=>el.scrollWidth<=el.clientWidth+1)));
    await p.goto(dest+'?record=12005');await opened(12005,'1271940756');
-   assert.match(await p.innerText('.trace-study'),/CM 9951/);
-   assert.equal(await p.innerText('.badges .check-scope'),'Type comparison');
+   assert.match(await p.innerText('.findings'),/CM 9951/);
+   assert.equal(await p.locator('.badges .check-scope').textContent(),'Type comparison');
    assert.match(await p.innerText('.change-note'),/Ischyromyidae.*Eutypomyidae/s);
+   const cite=p.locator('.findings > .finding .cite[data-topic^="Page 103"]');
+   await cite.hover();await p.waitForSelector('#ref-preview:visible');assert.match(await p.innerText('#ref-preview'),/Dawson/);
+   await cite.click();assert.equal(p.url(),dest+'?record=12005');
+   assert.match(await p.locator('.work.picked .current-page').getAttribute('href'),/103\.jpg$/);
+   await p.click('.ref-back:visible');assert.ok(await cite.evaluate(el=>el===document.activeElement));
    await p.goto(dest+'#conflictreview');await count('10');
    await p.selectOption('#filter','conflict:Name proposal');await count('2');
    await p.click('#expand');
-   assert.equal(await p.locator('.conflict-study .proposal:has-text("Walshina")').count(),2);
+   assert.equal(await p.locator('.conflict-study .change-note:has-text("Walshina")').count(),2);
    await p.selectOption('#filter','conflict:Published referral');await count('3');
    await p.selectOption('#filter','conflict:Tooth position');await count('2');
    await p.selectOption('#filter','conflict:Number check');await count('1');
    await p.selectOption('#filter','conflict:Cast lead');await count('2');
    await p.click('#expand');
-   assert.equal(await p.locator('.conflict-study .skull-plate').count(),2);
+   assert.equal(await p.locator('.record .skull-plate').count(),2);
    for(const [cat,id,word] of [[3001,'1271931742','AMNH 12933'],[3000,'1271931748','AMNH 7333'],
        [29005,'1271956566','Sand Quarry'],[15799,'1271944429','Walshina shifrae']]){
      await p.goto(dest+'?record='+cat);await opened(cat,id);
-     const note=p.locator('.conflict-study');
+     const note=p.locator('.findings');
      assert.ok((await note.innerText()).includes(word));
      if(cat<3100){
+       await note.locator('.skull-plate').evaluate(el=>{for(let n=el.parentElement;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true});
        await note.locator('.skull-plate summary').click();
        await note.locator('figure img').evaluate(i=>i.decode());
      }
      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-     if(pre==='/birds/'&&[3001,29005].includes(cat))await note.screenshot({path:'.work/B026/layout/record-'+cat+'-'+width+'.png'});
+     if(pre==='/birds/'&&[3001,29005].includes(cat))await note.screenshot({path:'.work/reader-layout/hosted/record-'+cat+'-'+width+'.png'});
    }
    for(const [cat,id] of [[38674,'1271965971'],[38682,'1271966020'],[91654,'4455687229'],[91674,'4455687151'],[91677,'4455687134']]){
      const q='?record='+cat+'&gbif='+id;
      await p.goto(dest+q);
-     await p.locator('.record[open] .conflict-study').waitFor();
+     await p.locator('.record[open] .conflict-study').waitFor({state:'attached'});
      const link=p.locator('.record[open] .review-links a');
      assert.equal(await link.evaluate(a=>a.href),base+'research/vp/literature/'+q);
      const [lit]=await Promise.all([p.waitForEvent('popup'),link.click()]);
@@ -153,14 +170,14 @@ try{
      assert.equal(await back.evaluate(a=>a.href),dest+q);
      assert.ok((await lit.locator('#info[open]').innerText()).includes('Pilgrim Creek'));
      const [again]=await Promise.all([lit.waitForEvent('popup'),back.click()]);
-     await again.locator('.record[open] .conflict-study').waitFor();
+     await again.locator('.record[open] .conflict-study').waitFor({state:'attached'});
      assert.equal(await again.locator('.record[open]').getAttribute('data-specimen'),'CMVP-'+id);
      for(const page of [lit,again])assert.ok(await page.evaluate(()=>!window.opener&&!document.referrer));
      await again.close();await lit.close();
    }
    await p.goto(dest+'#familyreview');await count('784');
    await p.selectOption('#filter','family:Name proposal');await count('5');
-   await p.click('#expand');assert.equal(await p.locator('.family-study .proposal:has-text("Hemiacodon gracilis")').count(),2);
+   await p.click('#expand');assert.equal(await p.locator('.family-study .change-note:has-text("Hemiacodon gracilis")').count(),2);
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    await p.goto(dest+'?record=26');await opened(26,'1271928559');
    assert.match(await p.locator('.family-study').innerText(),/lower molar.*Chadronian/s);
@@ -170,7 +187,7 @@ try{
    await p.keyboard.press('Enter');await p.waitForURL(dest);
    await p.click('#expand');assert.equal(p.url(),dest);
    assert.equal(await p.locator('.cast-source').count(),6);
-   assert.equal(await p.locator('.cast-source ol a[href^="https://"]').count(),35);
+   assert.equal(await p.locator('.record[open]:has(.cast-source) .works').count(),6);
    await p.locator('.cast-source .skull-plate summary').click();
    assert.equal(await p.locator('.cast-source .skull-plate figure img').evaluate(async i=>{await i.decode();return i.naturalWidth}),1497);
    await p.selectOption('#filter','cast:Strong lead');await count('4');
@@ -178,12 +195,12 @@ try{
    await p.goto(dest+'#CMVP-CS-1271940960');await count('1');
    assert.match(await p.locator('.cast-source').innerText(),/six versus five/);
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
-   await p.locator('.cast-source').screenshot({path:'.work/B026/layout/palate'+width+'.png'});
+   await p.locator('.cast-source').screenshot({path:'.work/reader-layout/hosted/palate'+width+'.png'});
    await p.goto(dest+'#CMVP-1271928559');await p.locator('.rhino-context').waitFor({state:'visible'});
    assert.equal(await p.locator('.record dt:has-text("Proposed")').count(),0);
-   assert.equal(await p.locator('dt:has-text("Family already recorded") + dd').innerText(),'Rhinocerotidae');
+   assert.match(await p.innerText('.family-context'),/Rhinocerotidae is already recorded/);
    await p.locator('.rhino-context').scrollIntoViewIfNeeded();
-   await p.screenshot({path:'.work/B026/layout/rhino'+width+'.png'});
+   await p.screenshot({path:'.work/reader-layout/hosted/rhino'+width+'.png'});
    await p.click('#clear');await count('66,463');
    await p.selectOption('#changeLevel','Family');await count('3,110');
    await p.focus('[data-sort=change]');await p.keyboard.press('Enter');
@@ -195,12 +212,13 @@ try{
    assert.equal(await p.locator('#lower').inputValue(),'1');
    await p.click('#clear');await p.fill('#search','CM 11748');await count('1');
    await p.waitForURL(dest+'?record=11748');
-   await p.locator('.evidence-note').waitFor({state:'visible'});assert.match(await p.innerText('.evidence-note'),/AMNH 18253/);
+   await p.locator('.cast-source').waitFor();assert.match(await p.innerText('.cast-source'),/AMNH 18253/);
+   await p.locator('.history > summary').click();assert.match(await p.innerText('.evidence-note'),/AMNH 18253/);
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    assert.ok((await p.locator('.rowfoot .outlink').getAttribute('href')).startsWith('../../../atlas/paleo?'));
    await p.goto(dest+'#specimenevidence');await count('7');
    await p.click('#expand');assert.equal(await p.locator('.evidence-note').count(),7);
-   await p.goto(dest+'#CMVP-1271946855');await count('1');await p.locator('.evidence-note').waitFor({state:'visible'});
+   await p.goto(dest+'#CMVP-1271946855');await count('1');await p.locator('.evidence-note').waitFor({state:'attached'});
    assert.match(await p.innerText('.evidence-note'),/4.54 mm/);
    await p.goto(dest+'#pronghorn');await count('37');
    await p.locator('.record>summary').first().click();await p.locator('.change-note').waitFor({state:'visible'});

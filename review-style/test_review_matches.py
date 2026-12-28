@@ -31,6 +31,21 @@ class ReviewMatches(unittest.TestCase):
         self.assertEqual(links.declaration("<script>\n" + js + "\n</script>"), js)
         return json.loads(js[len(links.PREFIX):-1])
 
+    def test_herps_identity_and_evidence(self):
+        tax, lit = "herps_taxonomy", "herps_literature"
+        self.assertEqual(self.lookup(tax)["matches"], [])
+        self.write(tax, {"keys":["cat","gbif"], "rows":[["P001 A","1"],["P001 A","2"]]})
+        work = {"ix":[["1","P001 A"],["2","P001 A"],["3","P1 A"],["4","P001 A"]],
+                "papers":[{"evidence":[{"record":"2","cat":"P001 A"}]}]}
+        self.write(lit, work)
+        self.assertEqual(self.lookup(lit)["index"], "1100")
+        self.assertEqual(self.lookup(tax)["matches"], ["2/P001 A"])
+        self.assertEqual(self.lookup(lit)["path"], "research/herps/taxonomy/")
+        work["papers"][0]["evidence"][0]["cat"] = "P1 A"
+        self.write(lit, work)
+        with self.assertRaises(ValueError):
+            self.lookup(tax)
+
     def test_bird_prefixes_and_evidence(self):
         self.write("avilist", {"rows": [["S37"], ["E37"], ["A37"]]})
         data = {"links": [{"catalog": "S37"}] * 2, "birds": {"S37": {}, "B37": {}},

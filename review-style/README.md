@@ -25,7 +25,7 @@ embedded favicon. Keep the original tab markup between `%HEADER%` and
 The old AviList `scripts/review.css` retains only the historical footer excerpt
 used by the archived bird literature builder.
 
-The two literature builders call `literature(html, project)` once on their
+The literature builders call `literature(html, project)` once on their
 original reader shell, before final validation. The function moves the existing
 live counters to the header, keeps each citation and edition statement, and
 opens the reader's own methods text from **Review guide**. The register stays
@@ -45,6 +45,8 @@ Copy that address to share the selection.
 | Bird taxonomy | `research/avilist/?record=S11606` |
 | Bird literature | `research/literature/?record=S11606` |
 | Paleo literature | `research/vp/literature/?record=37` |
+| Herpetology taxonomy | `research/herps/taxonomy/?record=P1772&gbif=786176907` |
+| Herpetology literature | `research/herps/literature/?record=49012&gbif=786165927&work=R12` |
 
 Short forms such as `?37`, `?CM37`, `?CM%2037` and `?S11606` work too.
 When several records share a number, the reader asks which one to open.
@@ -52,7 +54,7 @@ For links from the Atlas, use the full bird catalogue number or supply the
 matching VP occurrence key, e.g. `?record=1159&gbif=1271968507`. A conflicting
 number and occurrence key must never select a different specimen.
 An outside record from the Paleo literature review can carry its own `id`.
-In either literature review, **Compare** adds the work identifier so the
+In each literature review, **Compare** adds the work identifier so the
 link reopens the same evidence. Existing study and section links still work.
 
 In the literature readers, use `specimenNav.link(key, atlasURL)` for the
@@ -77,6 +79,16 @@ The optional next argument selects one reader, e.g. `mammals`.
 Place one small text link at the bottom of an expanded taxonomy record or
 a literature specimen or comparison dialog. Open the other reader on the
 same specimen in a new tab. Omit the whole row when there is no match.
+
+For Herpetology, keep the literal catalogue value and the GBIF occurrence
+together. The taxonomy project uses `herps_taxonomy` and the assigned
+`dist/assets/turtle.svg`. Generate the embedded index from the partner at
+build time. Test taxonomy with `python -B review-style/check_review.py herps_taxonomy herps-taxonomy-review/review/index.html` from the analysis checkout.
+The literature project uses `herps_literature` and the winding
+snake from `dist/assets/snake.svg`. Its standalone reader embeds this artwork.
+Only individual evidence in `papers[].evidence` qualifies for a return link
+from `herps_taxonomy`. Neither project needs a prepared partner for its first
+build. Include `herps.py` in the private build inputs for these projects.
 
 * A **Literature review** link requires specimen evidence. Use the full bird
   number in `links[].catalog` or the VP occurrence in `papers[].evidence`
@@ -123,8 +135,8 @@ the domain root and `/birds/`, including narrow screens. For a new project,
 draw a distinct icon in the style of Dippy and use it on all of its cards too.
 
 After preparing an individual page, the following read-only check compares it
-with its local website copy. Supply one of `avilist`, `mammals`, `birds` or
-`paleo` and the completed standalone HTML. For example, from the analysis
+with its local website copy. Supply one of `avilist`, `mammals`, `birds`,
+`paleo`, `herps_literature` or `herps_taxonomy` and the completed standalone HTML. For example, from the analysis
 checkout, the bird literature chat can run
 
 ```powershell

@@ -1,0 +1,288 @@
+// Additional views in workbook.mjs. Keep Specimens first and the existing
+// decision sheets authoritative. Navigation matches the keys after sorting.
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import { FileBlob, SpreadsheetFile } from '@oai/artifact-tool';
+
+const guide='Review guide', comparisons='Consolidated findings', proposals='Proposed changes',
+      details='Finding details', refs='References', finder='Specimen finder';
+const tabs=[guide,comparisons,proposals,details,refs,finder];
+export function reserve(wb){
+  for(const label of tabs)wb.worksheets.add(label);
+}
+const q=s=>'"'+String(s).replaceAll('"','""')+'"';
+const letters=n=>String.fromCharCode(n+65);
+const log=message=>console.log(new Date().toISOString(),message, Math.round(process.memoryUsage().rss/1e6)+' MB');
+const sourceRange=(sheet,col,n)=>"'"+sheet+"'!$"+col+"$2:$"+col+"$"+n;
+const findRow=(expr,sheet,n,col='A')=>'MATCH('+expr+','+sourceRange(sheet,col,n)+',0)';
+const jump=(sheet,col,match,text)=>'=HYPERLINK(' + q("#'"+sheet+"'!"+col)+'&('+match+'+1),'+q(text)+')';
+const lengths={};
+const measures=(matrix,widths,minimum)=>{
+  // Excel's row height limit is 409.5 pt. Leave space for long words,
+  // explicit line breaks and native filter fonts.
+  const lines=(s,w)=>String(s).split('\n').reduce((sum,line)=>{
+    let n=1,used=0;
+    for(const word of line.split(' ')){
+      if(used&&used+word.length+1>w){n++;used=0}
+      if(word.length>w){n+=Math.floor(word.length/w);used=word.length%w}
+      else used+=word.length+1;
+    }
+    return sum+n;
+  },0);
+  return matrix.map(r=>{
+    let n=1;
+    for(let j=0;j<r.length;j++)if(r[j]){
+      const v=Array.isArray(r[j])?r[j][0]:r[j];
+      n=Math.max(n,lines(v,Math.max(7,Math.floor(widths[j]*.89)-2)));
+    }
+    return Math.min(405,Math.max(minimum,n*15+9));
+  });
+};
+export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,dark,blue,teal,ink,gold}){
+  const {index,proposals:changes,details:questions,refs:works,finder:records,owners}=await read(work+'/tables.json');
+  // Resolve moved rows by key after a sort. Avoid a scan of the entire
+  // reference list for each citation in ordinary catalogue order.
+  const starts=new Map();
+  for(const [name,rows,col] of [[comparisons,index,0],[details,questions,0],[refs,works,0],[proposals,changes,14]]){
+    const map=new Map();starts.set(name,map);
+    rows.forEach((r,i)=>{if(!map.has(r[col]))map.set(r[col],i+2)});
+  }
+  const position=(tab,expr,key,size,col='A',r=starts.get(tab).get(key))=>{
+    assert.ok(r);
+    return "IF('"+tab+"'!$"+col+'$'+r+'='+expr+','+(r-1)+','+findRow(expr,tab,size,col)+')';
+  };
+  const sheet=name=>wb.worksheets.getItem(name);
+  const warm='#FAF7F0',tint='#E6F1FC',green='#ECF6F2',muted='#435F68',paper='#F3F7F9';
+  const link={...linkFont,bold:true};
+  const body=(s,j,n)=>dim(s,1,j,n,1);
+  const ownerMatch=(id,expr)=>{
+    const owner=owners[id];
+    const key=owner.sheet;
+    return [key,position(key,expr,id,lengths[key],owner.column,owner.row)];
+  };
+  for(const val of Object.values(owners))lengths[val.sheet]=Math.max(lengths[val.sheet]||0,val.row);
+  const grid=(name,tab,rows,headers,widths,tableName,minHeight,style,transform)=>{
+    log('Writing '+name);
+    assert.equal(headers.length,widths.length);
+    const s=sheet(name),n=rows.length,w=headers.length;
+    s.showGridLines=false;s.tabColor=tab;
+    s.freezePanes.freezeRows(1);s.freezePanes.freezeColumns(2);
+    const head=dim(s,0,0,1,w);
+    head.values=[headers];
+    let rg=dim(s,1,0,n,w);
+    rg.format={font:font(),verticalAlignment:'center',wrapText:true,rowHeight:minHeight};
+    head.format={fill:dark,font:font('#FFFFFF',true,10),horizontalAlignment:'center',verticalAlignment:'center',
+                wrapText:true,rowHeight:37};
+    head.format.borders={insideVertical:{style:'thin',color:'#FFFFFF'}};
+    widths.forEach((width,j)=>{dim(s,0,j,1,1).format.columnWidth=width});
+    for(const [j,fill,fg,opts]of style){
+      const area=body(s,j,n);
+      if(fill)area.format.fill=fill;
+      if(fg)area.format.font=fg;
+      if(opts?.heading)dim(s,0,j,1,1).format.fill=opts.heading;
+      if(opts?.center)area.format.horizontalAlignment='center';
+      if(opts?.format)area.setNumberFormat(opts.format);
+    }
+    const formulas=new Map();
+    for(let start=0;start<n;start+=1200){
+      const values=rows.slice(start,start+1200).map((r,i)=>{
+        assert.equal(r.length,w);
+        const line=r.map(v=>v===''?null:v);
+        if(transform){
+          transform(line,start+i+2);
+          for(let j=0;j<w;j++)if(typeof line[j]==='string'&&line[j].startsWith('=')){
+            if(!formulas.has(j))formulas.set(j,Array(n).fill([null]));
+            formulas.get(j)[start+i]=[line[j]];
+            line[j]=null;
+          }
+        }
+        return line;
+      });
+      const block=dim(s,start+1,0,values.length,w);
+      block.values=values;
+    }
+    if(minHeight>26){
+      const heights=measures(rows,widths,minHeight);
+      for(let i=0;i<n;){
+        let last=i+1;
+        while(last<n&&heights[last]===heights[i])last++;
+        if(heights[i]!==minHeight)dim(s,i+1,0,last-i,1).format.rowHeight=heights[i];
+        i=last;
+      }
+    }
+    table(s,headers,n,tableName);
+    for(const [j,values] of formulas){
+      log(name+' '+letters(j));
+      body(s,j,n).formulas=values;
+    }
+    return s;
+  };
+  const center={center:true},total={center:true,format:'#,##0'},focus={heading:teal},change={heading:'#205783'};
+  grid(finder,muted,records,
+    ['CM number / GBIF if shared','Comparison','Original name and qualifier','GBIF occurrence ID'],
+    [29,31,64,26],'CMfinder',24,[
+    [0,paper,font(dark,true),{format:'@'}],[1,green,font(teal,true),focus],[3,null,font(muted),{format:'@'}]]);
+  grid(refs,teal,works,
+    ['Comparison','No.','Reference','Link 1','Link 2','Used in','Source notes and locations','Link 3','Link 4','Link 5','Link 6','Link 7','Where cited'],
+    [24,10,64,22,22,39,98,23,23,23,23,23,22],'CMreferences',48,[
+    [0,paper,font(dark,true)],[1,green,font(teal,true),center],[5,paper,font(muted)],[6,warm,null,focus],
+    ...[3,4,7,8,9,10,11].map(j=>[j,null,linkFont,focus])],
+    row=>{for(let j of [3,4,7,8,9,10,11])if(row[j])row[j]=hyperlink(row[j][1],row[j][0])});
+  grid(details,teal,questions,
+    ['Comparison','Subject','Review stage','Finding','Evidence and numbered sources','Implication and next check','Sources','Decision sheet','Confidence or scope','Recorded → proposed','Supporting details and name history','Decision ID','Identification ID'],
+    [24,26,16,25,79,64,24,24,25,39,98,28,32],'CMfindingDetails',52,[
+    [0,paper,font(dark,true)],[1,null,font(dark,true)],[2,warm,font(muted),center],[3,green,font(teal,true),focus],
+    [5,warm,null],[6,null,linkFont],[7,paper,linkFont,focus],[9,tint,font(blue,true),change],[10,paper,null]],
+    (row,n)=>{
+      if(row[6])row[6]=jump(refs,'A',position(refs,'A'+n,row[0],works.length+1),row[6]);
+      if(row[11]){
+        const [sheetName,match]=ownerMatch(row[11],'L'+n);
+        row[7]=jump(sheetName,'D',match,sheetName);
+      }
+    });
+  grid(comparisons,teal,index,
+    ['Comparison · open details','Original name and qualifier','Records','Name review','Change level','Recorded → proposed','Other findings','References','Main finding','Implications and next checks','Related records','Identification ID','Proposal ID','Group opinion ID'],
+    [24,32,14,22,22,42,36,18,78,66,49,32,24,25],'CMcomparisons',55,[
+    [0,paper,link],[1,null,font(dark,true)],[2,paper,font(dark,true),total],[3,green,font(teal,true),focus],
+    [4,null,font(blue,true),change],[5,tint,font(blue,true),change],[6,warm,null],[7,null,linkFont,focus],
+    [9,warm,null],[10,paper,null]],
+    (row,n)=>{
+      row[7]=jump(refs,'A',position(refs,'A'+n,row[0],works.length+1),row[7]);
+      row[0]=jump(details,'A',position(details,q(row[0]),row[0],questions.length+1),row[0]);
+      if(row[12])row[4]=jump(proposals,'A',position(proposals,'M'+n,row[12],changes.length+1,'O'),row[4]);
+    });
+  body(sheet(comparisons),4,index.length).format.font=link;
+  const pending=grid(proposals,blue,changes,
+    ['Original name and qualifier','Example comparison','Scope','Records','Change level','Recorded','Proposed','Decision','Open decision','Proposed name if changed','Name evidence for this comparison','Sources','Confidence or scope','Identification ID','Decision ID'],
+    [32,24,17,14,21,31,33,17,22,32,78,19,25,32,24],'CMproposedChanges',65,[
+    [0,paper,font(dark,true)],[1,null,linkFont],[3,null,font(dark,true),total],[4,null,font(blue,true),change],
+    [5,warm,font(ink,true)],[6,tint,font(blue,true),change],[7,'#FFF1D5',font(gold,true),{heading:gold,center:true}],
+    [8,paper,linkFont,focus],[9,tint,font(blue,true),change],[11,null,linkFont,focus]],
+    (row,n)=>{
+      const [key,match]=ownerMatch(row[14],'O'+n);
+      if(row[11])row[11]=jump(refs,'A',position(refs,'B'+n,row[1],works.length+1),row[11]);
+      row[1]=jump(comparisons,'A',position(comparisons,q(row[1]),row[1],index.length+1),row[1]);
+      row[7]='=INDEX('+sourceRange(key,'D',lengths[key])+','+match+')';
+      row[8]=jump(key,'D',match,key);
+    });
+  for(const [status,fill,color] of [['Approved','#DAF0E5',teal],['Declined','#FCE4DD','#863C2B'],['Deferred',paper,muted]]){
+    body(pending,7,changes.length).conditionalFormats.addCustom('=$H2="'+status+'"',{fill,font:{color,bold:true}});
+  }
+  log('Guide and counts');
+  const g=sheet(guide);
+  g.showGridLines=false;g.tabColor=teal;g.freezePanes.freezeRows(2);
+  const field=(address,v,fill,style,align='left',size=10)=>{
+    const cell=g.getRange(address);
+    if(address.includes(':'))cell.merge();
+    cell.format={fill,font:style||font(ink,false,size),horizontalAlignment:align,verticalAlignment:'center',wrapText:true};
+    const at=g.getRange(address.split(':')[0]);
+    if(typeof v==='string'&&v.startsWith('='))at.formulas=[[v]];else at.values=[[v]];
+  };
+  const h=(r,v)=>g.getRange('A'+r).format.rowHeight=v;
+  [26,26,28,26,27].forEach((w,i)=>{dim(g,0,i,1,1).format.columnWidth=w});
+  const band=(r,label)=>{
+    field('A'+r+':E'+r,'  '+label,teal,font('#FFFFFF',true,11));h(r,26);
+  };
+  const nav=(tab,addr='A1',label=tab)=>hyperlink("#'"+tab+"'!"+addr,label);
+  field('A1:E1','  Mammal taxonomy review',dark,font('#FFFFFF',true,19));h(1,39);
+  field('A2:E2','  Carnegie Museum  ·  Vertebrate Paleontology     /     2024 catalogue     /     Research through B026',dark,font('#DAE9E7',false,11));h(2,24);
+  const max=changes.length+1;
+  const count=(sheet,col,n)=>'=COUNTA('+sourceRange(sheet,col,n+1)+')';
+  const metrics=[
+    ['Specimens','=SUM('+sourceRange(comparisons,'C',index.length+1)+')'],
+    ['Comparisons',count(comparisons,'A',index.length)],
+    ['Change proposals',count(proposals,'O',changes.length)],
+    ['Records affected','=SUM('+sourceRange(proposals,'D',max)+')'],
+    ['Pending proposals','=COUNTIF('+sourceRange(proposals,'H',max)+',"Pending")']
+  ];
+  for(let j=0;j<5;j++){
+    const col=letters(j);
+    field(col+'3',metrics[j][0],j===4?'#FFF1D5':green,font(j===4?gold:teal,true), 'center');
+    field(col+'4',metrics[j][1],j===4?'#FFF1D5':green,font(j===4?gold:teal,true,17),'center');
+    g.getRange(col+'4').setNumberFormat('#,##0');
+  }
+  h(3,23);h(4,30);
+  band(5,'Find a specimen');
+  field('A6','CM number',paper,font(ink,true),'center');
+  const lookup=sourceRange(finder,'B',records.length+1);
+  field('B6','12048','#FFF1D5',font(blue,true,12),'center');
+  g.getRange('B6').setNumberFormat('@');
+  field('C6','=IFERROR(INDEX('+lookup+','+findRow('B6&""',finder,records.length+1)+'),"Check number")',paper,font(dark,true,11),'center');
+  const open=(tab,n,label)=>'=IFERROR('+jump(tab,'A',findRow('C6',tab,n+1),label).slice(1)+',"")';
+  field('D6',open(comparisons,index.length,'Open findings'),tint,link,'center');
+  field('E6',open(refs,works.length,'Open sources'),tint,link,'center');h(6,34);
+  field('A7:E7','  Enter the catalogue number in the gold cell without CM. Keep any suffix. For a shared number, use the full entry from Specimen finder, such as 1159 / 1271968507.',warm);h(7,35);
+  band(8,'Explore the review');
+  const paths=[
+    [comparisons,'Open a comparison in column A for its evidence. A number after + counts the other records sharing that evidence. The change level opens the relevant proposal.'],
+    [proposals,'Each decision appears once. Blue cells show the proposed values. Column H reads the decision. Select the sheet in column I to change it at its source.'],
+    [details,'Filter by comparison and stage. Current findings come first within each comparison. History retains earlier assessments. The decision link applies to that specific question.'],
+    [refs,'Numbers such as [1] start over for each comparison. Match both the comparison and number. One paper can have several links to pages or figures. Some catalogue entries have no web address.'],
+    [finder,'Find any catalogue number, including every member of a shared comparison. Column D identifies the exact GBIF occurrence.'],
+    ['Decisions','Record a decision in column D and notes in E. Group opinions, alternatives and specimen opinions have separate rows. A match to a type description leaves the name decision open.'],
+    ['Summary','See the original screening counts and the decisions on types, ages, casts and other evidence. The counts at the top of this guide cover proposed name or classification changes only.']
+  ];
+  paths.forEach(([tab,text],i)=>{
+    const row=9+i;
+    field('A'+row,nav(tab),paper,link,'center');
+    field('B'+row+':E'+row,text,i%2?'#FFFFFF':'#F7FAF9');h(row,43);
+  });
+  band(16,'Scope and decisions');
+  field('A17:E17','  The catalogue stays as recorded. A group decision covers its original identification. A specimen-only proposal concerns one record. Neither changes the catalogue automatically.',green);h(17,35);
+  field('A18:E18','  Clear filters on the destination sheet before following links. Use the comparison label to find all related rows after sorting. The original research and decision sheets follow Specimen finder, with Specimens on the first tab.',warm);h(18,35);
+  ['Specimens','Taxonomy Review','Age Review','Holotype Review','Teeth and Casts'].forEach((name,j)=>field(letters(j)+'19',nav(name),paper,link,'center'));h(19,32);
+  log('Recalculating review');
+}
+
+export async function checkBeforeExport(book){
+  const sheet=book.worksheets.getItem(guide);
+  console.log('Guide results',sheet.getRange('A4:E4').values, sheet.getRange('B6:E6').values);
+  assert.deepEqual(sheet.getRange('A4:E4').values[0],[66463,7374,610,5683,610]);
+  assert.deepEqual(sheet.getRange('C6:E6').values[0],['CM 12048','Open findings','Open sources']);
+}
+
+// Reopen independently so the generation heap can be released. The published
+// file never receives probe values. The full specimen block is tested by the
+// office reader after the standard assembly step.
+async function checkViews(){
+  const folder='.work/consolidated/';
+  const data=JSON.parse(await fs.readFile(folder+'tables.json','utf8'));
+  const book=await SpreadsheetFile.importXlsx(await FileBlob.load(folder+'layout.xlsx'));
+  const cell=(tab,address)=>book.worksheets.getItem(tab).getRange(address);
+  const read=(tab,address)=>cell(tab,address).values[0][0];
+  log('Reopened the saved layout');
+  console.log((await book.inspect({kind:'sheet',include:'id,name',maxChars:450})).ndjson);
+  for(const [tab,range,file] of [
+    [guide,'A1:E19','guide'],[comparisons,'A1:H5','comparison'],[proposals,'A1:I5','changes'],
+    [details,'A1:H4','details'],[refs,'A1:G5','references'],[finder,'A1:D8','finder'],
+    [refs,'A'+(data.refs.findIndex(r=>r[0]==='CM 12048')+2)+':G'+(data.refs.findIndex(r=>r[0]==='CM 12048')+5),'colbert']
+  ]){
+    const region=await book.inspect({kind:'region',sheetId:tab,range,tableMaxRows:2,tableMaxCols:4,maxChars:350});
+    console.log(tab,region.ndjson);
+    const png=await book.render({sheetName:tab,range,scale:1,format:'png'});
+    await fs.writeFile(folder+file+'.png',new Uint8Array(await png.arrayBuffer()));
+  }
+  assert.deepEqual(cell(guide,'A4:E4').values[0],[66463,7374,610,5683,610]);
+  assert.equal(read(guide,'C6'),'CM 12048');
+  const probes=['CM 12048','CM 15799','CM 34803'].map(k=>data.proposals.findIndex(r=>r[1]===k));
+  const decisions=probes.map(i=>data.owners[data.proposals[i][14]]);
+  for(const [j,who]of decisions.entries()){
+    const control=cell(who.sheet,'D'+who.row);
+    assert.equal(control.values[0][0],'Pending');
+    control.values=[['Deferred']];
+    cell(guide,'B6').values=[[['2261','1159 / 1271968507','1159'][j]]];
+    book.recalculate();
+    assert.equal(read(guide,'C6'),['CM 406 + 37','CM 1159 / 1271968507','Check number'][j]);
+    assert.equal(read(guide,'E4'),609);
+    probes.forEach((i,k)=>assert.equal(read(proposals,'H'+(i+2)),j===k?'Deferred':'Pending'));
+    control.values=[['Pending']];
+  }
+  cell(guide,'B6').values=[['12048']];
+  book.recalculate();
+  assert.deepEqual(cell(guide,'A4:E4').values[0],[66463,7374,610,5683,610]);
+  assert.equal(read(guide,'C6'),'CM 12048');
+  assert.equal(read(guide,'D6'),'Open findings');
+  assert.equal(read(guide,'E6'),'Open sources');
+  console.log('Group, individual and conflict decisions respond separately. The saved release retains pending values.');
+}
+if(process.argv.includes('--check-views'))await checkViews();

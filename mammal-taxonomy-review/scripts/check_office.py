@@ -12,8 +12,12 @@ with (root/'CM_Mammal_Identifications.csv').open(encoding='utf-8-sig',newline=''
     ids=list(csv.DictReader(f))
 book=next(root.glob('outputs/*/CM_Mammal_Taxonomy_Review.xlsx'))
 ninth='--b009' in sys.argv
+consolidated='--consolidated' in sys.argv
 integrated='--b008' in sys.argv or ninth
-if ninth:
+if consolidated:
+    work=work/'consolidated'
+    book=work/'CM_Mammal_Taxonomy_Review_B026_Consolidated.xlsx'
+elif ninth:
     work=work/'B009'/'excel'
     book=book.with_name('CM_Mammal_Taxonomy_Review_B009.xlsx')
 elif integrated:
@@ -49,6 +53,14 @@ try:
         raise RuntimeError('Read-only workbook open failed')
     tabs=doc.getSheets()
     expected=['Specimens','Taxonomy Review','Ambiguous Records','Summary']
+    if consolidated:
+        expected=['Specimens','Review guide','Consolidated findings','Proposed changes','Finding details',
+            'References','Specimen finder','Taxonomy Review','Ambiguous Records','Summary','Decisions','Holotype Review',
+            'Age Review','Related Records','Type Follow-up','Literature Review','Evidence Review','Source Review',
+            'Publication Checks','Other Specimens','Priority Records','Unresolved Names','Further Evidence','Verdigre Age',
+            'Specimen Rechecks','Verdigre Evidence','Detailed Review','Evidence Follow-up','Specimen Tests',
+            'Specimen Evidence','Change Levels','Cast Sources','Family Review','Family Specimens','Atlas Links',
+            'Conflict Review','Teeth and Casts']
     if ninth:
         expected.extend(['Decisions','Holotype Review'])
     elif integrated:
@@ -109,6 +121,26 @@ try:
         assert current.getCellRangeByName('G2').Value==1
         assert r.getCellRangeByName('G1').String=='Proposed scientific name'
         assert r.getCellRangeByName('U2').String=='Unresolved'
+    if consolidated:
+        content=json.loads((work/'tables.json').read_text(encoding='utf-8'))
+        for name,cell,value in [('Review guide','A4',66463),('Review guide','B4',7374),
+            ('Review guide','C4',610),('Review guide','D4',5683),('Review guide','E4',610),
+            ('Review guide','C6','CM 12048'),('Review guide','D6','Open findings'),
+            ('Review guide','E6','Open sources'),('Summary','G387',7),('Teeth and Casts','D8','Pending')]:
+            x=tabs.getByName(name).getCellRangeByName(cell)
+            assert not x.Error and (x.Value if isinstance(value,int) else x.String)==value,(name,cell,x.String,x.Error)
+            results[name+'!'+cell]=x.String
+        def inspect_values(tab,col,expected):
+            addr=col+'2:'+col+str(len(expected)+1)
+            rows=tabs.getByName(tab).getCellRangeByName(addr).getDataArray()
+            for n,(ref,v) in enumerate(zip(expected,rows),2):
+                assert (ref or '')==(v[0] or ''),(tab,n,col,ref,v)
+        for tab,key,cols in [('Consolidated findings','index','AEH'),('Proposed changes','proposals','BHIL'),
+                            ('Finding details','details','GH'),('References','refs','DEHIJKL'),('Specimen finder','finder','ABCD')]:
+            for col in cols:
+                vals=[row[ord(col)-65]for row in content[key]]
+                inspect_values(tab,col,[v[0] if isinstance(v,list) else v for v in vals])
+            print(tab,'values verified after independent recalculation',flush=True)
     results['workbook_sha256']=hashlib.sha256(book.read_bytes()).hexdigest()
     (work/'office.json').write_text(json.dumps(results,indent=2),encoding='utf-8')
     print('Independent read-only open and recalculation passed',flush=True)

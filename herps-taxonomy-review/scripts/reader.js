@@ -1,0 +1,307 @@
+function start(D){
+ const qs=(s,p=document)=>Array.from(p.querySelectorAll(s));
+ const tabs=qs('[data-view]'), quick=qs('[data-quick]'), sorters=qs('[data-sort]');
+ const lists={type:'All',status:'All reviews',changeLevel:'All levels',material:'All materials',filter:'All findings',evidence:'All evidence',class:'All classes',order:'All orders',family:'All families',genus:'All genera',country:'All countries',region:'All regions',rank:'All ranks',qualifier:'All qualifiers'};
+ const keys=Object.keys(lists), types=['Holotype','Syntype','Paratype','No type flag'], order=['Class','Order','Family','Genus','Species','Subspecies','Multiple ranks','None'];
+ const pretty=x=>x&&x===x.toUpperCase()?x[0]+x.slice(1).toLowerCase():x;
+ const groups=D.groups.map((d,i)=>({...d,i,name:pretty(d.scientificName)||'Unidentified',rank:d.taxonRank||'Not recorded',
+   qualifier:d.identificationQualifier||d.scientificName?.match(/\b(?:cf|aff|sensu)\b\.?|\?/i)?.[0]?.toLowerCase()||'None'}));
+ const partner=new Set(reviewTarget.matches);
+ document.querySelector('[data-quick="literature"]').hidden=!partner.size;
+ const records=[],catalog=new Map(),allYears=new Set();
+ for(const a of D.rows){
+  const r={};
+  for(let j=0;j<a.length;j++)r[D.keys[j]]=a[j];
+  const g=groups[r.g],note=D.notes[r.gbif],op=note?.specific||g.op;
+  r.note=note;r.op=op;r.name=g.name;
+  r.changes=note?.specific?note.changes:g.changes;
+  r.levels=Object.keys(r.changes); r.change=r.levels.join(', ');
+  if(r.levels.length>1)r.levels.push('Multiple ranks');
+  if(!r.levels.length)r.levels.push('None');
+  r.type=r.type||'No type flag'; r.status=op?.status||'Unreviewed';
+  r.result=note?.kind||r.sourceFlag||r.status;
+  r.evidence=note?(r.type==='No type flag'?'Individual record':'Type record'):op?'Name assessment':'Awaiting review';
+  r.conflict=!!(op?.alternative||/conflict|Unflagged|Transfer to check/.test(r.result));
+  r.i=records.length;
+  r.views=[true,r.type!=='No type flag',r.status==='Proposed change',r.conflict,r.status==='Unresolved',r.status==='Unreviewed'];
+  r.quick=[!!note,/^Unflagged/.test(r.result)||r.sourceFlag==='Later type lead',r.status==='Needs review',r.levels.length>1,!!r.previous,partner.has(r.gbif+'/'+r.cat)];
+  r.facets=[r.type,r.status,r.levels,r.material,r.result,r.evidence,g.class||'Not recorded',g.order||'Not recorded',g.family||'Not recorded',g.genus||'Not recorded',r.country||'Not recorded',r.region||'Not recorded',g.rank,g.qualifier];
+  if(r.year)allYears.add(r.year);
+  if(!catalog.has(r.cat))catalog.set(r.cat,[]);
+  catalog.get(r.cat).push(r.i);
+  records.push(r);
+ }
+ D.rows=null;
+ const years=[...allYears].sort((a,b)=>a-b),last=years.length-1;
+ const groupOrder=groups.map(g=>g.i).sort((i,j)=>cmp(groups[i].name,groups[j].name));
+ const idx=records.map(r=>r.i), menu=keys.map(()=>new Set());
+ for(const r of records)for(let j=0;j<keys.length;j++){
+  if(j===2)r.levels.forEach(v=>menu[j].add(v));else menu[j].add(r.facets[j]);
+ }
+ const options=menu.map((values,j)=>j===0?types:j===2?order.filter(v=>values.has(v)):[...values].sort(cmp));
+ const size=50;
+ let view=0,subset=-1,currentGroup=-1,lo=0,hi=last,time='all',matched=[],displayed=[],page=0,
+    sort='cat',sign=1,yearCounts,groupCounts,selected=null,timer,filterTimer,collapsed=true;
+ const chosen=(b,yes)=>b.setAttribute('aria-pressed',String(yes));
+ const searchIndex=new Array(records.length);
+ const home=document.querySelector('#about .projects-home').href;
+ const atlas=r=>{
+  const u=new URL('atlas/',home);
+  u.search=new URLSearchParams({layer:'herps-'+r.layer,record:r.cat,gbif:r.gbif});return u.href;
+ };
+ function search(text){
+  const raw=norm(text),exact=raw.replace(/^cm(?:nh)?[\s:-]*(?:herps?[\s:-]*)?/,'').toUpperCase();
+  if(!raw)return ()=>true;
+  if(catalog.has(exact))return r=>r.cat===exact;
+  // Preserve repeated epithets in trinomials and the relationship between a field prefix and number.
+  if(/^([a-z.]+) +[0-9]+[a-z]?$/.test(raw))return r=>[r.field,r.other].some(v=>norm(v)===raw);
+  const phrase=raw.match(/^"(.+)"$/);
+  const parts=phrase?[phrase[1]]:raw.split(' ');
+  return r=>{
+   const g=groups[r.g];
+   const full=searchIndex[r.i]??=norm([r.cat,r.gbif,r.name,g.family,g.order,g.genus,r.country,r.region,r.field,r.other,r.collector,r.previous,r.laterName,r.gbifName,r.gbifAccepted,r.op?.name,r.op?.history,r.note?.original,r.note?.text].join(' '));
+   return parts.every(w=>full.includes(w));
+  };
+ }
+ const opt=(v,label,selected=false)=>'<option value="'+html(v)+'"'+(selected?' selected':'')+'>'+html(label)+'</option>';
+ function refresh(){
+  clearTimeout(filterTimer);clearTimeout(timer);
+  const wanted=keys.map(k=>$(k).value),active=wanted.map((v,i)=>v?i:-1).filter(i=>i>=0);
+  const counts=keys.map(()=>new Map()),tabCounts=tabs.map(()=>0),subCounts=quick.map(()=>0);
+  groupCounts=new Uint32Array(groups.length);yearCounts=new Map();
+  const fits=search($('search').value);
+  let all=0,undated=0,levelTotal=0;
+  matched=[];
+  for(const r of records){
+   if(!fits(r))continue;
+   // A record failing exactly one selection can still contribute to its own menu.
+   let fail=-1;
+   for(const i of active){
+    if(i===2?r.levels.includes(wanted[i]):r.facets[i]===wanted[i])continue;
+    if(fail!==-1){fail=-2;break} fail=i;
+   }
+   if(fail===-2)continue;
+   const groupOK=currentGroup<0||r.g===currentGroup;
+   const timeOK=time==='all'||(time==='unknown'?!r.year:r.year>=years[lo]&&r.year<=years[hi]);
+   const subOK=subset<0||r.quick[subset];
+   if(fail===-1){
+    if(groupOK&&timeOK&&subOK)for(let i=0;i<tabs.length;i++)if(r.views[i])tabCounts[i]++;
+    if(!r.views[view])continue;
+    if(groupOK&&timeOK)for(let i=0;i<quick.length;i++)if(r.quick[i])subCounts[i]++;
+    if(!subOK)continue;
+    if(groupOK){all++;if(r.year)yearCounts.set(r.year,(yearCounts.get(r.year)||0)+1);else undated++}
+    if(timeOK)groupCounts[r.g]++;
+    if(groupOK&&timeOK)matched.push(r.i);
+   }
+   if(!groupOK||!timeOK||!subOK||!r.views[view])continue;
+   for(let j=fail<0?0:fail;j<(fail<0?keys.length:fail+1);j++){
+    const m=counts[j],v=r.facets[j];
+    if(j===2){levelTotal++;for(const part of v)m.set(part,(m.get(part)||0)+1)}else m.set(v,(m.get(v)||0)+1);
+   }
+  }
+  tabs.forEach((b,i)=>{chosen(b,i===view);b.querySelector('b').textContent='('+num(tabCounts[i])+')'});
+  quick.forEach((b,i)=>{chosen(b,i===subset);b.dataset.label??=b.textContent;b.textContent=b.dataset.label+' ('+num(subCounts[i])+')'});
+  keys.forEach((k,j)=>{
+   const n=matched.length;
+   const total=!wanted[j]?n:[...counts[j].values()].reduce((s,v)=>s+v,0);
+   $(k).innerHTML=opt('',lists[k]+' ('+num(j===2?levelTotal:total)+')')+options[j].map(v=>opt(v,v+' ('+num(counts[j].get(v)||0)+')',v===wanted[j])).join('');
+   $(k).classList.toggle('used',!!wanted[j]);
+  });
+  $('groupValue').textContent=currentGroup<0?'All groups ('+num(groupCounts.filter(Boolean).length)+')':groups[currentGroup].name+' ('+num(groupCounts[currentGroup])+')';
+  $('group').classList.toggle('used',currentGroup>=0);
+  $('allTime').textContent='All time ('+num(all)+')';$('unknown').textContent='Undated ('+num(undated)+')';
+  drawTime();reorder();
+ }
+ function drawTime(){
+  chosen($('allTime'),time==='all');chosen($('unknown'),time==='unknown');
+  for(const [id,v] of [['lower',lo],['upper',hi]]){
+   $(id).max=last;$(id).value=v;$(id).setAttribute('aria-valuetext',years[v]);
+  }
+  $('lower').style.zIndex=lo===last?2:0;
+  $('from').innerHTML=$('to').innerHTML=years.map((y,i)=>opt(i,y+' ('+num(yearCounts.get(y)||0)+')')).join('');
+  $('from').value=lo;$('to').value=hi;
+  $('activeRange').style.cssText='left:'+100*lo/last+'%;right:'+100*(last-hi)/last+'%';
+  const bins=[],n=window.innerWidth<630?7:14;
+  for(let j=0;j<n;j++){
+   const start=Math.floor(j*years.length/n),end=Math.floor((j+1)*years.length/n)-1;
+   bins.push([start,end,years.slice(start,end+1).reduce((s,y)=>s+(yearCounts.get(y)||0),0)]);
+  }
+  const max=Math.max(1,...bins.map(b=>b[2]));
+  $('histogram').innerHTML=bins.map(([i,j,c],k)=>{
+   const label=years[i]+'–'+years[j]+', '+num(c)+' records';
+   return '<button class="'+(time==='unknown'||i>hi||j<lo?'out':'')+'" title="'+label+'" aria-label="'+label+'" data-a="'+i+'" data-b="'+j+'" style="left:'+100*(k+.5)/n+'%;--bar:'+100/n+'%;--size:'+(c?Math.max(4,c*71/max):0)+'%"><i data-n="'+num(c)+'"></i></button>';
+  }).join('');
+  $('ticks').innerHTML=bins.map(([i],k)=>'<span style="left:'+100*(k+.5)/n+'%">'+years[i]+'</span>').join('');
+ }
+ function setTime(a,v){
+  if(a){lo=v;hi=Math.max(v,hi)}else{hi=v;lo=Math.min(lo,v)}
+  time='range';drawTime();clearTimeout(timer);timer=setTimeout(changed,100);
+ }
+ function reorder(anchor=null){
+  collapsed=$('consolidate').checked;
+  const joined=new Map(), seen=new Set();
+  displayed=[];
+  for(const i of matched){
+   const r=records[i];seen.add(r.g);
+   let entry=collapsed?joined.get(r.cmp):null;
+   if(entry){entry.items.push(i);if(entry.material!==r.material)entry.material='Various';continue}
+   entry={i,items:[i],material:r.material};displayed.push(entry);if(collapsed)joined.set(r.cmp,entry);
+  }
+  function field(a){
+   const r=records[a.i];
+   if(sort==='cat')return a.i;
+   if(sort==='material')return a.material;
+   return r[sort]||groups[r.g][sort]||'';
+  }
+  if(sort==='cat'){if(sign<0)displayed.reverse()}
+  else displayed.sort((a,b)=>sign*cmp(field(a),field(b))||a.i-b.i);
+  $('count').innerHTML='<b>'+many(matched.length,'record')+'</b> · '+(collapsed?many(displayed.length,'comparison')+' · ':'')+'<span>'+many(seen.size,'identification group')+'</span>';
+  page=anchor==null?0:Math.max(0,Math.floor(displayed.findIndex(a=>a.items.includes(anchor))/size));
+  render(anchor);
+ }
+ function changed(){nav.clear();selected=null;refresh()}
+ function reset(show=true){
+  clearTimeout(timer);clearTimeout(filterTimer);
+  keys.forEach(k=>$(k).value='');$('search').value='';lo=0;hi=last;time='all';view=0;subset=-1;currentGroup=-1;
+  sort='cat';sign=1;$('consolidate').checked=true;selected=null;more(false);
+  if(show)changed();
+ }
+ function more(show){$('extra').hidden=!show;$('more').setAttribute('aria-expanded',show)}
+ function chooser(){
+  const keyword=norm($('groupSearch').value);
+  let n=0,buttons=optButton(-1,'All groups','',groupCounts.reduce((a,b)=>a+b,0));
+  function optButton(i,title,hint,count){
+   return '<button data-g="'+i+'" aria-pressed="'+(currentGroup===i)+'"><b>'+num(count)+'</b>'+html(title)+'<small>'+html(hint)+'</small></button>';
+  }
+  for(const i of groupOrder){
+   if(!groupCounts[i]&&currentGroup!==i)continue;
+   const g=groups[i],hint=[g.family,g.rank,g.qualifier==='None'?'':g.qualifier,g.infraspecificEpithet,g.scientificNameAuthorship].filter(Boolean).join(' · ');
+   if(keyword&&!norm(g.name+' '+hint).includes(keyword))continue;
+   n++;buttons+=optButton(i,g.scientificName||'Unidentified',hint,groupCounts[i]);
+  }
+  $('groupTotal').textContent=many(n,'group');$('choices').innerHTML=buttons;
+ }
+
+ function listOf(obj){
+  return '<dl>'+Object.entries(obj).filter(([k,v])=>v).map(([k,v])=>'<dt>'+html(k)+'</dt><dd>'+html(v)+'</dd>').join('')+'</dl>';
+ }
+ function changes(r){
+  const op=r.op,g=groups[r.g];
+  if(!r.change)return '';
+  const pairs=Object.entries(r.changes).map(([label,[from,to]])=>'<dt>'+html(label)+'</dt><dd>'+html(from)+' <span class="arrow">→</span> <strong>'+html(to)+'</strong></dd>').join('');
+  return '<div class="change-note"><h3>'+(r.note?.specific?'This record only':'Proposed change')+'</h3><p>'+html(g.name)+' → <strong>'+html(op.name)+'</strong></p><dl>'+pairs+'</dl></div>';
+ }
+ function report(r){
+  const g=groups[r.g],o=r.op,n=r.note;
+  const ref={...g.op?.refs,...o?.refs,...n?.refs};
+  let block='<section class="report">'+changes(r);
+  if(n)block+='<div class="box new-note"><h3>'+html(n.kind)+'</h3>'+(n.original?'<p><b>Original type name</b> · '+html(n.original)+'</p>':'')+'<p>'+html(n.text)+'</p></div>';
+  if(r.sourceFlag&&!n)block+='<div class="box specific"><h3>'+html(r.sourceFlag)+'</h3><p>'+(r.sourceFlag==='Later type lead'?'The later publisher record includes type wording absent from this download. The designation and original series need independent verification.':'A screening rule flagged the wording of this record. Check its documentation before drawing a conclusion.')+'</p></div>';
+  block+='<h3>Name review · '+html(r.status)+'</h3>';
+  if(!o)block+='<p>This determination awaits independent assessment. Interpreted and later names are shown for comparison.</p>';
+  else{
+   block+='<p>'+html(o.why)+'</p>'+listOf({'Name author':o.author,'Earlier usage':o.history});
+   if(n?.specific)block+='<h3>Other records under this name</h3><p>'+html(g.op.why)+'</p>';
+   if(o.alternative)block+='<h3>Other treatment</h3><p>'+html(o.alternative)+'</p>';
+   block+='<h3>Scope and next check</h3><p>'+html(o.limit)+'</p><p><b>'+html(o.confidence)+' confidence</b> · '+(o.confidence==='High'?'The original publication identifies the voucher and the available record supports the association.':o.confidence==='Low'?'The determination lacks species-level support.':'The cited treatment supports the comparison. Individual identifications still depend on the evidence described above.')+'</p>';
+  }
+  if(n?.related&&catalog.get(n.related)?.length===1){
+   const i=catalog.get(n.related)[0];block+='<p>Related record · <a href="'+html(nav.href(i))+'" data-jump="'+i+'">CM '+html(n.related)+'</a></p>';
+  }
+  if(Object.keys(ref).length)block+='<div class="block"><h3>Sources</h3><ol>'+Object.entries(ref).map(([k,l])=>{
+   const [title,url,,accessed]=D.sources[k];
+   return '<li>'+exactLink(url,title)+'<small>'+html(l)+' · Accessed '+html(accessed)+'</small></li>';
+  }).join('')+'</ol></div>';
+  return block+'</section>';
+ }
+ function details(i,items){
+  const r=records[i],g=groups[r.g];
+  const link='<a class="globe" title="Open Museum Atlas" aria-label="Open CM '+html(r.cat)+' in Museum Atlas" target="_blank" rel="noopener noreferrer" href="'+html(atlas(r))+'"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.5" ry="9"/><path d="M3 12h18M5 6.5Q12 10 19 6.5M5 17.5Q12 14 19 17.5"/></svg></a>';
+  const member=items.length>1?'<div class="member-entry"><h3>Choose a catalogue number</h3><input class="find-number" aria-label="Find in this comparison" type="search" placeholder="'+num(items.length)+' records"><select class="member" aria-label="Catalogue number in this comparison">'+items.map(j=>opt(j,'CM '+records[j].cat,j===i)).join('')+'</select></div>':'';
+  return '<div class="pair"><section class="entry">'+member+'<h3>CM '+html(r.cat)+'</h3>'+
+    listOf({'Identification':g.scientificName||'Not supplied','Qualifier':g.identificationQualifier,'Rank':g.taxonRank,'Classification':g.higherClassification,
+      'Authorship as filed':g.scientificNameAuthorship,'Previous name':r.previous,'Type status':r.type,'Collected':r.date||r.year||'Undated','Place':[r.region,r.country].filter(Boolean).join(', '),
+      'Collector':r.collector,'Field number':r.field,'Other number':r.other,'Count as filed':r.count,'Sex':r.sex,'Life stage':r.stage,'Preparation':r.prep||'Unspecified'})+
+    '<h3>GBIF interpretation</h3>'+listOf({'Name matched':r.gbifName,'Accepted name':r.gbifAccepted!==r.gbifName?r.gbifAccepted:'','Rank':r.gbifRank,'Classification':[r.gbifClass,r.gbifOrder,r.gbifFamily].filter(Boolean).join(' · ')})+
+    '<h3>Later CM release · 18 December</h3><p>'+html(r.laterName||'No name supplied')+'</p>'+
+    '<button class="plain" data-group="'+r.g+'">All records under this identification ('+num(g.n)+')</button></section>'+report(r)+'</div>'+
+    '<div class="rowfoot"><span>'+html(r.type==='No type flag'?'CM '+r.cat:r.type+' · CM '+r.cat)+'</span>'+exactLink('https://www.gbif.org/occurrence/'+r.gbif,'GBIF occurrence ↗','outlink')+link+'</div>'+nav.related(i);
+ }
+ const entry=d=>displayed[Number(d.dataset.slot)];
+ function member(d,i){
+  const a=entry(d);
+  d.dataset.index=i;
+  d.querySelector('.details').innerHTML=details(i,a.items);
+  const box=d.querySelector('.find-number');
+  if(box){
+   const sel=d.querySelector('.member');
+   box.oninput=()=>{const value=norm(box.value).replace(/^cm\s*/,'');sel.innerHTML=a.items.filter(j=>norm(records[j].cat).includes(value)).map(j=>opt(j,'CM '+records[j].cat,j===i)).join('');sel.size=Math.min(5,Math.max(2,sel.length))};
+   box.onkeydown=e=>{if(e.key==='Enter'&&sel.length)choose(Number(sel.options[0].value))};
+   const choose=j=>{selected=j;member(d,j);nav.select(j);d.querySelector('.member').focus()};
+   sel.onchange=()=>choose(+sel.value);
+  }
+ }
+ function render(anchor=null){
+  $('expand').textContent='Expand page';
+  const start=page*size,end=Math.min(displayed.length,start+size),pages=Math.ceil(displayed.length/size);
+  const pager=pages?'<span class="range">'+num(start+1)+'–'+num(end)+' of '+num(displayed.length)+'</span><button aria-label="Previous page" data-page="-1" '+(page?'':'disabled')+'>‹</button><select aria-label="Page">'+Array.from({length:pages},(_,j)=>opt(j,'Page '+num(j+1),j===page)).join('')+'</select><button aria-label="Next page" data-page="1" '+(page+1>=pages?'disabled':'')+'>›</button>':'';
+  $('navTop').innerHTML=$('navBottom').innerHTML=pager;
+  $('empty').hidden=!!pages;
+  for(const b of sorters){b.dataset.label??=b.textContent;const on=b.dataset.sort===sort;chosen(b,on);b.textContent=b.dataset.label+(on?(sign>0?' ↑':' ↓'):'')}
+  $('list').innerHTML=displayed.slice(start,end).map((a,n)=>{
+   const i=anchor!==null&&a.items.includes(anchor)?anchor:a.i;
+   const r=records[i],g=groups[r.g],multi=a.items.length>1;
+   const color=r.conflict?'red':r.status==='Proposed change'?'green':r.status==='Needs review'?'amber':r.status==='Unresolved'?'red':r.status==='No change'?'blue':'';
+   const cat=multi?many(a.items.length,'record')+'<small>CM '+html(r.cat)+' …</small>':'CM '+html(r.cat)+(r.type==='No type flag'?'':'<em>'+r.type+'</em>');
+   const original=html(r.name)+(g.identificationQualifier&&!norm(r.name).includes(norm(g.identificationQualifier).replace(/\.$/,''))?' <small>· '+html(g.identificationQualifier)+'</small>':'');
+   return '<details class="record '+color+'" data-comparison="'+r.cmp+'" data-slot="'+(start+n)+'" data-index="'+i+'"><summary><span class="cat">'+cat+'</span><span class="taxon">'+original+'</span><span class="family">'+html(g.family||'—')+'</span><span class="order">'+html(g.order||'—')+'</span><span class="age">'+html(a.material)+'</span><span class="badges"><span class="chip '+(color||'gray')+'">'+html(r.result)+'</span></span><span class="change-level '+(r.change?'':'empty')+'"><b>Proposed change</b>'+html(r.change||'—')+'</span></summary><div class="details"></div></details>';
+  }).join('');
+  if(anchor!==null){
+   const d=$('list').querySelector('[data-index="'+anchor+'"]');
+   if(d){member(d,anchor);d.open=true;d.scrollIntoView({block:'start'});d.querySelector('summary').focus({preventScroll:true})}
+  }
+ }
+ const nav=specimenLinks({keys:idx,number:i=>records[i].cat,identity:i=>records[i].gbif,describe:i=>records[i].name+' · '+(records[i].year||'undated'),
+  show(i){reset(false);$('search').value='CM '+records[i].cat;selected=i;refresh();render(i);return true},reset(){reset(false);refresh()}});
+ $('list').addEventListener('toggle',e=>{
+  const d=e.target;if(!d.matches('details.record'))return;
+  if(d.open&&!d.querySelector('.details').firstChild)member(d,+d.dataset.index);
+  if(!d.open)d.querySelector('.details').replaceChildren();
+ },true);
+ bindSpecimenRows($('list'),d=>selected=+d.dataset.index,nav);
+ $('list').onclick=e=>{
+  const a=e.target.closest('[data-jump]'),b=e.target.closest('[data-group]');
+  if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();nav.select(+a.dataset.jump);nav.read()}
+  if(b){reset(false);currentGroup=+b.dataset.group;more(true);changed();$('results').scrollIntoView()}
+ };
+ function turn(n){nav.clear();selected=null;page=n;render();$('results').scrollIntoView()}
+ for(const node of [$('navTop'),$('navBottom')]){
+  node.onchange=e=>turn(+e.target.value);node.onclick=e=>{if(e.target.matches('button'))turn(page+Number(e.target.dataset.page))};
+ }
+ $('expand').onclick=()=>{
+  const open=$('expand').textContent==='Expand page';qs('details.record').forEach(d=>d.open=open);
+  $('expand').textContent=open?'Collapse page':'Expand page';
+ };
+ $('back').onclick=()=>{$('search').focus();window.scrollTo(0,0)};
+ $('consolidate').onchange=()=>{nav.clear();selected=null;reorder()};
+ $('more').onclick=()=>more($('extra').hidden);
+ $('clear').onclick=$('emptyReset').onclick=()=>reset();
+ tabs.forEach((b,i)=>b.onclick=()=>{view=i;subset=-1;changed()});
+ quick.forEach((b,i)=>b.onclick=()=>{subset=subset===i?-1:i;changed()});
+ sorters.forEach(b=>b.onclick=()=>{sign=sort===b.dataset.sort?-sign:1;sort=b.dataset.sort;nav.clear();reorder()});
+ keys.forEach(k=>$(k).onchange=changed);
+ $('search').oninput=()=>{clearTimeout(filterTimer);filterTimer=setTimeout(changed,180)};
+ $('search').onkeydown=e=>{if(e.key==='Enter')changed()};
+ $('group').addEventListener('click',()=>{$('groupSearch').value='';chooser()});
+ $('groupSearch').oninput=chooser;
+ $('choices').onclick=e=>{const b=e.target.closest('button');if(b){currentGroup=+b.dataset.g;$('chooser').close();changed()}};
+ $('lower').oninput=$('from').onchange=e=>setTime(true,+e.target.value);
+ $('upper').oninput=$('to').onchange=e=>setTime(false,+e.target.value);
+ $('histogram').onclick=e=>{const b=e.target.closest('button');if(b){lo=+b.dataset.a;hi=+b.dataset.b;time='range';changed()}};
+ $('unknown').onclick=()=>{time=time==='unknown'?'all':'unknown';lo=0;hi=last;changed()};
+ $('allTime').onclick=()=>{time='all';lo=0;hi=last;changed()};
+ window.addEventListener('resize',()=>{if(yearCounts)drawTime()});
+ $('reader').hidden=false;$('loading').hidden=true;
+ if(!nav.read())refresh();
+}
+load().then(start).catch(e=>{$('loading').hidden=false;$('loading').textContent='The catalogue could not open. '+e.message;console.error(e)});

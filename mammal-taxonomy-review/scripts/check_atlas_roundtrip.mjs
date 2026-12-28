@@ -75,15 +75,12 @@ try {
       assert.equal(await opened.getAttribute('data-specimen'),sid);
       assert.equal(await rev.locator('.specimen-picker[open]').count(),0);
       await checkPrivacy(rev);
-      if(data.traceReview[sid]){
-        assert.equal(await opened.locator('.trace-study h3').innerText(),data.traceReview[sid].title);
-        assert.equal(await opened.locator('.trace-study ol a').count(),data.traceReview[sid].refs.length);
-      }
-      if(conflicts&&data.conflictReview[sid]){
-        const evidence=data.conflictReview[sid];
-        assert.equal(await opened.locator('.conflict-study h3').innerText(),evidence.title);
-        assert.match(await opened.locator('.conflict-study .proposal').innerText(),/Pending approval/);
-        assert.equal(await opened.locator('.conflict-study ol a').count(),evidence.refs.length);
+      const destinations=await opened.locator('.works .ref-links a').evaluateAll(aa=>aa.map(a=>a.getAttribute('href')));
+      for(const [selector,study] of [['.trace-study',data.traceReview[sid]],['.conflict-study',data.conflictReview[sid]]]){
+        if(!study)continue;
+        assert.ok((await opened.locator(selector).textContent()).includes(study.title));
+        for(const [,u] of study.refs)assert.ok(destinations.includes(u),'Missing '+u);
+        assert.doesNotMatch(await opened.locator(selector).textContent(),/pending approval/i);
       }
       const globe=opened.locator('.rowfoot .globe');
       assert.equal(await globe.getAttribute('rel'),'noopener noreferrer');

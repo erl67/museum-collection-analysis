@@ -1,0 +1,15 @@
+.options select{max-width:min(235px,100%)}
+.options #byStudy{max-width:min(290px,100%)}
+.ticks span{position:absolute}
+.ticks span:nth-child(2){left:23.81%}
+.ticks span:nth-child(3){left:47.62%}
+.ticks span:nth-child(4){left:71.43%}
+.ticks span:nth-child(5){right:0}
+.mast h1 .mark{width:44px;height:44px}
+.highlights .detail{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.highlights .detail a{font-size:14px;font-weight:600}
+.quick #all:not(.active){background:white;border-color:#b5c7bf;color:var(--teal)}
+.quick button.active{background:var(--teal);color:white;border-color:var(--teal)}
+#details h2,#details p,.grid>div,td{overflow-wrap:anywhere}
+#details .specimen-pair{white-space:nowrap}
+@media(max-width:650px){.options #byStudy,.options select{max-width:100%}.chips a{white-space:normal}td{min-width:0}.mast h1 .mark{width:32px;height:32px}}
