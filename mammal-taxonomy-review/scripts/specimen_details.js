@@ -58,10 +58,14 @@ $('list').addEventListener('click',e=>{
  box.querySelector('dl').innerHTML=museumFields(+button.dataset.wording,exact);
  button.textContent=exact?'Show formatted record':'Show exact wording';
 });
+function linkFooter(href,kind,atlas=''){
+ return '<div class="rowfoot'+(kind==='group'?' group-footer':'')+'"><a href="'+html(href)+'">Link to '+kind+'</a>'+
+   '<span aria-hidden="true">·</span><button type="button" class="copy-url">Copy link</button>'+atlas+'</div>';
+}
 function recordLinks(i){
  const r=rows[i];
  const url=location.protocol==='file:'?r[K.url]:r[K.url].replace('https://cmbirds.org/atlas/','../../../atlas/');
- return '<div class="rowfoot"><a href="'+html(specimenNav.href(r))+'">Link to record</a>'+mapLink(url)+'</div>'+specimenNav.related(r);
+ return linkFooter(specimenNav.href(r),'record',mapLink(url))+specimenNav.related(r);
 }
 function detail(i){
  const r=rows[i],g=G(r),sid=r[K.sid],cat=r[K.cat],list=members.get(i),notes=individual[sid]||{};
@@ -136,6 +140,12 @@ function detail(i){
      (held?one(held,'next-step','','Specimen exception'):'')+
      one(review.text,'',newMarks,review.result+' ·')+one(held?'Check the crown against figure 5M, the roots and the original label before changing the species or tooth code.':review.action,'next-step','',g.approved?'Scope and limits':'Recommendation') :stale?
      '<p>'+txt(main.standing)+'. '+txt(main.change)+'.'+mainMarks+'</p>':mainClaim);
+   const assessment=D.priorAssessments[g.id];
+   if(assessment&&!held)add(true,'Earlier recommendation',assessment.result,'grey',
+      one(assessment.text,'',mark(assessment.refs,'Earlier recommendation'))+one(assessment.action,'next-step','','Suggested at that time'),'','name-study');
+   const priorReview=D.lastQuestions[g.id];
+   if(priorReview&&!held)add(true,'Previous assessment',priorReview.result,'grey',
+      one(priorReview.text,'',mark(priorReview.refs,'Previous assessment'))+one(priorReview.action,'next-step','','Earlier recommendation'),'','name-study');
    const recent=D.recentQuestions[g.id];
    if(recent&&!held)add(true,'Prior findings',recent.result,'grey',
       one(recent.text,'',mark(recent.refs,'Prior findings'))+one(recent.action,'next-step','','Earlier recommendation'),'','name-study');
@@ -336,5 +346,5 @@ function detail(i){
  return book.finish('<div class="comparison-grid">'+left+'<div class="findings">'+head.join('')+
    (prior?'<details class="history" '+(earlier?'open':'')+'><summary>Research history and scope</summary>'+
      '<p class="history-guide">These notes document how the conclusions developed. Earlier recommendations may have been revisited.</p>'+prior+'</details>':'')+
-    cross+'</div></div>')+(list?'':recordLinks(i));
+    cross+'</div></div>')+(list?linkFooter(groupLink(list),'group'):recordLinks(i));
 }

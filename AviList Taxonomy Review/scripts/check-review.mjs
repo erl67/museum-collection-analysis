@@ -15,7 +15,7 @@ const placed29=stats.skinRound29.Series;
 const byDisposition={skins27:27,partial27:4,species27:23,blank27:6,transfer27:15,missing27:6};
 const pendingReview=Object.values(stats.pendingReview).reduce((a,b)=>a+b,0);
 const largeCounts={largest:605,largeten:479,largeplaced:175,largeheld:430,largepop:90,largecards:41,largenames:16,largemono:28};
-const currentCounts={nonmixed:683,priority:554,priorityplaced:199,priorityheld:355,prioritypop:127,priorityseries:13,prioritynames:34,prioritydirect:25,prioritynumbers:5,prioritysongs:4,priorityslips:16};
+const currentCounts={nonmixed:481,ranked:339,rankedplaced:79,rankedheld:260,rankedpop:35,rankedseries:2,rankednames:18,rankedslips:22,rankedpairs:2,followup:401,followplaced:123,followheld:278,followpop:64,follownames:51,followpairs:7,follownumbers:1,priority:554,priorityplaced:199,priorityheld:355,prioritypop:127,priorityseries:13,prioritynames:34,prioritydirect:25,prioritynumbers:5,prioritysongs:4,priorityslips:16};
 const deepCounts={...currentCounts,...largeCounts,...byDisposition,skins29:29,placed29,lakejays:7,skins35:35,placed35,records35:placed35-stats.skinRound35['Name mapping'],names35:stats.skinRound35['Name mapping'],skins39:39,placed39,records39:stats.skinRound39.Population,names39:stats.skinRound39['Name mapping'],partial39:stats.skinRound39['Species only'],skins49:49,placed49,records49:placed49-stats.skinRound49['Name mapping'],names49:stats.skinRound49['Name mapping'],skins61:61,placed61,records61:stats.skinRound61.Series+stats.skinRound61.Population,names61:stats.skinRound61['Name mapping'],skins79:79,skinlatest:latest,deepnames:stats.skinDeep['Name mapping'],deeprecords:latest-stats.skinDeep['Name mapping'],
   deeporigin:stats.skinNeeds.Provenance,...(stats.skinNeeds['Population limits']?{deeplimits:stats.skinNeeds['Population limits']}:{}),deepcheck:stats.skinNeeds['Specimen comparison']};
 const url=new URL('../review/index.html',import.meta.url).href;
@@ -95,6 +95,12 @@ async function checkMenus(year){
           (g.lakePrior||g.round29Basis==='Series')&&'lakejays',
           g.need&&({'Provenance':'deeporigin','Specimen comparison':'deepcheck','Population limits':'deeplimits'})[g.need],
           g.status==='Review'&&!g.flags.includes('Hybrid or intergrade')&&'nonmixed',
+          g.queue&&'ranked',g.queue&&g.queue[2]!=='Hold'&&'rankedplaced',
+          g.queue&&({Population:'rankedpop',Series:'rankedseries','Name mapping':'rankednames','Linked preparation':'rankedpairs',
+            'Slip transcription':'rankedslips',Hold:'rankedheld'})[g.queue[2]],
+          g.followup&&'followup',g.followup&&g.followup[2]!=='Hold'&&'followplaced',
+          g.followup&&({Population:'followpop','Name mapping':'follownames','Linked preparation':'followpairs',
+            'Published number':'follownumbers',Hold:'followheld'})[g.followup[2]],
           g.priority&&'priority',g.priority&&g.priority[2]!=='Hold'&&'priorityplaced',
           g.priority&&['Song','Egg slip','Published number'].includes(g.priority[2])&&'prioritydirect',
           g.priority&&({Population:'prioritypop',Series:'priorityseries','Name mapping':'prioritynames',
@@ -266,12 +272,12 @@ try{
   for(const [hash,n] of [['change=family',stats.changeLevels.Family],['research=skins61&change=species',16],['research=skins29&change=species',2],['research=skins35&change=subspecies',3],['research=skins49&change=genus',2],['set=ornis-types',755],['prep=types',534],['set=types',534],['set=eggs',10174],['set=fluids',6809],['prep=skins',169798],['research=resolved',stats.secondPass.Resolved],['research=subresolved',stats.subspecies.skinResolved],['research=subskins',698],['research=pendingreview',pendingReview],['research=skins465',465],['research=skins141',141],...Object.entries(deepCounts).map(([k,v])=>['research='+k,v]),['research=skinnew',mapped+local],['research=skinnames',mapped],['research=skinrecords',local],['research=skinsplaced',stats.skinFollowup.Resolved],['research=skinsheld',stats.skinFollowup.Hold],['research=subopen',stats.subspecies.skinSpeciesonly],['research=submono',28],['research=submore',stats.subspecies.related]]){
     await p.goto(url+'#'+hash);
     await p.waitForFunction(s=>document.querySelector('#count b')?.innerText===s,n.toLocaleString('en-US'));
-    if(['research=priority','research=nonmixed','research=priorityplaced'].includes(hash)){
+    if(['research=ranked','research=rankedplaced','research=followup','research=followplaced','research=priority','research=nonmixed','research=priorityplaced'].includes(hash)){
       await checkMenus();await csv(n,hash.split('=')[1]);
-      await optionCount('status','Review',hash==='research=nonmixed'?683:hash==='research=priority'?355:0);
+      await optionCount('status','Review',hash==='research=nonmixed'?481:hash==='research=priority'?283:hash==='research=followup'?259:hash==='research=ranked'?260:0);
     }
     if(hash==='research=largest'){
-      await optionCount('status','Review',403);await optionCount('status','Update',190);await csv(n,'largest');
+      await optionCount('status','Review',368);await optionCount('status','Update',225);await csv(n,'largest');
     }
     if(hash==='research=largeplaced'){
       await optionCount('status','Match',12);await optionCount('status','Review',0);await csv(n,'largeplaced');

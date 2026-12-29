@@ -49,7 +49,7 @@ Copy that address to share the selection.
 | Bird taxonomy | `research/avilist/?record=S11606` |
 | Bird literature | `research/literature/?record=S11606` |
 | Paleo literature | `research/vp/literature/?record=37` |
-| Herpetology taxonomy | `research/herps/taxonomy/?record=P1772&gbif=786176907` |
+| Herpetology taxonomy | `research/herps/taxonomy/?record=P1772` |
 | Herpetology literature | `research/herps/literature/?record=49012&gbif=786165927&work=R12` |
 
 Short forms such as `?37`, `?CM37`, `?CM%2037` and `?S11606` work too.
@@ -84,8 +84,10 @@ Place one small text link at the bottom of an expanded taxonomy record or
 a literature specimen or comparison dialog. Open the other reader on the
 same specimen in a new tab. Omit the whole row when there is no match.
 
-For Herpetology, keep the literal catalogue value and the GBIF occurrence
-together. The taxonomy project uses `herps_taxonomy` and the assigned
+For Herpetology, match the literal catalogue value and GBIF occurrence
+together internally. The taxonomy reader generates links using the complete
+catalogue number alone. It checks older paired URLs before shortening them.
+The taxonomy project uses `herps_taxonomy` and the assigned
 `dist/assets/turtle.svg`. Generate the embedded index from the partner at
 build time. Test taxonomy with `python -B review-style/check_review.py herps_taxonomy herps-taxonomy-review/review/index.html` from the analysis checkout.
 The literature project uses `herps_literature` and the winding

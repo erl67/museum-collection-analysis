@@ -1,7 +1,7 @@
 {
-  "standalone_sha256": "d3b847e95e1fe6a8637a85b7b08be1cbbd6bf991d25d1b15dc4c50ef5ab461e9",
-  "prepared_sha256": "17ed6609fba6deb2226e510e7bc0082eef5d717d51feb1b45881e88d9fbb4c08",
-  "embedded_base64_sha256": "1fadedcfbde164719930d232496a9e5d9f7fed1f978f161b2682652be8921541",
+  "standalone_sha256": "8c3de4fceb99caa9cc14bf955c54cfa1318012eee5d4c865f54636e045706d50",
+  "prepared_sha256": "06a5b865bc0c69d1f9909dcd8b033deda7dbf6b4f5e7ac2146aa1e7717858d69",
+  "embedded_base64_sha256": "a00cb906a4e00da6a11fe7615a4dd80a759d911b48585391a190343c4950d9c6",
   "paleo_manifest_sha256": "c67ed7fd61c66ede61abc8d16cd079bb1a9c340b0c74d6452dc4a4944b605076",
   "paleo_cards": 84309,
   "paleo_shared_numbers": 13,

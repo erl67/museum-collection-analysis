@@ -2,9 +2,199 @@
 
 [Open the standalone reader](deliverables/Carnegie_Herps_Audit_2005-2026.html) · [Local preparation and validation](README.md)
 
+## Edition 0.9 · 28 December 2026
+
+The review covers **100 works, 4,642 confirmed uses and 2,395 distinct Carnegie records**. Ten Japanese newts are newly confirmed by catalogue number. A later study accounts for 704 additional uses of R02 measurements. CM 135531 and 135532 are strong candidates in both R02 and R51. **Neither is counted.** The individual measurement sheets and pre-2010 determinations remain missing.
+
+| Measure | 0.8 | 0.9 |
+| --- | ---: | ---: |
+| Catalogue records indexed | 170,040 | 170,040 |
+| Records with individual decisions | 2,723 | 2,723 |
+| Reviewed works | 98 | 100 |
+| Works with confirmed use | 74 | 75 |
+| Evidence decisions | 4,378 | 5,082 |
+| Confirmed uses | 3,928 | 4,642 |
+| Distinct records used | 2,385 | 2,395 |
+| Records used in multiple works | 669 | 905 |
+| Confirmed mentions excluded from use | 265 | 265 |
+| Strong candidates | 157 | 151 |
+| Unresolved links | 28 | 24 |
+| Distinct records with open matches | 154 | 144 |
+
+The confirmed records include 1,437 amphibians and 958 reptiles. Of 73 articles and museum serials with confirmed use, 59 have Complete attribution, ten Partial, three Dataset-only and one Unresolved. Across all 95 graded works the figures are 77, twelve, four and two. Five contributor-only works and two GBIF leads remain outside those percentages. The 34 works in 2005–2009 account for 2,492 uses of 1,659 distinct records.
+
+### CM 135531 and 135532
+
+[Wiens and Hoverman, R02, Appendix A1, p. 459](https://www.wienslab.com/Publications_files/Wiens_Hoverman_EvDev_2008.pdf#page=11) and [Adams and colleagues, R51, Appendix 3, p. 32](https://data.docest.com/img/2bc9462069420f91945a74872a1e087a-32.jpg) list both numbers among ten *Pseudotriton montanus*. The samples have seven matching means. [R51’s methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC2839962/) describe 1,573 adults of 260 species, of which 1,262 from 190 species matched the tree. The team remeasured a subset of the earlier material. Neither the 37-page supplementary copy nor the later data provide a key to that subset.
+
+- **Context for each number.** All 50 entries from CM 135529 through 135578 represent single animals. The other 48 are catalogued as *P. montanus*. Only CM 135531 and 135532 among 170,040 entries mention Ralph Pfingsten. He reidentified both in 2010, after both publications. Of the 42 Brubaker entries from 135531 to 135572, only 135531–135534 share the date 31 May 1962. The papers list CM 135530, which came from a different collector in 1961.
+- **Alternative reading.** [CM 135533](https://www.gbif.org/occurrence/786467981) and [CM 135534](https://www.gbif.org/occurrence/786467983) share the event and retain *P. montanus diastictus*. A number error remains possible. The two published numbers are stronger candidates given the catalogue sequence and dated redeterminations. No numbers were substituted.
+- **Separate dates.** [VertNet 8.0](https://ipt.vertnet.org/archive.do?r=cm_herps&v=8.0) through [8.4](https://ipt.vertnet.org/archive.do?r=cm_herps&v=8.4), dated May 2016 to September 2017, retain both 2010 notes and *Gyrinophilus porphyriticus duryi*. None records the former names. The 7 December review snapshot retains the notes. The later verbatim responses for [135531](https://api.gbif.org/v1/occurrence/786467978/verbatim) and [135532](https://api.gbif.org/v1/occurrence/786467980/verbatim) give the same species but omit the remarks. The 2005 date concerns a county-level georeference and the 2022 date a record modification. Neither dates a determination.
+- **Earlier catalogue.** [Carnegie’s 2008 page](https://web.archive.org/web/20081010135726/http://www.carnegiemnh.org/herps) names Stephen P. Rogers and directs users to HerpNET and the Combined Index. The [index directory](https://web.archive.org/web/20071103134143/http://www.calacademy.org/research/herpetology/Comb_Coll_Index/Collections.html#CM) dates Carnegie’s update to 14 February 2003. I recovered 91 CM counts for 11 genera. The historical portal yielded no numbered slips. The earliest of 461 [GBIF processing entries](https://api.gbif.org/v1/dataset/76dd8f0d-2daa-4a69-9fcd-55e04230334a/process?offset=400&limit=200) dates to 12 December 2013.
+
+| Carnegie name | Combined Index | Each of five 2016–17 releases | December 2026 baseline |
+| --- | ---: | ---: | ---: |
+| [*Pseudotriton montanus*](https://web.archive.org/web/20070714093326/http://www.calacademy.org/research/herpetology/Comb_Coll_Index/CombHerpGetEq.asp?Tbl=Comb_Coll_Index&Atr=Genus&Val=Pseudotriton) | 224 | 221 | 221 |
+| [*Gyrinophilus porphyriticus*](https://web.archive.org/web/20070714092537/https://www.calacademy.org/research/herpetology/Comb_Coll_Index/CombHerpGetEq.asp?Tbl=Comb_Coll_Index&Atr=Genus&Val=Gyrinophilus) | 1,328 | 1,344 | 1,344 |
+| [*Cynops ensicauda*](https://web.archive.org/web/20070714091904/http://www.calacademy.org/research/herpetology/Comb_Coll_Index/CombHerpGetEq.asp?Tbl=Comb_Coll_Index&Atr=Genus&Val=Cynops) | 8 | 41 | 41 |
+| *Cynops pyrrhogaster* | 41 | 8 | 8 |
+| [*Plethodon idahoensis*](https://web.archive.org/web/20070714093403/http://www.calacademy.org/research/herpetology/Comb_Coll_Index/CombHerpGetEq.asp?Tbl=Comb_Coll_Index&Atr=Genus&Val=Plethodon) | 2 | 2 | 2 |
+| [*Nototriton abscondens*](https://web.archive.org/web/20070714090544/http://www.calacademy.org/research/herpetology/Comb_Coll_Index/CombHerpGetEq.asp?Tbl=Comb_Coll_Index&Atr=Genus&Val=Nototriton) | 3 | 3 | 3 |
+
+These are numbers of animals. For example, 168 catalogue entries account for the later 221 mud salamanders. Adding two would give 223, leaving one unexplained. The changes in counts may reflect other accessions, losses or corrections. No individual identification follows from this arithmetic.
+
+### Catalogue matches and limits
+
+**Ten newts in R02.** The ten numbers printed for *C. pyrrhogaster* are CM 135757, 135763–135765, 135767–135769, 135771, 135775 and 135787. All ten correspond to single animals in two series now filed under *C. ensicauda*. Those series contain 25 and eight animals. Together they account numerically for the shift of 33 between names. R02 separately lists five *C. ensicauda* from outside those series and correctly identifies both intervening *Echinotriton* numbers. [CM 135786](https://www.gbif.org/occurrence/786468828) was prepared by Wiens in 2002. Its 54.3 mm measurement belongs to that animal alone. This edition accepts the ten explicit catalogue numbers. It leaves the original labels and the taxonomic interpretation open.
+
+**Other conflicts.** The historical two *P. idahoensis* support comparing CM 86857 to 86858. Both lists print 96958, a turtle. No change to that reading is justified. D. Wake’s February 2000 determinations for CM 57897, 62435 and 62436 agree with the 2003 *N. abscondens* count. Their earlier names remain unknown. The papers call them *N. picadoi*.
+
+**R02** now has 771 confirmed records, 39 candidates and nine unresolved matches. **R51** has 481 confirmed records, 25 candidates and five unresolved matches. They share 477 confirmed records. CM 23496, 29814, 42533, 56326 and 96958 remain unresolved in both. R02 also retains CM 11431, 14178, 38978 and 38888 as unresolved.
+
+### Following the original measurements
+
+**R99.** [Bonett and Blair (2017), p. 9940](https://pmc.ncbi.nlm.nih.gov/articles/PMC5604006/) and [Table S9, pp. 9–14](https://pmc.ncbi.nlm.nih.gov/articles/instance/5604006/bin/pnas.1703877114.sapp.pdf#page=9) distinguish adult ratios attributed to R02 (S34) from the separate vertebral vouchers (S36). The table contains 516 rows, 201 adult body ratios and 62 trunk ratios. Removing two *Salamandra* entries gives the reported 199 adult taxa. Of these, 27 lack CM series, four have uncertain lineage matches and four earlier lists are short. Of the remaining 164, three have no confirmed Carnegie record. The 161 groups with confirmed records yield **704 additional uses**.
+
+For *P. montanus*, 74.950 mm divided by 7.840 mm reproduces 9.56. Only CM 38809, 54455, 54458, 135530, 139402–139404 and 143149 are counted. UMMZ 170954 belongs to the separate vertebral source. No ratio is counted as an independent measurement of either disputed animal.
+
+**R100.** [Ledbetter and Bonett (2019), §2.1 and Figure 1](https://ronbonett.weebly.com/uploads/2/2/8/5/22856406/ledbetter_and_bonett_2019.pdf#page=2) use R02 and R99. They report 199 taxa for limb length and digits and 156 for vertebrae. The trees lack tip names and [Appendix S1](https://onlinelibrary.wiley.com/doi/abs/10.1111/jeb.13444) gives model results. This records the data citation with zero individual links. The three studies with verified reuse now account for **1,484 uses of 749 records**.
+
+### Resume here
+
+The targeted search ran through approximately 21:16 Eastern on 28 December 2026. Revisit later indexing and the remainder of December. All years remain open. There are 427 search entries and 268 texts in the current screen. All 4,378 prior decisions retain their identifiers. Next IDs are **R101** and **G03**.
+
+1. Seek a dated CM label, the original HerpNET provider export or a copy of the 2010 determination log for CM 135531–135534. The public snapshots now checked cannot establish the former names. A 1962 collecting event alone cannot select two of the four.
+2. Seek J. T. Hoverman’s sheets and the matching Adams and Berns repeat-measurement key. Preserve the distinction between the full 1,573-animal sample and the 1,262 matched to the tree. Prioritize a numbered record for the partner of 86857, the missing tenth *Eurycea multiplicata* and the original letters of 30643 and 5873.
+3. Check for named retained rows behind R100, the four incomplete R99 source lists, R95 Table S3 and the earlier type-history questions. The [reproduction notes](README.md) describe all of the current comparison tables.
+
+### Local preparation
+
+The portable and website readers have identical embedded research data. The existing snake icon was checked at 16, 32 and 44 pixels. Three examples remain visible with 30 more in the foldout. The archived section reference joins the existing Stephen P. Rogers entry. The local preparation changed only the literature reader and its 100-study sitemap. A second preparation made zero changes. Both files and the icon are in the 171-file web-only selection. The taxonomy companion already includes all 2,723 return links. No live publication or change to another reader was made.
+
+The checks compare all 253 year ranges, filter and export IDs, exact record addresses, keyboard use and both website layouts. They also cover Atlas destinations, directory navigation, taxonomy links, existing reviews, analytics with intercepted requests and 20 unit tests. The SHA-256 digest of the research data in each reader is `32f58c5a81c4809bb6dca596ffaf0f1288a06bbe9db4b26a4e9e93fb98442669`.
+
+## Edition 0.8 · 28 December 2026
+
+The review now covers **98 works and 3,928 confirmed uses of 2,385 distinct Carnegie records**. CM 4181 is newly confirmed as a lot in R02 and R51. Two later papers account for 780 additional uses of averages from those studies. No individual measurements were recovered from these later tables. The 3,598 prior decisions retain their IDs. The next identifiers are R99 and G03.
+
+| Measure | 0.7 | 0.8 |
+| --- | ---: | ---: |
+| Catalogue records indexed | 170,040 | 170,040 |
+| Records with individual decisions | 2,723 | 2,723 |
+| Reviewed works | 96 | 98 |
+| Works with confirmed use | 72 | 74 |
+| Evidence decisions | 3,598 | 4,378 |
+| Confirmed uses | 3,146 | 3,928 |
+| Distinct records used | 2,384 | 2,385 |
+| Records used in multiple works | 661 | 669 |
+| Confirmed mentions excluded from use | 265 | 265 |
+| Strong candidates | 159 | 157 |
+| Unresolved links | 28 | 28 |
+| Distinct records with open matches | 155 | 154 |
+
+The confirmed records include 1,427 amphibians and 958 reptiles. Among 72 articles and museum serials with confirmed use, 59 have Complete attribution, ten Partial, two Dataset-only and one Unresolved. Among all 93 graded works the counts are 77, twelve, two and two. Five contributor-only works and two GBIF leads remain outside the percentages.
+
+### What the exchange records establish
+
+[Wiens and Hoverman, Appendix A1, p. 458](https://w.wienslab.com/Publications_files/Wiens_Hoverman_EvDev_2008.pdf#page=10) and [Adams et al., Appendix 3, p. 26](https://data.docest.com/img/2bc9462069420f91945a74872a1e087a-26.jpg) list C, G and M under **CM 4181**. [Carnegie](https://www.gbif.org/occurrence/785968221) reports 18 collected and an exchange of Q, R and S in 1929. [Michigan’s UMMZ 66688](https://api.gbif.org/v1/occurrence/1987069858/verbatim) has three animals with field number 4181. Species, collector, event and place agree. Carnegie retains fifteen. This establishes the lot. Michigan does not give the three letters and neither institution supplies a key matching measured letters to separate field numbers. Count one use in each work.
+
+- [UMMZ 66686](https://www.gbif.org/occurrence/1987186464) preserves field number 3173. Carnegie recorded a full exchange in 1929. [UMMZ 66687](https://www.gbif.org/occurrence/1987097498) preserves 4038B and Carnegie reports one of two animals exchanged. [UMMZ 66689](https://www.gbif.org/occurrence/1987033067) reports three under field number 4115. Carnegie instead reports two exchanged to M. J. Allen in 1932. Keep that quantity conflict separate. None of these comparisons adds a publication.
+- **CM 135531 and 135532** remain unresolved. Ralph Pfingsten reidentified both in 2010, after the studies appeared. [CM 135533](https://www.gbif.org/occurrence/786467981) and [CM 135534](https://www.gbif.org/occurrence/786467983) share collector, date and county. Carnegie calls these neighboring specimens *Pseudotriton montanus diastictus*, which GBIF places under *P. diastictus*. They could account for a number error. A redetermination of the printed pair could also explain the difference. No replacement was made.
+- **CM 135325** remains a candidate. [OSUM Amphibians 3395](https://www.gbif.org/occurrence/861692762) shares the same event and is identified as *Plethodon glutinosus*. Ohio State dates its determination to 2012. It cannot establish Carnegie’s earlier identification. The event searches also distinguish the collection of 29814 from that of 29810–29812. The latter three share NDR 1076. No original reading discriminates between them.
+- **R02** has 761 confirmed records, 47 candidates and eleven unresolved matches. **R51** has 481 confirmed records, 23 candidates and seven unresolved matches. They share 477 confirmed records. The [earlier number comparison](#r02-and-r51--which-numbers-can-be-confirmed) still applies to all eleven disputed numbers.
+
+### Tracing the measurements through later studies
+
+**R97** — [Kozak, Mendyk and Wiens (2009), p. 1773](https://www.wienslab.com/Publications_files/Kozak_et_al_2009.pdf#page=5) and [Appendix S3](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1558-5646.2009.00680.x). The table has 116 entries including lineage labels. The article reports 109 species. Source 2 identifies R02 in 57 entries. The 29 directly matched rows with one source account for 183 records. Another 19 rows explicitly average means from multiple studies, adding 116 contributing records. The total of **299** concerns published body lengths. The authors' combined estimates do not give individual measurements.
+
+Nine rows with source 2 were set aside. *Plethodon hoffmani* has 48.6 mm against 49.620 mm in R02. *P. punctatus* has ten animals against eleven. Four names or lineage labels do not identify a unique R02 group, two *Eurycea* lists have fewer identifiers than animals and *E. neotenes* names another museum. The R02 mean for ten *E. longicauda* is 59.060 mm, consistent with R97’s 59.1. R51 drops CM 34314 and gives 58.24 mm for nine. The disputed 29814 appears in both lists.
+
+**R98** — [Blankers, Adams and Wiens (2012), p. 635](https://www.wienslab.com/Publications_files/Blankers_et_al_2012.pdf#page=2) and [Table S1](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1420-9101.2012.02458.x). All 189 sample sizes and 1,323 means match R51 within rounding. The 190 original rows total 1,262. Only the four [Berkeley specimens of *Eurycea latitans*](https://data.docest.com/img/2bc9462069420f91945a74872a1e087a-27.jpg) are absent. The 2012 table therefore accounts for **1,258 animals**. The text reports 1,296. No explanation for the 38-animal difference is assumed. The 103 rows with confirmed Carnegie records trace to **481** uses.
+
+Use the **Reuse of species means** filter for the 780 links to 484 distinct records. Neither paper establishes a new Carnegie loan. The Dataset-only grade reflects their explicit data citations. The Carnegie connection comes through the earlier measurement tables and specimen lists. A reused mean supplies no independent evidence for disputed animals. The [Rabosky and Adams deposit](https://zenodo.org/records/4996746) supplies rates and a phylogeny. It contains no individual measurements.
+
+The 34 works through 2009 account for 2,482 uses of 1,649 records. In 2009 alone, the 13 works include 807 uses of 511 records. Including 2010 brings the cumulative counts to 2,633 uses of 1,796 records.
+
+### Earlier priorities at 0.8
+
+The targeted literature and specimen searches ran through approximately 20:16 Eastern on 28 December 2026. Check the rest of 28 December, 29–31 December and delayed indexing. All years remain open. There are 379 search entries. The screen covered 264 texts and flagged 333 potential aliases across 268 records. The independent event comparisons covered 2,521 distinct occurrence IDs. See the [reproduction notes](README.md).
+
+1. Seek J. T. Hoverman’s original sheets, the Adams and Berns remeasurement key and the pre-2010 determination slips for CM 135531–135534. Match any recovered lengths by identifier. The Royal Society journal page still requires access and the publicly available R51 supplement copy supplies group means only. No personal Drive folder search was authorized.
+2. Check letters for 4181, 30643 and 5873, including R01’s separate K. Resolve the missing tenth *E. multiplicata*, the two *Plethodon* discrepancies in R97 and whether the 2012 total reflects a different source dataset. Continue the earlier R95 and type-history trails.
+3. Check R97’s additional lineages and its tissue and sequence sources separately. Keep the 780 published-average links distinct from new loans and direct examinations.
+
+### Local preparation
+
+The standalone and locally prepared `research/herps/literature/` reader share identical research data. The three lead examples remain visible. The foldout now includes 28 more, with new examples for CM 4181 and 34314. The existing snake is unchanged at 16, 32 and 44 pixels. The website preparation changed only the Herps literature HTML and the 98-study sitemap. The second application and comparison reported zero changes. The 171-file web-only selection includes both files and the icon. The current taxonomy reader has all 2,723 applicable return links. No companion change or publication was performed.
+
+The offline reader and both intercepted website layouts passed keyboard, filters, address sharing, wrong-identifier rejection, exact record comparisons and CSV tests. The register and reader agree across 253 inclusive year ranges. Separate exports verify both Dataset-only papers and all 780 published-average links by ID. Directory navigation, the shared links, Atlas checks, taxonomy returns, intercepted analytics and 20 unit tests passed. The research data embedded in both HTML files have the same SHA-256 digest.
+
+## Edition 0.7 · 28 December 2026
+
+The review now covers **96 works and 3,146 confirmed uses of 2,384 distinct records**. The new 2010 study R96 contributes 58 uses. R02 and R51 each add one confirmed use. Recovering the R95 specimen table confirms the earlier Carnegie totals. All 3,540 previous decisions keep their IDs. The next available identifiers are R97 and G03.
+
+| Measure | 0.6.1 | 0.7 |
+| --- | ---: | ---: |
+| Catalogue records indexed | 170,040 | 170,040 |
+| Records with individual decisions | 2,669 | 2,723 |
+| Reviewed works | 95 | 96 |
+| Works with confirmed use | 71 | 72 |
+| Evidence decisions | 3,540 | 3,598 |
+| Confirmed uses | 3,086 | 3,146 |
+| Distinct records used | 2,329 | 2,384 |
+| Records used in multiple works | 656 | 661 |
+| Confirmed mentions excluded from use | 265 | 265 |
+| Strong candidates | 161 | 159 |
+| Unresolved links | 28 | 28 |
+| Distinct records with open matches | 157 | 155 |
+
+The confirmed records include 1,426 amphibians and 958 reptiles. Of the 70 articles and museum serials with confirmed use, 59 have Complete attribution, ten Partial and one Unresolved. Of all 91 graded works, 77 have Complete attribution, twelve Partial and two Unresolved. Five contributor-only works and two GBIF leads remain outside these credit percentages.
+
+### R02 and R51 · identifying animals across studies
+
+[Wiens and Hoverman, Appendix A1](https://w.wienslab.com/Publications_files/Wiens_Hoverman_EvDev_2008.pdf#page=9) now has 760 confirmed records, 48 strong candidates and eleven unresolved numbers. [Adams and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC2839962/) has 480 confirmed records, 24 strong candidates and seven unresolved numbers. The papers share **476 confirmed records**. The 2008 total is 1,060 uses across 1,059 records. The 2009 total is 507 uses of 507 records. The 33 works through 2009 account for 2,181 uses of 1,648 records. Adding 2010 brings this to 2,332 uses of 1,795 records.
+
+- **CM 37480w** occurs on p. 457 of R02. [Makowsky’s 2004 thesis](https://mds.marshall.edu/etd/719/), Table 3, pp. 63 and 65, identifies 25 Pennsylvania hellbenders from A to Y. W is a male with a total length of 47.4 cm. The catalogue refers to Makowsky’s 6 October 2003 letter and gives a quantity of 25. Its older exchange arithmetic would yield 24. The direct W entry resolves the match. No unpublished letter was assumed available.
+- **CM 143110** appears in the nine-animal *Plethodon jordani* series in R02 and the five-animal *P. metcalfi* series on [R51 supplement p. 30](https://data.docest.com/img/2bc9462069420f91945a74872a1e087a-30.jpg). All five numbers identify single animals from that original nine. The other four are 15808 and 17724–17726. [The name history](https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Plethodontidae/Plethodontinae/Plethodon/Plethodon-metcalfi) includes *P. jordani metcalfi*. The separate R51 *P. jordani* series is entirely USNM. Confirm the record identity. The later Carnegie export retains *P. jordani* for 143110, so its current determination and any new measurement remain separate questions.
+- [Five archived exports](https://ipt.vertnet.org/resource?r=cm_herps&v=8.3) from 2016 and 2017 match all 61 focal catalogue numbers, occurrence IDs and quantities. CM 24125 is genus-only throughout. The earlier names of 135531 and 135532 remain missing. Separate GBIF searches found 252 amphibian entries under 19 numbers, including 82 caudates. None establishes a correction to the eleven disputed numbers in the table below.
+- Of 24 comparisons, 18 agree on sample size and all seven means within rounding. Six of the seven shared unresolved numbers belong to such groups. For 29814 the later list omits 34314, the sample falls from ten to nine and all seven means change. Only CM 25129 among the nine *Eurycea multiplicata* numbers is a lot, with twelve animals. Neither paper specifies whether two animals came from that lot. R51 repeats 127686 where R02 also includes 127684. No substitution follows from equal averages.
+
+### R95 · the recovered specimen workbook
+
+The [journal supplement](https://academic.oup.com/evolut/article/74/2/476/6727315#supplementary-data) is available in [Wiley’s Supporting Information](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13898). The Word file identifies Table S3 as the separate spreadsheet named `evo13898-sup-0002-TableS1.xlsx`. The [archived inputs](https://zenodo.org/records/3963660) and the worksheet agree on all 257 species. The [dissertation](https://doi.org/10.31274/etd-20200624-149) repeats the article analyses. The sample sizes in Appendix C, Table C1 count climate points. The chapters add no separate use.
+
+| Evidence | Count | Interpretation |
+| --- | ---: | --- |
+| Nonempty specimen cells | 2,232 | Includes 20 lots that explicitly cover 132 individuals. |
+| Expanded workbook | 2,344 | 2,232 − 20 + 132. One non-Carnegie number repeats, so this is a count of listed animals before resolving duplicate tokens. |
+| Article | 2,364 | Exactly 2,232 + 132. Counting lot cells again could explain the figure. The authors’ actual calculation remains unknown. |
+| Archived main input | 2,342 | 247 species agree in size. Six have one more animal in the workbook and four have one fewer. The ten differences involve other institutions. |
+
+The 144 CM cells cover **146 animals from 144 records in twelve species**. G5 explicitly supplies CM 72360. F198 and M198 repeat 127484 and 1277720 from R18. The tracker and two measurement files identify 127684 and 127720. B227 identifies three individuals under 52753 and the archived input supplies B, C and E. M101 prints 42523 in the later loan only. Another 24 Carnegie animals from 15 records contributed to species estimates before the aquatic species were excluded. The confirmed ratio calculations still cover **159 records**.
+
+### R96 · a 2010 hellbender study
+
+[Makowsky, Wilson and Pauley](https://www.herpconbio.org/Volume_5/Issue_1/Makowsky_etal_2010.pdf) name Carnegie and Marshall’s West Virginia Biological Survey Museum on pp. 44–45 and thank Carnegie on p. 47. The [thesis](https://mds.marshall.edu/etd/719/) supplies the specimen numbers. Its 53 male and 52 female rows reproduce every mean and standard error in the six primary measurement rows of Table 1, p. 46. The 24 comparisons use printed precision and the cube root of mass. The thesis itself predates the counting period.
+
+The sexed series has 59 Pennsylvania, 28 Virginia and 18 West Virginia animals. The article states 63, 28 and 14 respectively. Four extra Pennsylvania rows have no sex and are excluded. The 18 West Virginia numbers have no matching CM hellbender. The other 87 animals match Carnegie by number, species and state. They represent 55 singletons and three lots, 4138, 5884 and 37480. Both lengths also agree with 2003 catalogue measurements for 45 of the singletons. The separate preservation comparison has conflicting dates and sample sizes. The paper gives ten animals from 1984, the thesis mentions nine in June 1988, and the ten Virginia catalogue entries with fresh measurements date from June 1988. No additional experiment or photograph is assigned.
+
+### Earlier priorities at 0.7
+
+The targeted search ran through approximately 19:10 Eastern on 28 December 2026. Check the remainder of 28 December and 29–31 December, then allow for delayed indexing. All years remain open. The search register has 339 entries. The screening pass covered 261 texts and flagged 333 potential aliases across 268 records. See the [reproduction notes](README.md) for the private tables and release checks.
+
+1. Seek original measurements or loan labels for the eleven printed conflicts in [the 0.6 comparison](#r02-and-r51--which-numbers-can-be-confirmed). Start with a pre-2010 determination of 135531 and 135532, the C, G and M labels for 4181 and the missing tenth *Eurycea*. Check the R51 journal supplement against the public facsimile when available.
+2. Compare the ten non-Carnegie R95 count discrepancies with the earlier Dryad measurement file. Versions 2 and 4 have the same file digest, but the earlier file was unavailable here. Resolve the duplicated MVZ 110663 entry and check whether an earlier worksheet documents the sample calculation.
+3. Check original hellbender notes for the state totals, the four unsexed rows and the separate Virginia comparison. Continue the early-year searches and unresolved type histories below.
+
+### Local website and checks
+
+The offline reader and `research/herps/literature/` have identical embedded research data. All 253 year ranges, downloads, bookmarked records, filters, staff ordering and keyboard navigation passed. The reader keeps three examples above the foldout and 26 inside it. The snake icon is unchanged at 16, 32 and 44 pixels. The website importer changed only the Herps literature HTML and `sitemap-herps_studies-1.xml`. The second application and the comparison reported zero changes. The 171-file selection includes the reader, snake and 96-study sitemap. The directory, Atlas links, other reader links and intercepted analytics were tested locally. Nothing was published.
+
+The Herps Taxonomy reader now returns catalogue-only URLs. The browser tests follow them and verify the exact occurrence, including 37480 and 143110, on both hosts. Its current return list has 2,669 records against 2,723 in this edition. **The Herps Taxonomy chat owns the refresh for 54 new links**, including CM 1554. The literature page already uses the current taxonomy lookup. Do not rebuild the other project here.
+
 ## Reader revision 0.6.1 · 28 December 2026
 
-Literature research is paused at 0.6. The 95 works, 3,540 evidence decisions, 3,086 confirmed uses, 2,329 distinct records and 170,040 catalogue entries are unchanged. The [research priorities](#resume-here) and the search cutoff below still apply. Use 0.6.1 for the next reader comparison. Both checkpoints are retained.
+Literature research is paused at 0.6. The 95 works, 3,540 evidence decisions, 3,086 confirmed uses, 2,329 distinct records and 170,040 catalogue entries are unchanged. The [earlier priorities](#earlier-priorities-at-06) and the research cutoff below applied at that revision. Edition 0.7 uses 0.6.1 as its comparison. Both checkpoints are retained.
 
 The reader leads with a snake’s shed skin, the fifteenth salamander and an alligator lizard skull. The other 25 examples open under **Explore 25 more examples from the collections**. All 28 catalogue references and 41 study links are preserved.
 
@@ -82,7 +272,7 @@ As a cross-check, 3,171 rows in the larger archive belong to the 310 species in 
 
 The [Zacatecas checklist](https://pmc.ncbi.nlm.nih.gov/articles/PMC13250616/) has three unique supplements. Supplement 2 lists 88 references. CM appears twice as author initials, in paragraphs 43 and 47. The Morafka reference in paragraph 58 adds no voucher. [Supplement 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC13250616.1/zookeys-1281-021_article-174112__-s001.docx) defines CMNH in paragraph 6. [Supplement 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC13250616.1/zookeys-1281-021_article-174112__-s003.docx) gives CMNH 59651 and DJM in row 110, counting the header. The collector, date and place agree. The paper gives *Sceloporus bimaculosus*, the 7 December catalogue gives *S. magister magister* and [the 18 December provider record](https://api.gbif.org/v1/occurrence/786258920/verbatim) gives *S. clarkii boulengeri*. Count one record. No taxonomic change or individual illustration assignment follows.
 
-### Resume here
+### Earlier priorities at 0.6
 
 The search cutoff was approximately 08:30 Eastern time on 28 December 2026. Check the remainder of the day and 29–31 December, then revisit indexing delays. All 22 years remain open. The cumulative search register has 302 entries. The screening pass covered 256 texts with 329 potential alias matches across 264 records. Separate structured checks cover both deposits, the R23 bibliography and 381 later provider records. The [reproduction notes](README.md) explain the private tables.
 

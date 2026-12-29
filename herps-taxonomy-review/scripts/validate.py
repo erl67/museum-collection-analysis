@@ -33,7 +33,7 @@ def validate():
         check(len(o['refs']) and all(k in ev.SOURCES and l and ev.SOURCES[k][1].startswith('https://') for k,l in o['refs'].items()),o)
         seen.update(o['refs'])
     check(len(groups)==len(data['groups'])==5452,'groups')
-    portions=ev.twentieth.portions(ev.opinion,ev.refs,ev.NO,ev.PRO)
+    portions=ev.portions()
     regional=Counter()
     member={s:g for s,g in q('select sid,gid from x.included')}
     gi={}
@@ -97,13 +97,13 @@ def validate():
                 references(n['specific'])
                 if n['specific']['status']==ev.HOLD:
                     check(not n['changes'] and not n['specific']['name'],c)
-                    if c in ev.twentieth.HOLDS:
-                        check((v['scientificName'],x['later_name'])==ev.twentieth.HOLDS[c] and 'ipt' in n['refs'],c)
+                    if c in ev.HOLDS:
+                        check((v['scientificName'],x['later_name'])==ev.HOLDS[c] and 'ipt' in n['refs'],c)
                     else:check(g['op']['status']==ev.PRO and g['changes'],c)
                     holds.append(c)
                 else:restricted.append(c)
         elif t:remaining[t]+=1
-        include=(not n or n['kind']=='Habitat wording') and ev.twentieth.within(v['scientificName'],v,x['later_name'],x['screened'])
+        include=(not n or n['kind']=='Habitat wording') and ev.within(v['scientificName'],v,x['later_name'],x['screened'])
         check(r['portion']==int(include) and member.pop(sid,None)==(x['gid'] if include else None),c)
         if include:
             check(not t and (not n or n['kind']=='Habitat wording') and not v['identificationQualifier'] and g['op']['status']==ev.HOLD,c)
@@ -127,11 +127,38 @@ def validate():
     check(len(comps)==len(set(comps.values()))==data['comparisons'],'comparison counts')
     check(all(g['n']==uses[i] for i,g in enumerate(data['groups'])),'group coverage')
     check(len(layers)==12 and layers['types']==152 and layers['syntypes-paratypes']==1844 and mapped==166191 and undated==9726,'atlas totals')
-    check(set(holds)=={'P2220','P2221'}|set(ev.twentieth.HOLDS),'individual exceptions to name comparisons')
-    check(not member and regional=={'DESMOGNATHUS FUSCUS FUSCUS':3892,'DESMOGNATHUS MONTICOLA':2383,
-          'DESMOGNATHUS OCHROPHAEUS':5521,'EURYCEA BISLINEATA':1222,'RANA PIPIENS':157},'limited name comparisons')
+    check(set(holds)=={'P2220','P2221'}|set(ev.HOLDS),'individual exceptions to name comparisons')
+    check(not member and regional=={'DESMOGNATHUS FUSCUS FUSCUS':5393,'DESMOGNATHUS MONTICOLA':2383,
+          'DESMOGNATHUS OCHROPHAEUS':5521,'EURYCEA BISLINEATA':1686,'RANA PIPIENS':389,
+          'PLETHODON GLUTINOSUS':1772,'PLETHODON WEHRLEI':257,'DESMOGNATHUS FUSCUS':718,
+          'ACRIS CREPITANS CREPITANS':487,'CHELYDRA SERPENTINA':440,'GRAPTEMYS OUACHITENSIS':369,
+          'HOLBROOKIA MACULATA APPROXIMANS':177,'AMBYSTOMA TIGRINUM TIGRINUM':124,
+          'PHRYNOSOMA HERNANDEZI':97,'HEMIDACTYLUS MABOUIA':86,'EUPHLYCTIS HEXADACTYLUS':79,
+          'RANA ANGOLENSIS':72,'RANA ERYTHRAEA':68,'SCINAX RUBRA':52,'BUFO VALLICEPS':51,
+          'MANNOPHRYNE TRINITATIS':28,'HOPLOBATRACHUS TIGERINUS':106,
+          'SISTRURUS CATENATUS CATENATUS':71,'SCELOPORUS UNDULATUS HYACINTHINUS':461,
+          'SCELOPORUS UNDULATUS UNDULATUS':50,'LEPTODACTYLUS PODICIPINUS':71,'BUFO MARINUS':52,
+          'AMBYSTOMA TIGRINUM MELANOSTICTUM':46,'SPHAERODACTYLUS CINEREUS':16,'TROPIDOPHIS PARDALIS':12,
+          'ANOLIS SAGREI ORDINATUS':282,'PSEUDACRIS FERIARUM':108,'PLETHODON RICHMONDI':129,
+          'DESMOGNATHUS FUSCUS CONANTI':355,'ELAPHE OBSOLETA OBSOLETA':235,'ELAPHE OBSOLETA':5,
+          'ECHIS CARINATUS':50,'RANA PRETIOSA':37,'ASCAPHUS TRUEI':14,'AMPHIUMA MEANS':46,
+          'LAMPROPELTIS CALLIGASTER RHOMBOMACULATA':52,'NERODIA FASCIATA FASCIATA':32,
+          'CROTALUS VIRIDIS VIRIDIS':18,'CERBERUS RYNCHOPS':55,'DIPSOSAURUS DORSALIS DORSALIS':42,
+          'AGKISTRODON CONTORTRIX PHAEOGASTER':39,'BOA CONSTRICTOR IMPERATOR':6,'PLETHODON JORDANI':113,
+          'DESMOGNATHUS AURICULATUS':51,'ELAPHE OBSOLETA QUADRIVITTATA':36,'ELAPHE OBSOLETA LINDHEIMERI':22,
+          'DESMOGNATHUS QUADRAMACULATUS':173,'MACROCLEMYS TEMMINCKII':298},'limited name comparisons')
+    # Check the printed checklist pages independently of the web addresses.
+    ssar=(PRIVATE/'ssar.txt').read_text(encoding='utf8').split('---PAGE ')[8:]
+    for label,term in [('BUFO VALLICEPS','valliceps'),('PHRYNOSOMA HERNANDEZI','hernandesi'),
+                       ('SISTRURUS CATENATUS CATENATUS','catenatus'),('PITUOPHIS MELANOLEUCUS SAYI','P. c. sayi'),
+                       ('THAMNOPHIS PROXIMUS ORARIUS','orarius'),('NECTURUS MACULOSUS MACULOSUS','maculosus'),
+                       ('AGKISTRODON PISCIVORUS CONANTI','A. conanti')]:
+        [ref]=[op['refs']['ss'] for i,op in opinions.items() if groups[i]['name']==label]
+        check(term in ssar[int(ref.removeprefix('p. '))],label)
+        if label in portions and 'ss' in portions[label]['refs']:
+            check(ref==portions[label]['refs']['ss'],label)
     check(by_kind['Measured voucher']==13,'PLOS specimen list and measurement table')
-    check(set(restricted)=={'20451','39611','39612','S5724','S5655','6754','6756','6788','50406','38696','60946','60950','26263','29290','29291','R216','39565','21462','116128','130371','3724','3496','P1975','P1976','P1981','P2052','65206','65217','65220','65225','65227','65228','65230','65235',*(str(i) for i in range(9511,9518))} and sum(proposed.values())==by_result[ev.PRO],'restrictions')
+    check(set(restricted)=={'15808','17724','17725','17726','20451','39611','39612','S5724','S5655','6754','6756','6788','50406','38696','60946','60950','26263','29290','29291','R216','39565','21462','116128','130371','3724','3496','P1975','P1976','P1981','P2052','65206','65217','65220','65225','65227','65228','65230','65235',*(str(i) for i in range(9511,9518))} and sum(proposed.values())==by_result[ev.PRO],'restrictions')
     check(q('select count(*) from continuation').fetchone()[0]==q('select count(*) from queue').fetchone()[0],'continuation')
     queue={'record':0,**dict(q('select scope,count(*) from queue group by scope'))}
     con.execute('attach database ? as h20',((PRIVATE/'H020'/'assessment.sqlite').as_uri()+'?mode=ro',))
@@ -258,10 +285,20 @@ def validate():
           not group_types[NO] and sum(types_assessed.values())==1996 and
           all(types[t]==checked[t]==types_assessed[t] for t in ('holotype','paratype','syntype')),'all flagged types and groups checked')
     check(sum(completed.values())==len(explicit),'coverage of published supplement')
-    check(all(ev_catalogue[str(n)]['kind']=='Type conflict' and
-              {'cm','t20','stejnegeri'}<=ev_catalogue[str(n)]['refs'].keys() and
-              ev_catalogue[str(n)]['specific'] is None for n in range(3301,3304)),'disputed identity of Taylor frogs')
-    for c,kind,key,phrase in [('3300','Type conflict','fm1722511','A3300/F319'),
+    for n in range(3300,3304):
+        old_id,new_id=str(n),str(n+81217)
+        a,b=ev_catalogue[old_id],ev_catalogue[new_id]
+        check(a['kind']=='Number collision' and a['specific'] is None and a['related']==new_id and
+              b['kind']=='Paratype evidence' and b['related']==old_id and 'ann51' in a['refs'] and
+              'ann51' in b['refs'] and b['original'].startswith('Megalophrys stejnegeri'),old_id)
+        if n>3300:check({'cm','t20','stejnegeri'}<=a['refs'].keys() and 'fm1722511' not in a['refs'],old_id)
+    for c,kind,key,phrase in [('3300','Number collision','fm1722511','A3300/F319'),
+                             ('84517','Paratype evidence','fm1722511','A3300/F319'),
+                             ('84577','Transfer documented','cmfm22507','22507'),
+                             ('S8114','Type conflict','m231289','1903'),
+                             ('S8115','Type conflict','m23109929','109929'),
+                             ('5884','Lot reconciliation','mak23','13.5 cm'),
+                             ('143110','Identification conflict','adams23','JAF 1621'),
                              ('18116','Transfer documented','dc17','109226'),
                              ('18117','Transfer documented','h17A-24584','18117'),
                              ('20387','Transfer documented','cat1790348','90348'),
@@ -299,7 +336,7 @@ def validate():
                               ('R198','Paratype evidence','led17298','blank'),
                               ('R101','Probable range error','gr18','407 mm'),
                               ('R93','Transfer documented','led17298','11860'),
-                              ('R92','Transfer to check','gr18','514 mm'),
+                              ('R92','Transfer evidence','gr18','514 mm'),
                               ('R2682','Transfer documented','led17662','1919'),
                               ('R205','Measurement conflict','griff','404 mm'),
                               ('R1','Date conflict','griff','1901'),
@@ -348,7 +385,142 @@ def validate():
     for k,condition in [('paratypes',"kind='Paratype to check'"),('partial_transfers',"kind='Transfer evidence'"),('transfers',"kind='Transfer to check'"),('flagged_transfers',"kind='Transfer to check' and typ<>''"),
                         ('disputes',"kind like '%conflict' and typ<>''"),('type_disputes',"kind in ('Type conflict','Type-series conflict')")]:
         check(q("select count(*) from records join finding using(sid) where "+condition).fetchone()[0]==focused[k],k)
-    report=dict(h020_record_screen=screened,limited_name_comparisons=regional,h018_followup=priority,griffin_table_records=len(rows18|numbers18),harvard_1916=len(MC),focused_worklist=focused,boulton_reptile_records=len(boulton),additional_skinks_outside_archive=6,supplement_numbered_records=len(explicit),supplement_individually_checked=completed,checked_status_remarks=status_checks,outstanding_status_remarks=pending_leads,status_discrepancies=disagreements,version=ev.VERSION,date=ev.DATE,sha256=digest(OUT),size=OUT.stat().st_size,payload=sha256(capsule).hexdigest(),
+    con.execute('attach database ? as h21',((PRIVATE/'H021'/'assessment.sqlite').as_uri()+'?mode=ro',))
+    con.execute('attach database ? as h22',((PRIVATE/'H022'/'assessment.sqlite').as_uri()+'?mode=ro',))
+    old=q("""select a.kind,b.kind from h21.finding a join h22.finding b using(sid,gid)
+             where a.kind!=b.kind""").fetchall()
+    changes21=Counter(a+' to '+b for a,b in old)
+    check(changes21=={'Type conflict to Syntype evidence':2,'Type conflict to Paralectotype evidence':1,
+          'Type-series conflict to Outside type series':2,'Paratype to check to Paratype evidence':3,
+          'Transfer evidence to Transfer documented':36,'Transfer to check to Transfer documented':1,
+          'Disposition to check to Transfer documented':1},'H021 changed findings')
+    check(q("""select count(*) from h21.finding join x.finding using(sid,gid)""").fetchone()[0]==3749,
+          'carry over individual findings')
+    check(q("""select count(*) from h21.crosswalk a join h22.crosswalk b using(gid,original,n)
+               where a.status!='Unreviewed' and a.opinion=b.opinion""").fetchone()[0]==822,'retain earlier assessments')
+    for c,kind,key,phrase in [('S5633','Paratype transfer','led22R-355','R-35551'),
+            ('S5645','Paratype transfer','led22R-355','R-35552'),('6823','Transfer documented','led22A-269','A-26993'),
+            ('6845','Number conflict','led22A-215','6645'),('6846','Number conflict','led22A-215','6646'),
+            ('32138','Transfer documented','uc2232138','35886'),('32139','Transfer evidence','uc2232138','32138'),
+            ('52460','Transfer documented','uc22x44946','18262'),('52583','Transfer documented','uc22x44935','45446'),
+            ('36378','Date conflict','uc22x35879','1942'),('39406','Date conflict','uc22x35926','July'),
+            ('43723','Syntype evidence','an229178','9178'),('43724','Syntype evidence','an229179','9179'),
+            ('S8116','Paralectotype evidence','zwe22','2535'),('32806','Outside type series','tighe','1953'),
+            ('32807','Outside type series','tighe','1953'),('60883','Identification conflict','ipt','Busack')]:
+        n=ev_catalogue[c]
+        check(n['kind']==kind and key in n['refs'] and phrase in n['text'],c)
+    check(all(ev_catalogue[str(i)]['kind']=='Paratype evidence' and 'boa22' in ev_catalogue[str(i)]['refs']
+              for i in (29084,29085,29086)),'Lewellen paratypes')
+    check(all(ev_catalogue[str(i)]['kind']=='Paratype to check' and 'lara22' in ev_catalogue[str(i)]['refs']
+              for i in (105995,105996,105997)),'original lot does not identify split')
+    con.execute('attach database ? as h23',((PRIVATE/'H023'/'assessment.sqlite').as_uri()+'?mode=ro',))
+    changes22=Counter(a+' to '+b for a,b in q("""select a.kind,b.kind from h22.finding a join h23.finding b
+               using(sid,gid) where a.kind!=b.kind"""))
+    check(changes22=={'Transfer to check to Transfer evidence':8,'Type conflict to Number collision':4,
+                       'Custody conflict to Paratype evidence':1},'H022 changed findings')
+    check(q("select count(*) from h22.finding join x.finding using(sid,gid)").fetchone()[0]==3864,
+          'retain H022 individual findings')
+    retained=list(q("""select name,a.opinion=b.opinion from h22.crosswalk a join x.crosswalk b using(gid,original,n)
+                       join groups using(gid) where a.status!='Unreviewed'"""))
+    check(len(retained)==951 and {n for n,same in retained if not same}==
+          {'STAUROIS NATATOR','CRYPTOBRANCHUS ALLEGANIENSIS ALLEGANIENSIS'},'H022 group amendments')
+    revised=Counter(a for a, in q("""select a.kind from h22.finding a join h23.finding b using(sid,gid)
+                     where a.evidence!=b.evidence or a.related!=b.related or a.kind!=b.kind"""))
+    frozen=PRIVATE/'H022'/'verified'/'ed0475a48838854887da84ce4060d1defa6f9d8bc34d0dd1d7678a00b6561571'
+    js=(frozen/'review-style/herps_taxonomy-partner.js').read_text(encoding='utf8')
+    earlier=set(json.loads(js[js.index('{'):js.rindex('}')+1])['matches'])
+    study={gbif+'/'+cat for cat,gbif in q("""select cat,gbif from x.record where sid in
+           (select subject from x.citation where ref='mkart23')""")}
+    check(len(earlier)==2669 and len(study)==58 and len(study-earlier)==54 and study|earlier<=linked and
+          study&earlier=={'786428875/112202','786114653/36604','786117575/37480','786432997/113385'},
+          'Makowsky return links and previous exact matches')
+    check({c for c,d in ev_catalogue.items() if 'mak23' in d['refs'] and 'mkart23' not in d['refs']}==
+          {'1555','6221','28632','29204'},'unsexed measurements outside the sex comparison')
+    con.execute('attach database ? as h24',((PRIVATE/'H024'/'assessment.sqlite').as_uri()+'?mode=ro',))
+    changes23=Counter(a+' to '+b for a,b in q("""select a.kind,b.kind from h23.finding a join h24.finding b
+               using(sid,gid) where a.kind!=b.kind"""))
+    check(changes23=={'Transfer evidence to Transfer documented':9,'Transfer to check to Transfer documented':1},
+          'H023 changed findings')
+    check(q("select count(*) from h23.finding join x.finding using(sid,gid)").fetchone()[0]==3998,
+          'retain H023 individual findings')
+    check(q("""select count(*) from h23.crosswalk a join x.crosswalk b using(gid,original,n)
+             where a.status!='Unreviewed' and a.opinion=b.opinion""").fetchone()[0]==1056,'retain H023 assessments')
+    check(not q("""select 1 from h23.included a left join x.included b using(sid,gid)
+                   where b.sid is null limit 1""").fetchone(),'no loss of earlier limited comparisons')
+    check(not q("""select 1 from h23.portion a join x.portion b using(gid)
+                where a.rank_changes!=b.rank_changes""").fetchone(),'preserve earlier ranks in limited comparisons')
+    for c,kind,ref,detail in [('17384','Holotype evidence','klaub24','636 mm'),('17385','Transfer documented','klaub24','454 mm'),
+                             ('5296','Transfer documented','dest2432680','MGN 3041'),('14183','Transfer documented','dest2423055','1941'),
+                             ('5295','Transfer evidence','tighe','7817'),('S5974','Date conflict','yr23','8 January'),
+                             ('R137','Transfer to check','dest2463924','Steinbach'),('90808','Voucher comparison','ipt','Wynn'),
+                             ('90846','Voucher comparison','ipt','11786'),('119046','Voucher comparison','ipt','PSF 3125'),
+                             ('107285','Identification conflict','ipt','LLH 382'),('123209','Identification conflict','ipt','skeleton')]:
+        d=ev_catalogue[c]
+        check(d['kind']==kind and ref in d['refs'] and detail in d['text'],c)
+    for n,dest in [(5650,18477),(5651,18484),(5653,18483),(5965,18486),(5966,18487),(5969,18488),(5768,140233)]:
+        d=ev_catalogue['S'+str(n)]
+        check(d['kind']=='Transfer documented' and {'yr23','fm'+str(dest)}<=d['refs'].keys() and
+              str(dest) in d['text'] and '1933' in d['text'],n)
+    for label,word,page in [('KINOSTERNON FLAVESCENS FLAVESCENS','K. flavescens',59),
+                            ('HYLA ARENICOLOR','D. arenicolor',4),('APALONE SPINIFERA HARTWEGI','A. s. spinifera',55),
+                            ('BUFO ALVARIUS','I. alvarius',5),('BUFO SPECIOSUS','A. speciosus',3)]:
+        op,=[o for i,o in opinions.items() if groups[i]['name']==label]
+        check(op['refs']['ss']==f'p. {page}' and word in ssar[page],label)
+    check(q('select count(*) from h24.finding join x.finding using(sid,gid)').fetchone()[0]==4007,
+          'retain all H024 individual checks')
+    check(q("""select count(*) from h24.crosswalk a join x.crosswalk b using(gid,original,n)
+             where a.status!='Unreviewed' and a.opinion=b.opinion""").fetchone()[0]==1138,'preserve H024 group opinions')
+    check(q("select count(*) from h24.included join x.included using(sid,gid)").fetchone()[0]==22047,
+          'retain H024 limited memberships')
+    check(not q("""select 1 from h24.portion a join x.portion b using(gid)
+                where a.rank_changes!=b.rank_changes""").fetchone(),'preserve H024 limited rank changes')
+    changes24=Counter(a+' to '+b for a,b in q("""select a.kind,b.kind from h24.finding a
+                    join x.finding b using(sid,gid) where a.kind!=b.kind"""))
+    check(changes24=={'Type conflict to Paralectotype evidence':1,'Transfer to check to Transfer evidence':3},
+          'H024 changed findings')
+    for c,kind,ref,word in [('10937','Paralectotype evidence','br25','449'),
+                            ('R12','Transfer evidence','ls2511820','416 mm'),
+                            ('R312','Transfer evidence','ls2511822','494 mm'),
+                            ('R92','Transfer evidence','ls2511825','541 mm'),
+                            ('S4778','Transfer documented','ls2511819','4778'),
+                            ('R2796','Transfer to check','ls2511819','Incachaca'),
+                            ('P2256','Type conflict','tay25main','metal tag 37'),
+                            ('P2404','Type conflict','tay25bun','1967'),
+                            ('45933','Type conflict','mus252629118596','JLL 7'),
+                            ('60584','Paratype to check','mus251057463048','12273'),
+                            ('89459','Paratype to check','mus25668484113','092567N'),
+                            ('145156','Voucher comparison','ipt','CG 576'),
+                            ('66532','Voucher comparison','ipt','DEH 882')]:
+        d=ev_catalogue[c]
+        check(d['kind']==kind and ref in d['refs'] and word in d['text'],c)
+    for c,fieldno in [('91033','LJV 1526'),('91035','LJV 1528'),('91037','LJV 1530')]:
+        d=ev_catalogue[c]
+        check(fieldno in d['text'] and d['specific']['status']==ev.HOLD,c)
+    # This screen can identify discontinuities, never transfer an identification between records.
+    series={c:(g,name) for c,g,name in q("select cat,gid,later_name from x.record")}
+    boundaries=set()
+    for c,(g,n) in series.items():
+        if not c.isdecimal() or not n:continue
+        before=series.get(str(int(c)-1))
+        after=series.get(str(int(c)+1))
+        if before and after and before[0]!=g and after[0]==g and before[1]==n and after[1]!=n:
+            boundaries.add(c)
+    check(boundaries=={'91033','91035','91037','127720','66532','145156'},'catalogue transitions')
+    def effective(schema):
+        return f"""select r.sid, coalesce(json_extract(f.restricted_opinion,'$.status'),
+                               json_extract(p.opinion,'$.status'),c.status) as status
+                   from {schema}.record r join {schema}.crosswalk c using(gid)
+                   left join {schema}.finding f using(sid,gid)
+                   left join {schema}.included i using(sid,gid)
+                   left join {schema}.portion p on p.gid=i.gid"""
+    decisions={}
+    for before,after,total in q(f"""with a as ({effective('h24')}), b as ({effective('x')})
+             select a.status,b.status,count(*) from a join b using(sid) group by a.status,b.status"""):
+        decisions.setdefault(before,{})[after]=total
+    check(sum(sum(d.values()) for d in decisions.values())==len(data['rows']) and
+          {s:sum(d.get(s,0) for d in decisions.values()) for s in by_result}==by_result,
+          'H024 to current effective results by occurrence')
+    report=dict(h024_effective_results=decisions,h024_changes=changes24,transition_checks=sorted(boundaries),h023_changes=changes23,h022_changes=changes22,h022_revised_text_or_status=revised,h022_new_links=len(linked-earlier),h021_changes=changes21,h020_record_screen=screened,limited_name_comparisons=regional,h018_followup=priority,griffin_table_records=len(rows18|numbers18),harvard_1916=len(MC),focused_worklist=focused,boulton_reptile_records=len(boulton),additional_skinks_outside_archive=6,supplement_numbered_records=len(explicit),supplement_individually_checked=completed,checked_status_remarks=status_checks,outstanding_status_remarks=pending_leads,status_discrepancies=disagreements,version=ev.VERSION,date=ev.DATE,sha256=digest(OUT),size=OUT.stat().st_size,payload=sha256(capsule).hexdigest(),
         icon=digest(TURTLE),atlas_icon=digest(ATLAS/'dist/art/atlas-icon.svg'),unique_atlas_numbers=len(data['rows']),atlas_manifest=digest(ATLAS/'dist/data/records.json'),baseline=digest(ROOT/'baseline.json'),
         records=len(data['rows']),groups=len(groups),comparisons=len(comps),types=types,layers=layers,mapped=mapped,undated=undated,
         group_status=group_stats,group_coverage=coverage,groups_with_type=group_types,types_in_assessed_groups=types_assessed,

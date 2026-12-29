@@ -38,19 +38,19 @@ try{
  const assertMenu=async(id,v,label)=>assert.equal(await (await optionFor(id,v)).textContent(),label);
  await assertMenu('type','yes','Holotype (336)');
  await assertMenu('changeLevel','Family','Family (3,110)');
- await assertMenu('status','Approved change','Approved change (2,017)');
- await assertMenu('changeLevel','proposed','Still proposed (3,665)');
- await pick('status','Approved change');await count(2017,50);
- await assertMenu('changeLevel','Family','Family (1,501)');
+ await assertMenu('status','Approved change','Approved change (2,153)');
+ await assertMenu('changeLevel','proposed','Still proposed (3,529)');
+ await pick('status','Approved change');await count(2153,54);
+ await assertMenu('changeLevel','Family','Family (1,637)');
  await pick('changeLevel','Genus');await count(382,7);
  await p.locator('.record>summary').first().click();
  assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Approved change.*(Altasciurus|Pseudadjidaumo|Aenocyon)/s);
  await reset();
- await pick('changeLevel','proposed');await count(3665,556);
- await pick('filter','question:all');await count(296,10);
+ await pick('changeLevel','proposed');await count(3529,552);
+ await pick('filter','question:all');await count(160,6);
  await reset();
- await pick('filter','question:Open priority proposals');await count(296,10);
- await pick('filter','question:Approved priority proposals');await count(286,12);
+ await pick('filter','question:Open priority proposals');await count(160,6);
+ await pick('filter','question:Approved priority proposals');await count(422,16);
  await pick('filter','question:Montana approval');await count(62,1);
  await pick('filter','question:Dire wolf approval');await count(37,1);
  await pick('filter','question:Wolf specimen checks');await count(10,1);
@@ -62,9 +62,15 @@ try{
     await pick('filter','question:'+name);await count(n,g);
  }
  await reset();
+ for(const [cat,phrase] of [[42864,/Approved change.*Mioclaenidae.*Family only/s],[18114,/Approved change.*Mioclaenidae.*Family only/s],[76958,/Approved change.*Mioclaenidae.*V20571/s],[43895,/Approved change.*Mioclaenidae.*Family only/s],[46515,/Proposed change.*five specimens.*paraconid/s],[11458,/Proposed change.*Bunophorus/s],[14531,/Proposed change.*FM2042/s],[19661,/Proposed change.*lower jaw/s],[46617,/Proposed change.*AMNH 15073/s]]){
+   await p.goto(url+'?record='+cat);
+   const focus=p.locator('.record[open] .name-study').first();
+   await focus.locator('.cite').first().waitFor();
+   assert.match(await focus.innerText(),phrase);
+ }
  await p.goto(url+'?record=2505');
  await p.locator('.record[open] .name-study .cite').first().waitFor();
- assert.match(await p.locator('.record[open] .name-study').first().innerText(),/historical label.*1907.*10.12.*8.06.*CM 2505/s);
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Elbow width.*29 dire wolf.*70 gray wolf.*43.91.*49.95.*CM 2505/s);
  await p.goto(url+'?record=51890');
  await p.locator('.record[open] .name-study .cite').first().waitFor();
  assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Specimen exception.*permanent left p4/s);
@@ -78,6 +84,8 @@ try{
  await p.locator('.record[open] .record-study').first().waitFor();
  assert.match(await p.locator('.record[open] .record-study').first().innerText(),/12625a.*C4.*53.2.*1964.*1965/s);
  await p.goto(url);await count(66463,4128);
+ await p.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{window.copied=t}},configurable:true}));
+ await p.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{window.copied=t}},configurable:true}));
  await p.fill('#search','CMI-710874269726eb4ab2ea');await count(38,1);
  assert.equal(await p.locator('.record').count(),1);
  assert.equal(await p.innerText('.record .age'),'3 ages');
@@ -88,6 +96,14 @@ try{
  await pick('age','epoch|Oligocene');await count(33,1);
  await assertMenu('material','Jaws','Jaws (28)');
  await pick('material','Jaws');await count(28,1);
+ assert.equal(await p.locator('summary a,summary .copy-url').count(),0);
+ await p.locator('.record > summary').click();
+ const groupURL=await p.locator('.group-footer a').getAttribute('href');
+ assert.ok(groupURL.startsWith('#comparison=')&&groupURL.includes('.'));
+ await p.locator('.group-footer .copy-url').click();
+ await p.locator('.record > summary').click();
+ assert.equal(await p.evaluate(()=>window.copied),'https://cmbirds.org/research/vp/mammals/'+groupURL);
+ assert.equal(await p.locator('.record[open]').count(),0);
  await assertMenu('age','epoch|Miocene','Miocene (4)');
  await assertMenu('material','Skulls','Skulls (3)');
  await assertMenu('order','ARTIODACTYLA','Artiodactyla (28)');
@@ -101,10 +117,25 @@ try{
  assert.ok(!/record=|specimen=/.test(p.url()));
  await p.locator('#results').evaluate(e=>e.scrollIntoView());
  await savePreview('consolidated');
+ assert.equal(await p.locator('.numbers svg,.numbers .copy-url,.number-head .copy-url').count(),0);
+ const fullURL=await p.locator('.group-footer a').getAttribute('href');
+ await p.goto(url+groupURL);await count(28,1);
+ await p.waitForSelector('.record[open] [data-member]');
+ assert.equal(await p.locator('[data-member]').count(),28);
+ await p.goto(url+fullURL);await count(38,1);
+ await p.waitForSelector('.record[open] .find-number');
  await p.fill('.find-number','CM 2261');
  assert.equal(await p.locator('[data-member]:visible').count(),1);
  await p.locator('[data-member]:visible').focus();await p.keyboard.press('Enter');
  await p.waitForSelector('.member-detail .rowfoot');
+ assert.equal(await p.locator('.group-footer:visible').count(),0);
+ await p.locator('.member-detail .copy-url').click();
+ assert.equal(await p.evaluate(()=>window.copied),'https://cmbirds.org/research/vp/mammals/?record=2261');
+ await p.mouse.move(0,0);
+ assert.ok(await p.locator('.member-detail .rowfoot').evaluate(el=>{
+   const link=getComputedStyle(el.querySelector('a')),button=getComputedStyle(el.querySelector('button'));
+   return ['fontFamily','fontSize','fontWeight','color','textDecorationLine'].every(k=>link[k]===button[k]);
+ }));
  await p.locator('.member-detail [data-wording]').press('Enter');
  await p.waitForSelector('.member-detail .museum[data-exact] dl');
  assert.equal(await p.locator('.member-detail .museum dl').count(),1);
@@ -112,6 +143,7 @@ try{
  assert.equal(await p.locator('.member-detail .globe').getAttribute('href'),'https://cmbirds.org/atlas/paleo?layer=paleontology-jaw&record=2261');
  assert.equal(await p.locator('.member-detail .rowfoot a').first().getAttribute('href'),'?record=2261');
  await p.click('[data-close-member]');assert.ok(!/record=|specimen=/.test(p.url()));
+ await p.waitForSelector('.group-footer:visible');
  await p.fill('.find-number','');await p.click('[data-copy-numbers]');
  await p.waitForFunction(()=>/Copied 38|Select and copy/.test(document.querySelector('.member-hint').textContent));
  await p.uncheck('#consolidate');await count(38,1);assert.equal(await p.locator('.record').count(),38);
@@ -149,6 +181,13 @@ try{
  for(const q of ['?37','?CM37','?record=37','#CMVP-1271928605']){
    await p.goto(url+q);await recordOpened('37','CMVP-1271928605');
  }
+ await p.goto(url+'?record=26');await recordOpened('26','CMVP-1271928559');
+ const foot=p.locator('.record[open] .rowfoot');
+ await foot.locator('button').press('Enter');
+ assert.equal(await p.evaluate(()=>window.copied),'https://cmbirds.org/research/vp/mammals/?record=26');
+ await p.mouse.move(0,0);
+ assert.ok(await foot.evaluate(el=>el.querySelector('a').getBoundingClientRect().left-el.getBoundingClientRect().left>=12));
+ await foot.scrollIntoViewIfNeeded();await savePreview('cm26-footer');
  await p.goto(url+'?1159');const choices=p.locator('dialog.specimen-picker a');
  await choices.first().waitFor({state:'visible'});
  assert.deepEqual((await choices.evaluateAll(all=>all.map(a=>a.getAttribute('href')))).sort(),
@@ -317,7 +356,7 @@ try{
  }
  await pick('filter','');await count(66463,4128);
  await pick('material','Teeth');await count(43436,2153);await pick('material','');
- await pick('status','Proposed change');await count(3660,555);await reset();
+ await pick('status','Proposed change');await count(3524,551);await reset();
 
  await p.click('#guide-open');assert.ok(await p.locator('#guide').isVisible());
  await checkWording('#guide');
@@ -379,7 +418,7 @@ try{
    if(await p.inputValue('#outcome'))await pick('outcome','');if(await p.isVisible('#need')&&await p.inputValue('#need'))await pick('need','');await pick('earlier',earlier);await count(n);await p.click('#expand');
    // Two formerly open cases were partial by the next assessment.
    assert.equal(await p.locator('.history .follow-report').count(),n+({22:21,33:56,9:14})[n]);
-   assert.equal(await p.locator('.rowfoot a[href^="?record="]').count(),n);
+   assert.equal(await p.locator('.rowfoot a:first-child[href^="?record="]').count(),n);
    for(const [j,v] of ['Supported','Index match','Partial','Still open'].entries()){
      if(stats[j]){await pick('outcome',v);await count(stats[j])}
    }
@@ -478,7 +517,7 @@ try{
  await reset();await p.click('#more');await pick('rock','WHITE RIVER');await count(4781);
  await pick('rock','');await pick('formation','WIND RIVER');await count(9789);
  await pick('formation','');await pick('material','Teeth');await count(43436,2153);
- await pick('material','');await pick('status','Proposed change');await count(3660,555);
+ await pick('material','');await pick('status','Proposed change');await count(3524,551);
  await pick('status','');
  for(const [v,n] of [['screened',726],['nameset',753],['screenonly',64593],['exception',670],['individual',5084],['candidate',32],['cast',8],['age',95],['other',235],
                     ['period',143],['interval',47],['mixed',49],['geo',330],['extra',10],['broad',4676]]) {

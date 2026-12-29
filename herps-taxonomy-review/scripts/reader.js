@@ -73,7 +73,7 @@ function start(D){
   let all=0,undated=0,levelTotal=0;
   matched=[];
   for(const r of records){
-   if(!fits(r))continue;
+   if((shared&&!shared.has(r.i))||!fits(r))continue;
    // A record failing exactly one selection can still contribute to its own menu.
    let fail=-1;
    for(const i of active){
@@ -159,8 +159,9 @@ function start(D){
   page=anchor==null?0:Math.max(0,Math.floor(displayed.findIndex(a=>a.items.includes(anchor))/size));
   render(anchor);
  }
- function changed(){nav.clear();selected=null;refresh()}
+ function changed(){shared=null;nav.clear();selected=null;refresh()}
  function reset(show=true){
+  shared=null;
   clearTimeout(timer);clearTimeout(filterTimer);
   keys.forEach(k=>$(k).value='');$('search').value='';lo=0;hi=last;time='all';view=0;subset=-1;currentGroup=-1;
   sort='cat';sign=1;$('consolidate').checked=true;selected=null;more(false);
@@ -237,36 +238,86 @@ function start(D){
   }
   return block+'</section>';
  }
- function details(i,items){
+function linkFooter(href,kind,atlas=''){
+ return '<div class="rowfoot'+(kind==='group'?' group-footer':'')+'"><a href="'+html(href)+'">Link to '+kind+'</a>'+
+   '<span aria-hidden="true">·</span><button type="button" class="copy-url">Copy link</button>'+atlas+'</div>';
+}
+ const shareNote=document.createElement('div');
+ shareNote.className='share-note';shareNote.setAttribute('role','status');document.body.append(shareNote);
+ let shareTimer;
+ $('list').addEventListener('click',async e=>{
+   const button=e.target.closest('button.copy-url');
+   if(!button)return;
+   const link=button.closest('.rowfoot').querySelector('a');
+   const home=location.protocol==='file:'?'https://cmbirds.org/research/herps/taxonomy/':location.origin+location.pathname;
+   const url=new URL(link.getAttribute('href'),home);
+   try{
+     await navigator.clipboard.writeText(url.href);
+     clearTimeout(shareTimer);
+     shareNote.textContent=url.hash?'Group link copied':'Record link copied';
+     shareTimer=setTimeout(()=>shareNote.textContent='',2000);
+   }catch{
+     window.prompt('Copy this link',url.href);
+   }
+ });
+
+ // A full comparison needs only one catalogue number. Preserve the exact
+ // members when a search or filter has narrowed it.
+ const comparisons=new Map();
+ for(const r of records){
+  if(!comparisons.has(r.cmp))comparisons.set(r.cmp,[]);
+  comparisons.get(r.cmp).push(r.i);
+ }
+ function groupLink(items){
+  const full=comparisons.get(records[items[0]].cmp);
+  return '#comparison='+(items.length===full.length?[items[0]]:items).map(i=>encodeURIComponent(records[i].cat)).join(',');
+ }
+ let shared=null;
+ function readGroup(){
+  if(!location.hash.startsWith('#comparison='))return false;
+  let ids;
+  try{ids=location.hash.slice(12).split(',').map(c=>catalog.get(decodeURIComponent(c))?.[0])}
+  catch{return false}
+  const first=records[ids[0]];
+  if(!first||ids.some(i=>records[i]?.cmp!==first.cmp))return false;
+  if(ids.length===1)ids=comparisons.get(first.cmp);
+  if(ids.length<2||new Set(ids).size!==ids.length)return false;
+  reset(false);shared=new Set(ids);refresh();render(ids[0]);return true;
+ }
+ function details(i,items,grouped){
   const r=records[i],g=groups[r.g],book=bibliography(i,D.sources);
   const link='<a class="outlink globe" title="Herps Atlas" aria-label="Open CM '+html(r.cat)+' in the Herps Atlas" target="_blank" rel="noopener noreferrer" href="'+html(atlas(r))+'">%ATLASICON%</a>';
   const gbif=exactLink('https://www.gbif.org/occurrence/'+r.gbif,'GBIF occurrence ↗','occurrence');
-  const member=items.length>1?'<div class="member-entry"><h3>Choose a catalogue number</h3><input class="find-number" aria-label="Find in this comparison" type="search" placeholder="'+num(items.length)+' records"><select class="member" aria-label="Catalogue number in this comparison">'+items.map(j=>opt(j,'CM '+records[j].cat,j===i)).join('')+'</select></div>':'';
-  return '<div class="comparison-grid"><section class="entry">'+member+'<div class="museum"><div class="sidehead"><h3>Museum record</h3><span>2026</span></div>'+
+  const member=items.length>1?'<div class="member-entry"><h3>Choose a catalogue number</h3><input class="find-number" aria-label="Find in this comparison" type="search" placeholder="'+num(items.length)+' records"><select class="member" aria-label="Catalogue number in this comparison">'+opt('','Group · '+many(items.length,'record'),grouped)+items.map(j=>opt(j,'CM '+records[j].cat,!grouped&&j===i)).join('')+'</select></div>':'';
+  return '<div class="comparison-grid"><section class="entry">'+member+(grouped?'':'<div class="museum"><div class="sidehead"><h3>Museum record</h3><span>2026</span></div>'+
     museumFields({'Identification':g.scientificName||'Not supplied','Qualifier':g.identificationQualifier,'Rank':g.taxonRank,'Classification':g.higherClassification,
       'Authorship as filed':g.scientificNameAuthorship,'Previous name':r.previous,'Type status':r.type,'Collected':r.date||r.year||'Undated','Place':[r.region,r.country].filter(Boolean).join(', '),
       'Collector':r.collector,'Field number':r.field,'Other number':r.other,'Count as filed':r.count,'Sex':r.sex,'Life stage':r.stage,'Preparation':r.prep||'Unspecified'})+
     '<button class="plain relatives" data-group="'+r.g+'">All records under this identification ('+num(g.n)+')</button></div>'+
     '<div class="museum"><div class="sidehead"><h3>GBIF interpretation</h3></div>'+museumFields({'Name matched':r.gbifName,'Accepted name':r.gbifAccepted!==r.gbifName?r.gbifAccepted:'','Rank':r.gbifRank,'Classification':[r.gbifClass,r.gbifOrder,r.gbifFamily].filter(Boolean).join(' · ')})+gbif+'</div>'+
-    '<div class="museum"><div class="sidehead"><h3>Later CM release</h3><span>18 Dec 2026</span></div><p>'+html(r.laterName||'No name supplied')+'</p></div></section>'+report(r,book)+'</div>'+book.works()+
-    '<div class="rowfoot"><a href="'+html(nav.href(i))+'">Link to record</a>'+link+'</div>'+nav.related(i);
+    '<div class="museum"><div class="sidehead"><h3>Later CM release</h3><span>18 Dec 2026</span></div><p>'+html(r.laterName||'No name supplied')+'</p></div>')+'</section>'+report(r,book)+'</div>'+book.works()+
+    (grouped?linkFooter(groupLink(items),'group'):linkFooter(nav.href(i),'record',link)+nav.related(i));
  }
  const entry=d=>displayed[Number(d.dataset.slot)];
- function member(d,i){
+ function member(d,i,chosen=false){
   dismissReference();
   const a=entry(d);
+  const grouped=a.items.length>1&&!chosen;
   d.dataset.index=i;
   if(a.items.length>1){
-   d.querySelector('.cat').innerHTML='CM '+html(records[i].cat)+'<small>'+many(a.items.length,'record')+'</small>';
+   d.querySelector('.cat').innerHTML=grouped?many(a.items.length,'record')+'<small>CM '+html(records[i].cat)+' …</small>':'CM '+html(records[i].cat)+'<small>'+many(a.items.length,'record')+'</small>';
   }
-  d.querySelector('.details').innerHTML=details(i,a.items);
+  d.querySelector('.details').innerHTML=details(i,a.items,grouped);
   const box=d.querySelector('.find-number');
   if(box){
    const sel=d.querySelector('.member');
-   box.oninput=()=>{const value=norm(box.value).replace(/^cm\s*/,'');sel.innerHTML=a.items.filter(j=>norm(records[j].cat).includes(value)).map(j=>opt(j,'CM '+records[j].cat,j===i)).join('');sel.size=Math.min(5,Math.max(2,sel.length))};
-   box.onkeydown=e=>{if(e.key==='Enter'&&sel.length)choose(Number(sel.options[0].value))};
-   const choose=j=>{selected=j;member(d,j);nav.select(j);d.querySelector('.member').focus()};
-   sel.onchange=()=>choose(+sel.value);
+   box.oninput=()=>{const value=norm(box.value).replace(/^cm\s*/,'');sel.innerHTML=(value?'':opt('','Group · '+many(a.items.length,'record'),grouped))+a.items.filter(j=>norm(records[j].cat).includes(value)).map(j=>opt(j,'CM '+records[j].cat,!grouped&&j===i)).join('');sel.size=Math.min(5,Math.max(2,sel.length))};
+   box.onkeydown=e=>{if(e.key==='Enter'&&sel.length)choose(sel.options[0].value)};
+   const choose=value=>{
+    if(value===''){member(d,a.i);openGroup(a.items)}
+    else{selected=+value;member(d,selected,true);nav.select(selected)}
+    d.querySelector('.member').focus()};
+   sel.onchange=()=>choose(sel.value);
   }
  }
  function render(anchor=null){
@@ -302,7 +353,30 @@ function start(D){
    if(a.items.length>1)d.querySelector('.cat').innerHTML=many(a.items.length,'record')+'<small>CM '+html(records[d.dataset.index].cat)+' …</small>';
   }
  },true);
- bindSpecimenRows($('list'),d=>selected=+d.dataset.index,nav);
+ const clearRecord=nav.clear;
+ nav.clear=()=>{
+  clearRecord();
+  if(location.hash.startsWith('#comparison='))history.replaceState(null,'',location.href.split('#')[0]);
+ };
+ function openGroup(items,push=true){
+  selected=null;
+  const url=new URL(location.href);url.search='';url.hash=groupLink(items);
+  if(location.href===url.href)return;
+  try{history[push?'pushState':'replaceState'](null,'',url.href)}
+  catch(error){
+   if(location.protocol!=='file:')throw error;
+   history[push?'pushState':'replaceState'](null,'',url.hash);
+  }
+ }
+ bindSpecimenRows($('list'),d=>d,{
+  select(d,work,push){
+   if(d.querySelector('.group-footer'))openGroup(entry(d).items,push);
+   else nav.select(selected=+d.dataset.index,work,push);
+  },clear:nav.clear
+ });
+ window.addEventListener('popstate',()=>{
+  if(!readGroup()&&shared&&!location.search&&!location.hash)reset();
+ });
  $('list').onclick=e=>{
   const a=e.target.closest('[data-jump]'),b=e.target.closest('[data-group]');
   if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();nav.select(+a.dataset.jump);nav.read()}
@@ -336,6 +410,6 @@ function start(D){
  $('allTime').onclick=()=>{time='all';lo=0;hi=last;changed()};
  window.addEventListener('resize',()=>{if(yearCounts)drawTime()});
  $('reader').hidden=false;$('loading').hidden=true;
- if(!nav.read())refresh();
+ if(!readGroup()&&!nav.read())refresh();
 }
 load().then(start).catch(e=>{$('loading').hidden=false;$('loading').textContent='The catalogue could not open. '+e.message;console.error(e)});

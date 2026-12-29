@@ -11,7 +11,8 @@ def freeze():
     routing=json.loads(checked.read_bytes())
     check(routing['tested']==test['tested'] and routing['atlas']==v['atlas_manifest']
           and routing['hosts']==test['hosts'] and {s[2] for s in routing['samples']}==set(v['layers'])
-          and routing['verified']==len(routing['hosts'])*len(routing['samples']),'Recheck hosted Atlas links')
+          and routing['verified']==routing['returnLinks']==len(routing['hosts'])*len(routing['samples'])
+          and routing['reopened']==3*len(routing['hosts']),'Recheck hosted Atlas links')
     check(candidate()==FILE.read_bytes(),'Hosted copy changed')
     check(v['exact_companion_links']==len(review_matches.targets('herps_literature')&review_matches.targets(PROJECT)),'Refresh companion links')
     selection()

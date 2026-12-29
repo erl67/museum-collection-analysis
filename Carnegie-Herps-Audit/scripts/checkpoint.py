@@ -25,7 +25,7 @@ def save():
         shutil.copyfile(HOME/name,folder/name)
     core=['works.py','decisions.py','register.py','a1.py','tighe.py','type_evidence.py','collect.py','extract.py',
           'expected.json','selection.txt','baseline.json','access.jsonl']
-    for filename in core+[p.name for pattern in ('queries*.json','*03.py','refs03-*.json','*04.py','refs04-*.json','*05.py','refs05-*.json','*05.tsv','*06.py','refs06-*.json','*06.tsv') for p in sorted(PRIVATE.glob(pattern))]:
+    for filename in core+[p.name for pattern in ('queries*.json','*03.py','refs03-*.json','*04.py','refs04-*.json','*05.py','refs05-*.json','*05.tsv','*06.py','refs06-*.json','*06.tsv','*07.py','refs07-*.json','*07.tsv','*08.py','refs08-*.json','*08.tsv','refs09-*.json','*09.py','*09.tsv') for p in sorted(PRIVATE.glob(pattern))]:
         shutil.copyfile(PRIVATE/filename,folder/filename)
     # Hash the private reference material in place. No second copy of source documents.
     inventory={p.name:sha(p) for p in sorted((PRIVATE/'sources').iterdir()) if p.is_file()}

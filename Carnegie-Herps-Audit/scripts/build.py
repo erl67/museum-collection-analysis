@@ -6,7 +6,7 @@ sys.path.insert(0,str(STYLE))
 from review_layout import literature
 from review_matches import component
 from people import people_index
-VERSION='0.6.1'
+VERSION='0.9'
 DATE='28 December 2026'
 SOURCE=HOME/'deliverables/Carnegie_Herps_Audit_2005-2026.html'
 SITE=ATLAS.parent/'ericlaslo-website'
@@ -57,9 +57,14 @@ def build_data(c):
 def findings(d):
     cases=[
     ('A shed skin','How long was the snake?','157696','The shed skin measured two metres. By comparing a seam between its head scales with those of preserved snakes, researchers estimated that the living Montpellier snake was 1.28 to 1.79 metres long.','06'),
-    ('A missing number','The fifteenth salamander','72360','The workbook lists 14 salamanders. A later archive adds CM 72360. Only with all 15 animals do the measurements reproduce the four published averages that can be checked directly.','18 95'),
+    ('A missing number','The fifteenth salamander','72360','The first workbook lists 14 salamanders. A later specimen table names CM 72360, the missing fifteenth animal. All 15 are needed to reproduce the four averages that can be checked directly.','18 95'),
     ('Skull anatomy','Inside an alligator lizard’s skull','49012','A CT scan revealed the bones of the specimen that defines the species. Two teams used this same lizard to compare skulls and trace evolutionary relationships.','11 12'),
-    ('A number in dispute','An extra seven','127720','The workbook lists 1277720. Both the loan tracker and the individual measurements give 127720. The later Carnegie entry also agrees with the authors on the species.','18 95'),
+    ('Japanese newts','Ten numbers under a different name','135757','Researchers listed ten newts as Cynops pyrrhogaster. Carnegie now files all ten as C. ensicauda. They come from a group of 33, exactly the difference between the old and new counts for each species. The counts alone cannot tell us when any label changed.','02 99'),
+    ('A mud salamander','What a ratio can tell us','38809','Ten salamanders averaged 74.95 mm in length and 7.84 mm in width. Dividing those averages gives the 9.56 reported nine years later. Eight catalogue numbers are secure. A single ratio cannot identify the other two animals.','02 51 99'),
+    ('A 1929 exchange','Three salamanders went to Michigan','4181','Carnegie recorded an exchange of Q, R and S. Michigan kept 4181 as the field number for all three. Researchers later listed C, G and M from the same lot. The published averages cannot tell us how long each animal was.','02 51 98 99'),
+    ('Following a measurement','When ten became nine','34314','A study of ten long-tailed salamanders reported a mean body length of 59.06 mm. A later paper rounded it to 59.1 mm. A separate analysis left this number off its list and reported 58.24 mm for nine animals.','02 97'),
+    ('A letter on a label','Which hellbender was W?','37480','A study names just one hellbender from a lot of 25. An earlier thesis lists the animals from A through Y. W was a male measuring 47.4 cm from snout to tail tip.','02 96'),
+    ('A number in dispute','An extra seven','127720','Two specimen lists print 1277720. The loan tracker and individual measurements both give 127720. The later Carnegie entry also agrees with the authors on the species.','18 95'),
     ('A loan used twice','Five animals, one record','52753','The first study measured five animals in one Carnegie lot. Three of them entered a later calculation of surface area relative to volume. Each study counts once for the lot.','18 95'),
     ('A historical name','Five salamanders from one volcano','135732','All five Carnegie numbers in the appendix trace to a 1959 series from Volcán San Martín. The study uses the older species name. The catalogue uses the name once given to the local subspecies.','02'),
     ('A 2009 supplement','Four numbers, two museums','45224','The appendix lists four numbers after CM for Bolitoglossa yucatana. Carnegie holds a matching salamander under the first. The other three match salamanders at the Field Museum and reptiles at Carnegie. Only the first counts here.','51'),

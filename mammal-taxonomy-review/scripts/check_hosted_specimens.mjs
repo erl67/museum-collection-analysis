@@ -20,10 +20,12 @@ try{
    out.push(url.hostname);return r.abort();
  });
  const p=await ctx.newPage();
+ await p.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{window.copied=t}},configurable:true}));
  p.setDefaultTimeout(9000);
  p.on('pageerror',e=>bad.push(e.message));p.on('response',r=>{if(r.status()>=400)bad.push(r.url());loaded.add(r.url())});
  const count=async n=>p.waitForFunction(n=>document.getElementById('count')?.textContent.startsWith(n+' record'),n);
- for(const pre of ['/','/birds/']){
+ const paths=process.argv.includes('--root-only')?['/']:process.argv.includes('--birds-only')?['/birds/']:['/','/birds/'];
+ for(const pre of paths){
   const base=host+pre,dest=base+'research/vp/mammals/';
   for(const origin of ['','research/','research/vp/']){
    const doc=await (await ctx.request.get(base+origin,{maxRedirects:0})).text();
@@ -71,7 +73,7 @@ try{
    assert.ok(await p.evaluate(()=>document.querySelector('.projects-home img').naturalWidth>0));
    assert.ok(loaded.has(base+'assets/analytics.js?v=11'));
    await p.locator('#guide-open').focus();await p.keyboard.press('Enter');await p.locator('#guide').waitFor({state:'visible'});
-   assert.match(await p.locator('#guide').textContent(),/Who decides.*project owner.*Proposed change.*Needs review.*further check.*2,017.*3,665/s);
+   assert.match(await p.locator('#guide').textContent(),/Who decides.*project owner.*Proposed change.*Needs review.*further check.*2,153.*3,529/s);
    await p.keyboard.press('Escape');
    assert.equal(await p.locator('.mast').evaluate(el=>getComputedStyle(el).borderTopWidth),'0px');
    const opened=async(cat,id,suffix='')=>{
@@ -83,11 +85,11 @@ try{
      assert.equal(await p.locator('.record[open] .rowfoot a:first-of-type').getAttribute('href'),query);
      await p.waitForURL(dest+query);
    };
-   await p.selectOption('#status','Approved change');await count('2,017');
+   await p.selectOption('#status','Approved change');await count('2,153');
    await p.selectOption('#changeLevel','Genus');await count('382');
    await p.click('#clear');await count('66,463');
-   await p.selectOption('#filter','question:Open priority proposals');await count('296');
-   await p.selectOption('#filter','question:Approved priority proposals');await count('286');
+   await p.selectOption('#filter','question:Open priority proposals');await count('160');
+   await p.selectOption('#filter','question:Approved priority proposals');await count('422');
    await p.selectOption('#filter','question:Montana approval');await count('62');
    assert.equal(await p.locator('.record[data-specimen="CMVP-4455688390"]').count(),0);
    await p.selectOption('#filter','question:Separate specimen');await count('1');
@@ -100,14 +102,14 @@ try{
    assert.equal(await p.locator('.record[data-specimen="CMVP-4455688390"]').count(),1);
    for(const [cat,id,phrase] of [[735,'1271929372',/Approved name.*Paradjidaumo trilophus.*62 Montana/s],[1956,'1271930377',/Approved change.*Altasciurus relictus/s],
                                   [12625,'1271941416',/Aenocyon dirus.*project owner.*genus/s],
-                                  [2505,'1271931222',/historical label.*1907.*10.12.*8.06.*CM 2505/s],
+                                  [2505,'1271931222',/Elbow width.*29 dire wolf.*70 gray wolf.*43.91.*49.95.*CM 2505/s],
                                   [51890,'4455688390',/Specimen exception.*permanent left p4/s]]){
      await p.goto(dest+'?record='+cat);await opened(cat,id);
      const box=p.locator('.record[open] .name-study').first();
      assert.match(await box.innerText(),phrase);
      if(cat===51890)assert.doesNotMatch(await box.innerText(),/Approved name|Proposed name|Group proposal only/);
      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-     if(pre==='/birds/')await box.screenshot({path:'.work/B030/CM'+cat+'-'+width+'.png'});
+     if(pre==='/birds/')await box.screenshot({path:'.work/B032/CM'+cat+'-'+width+'.png'});
    }
    await p.goto(dest+'?record=12625');
    const wolf=p.locator('.record[open] .record-study').first();
@@ -118,7 +120,7 @@ try{
    for(const [name,h]of [['Page 249','#page=259'],['Page 274','#page=284'],['Page 281','#page=291']])
      assert.ok(scans.some(([txt,hash])=>txt===name&&hash===h),JSON.stringify(scans));
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   if(pre==='/birds/')await wolf.screenshot({path:'.work/B030/cave-'+width+'.png'});
+   if(pre==='/birds/')await wolf.screenshot({path:'.work/B032/cave-'+width+'.png'});
    await p.goto(dest+'?record=33');await p.waitForSelector('.record[open] .museum');
    const museum=p.locator('.record[open] .museum');
    assert.equal(await museum.locator('dl').count(),1);
@@ -140,11 +142,19 @@ try{
    await p.locator('dialog.specimen-picker a[href$="1271968507"]').click();
    await opened(1159,'1271968507','&gbif=1271968507');assert.equal(await p.locator('.record .review-links a').evaluate(a=>a.href),base+'research/vp/literature/?record=1159&gbif=1271968507');
    await p.reload();await opened(1159,'1271968507','&gbif=1271968507');assert.equal(await p.locator('.record .review-links a').evaluate(a=>a.href),base+'research/vp/literature/?record=1159&gbif=1271968507');
+   await p.locator('.record[open] .rowfoot .copy-url').click();
+   assert.equal(await p.evaluate(()=>window.copied),dest+'?record=1159&gbif=1271968507');
+   assert.equal(await p.locator('.record[open] .rowfoot .globe').evaluate(a=>a.href),base+'atlas/paleo?layer=paleontology-types&record=1159&gbif=1271968507');
    await p.goto(dest+'?record=1159&gbif=1271929670');await opened(1159,'1271929670','&gbif=1271929670');assert.equal(await p.locator('.record .review-links a').count(),0);
    await p.goto(dest+'#CMVP-1271928605');await count('1');
    assert.equal(await p.locator('.record[open] .rowfoot a:first-of-type').getAttribute('href'),'?record=37');
    await p.click('#clear');await count('66,463');
    await p.fill('#search','CM 26');await opened(26,'1271928559');
+   const footer26=p.locator('.record[open] .rowfoot');
+   assert.equal(await footer26.locator('a').first().innerText(),'Link to record');
+   await footer26.locator('.copy-url').click();
+   assert.equal(await p.evaluate(()=>window.copied),dest+'?record=26');
+   if(pre==='/birds/')await footer26.screenshot({path:'.work/B032/footer-'+width+'.png'});
    await p.click('#clear');await count('66,463');assert.equal(p.url(),dest);
    assert.equal(await p.isChecked('#consolidate'),true);
    await p.fill('#search','CMI-710874269726eb4ab2ea');await count('38');
@@ -152,18 +162,41 @@ try{
    await p.selectOption('#age','epoch|Oligocene');await count('33');
    assert.equal(await p.locator('#material option[value="Jaws"]').textContent(),'Jaws (28)');
    await p.selectOption('#material','Jaws');await count('28');
+   assert.equal(await p.locator('summary a,summary button').count(),0);
+   await p.locator('.record > summary').press('Enter');
+   await p.locator('.group-footer .copy-url').press('Enter');
+   await p.locator('.record > summary').press('Enter');
+   const subset=await p.evaluate(()=>window.copied);
+   assert.ok(subset.startsWith(dest+'#comparison=')&&subset.includes('.'));
+   assert.equal(await p.locator('.record[open]').count(),0);
    await p.uncheck('#consolidate');assert.equal(await p.locator('.record').count(),28);
    await p.check('#consolidate');await p.selectOption('#material','');await p.selectOption('#age','');await count('38');
    await p.locator('.record > summary').focus();await p.keyboard.press('Enter');
    await p.waitForSelector('.member-entry');
    assert.equal(p.url(),dest);
    assert.equal(await p.locator('[data-member]').count(),38);
-   await p.fill('.find-number','2261');await p.locator('[data-member]:visible').click();
+   await p.locator('.group-footer .copy-url').click();
+   const linkAll=await p.evaluate(()=>window.copied);
+   assert.ok(linkAll.startsWith(dest+'#comparison=')&&linkAll!==subset);
+   await p.goto(subset);await count('28');
+   assert.equal(await p.locator('.record[open] .numbers [data-member]').count(),28);
+   await p.goto(linkAll);await count('38');
+   await p.reload();await count('38');await p.waitForSelector('.record[open] .numbers');
+   assert.equal(await p.locator('.numbers svg,.numbers .copy-url').count(),0);
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await p.fill('.find-number','2261');
+   assert.equal(await p.locator('.member-detail:visible').count(),0);
+   await p.locator('[data-member]:visible').click();
    await p.waitForURL(dest+'?record=2261');
    assert.equal(await p.locator('.member-detail .globe').evaluate(a=>a.href),base+'atlas/paleo?layer=paleontology-jaw&record=2261');
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    if(pre==='/birds/')await p.screenshot({path:'.work/reader-layout/hosted/group'+width+'.png'});
-   await p.reload();await opened(2261,'1271930899');await p.click('#clear');
+   assert.equal(await p.locator('.record[open] .rowfoot:visible').count(),1);
+   await p.locator('.member-detail .copy-url').click();
+   assert.equal(await p.evaluate(()=>window.copied),dest+'?record=2261');
+   await p.locator('.member-detail .rowfoot a:first-child').click();
+   await opened(2261,'1271930899');
+   await p.click('#clear');
    await p.goto(dest+'#teethcasts');await count('7');
    await p.click('#expand');
    assert.equal(await p.locator('.trace-study').count(),7);
@@ -274,7 +307,7 @@ try{
   }
  }
  assert.deepEqual(out,[]);assert.deepEqual(bad,[]);
- console.log('Both local routes, desktop and phone, guide, filters, navigation, casts, five Pilgrim Creek literature round trips per layout and the mammoth icon passed. No external requests.');
+ console.log(paths.join(', '),'desktop and phone, footer links, guide, filters, navigation, casts, literature round trips and mammoth icon passed. No external requests.');
 }finally{
  if(browser)await browser.close();
  proc.kill();

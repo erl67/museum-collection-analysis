@@ -30,16 +30,15 @@ def targets(project, data):
     return keys
 
 
-def script(name, source):
+def script(name, source, *, catalogue_only=False):
     # Keep the shared controller and event handling, including work IDs and chooser.
-    # Generated addresses retain the literal catalogue string and the occurrence.
+    # Always match the occurrence internally. The two readers own their URL formats.
     swaps = {
         "specimen-links.js": [
             (r"(?:(?:vp|vertpaleo)[\s:-]*)?", r"(?:herps?[\s:-]*)?"),
             ("compact(row[1])", "String(row[1])"),
             ("birds ? String(number(key)) : compact(number(key))", "String(number(key))"),
             ("const cat = compact(number(key));", "const cat = String(number(key));"),
-            ("if (identity && repeated.has(cat))", "if (identity)"),
             (r"if (identity && /^CMVP-\d{8,}$/i.test(raw)) {", "if (false) {"),
             (r"const cat=compact(raw.replace(/^CM(?:NH)?[\s:-]*/i,'').replace(/^(VP|VERTPALEO)[\s:-]*/i,''));",
              r"""const cat=raw.replace(/^CM(?:NH)?[\s:-]*(?:Herps?[\s:-]*)?/i,'').toUpperCase();
@@ -54,6 +53,30 @@ def script(name, source):
             ("(birds?'research/literature/':'research/vp/literature/')", "'research/herps/literature/'")
         ]
     }
+    routes = swaps["specimen-links.js"]
+    if catalogue_only:
+        # All current Herps catalogue numbers are unique. For the duplicate
+        # picker only, use a stable position among identical catalogue strings.
+        routes.extend([
+            ("    if (!birds) url.searchParams.set('gbif',gbif);\n", ""),
+            ("[...fields,'gbif','id','work']", "[...fields,'gbif','id','choice','work']"),
+            (r"""      const id = identity(key);
+      p.set(/^\d+$/.test(id) ? 'gbif' : 'id', id);""",
+             """      const same = keys.filter(k=>String(number(k))===cat).map(identity).sort();
+      p.set('choice',same.indexOf(identity(key))+1);"""),
+            ("    active=restoring=true;", """    if (p.has('choice')) {
+      const choice=p.get('choice');
+      const ids=matches.map(identity).sort();
+      const wanted=ids[Number(choice)-1];
+      const chosen=matches.find(k=>identity(k)===wanted);
+      matches.length=0;
+      if (chosen!==undefined && !id && cat && ids.length>1 && p.getAll('choice').length===1 &&
+          String(Number(choice))===choice) matches.push(chosen);
+    }
+    active=restoring=true;""")
+        ])
+    else:
+        routes.append(("if (identity && repeated.has(cat))", "if (identity)"))
     for original, new in swaps.get(name, []):
         if original not in source:
             raise ValueError("Check shared routing change in " + name)

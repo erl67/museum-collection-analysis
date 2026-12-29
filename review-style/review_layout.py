@@ -38,7 +38,7 @@ def read(name):
 def link_script(project, name):
     if project.startswith("herps_"):
         import herps
-        return herps.script(name, read(name))
+        return herps.script(name, read(name), catalogue_only=project == "herps_taxonomy")
     return read(name)
 
 

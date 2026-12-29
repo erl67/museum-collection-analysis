@@ -5,6 +5,8 @@ function bibliography(index,sources){
  function cite(refs,topic){
   const here=new Map();
   for(const [key,locator] of Object.entries(refs||{})){
+   // The guide identifies both collection snapshots once for the whole reader.
+   if(key==='ipt'||key==='base21')continue;
    const [title,url,,accessed]=sources[key];
    const id=(key==='gr18'||key==='griff')?'griffin1916':url.replace(/#page=\d+$/i,'');
    if(!list.has(id))list.set(id,{n:list.size+1,title,notes:new Set(),urls:new Map(),dates:new Set()});

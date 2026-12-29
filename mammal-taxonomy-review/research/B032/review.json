@@ -1,0 +1,326 @@
+{
+  "assessments": {
+    "64": {
+      "result": "Mioclaenidae adopted for the recorded genus.",
+      "text": "The narrower family includes Promioclaenus. A broader classification places it in Hyopsodontidae. All 91 catalogue entries retain sp., including 88 from Twin Buttes. Neither classification supplies a species identification.",
+      "action": "Family only. Keep every qualifier and the cast entry for CM 46514. Any identification from the tooth on CM 42864 remains a separate question.",
+      "refs": [
+        "nm",
+        "ww",
+        "mi"
+      ]
+    },
+    "65": {
+      "result": "The Wyoming record may reflect an older use of the genus.",
+      "text": "Cope removed two early Eocene species from Mioclaenus. One, etsagicus, became the type species of Bunophorus. CM 11458 lists no species. Its right lower third molar therefore cannot be assigned to either genus from this history. The two Montana entries, CM 1688 and CM 1694 A, lack precise tooth positions.",
+      "action": "Hold all three. Check the original Stein Ranch label for an older species name. Compare CM 11458 with the third molars of CM 11460, CM 11462 and CM 11467 from the same 1927 series. Evaluate the Montana teeth separately.",
+      "refs": [
+        "cope",
+        "bun",
+        "teeth",
+        "turg"
+      ]
+    },
+    "90": {
+      "result": "Elbow width overlaps on both sides.",
+      "text": "Koper’s tables provide 29 dire wolf and 70 gray wolf widths. The ranges overlap from 43.91 to 50.75 mm on the left and 44.37 to 49.95 mm on the right. Eighteen of 29 dire wolf measurements fall within the gray wolf range for the same side. Paired bones may represent one animal. The catalogue gives neither side nor width for CM 2505.",
+      "action": "Hold both ranks. Record side, damage, width and the shape of the opening above the elbow. Compare the same views in both wolves. The historical synonym alone cannot identify the bone.",
+      "refs": [
+        "width",
+        "la",
+        "nowSite"
+      ]
+    },
+    "114": {
+      "result": "Two milk teeth need a different comparison.",
+      "text": "AMNH lists 2038 as the type entry for parvus. AMNH FM2042 is a different individual illustrated as gracilis. Its milk teeth match the positions needed for CM 14531, a left upper third milk premolar, and CM 18190, a right lower fourth milk premolar. Neither should be assessed with the permanent tooth measurements.",
+      "action": "Keep gracilis as a search synonym only. Compare CM 14531 with figure 15a and CM 18190 with a mirrored view of figure 15c. Check the adult teeth separately, starting with CM 14429 and CM 14427 from Badwater 6.",
+      "refs": [
+        "op",
+        "milk",
+        "ep2",
+        "epRange"
+      ]
+    },
+    "280": {
+      "result": "Mioclaenidae adopted for P. acolytus.",
+      "text": "Williamson and Lucas explicitly list this species in Mioclaenidae. Williamson and Weil use a broader Hyopsodontidae. The family decision covers 32 Twin Buttes records and two New Mexico casts.",
+      "action": "Family only. Retain acolytus and both cast labels. The original fossils copied by CM 43896 and CM 46599 remain unconfirmed.",
+      "refs": [
+        "nm",
+        "ww",
+        "mi"
+      ]
+    },
+    "281": {
+      "result": "Mioclaenidae adopted for P. pipiringosi.",
+      "text": "The Smithsonian lists the type USNM V20571 in Mioclaenidae. Gazin originally used Hyopsodontidae. The nine Carnegie entries include eight from the Saddle locality and one labelled Saddle Cairn. The separate tentative USNM V21020 has no bearing on their family decision.",
+      "action": "Family only. Keep the recorded species, localities and material. A comparison of CM 76958 and CM 82362 with the type would address the species separately.",
+      "refs": [
+        "usnm",
+        "gazin",
+        "other"
+      ]
+    },
+    "284": {
+      "result": "The most informative comparison needs a lower jaw with teeth in place.",
+      "text": "Voorhies separated ages at Verdigre using tooth eruption and wear, measuring the inner cusp of the second and third lower molars. Wear changes the apparent height of the crowns. CM 19649 lists upper teeth. CM 19651 lists two molars without their positions. Neither entry documents the required lower pair.",
+      "action": "Hold the genus change. Check CM 19661 and CM 19650 for the lower second and third molars and the premolars. Compare jaws at the same wear stage. Use the 43 horn cores in CM 19507 separately.",
+      "refs": [
+        "wear",
+        "pra",
+        "var"
+      ]
+    },
+    "465": {
+      "result": "A second type cast gives a direct tooth comparison.",
+      "text": "Harvard’s MCZ VPM-21006 copies the right lower jaw of AMNH 15073, the angustidens type. CM 46617 lists the same span on the left, from the fourth premolar to the second molar. In a Wyoming sample, premolar size did not separate angustidens from Arctodontomys nuptus. A distinct inner cusp was more informative. That test alone cannot settle the status of alfi.",
+      "action": "Hold the 65 records. Compare mirrored views of CM 46617 to the angustidens cast and check the alfi type UCMP 44777 separately. Confirm the 16 P/5 labels before extending the test. CM 55759 preserves upper teeth only.",
+      "refs": [
+        "mcz2",
+        "silcox",
+        "mcz",
+        "gun"
+      ]
+    },
+    "491": {
+      "result": "Mioclaenidae adopted for the two lemuroides casts.",
+      "text": "Williamson and Lucas place both lemuroides and acolytus in Mioclaenidae. Their shared family does not establish that CM 43895 and CM 43897 represent the same original fossil or that either was copied from the type.",
+      "action": "Family only. Keep the upper molar and lower tooth fragment separate. The family decision for CM 43896 belongs to the acolytus group.",
+      "refs": [
+        "nm",
+        "mi",
+        "type"
+      ]
+    },
+    "500": {
+      "result": "The cast may preserve one of three family characters.",
+      "text": "Williamson and Weil scored wilsoni using five specimens, including KU 9446. The only dental character supporting their broader family is the degree of fusion between two cusps on lower molars. The type inventory includes a right second lower molar. CM 46515 lists only upper and lower jaws, so this tooth is unconfirmed. The other two characters involve the ankle.",
+      "action": "Hold the family change. Check the right second lower molar for fusion at the base of the paraconid and metaconid. Compare all tooth positions with KU 9446 before proposing a cast source. Keep the genus unchanged.",
+      "refs": [
+        "matrix",
+        "ww",
+        "teeth",
+        "val"
+      ]
+    }
+  },
+  "sources": {
+    "bun": [
+      "Gunnell, Zonneveld & Bartels (2016). Wasatch Formation mammals, Fossil Butte National Monument.",
+      "Evidence",
+      "https://www.cambridge.org/core/journals/journal-of-paleontology/article/stratigraphy-mammalian-paleontology-paleoecology-and-age-correlation-of-the-wasatch-formation-fossil-butte-national-monument-wyoming/DA1D75C44C42F59CEFDD2BD54CFC6D29",
+      "Page 1003, Bunophorus, type species. The historical name Mioclaenus etsagicus refers to a Wyoming artiodactyl.",
+      "Gunnell, Zonneveld & Bartels (2016). Wasatch Formation mammals, Fossil Butte National Monument.",
+      "10.1017/jpa.2016.100"
+    ],
+    "cope": [
+      "Cope (1883). First addition to the fauna of the Puerco Eocene.",
+      "Evidence",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ec/First_Edition_to_the_Fauna_of_the_Puerco_Eocene.pdf#page=3",
+      "Page 547. Cope explicitly removes two Wasatch species including etsagicus from Mioclaenus.",
+      "Cope (1883). First addition to the fauna of the Puerco Eocene.",
+      ""
+    ],
+    "ep2": [
+      "Murphey & Kelly (2017). Turtle Bluff Member mammals.",
+      "Evidence",
+      "https://www.palaeo-electronica.org/content/2017/1844-bridger-turtle-bluff-member-mammals",
+      "Epihippus sp., cf. E. gracilis. Includes parvus in gracilis, retains the larger uintensis and qualifies an isolated tooth.",
+      "Murphey & Kelly (2017). Turtle Bluff Member mammals.",
+      ""
+    ],
+    "epRange": [
+      "CMVP-B005-R1016",
+      "Evidence",
+      "https://rivp-paludicola.org/wp-content/uploads/2019/11/11-1-kelly-and-murphey-2016.pdf#page=11",
+      "Page 18, table 6. Lower third molar lengths in gracilis (7 examples) and uintensis (9). Compare the upper second premolar separately.",
+      "Kelly & Murphey (2016). New records of Epihippus.",
+      ""
+    ],
+    "gazin": [
+      "Gazin (1956). Paleocene faunas of Bison Basin in south-central Wyoming.",
+      "Evidence",
+      "https://repository.si.edu/bitstream/handle/10088/22925/SMC_131_Gazin_1956_6_1-57.pdf#page=41",
+      "Pages 36–37. Family heading, type USNM 20571 and distinction from Promioclaenus ? sp.",
+      "Gazin (1956). Paleocene faunas of Bison Basin in south-central Wyoming.",
+      ""
+    ],
+    "gun": [
+      "Gunnell (1989). Evolutionary history of Microsyopoidea.",
+      "Evidence",
+      "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/48627/ID491.pdf#page=106",
+      "Microsyops angustidens discussion near figure 33. Indexed text compares the Four Mile sample and discusses a possible earlier species. The illustration itself shows other specimens.",
+      "Gunnell (1989). Evolutionary history of Microsyopoidea.",
+      ""
+    ],
+    "la": [
+      "La Brea Tar Pits. Mammal collections.",
+      "Evidence",
+      "https://tarpits.org/research-collections/tar-pits-collections/mammal-collections",
+      "Canidae. The locality list includes the dire wolf and gray wolf.",
+      "La Brea Tar Pits. Mammal collections.",
+      ""
+    ],
+    "matrix": [
+      "Williamson & Weil (2011). A new Puercan (early Paleocene) hyopsodontid “condylarth” from New Mexico.",
+      "Evidence",
+      "https://www.app.pan.pl/archive/published/app56/app20090147.pdf#page=9",
+      "Page 255. Appendix 1 lists the type and four additional specimens scored together. Appendix 2, node B, characters 13, 51 and 58. Compare with figure 6.",
+      "Williamson & Weil (2011). A new Puercan (early Paleocene) hyopsodontid “condylarth” from New Mexico.",
+      "10.4202/app.2009.0147"
+    ],
+    "mcz": [
+      "Harvard MCZbase. Specimens cited in McKenna (1960), Fossil Mammalia from the early Wasatchian Four Mile fauna.",
+      "Evidence",
+      "https://mczbase.mcz.harvard.edu/publications/showPublication.cfm?publication_id=36135",
+      "Cynodontomys alfi, p. 79. MCZ:VP:VPM-21004 is a cast of holotype UCMP 44777. No Carnegie cast is identified.",
+      "Harvard MCZbase. Specimens cited in McKenna (1960), Fossil Mammalia from the early Wasatchian Four Mile fauna.",
+      ""
+    ],
+    "mcz2": [
+      "Harvard MCZbase. Microsyops angustidens, MCZ VPM-21006.",
+      "Evidence",
+      "https://mczbase.mcz.harvard.edu/guid/MCZ%3AVP%3AVPM-21006",
+      "Parts, identifications and citations. Right lower jaw cast of AMNH 15073, P4 through M2. Compare the left lower series of CM 46617.",
+      "Harvard MCZbase. Microsyops angustidens, MCZ VPM-21006.",
+      ""
+    ],
+    "mi": [
+      "Püschel and colleagues (2024). A new dentition-based phylogeny of Litopterna and “archaic” South American ungulates.",
+      "Evidence",
+      "https://www.pure.ed.ac.uk/ws/portalfiles/portal/476104305/zlae095.pdf#page=28",
+      "Taxon sampling on p. 25 and separate placements on p. 28. The pooled Promioclaenus sample combined lemuroides and acolytus.",
+      "Püschel and colleagues (2024). A new dentition-based phylogeny of Litopterna and “archaic” South American ungulates.",
+      "10.1093/zoolinnean/zlae095"
+    ],
+    "milk": [
+      "Rose, Holbrook & Luckett (2018). Deciduous premolars of Eocene Equidae and their phylogenetic significance.",
+      "Evidence",
+      "https://www.researchgate.net/publication/314240832_Deciduous_premolars_of_Eocene_Equidae_and_their_phylogenetic_significance",
+      "Figure 15a and c. AMNH FM2042, left upper and left lower milk teeth of Epihippus gracilis. Compare the lower right tooth in mirror view.",
+      "Rose, Holbrook & Luckett (2018). Deciduous premolars of Eocene Equidae and their phylogenetic significance.",
+      "10.1080/08912963.2017.1291637"
+    ],
+    "nm": [
+      "Williamson & Lucas (1992). Stratigraphy and mammalian biostratigraphy of the Paleocene Nacimiento Formation, southern San Juan Basin, New Mexico.",
+      "Evidence",
+      "https://nmgs.nmt.edu/publications/guidebooks/downloads/43/43_p0265_p0296.pdf#page=19",
+      "Pages 277 and 281, table 2. The list separates Arctocyonidae, Mioclaenidae and Hyopsodontidae. Figure 14 on p. 284 illustrates Mioclaenus and Promioclaenus.",
+      "Williamson & Lucas (1992). Stratigraphy and mammalian biostratigraphy of the Paleocene Nacimiento Formation, southern San Juan Basin, New Mexico.",
+      "10.56577/FFC-43.265"
+    ],
+    "nowSite": [
+      "Nowak (1979). North American Quaternary Canis.",
+      "Evidence",
+      "https://www.researchgate.net/publication/34483341_North_American_Quaternary_Canis",
+      "Canis dirus, California locality list, Rancho La Brea. Compare the qualified 1906 record with Merriam’s 1912 use of dirus, p. 218.",
+      "Nowak (1979). North American Quaternary Canis.",
+      ""
+    ],
+    "op": [
+      "American Museum of Natural History. Hippomorph Perissodactyla type catalogue.",
+      "Evidence",
+      "https://research.amnh.org/paleontology/TypeCat/Hippomorph%20Perissodactyla.htm",
+      "AMNH 2038. Epihippus parvus, Granger (1908), p. 258. Search this list for 2038.",
+      "American Museum of Natural History. Hippomorph Perissodactyla type catalogue.",
+      ""
+    ],
+    "other": [
+      "Smithsonian National Museum of Natural History. Bison Basin Tiffanian mammals.",
+      "Evidence",
+      "https://collections.si.edu/search/results.htm?q=set_name%3A%22Mammalia+Paleocene+Tiffanian+Bison+Basin%22",
+      "USNM V21020, Promioclaenus ? sp., and V21022, P. pipiringosi. Separate entries 3451475 and 3451477.",
+      "Smithsonian National Museum of Natural History. Bison Basin Tiffanian mammals.",
+      ""
+    ],
+    "pra": [
+      "CMVP-B006-R0020",
+      "Evidence",
+      "https://wafwa.org/wp-content/uploads/2020/09/20th-Biennial-Pronghorn-Workshop-2002.pdf#page=106",
+      "Pages 93–94. Cosoryx furcatus and a comparison of premolar size and crown height.",
+      "Pronghorn Workshop (2002). Cosoryx account.",
+      ""
+    ],
+    "silcox": [
+      "Silcox and colleagues (2021). Cladogenesis and replacement in the fossil record of Microsyopidae (?Primates) from the southern Bighorn Basin, Wyoming.",
+      "Evidence",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8086977/",
+      "Figures 1–2 and lower fourth premolar comparison. A. nuptus and M. angustidens overlap in premolar size (Tukey test p = 0.782).",
+      "Silcox and colleagues (2021). Cladogenesis and replacement in the fossil record of Microsyopidae (?Primates) from the southern Bighorn Basin, Wyoming.",
+      "10.1098/rsbl.2020.0824"
+    ],
+    "teeth": [
+      "CMVP-B007-R2026",
+      "Evidence",
+      "https://www.npshistory.com/publications/paleontology/nmmnhs-bulletin-34.pdf#page=101",
+      "Pages 91–93 and figures 18, 21 and 22. Dental characters, type lists and KUVP 9446. The duplicate type number on p. 92 requires comparison with Matthew.",
+      "Kondrashov & Lucas (2006). Early Paleocene (Puercan and Torrejonian) archaic ungulates of the San Juan Basin, New Mexico. Bulletin 34.",
+      ""
+    ],
+    "turg": [
+      "Smithsonian National Museum of Natural History. Mioclaenus turgidus, USNM PAL408068.",
+      "Evidence",
+      "https://collections.si.edu/search/results.htm?fq=geo_age-series%3A%22Paleocene%22&fq=tax_family%3A%22Mioclaenidae%22&fq=topic%3A&fq=topic%3A%22Animals%22",
+      "NMNH Paleobiology 3452781, San Juan County, New Mexico. Mioclaenidae, Paleocene, Torrejonian.",
+      "Smithsonian National Museum of Natural History. Mioclaenus turgidus, USNM PAL408068.",
+      ""
+    ],
+    "type": [
+      "Matthew (1897). A revision of the Puerco fauna.",
+      "Evidence",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7b/A_revision_of_the_Puerco_fauna_%28IA_bulletin-american-museum-natural-history-9-259-323%29.pdf#page=57",
+      "Page 315, figure 15. Type lower jaw of Promioclaenus lemuroides, no. 2421.",
+      "Matthew (1897). A revision of the Puerco fauna.",
+      ""
+    ],
+    "usnm": [
+      "Smithsonian National Museum of Natural History. Promioclaenus pipiringosi, USNM V20571.",
+      "Evidence",
+      "https://collections.si.edu/search/results.htm?fq=geo_age-series%3A%22Paleocene%22&fq=name%3A%22Christner%22&fq=topic%3A&fq=topic%3A%22Animals%22",
+      "Primary type. NMNH Paleobiology 3428029, Fremont County, Wyoming. Family recorded as Mioclaenidae.",
+      "Smithsonian National Museum of Natural History. Promioclaenus pipiringosi, USNM V20571.",
+      ""
+    ],
+    "val": [
+      "De Muizon & Cifelli (2000). The “condylarths” of the early Palaeocene of Tiupampa, Bolivia.",
+      "Evidence",
+      "https://www.researchgate.net/publication/258998033_The_condylarths_archaic_Ungulata_Mammalia_from_the_early_Palaeocene_of_Tiupampa_Bolivia_Implications_on_the_origin_of_the_South_American_ungulates",
+      "Valenia wilsoni. Comparison with Promioclaenus and discussion of the family.",
+      "De Muizon & Cifelli (2000). The “condylarths” of the early Palaeocene of Tiupampa, Bolivia.",
+      ""
+    ],
+    "var": [
+      "Marriott & Prothero (2022). Variability of the horns of pronghorns. Implications for pronghorn systematics.",
+      "Evidence",
+      "https://www.researchgate.net/publication/362680559_Variability_of_the_horns_of_pronghorns_Mammalia_Artiodactyla_Antilocapridae_Implications_for_pronghorn_systematics",
+      "Figure 3 and discussion of Voorhies’s population. Different configurations within a population limit the diagnostic value of fork shape alone.",
+      "Marriott & Prothero (2022). Variability of the horns of pronghorns. Implications for pronghorn systematics.",
+      ""
+    ],
+    "wear": [
+      "Voorhies (1969). Taphonomy and population dynamics of an early Pliocene vertebrate fauna, Knox County, Nebraska.",
+      "Evidence",
+      "https://www.scribd.com/document/706296414/1969-Voorhies",
+      "Pages 27–30 and plates 5–6. Eruption, wear and heights of the inner cusp on the second and third lower molars at Verdigre.",
+      "Voorhies (1969). Taphonomy and population dynamics of an early Pliocene vertebrate fauna, Knox County, Nebraska.",
+      ""
+    ],
+    "width": [
+      "Koper (2013). The anatomical description of the dire wolf (Canis dirus guildayi) forelimb from Rancho La Brea. MSc thesis, Northern Illinois University.",
+      "Evidence",
+      "https://www.scribd.com/document/367878924/the-Anatomical-Description-of-the-Dire-Wolf-Canis-Dirus-Guildayi-Forelimb-From-Rancho-La-Brea",
+      "Tables 6–7 and 12–13, measurement 6, pages 76–79 and 91–99. Greatest width of the distal end. Side-specific ranges calculated from available entries. See the comparison on p. 149.",
+      "Koper (2013). The anatomical description of the dire wolf (Canis dirus guildayi) forelimb from Rancho La Brea. MSc thesis, Northern Illinois University.",
+      ""
+    ],
+    "ww": [
+      "Williamson & Weil (2011). A new Puercan (early Paleocene) hyopsodontid “condylarth” from New Mexico.",
+      "Evidence",
+      "https://www.app.pan.pl/archive/published/app56/app20090147.pdf#page=7",
+      "Page 253, figure 6 and discussion. Node B has Bremer support of one. The authors explicitly flag missing ankle characters for Valenia.",
+      "Williamson & Weil (2011). A new Puercan (early Paleocene) hyopsodontid “condylarth” from New Mexico.",
+      "10.4202/app.2009.0147"
+    ]
+  }
+}

@@ -27,11 +27,32 @@ export async function checkSpecimenLinks(p,url,defaultCount){
       value:{writeText:async value=>{window.copiedLink=value}}}));
     try{
       await el('[data-copy="'+cat+'"]').click();
-      assert.equal(await p.evaluate(()=>window.copiedLink),url+'?record='+cat);
+      assert.equal(await p.evaluate(()=>window.copiedLink),(url.startsWith('file:')?'https://cmbirds.org/research/avilist/':url)+'?record='+cat);
     }finally{
       await p.evaluate(()=>{delete navigator.clipboard;delete window.copiedLink});
     }
   }
+  await p.goto(url+'?record=P28274');
+  await opened('P28274');
+  const specimen=el('.record[open]');
+  const home=await el('#about .projects-home').evaluate(a=>a.href);
+  const foot=specimen.locator('.pair + .rowfoot');
+  assert.deepEqual(await foot.locator(':scope > *').evaluateAll(nodes=>nodes.slice(0,4).map(n=>n.textContent)),['Link to record','·','Copy link','ORNIS ↗']);
+  assert.equal(await foot.locator('a').first().getAttribute('href'),'?record=P28274');
+  assert.equal(await foot.locator('a[href*="ornis/"]').evaluate(a=>a.href),home+'ornis/?P28274');
+  assert.equal(await foot.locator('.globe').evaluate(a=>a.href),home+'atlas/?layer=types&record=P28274');
+  assert.equal(await foot.locator('.globe svg').count(),1);
+  assert.equal((await foot.locator('.globe').textContent()).trim(),'');
+  assert.match(await foot.locator('.globe').getAttribute('aria-label'),/P28274.*Atlas.*Types/);
+  assert.equal(await specimen.locator('a[href^="#set="],a[href*="explore.avilist.org"],a[href*="avilist.org/checklist/"]').count(),0);
+  assert.equal(await el('.sources a[href*="explore.avilist.org"],.sources a[href*="avilist.org/checklist/"]').count(),2);
+  assert.match(await specimen.innerText(),/Carriker Jr., Melbourne Armstrong/);
+  assert.doesNotMatch(await specimen.textContent(),/Catalogue remarks|Source: Melbourne|ORNIS · P28274|Earlier types review/);
+  assert.match(await specimen.innerText(),/agree with AviList/);
+  await p.goto(url+'?record=P8503');
+  await opened('P8503');
+  assert.match(await specimen.innerText(),/Source: Witmer Stone/);
+  await reset();
   for(const [input,cat] of [['?record=P4','P4'],['?S11606','S11606'],['?record=A1','A1'],['?CM%20p004','P4'],
     ['#record=P4','P4'],['#record=A3000','A3000'],['#specimen=S11606','S11606']]){
     await p.goto(url+input);

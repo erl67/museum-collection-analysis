@@ -18,6 +18,8 @@ const lit='research/herps/literature/',tax='research/herps/taxonomy/';
    });
    for(const [cat,id,work] of [['68241','786293825','R29'],['49012','786165927','R12'],
        ['72360','786309041','R18'],['127720','786533880','R18'],['52753','786229084','R95'],
+       ['37480','786117575','R96'],['143110','786480662','R51'],
+       ['4181','785968221','R98'],['34314','786108423','R97'],['135787','786468831','R99'],['135531','786467978','R51'],
        ['157606','1143471717',null]]){
     const q='?record='+cat+'&gbif='+id;
     await p.goto(site+lit+q+(work?'&work='+work:''));
@@ -28,7 +30,9 @@ const lit='research/herps/literature/',tax='research/herps/taxonomy/';
     const back=card.locator('.review-links a');
     assert.equal(await back.count(),work?1:0);
     if(work){
-     const link=await back.getAttribute('href');assert.equal(link,site+lit+q);
+     // Taxonomy checks the paired input and now generates catalogue-only links.
+     // Verify the resulting literature card still selects the original occurrence.
+     const link=await back.getAttribute('href');assert.equal(link,site+lit+'?record='+cat);
      await p.goto(link);
      assert.equal(await p.locator('#info[open] h2 [data-specimen]').getAttribute('data-specimen'),id);
      assert.equal(await p.locator('#details [data-do="p:'+work+'"]').count(),1);

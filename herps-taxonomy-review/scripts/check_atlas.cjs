@@ -10,7 +10,9 @@ const sha=file=>require('node:crypto').createHash('sha256').update(fs.readFileSy
 const manifest=path.join(dist,'data/records.json');
 const original=sha(review),atlas=sha(manifest);
 const hosts=['https://cmbirds.org/','https://ericlaslo.com/birds/'];
+const reopen=['1727','P1772','157098'];
 const samples = [
+ ['1727','785960482','alcohol'],
  ['3312','785967935','types'], ['P1772','786176907','syntypes-paratypes'],
  ['3283','785967623','syntypes-paratypes'], ['157606','1143471717','alcohol'],
  ['157098','1143472177','skeleton'], // unmapped
@@ -64,7 +66,24 @@ async function verify(browser,base) {
    const occurrence=card.locator('.record-links a.occurrence-link:visible');
    await occurrence.waitFor();
    assert.equal(await occurrence.getAttribute('href'),'https://www.gbif.org/occurrence/'+id);
-   if(hosted)assert.equal(new URL(card.url()).pathname,new URL(base+route).pathname);
+   if(hosted){
+    assert.equal(new URL(card.url()).pathname,new URL(base+route).pathname);
+    // Check the raw card address first. The reader also accepts some old
+    // bookmarks and normalizes them, which could conceal a stale Atlas link.
+    const back=card.locator('#details .review-link').filter({hasText:/^Taxonomy Review$/});
+    await back.waitFor({state:'attached'});
+    assert.equal(await back.count(),1);
+    assert.equal(await back.getAttribute('href'),'../research/herps/taxonomy/?record='+cat);
+    if(reopen.includes(cat)){
+     const [again]=await Promise.all([context.waitForEvent('page'),back.click()]);
+     const result=again.locator('.record[open]');
+     await result.locator('a.globe').waitFor();
+     assert.equal(again.url(),tax+'?record='+cat);
+     assert.equal(await result.locator('.museum .occurrence').getAttribute('href'),'https://www.gbif.org/occurrence/'+id);
+     assert.equal(await result.locator('a.globe').getAttribute('href'),target.href);
+     await again.close();
+    }
+   }
    await card.close();
    console.log(base,cat,layer,'OK');
   }
@@ -85,7 +104,7 @@ async function verify(browser,base) {
   const v=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../validation.json')));
   assert.equal(v.atlas_manifest,atlas);
   assert.deepEqual(new Set(samples.map(s=>s[2])),new Set(Object.keys(v.layers)));
-  const receipt={tested:original,atlas,hosts,samples,verified:hosts.length*samples.length};
+  const receipt={tested:original,atlas,hosts,samples,verified:hosts.length*samples.length,returnLinks:hosts.length*samples.length,reopened:hosts.length*reopen.length};
   fs.writeFileSync(path.resolve(__dirname,'../private',v.version,'atlas-links.json'),JSON.stringify(receipt,null,2)+'\n');
  }
 })().catch(err=>{console.error(err);process.exitCode=1});

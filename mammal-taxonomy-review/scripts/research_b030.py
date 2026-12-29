@@ -170,8 +170,8 @@ def comparison(con):
                 jaw_mentions=jaws,isolated_m2=teeth,upper_P4=fourth,
                 interpreted_family=[list(k)+[v]for k,v in sorted(matches.items())])
 
-def inputs():
-    require(digest(DB)==AFTER and digest(prior.OUT)==read(LAST)['B029_sha256'],'Decision lineage')
+def inputs(database=DB):
+    require(digest(database)==AFTER and digest(prior.OUT)==read(LAST)['B029_sha256'],'Decision lineage')
     return {DB.name:AFTER,'pre-approval':BEFORE,
         **{p.name:digest(p)for p in (prior.OUT,prior.prior.OUT,REGISTER,REVIEW,AUDIT,HISTORY,BASE/'baseline-pages.json',LAST)}}
 
@@ -242,9 +242,9 @@ def comparisons(con):
         yield sid,dict(result=result,text=txt,action=action,refs=refs)
 
 
-def attach(data):
+def attach(data, database=DB):
     with ro(OUT)as con,ro(prior.OUT)as previous,ro(prior.prior.OUT)as mid,ro(prior.prior.prior.OUT)as original:
-        require(dict(con.execute('select * from inputs'))==inputs(),'Stale release')
+        require(dict(con.execute('select * from inputs'))==inputs(database),'Stale release')
         require({k for k,v in data['opinions'].items()if v['decision']=='Approved'}==
             {r[0]for r in con.execute("select opinion_id from scope where decision='Approved'")},'Decision mismatch')
         first,second,last,now=[dict(prior.prior.questions(c))for c in (original,mid,previous,con)]

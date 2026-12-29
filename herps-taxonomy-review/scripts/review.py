@@ -41,6 +41,8 @@ def review():
         sha.update({p.name:digest(p) for p in PRIVATE.glob(pattern) if not p.name.startswith('t19')})
     for file in ['fein20.doc','ssar.txt','ttwg.txt','kauf20.txt']:
         sha[file]=digest(PRIVATE/file)
+    for pattern in ('h22*','n22*.urls','h23*','h24*','h25*'):
+        sha.update({p.name:digest(p) for p in PRIVATE.glob(pattern) if p.suffix in ('.txt','.jpg','.json','.urls') or p.name in ('h25br0.pdf','h25wv.pdf')})
     if INPUTS.exists():
         for file,h in json.loads(INPUTS.read_bytes()).items():check(sha.get(file)==h,file)
     if not INPUTS.exists() or sha!=json.loads(INPUTS.read_bytes()):save(INPUTS,sha)
@@ -51,7 +53,7 @@ def review():
     w.close()
     groups=groups_from(con)
     opinions=ev.opinions(groups)
-    portions=ev.twentieth.portions(ev.opinion,ev.refs,ev.NO,ev.PRO)
+    portions=ev.portions()
     findings=ev.individual()
     bindings={}
     fh=json.loads(con.execute("select v from meta where k='verbatim'").fetchone()[0])
@@ -108,7 +110,7 @@ def review():
         private.execute('insert into record values(?,?,?,?,?,?,?,?,?)',(sid,gid,c,r['gbif'],r['occ'],n,typ,dump([p[k] for k in ('class','order','family','genus','specificEpithet','infraspecificEpithet','scientificNameAuthorship','identifiedBy','dateIdentified')]),flags))
         note=findings.get(c)
         name=groups[gid]['name']
-        if name in portions and (not note or note['kind']=='Habitat wording') and ev.twentieth.within(name,dict(zip(fh,r['verbatim'].split('\t'))),n,flags):
+        if name in portions and (not note or note['kind']=='Habitat wording') and ev.within(name,dict(zip(fh,r['verbatim'].split('\t'))),n,flags):
             private.execute('insert into included values(?,?)',(sid,gid))
         if note and note['kind']=='Measured voucher':
             v=dict(zip(fh,r['verbatim'].split('\t')))
@@ -125,8 +127,8 @@ def review():
                     note['text']+=' Verify the paratype designation separately against Lovich and McCoy (1992).'
             if o:
                 # Explicitly documented disagreements with the later museum determination.
-                if c in ev.twentieth.HOLDS:
-                    check((name,n)==ev.twentieth.HOLDS[c] and o['status']==ev.HOLD and not o['change'] and
+                if c in ev.HOLDS:
+                    check((name,n)==ev.HOLDS[c] and o['status']==ev.HOLD and not o['change'] and
                           not o['name'] and not typ and not r['typ'] and 'ipt' in o['refs'],c)
                 elif c in ('P2220','P2221'):
                     check(n=='Pinoyscincus jagori jagori' and o['status']==ev.HOLD and not o['change'] and

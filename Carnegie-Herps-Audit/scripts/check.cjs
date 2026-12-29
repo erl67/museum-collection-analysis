@@ -42,7 +42,7 @@ async function check(browser,base,full=false){
   assert.deepEqual(await highlights.locator('h3').allTextContents(),['How long was the snake?','The fifteenth salamander','Inside an alligator lizard’s skull']);
   const more=loc('#moreExamples > summary'),rest=loc('#moreExamples article');
   assert.equal(await text('#moreExamples > summary'),'Explore '+await rest.count()+' more examples from the collections');
-  assert.equal(await rest.count(),25);assert(!await rest.first().isVisible());
+  assert.equal(await rest.count(),30);assert(!await rest.first().isVisible());
   if(full)await loc('#examples').screenshot({path:local('highlights-'+(base===parent?'mobile':'desktop')+'.png')});
   await more.press('Enter');assert(await rest.last().isVisible());await fit();
   await more.press('Space');assert(!await rest.first().isVisible());
@@ -58,7 +58,9 @@ async function check(browser,base,full=false){
   assert(!await page.evaluate(()=>document.documentElement.textContent.includes('Valerie Warhol')));
   for(const name of ['Stephen P. Rogers','Mariana P. Marques','Jennifer A. Sheridan']){
     const card=loc('#roster > div').filter({hasText:name});
-    assert.equal(await card.locator('small a').count(),2);
+    assert.equal(await card.count(),1);
+    assert.equal(await card.locator('small a').count(),name==='Stephen P. Rogers'?3:2);
+    if(name==='Stephen P. Rogers')assert.equal(await card.locator('small a[href*="web.archive.org/web/20081010135726/"]').count(),1);
   }
   await fit();
   if(full&&base!==parent)await loc('#personGuide').screenshot({path:local('roster.png')});
@@ -187,6 +189,23 @@ async function check(browser,base,full=false){
      ['59651','786258920','R23','S. clarkii boulengeri'],
      ['52753','786229084','R95','3 of the 5'],
      ['13118','786018145','R95','Archive listing only'],
+     ['72360','786309041','R95','G5'],
+     ['127684','786534446','R95','F198'],
+     ['127720','786533880','R95','M198'],
+     ['37480','786117575','R02','Makowsky'],
+     ['37480','786117575','R96','all 25 animals'],
+     ['4181','785968221','R02','UMMZ 66688'],
+     ['4181','785968221','R51','Q, R and S'],
+     ['4181','785968221','R98','single catalogue lot'],
+     ['34314','786108423','R97','59.060 mm'],
+     ['135531','786467978','R51','Pfingsten'],
+     ['135532','786467980','R02','135578'],
+     ['135757','786468706','R02','two runs of 33'],
+     ['135787','786468831','R99','6.58'],
+     ['38809','786122703','R99','7.840 mm'],
+     ['135325','786468236','R02','Ohio State'],
+     ['143110','786480662','R51','P. jordani metcalfi'],
+     ['25129','786075052','R51','tenth animal'],
      ['135732','786468540','R02','topotype'],
      ['24129','786069042','R51','1999 split'],
      ['23496','786067737','R51','24396'],
@@ -226,6 +245,10 @@ async function check(browser,base,full=false){
      await go('?study=R'+work);
      assert.equal(await loc('#details [data-do^="e:E'+work+'-"]').count(),176);
      await fit();await click('#close');
+   }
+   for(const [work,size,term] of [['97',299,'Appendix S3'],['98',481,'1,258'],['99',704,'Table S9'],['100',0,'Earlier datasets only']]){
+     await go('?study=R'+work);assert.equal(await loc('#details [data-do^="e:E'+work+'-"]').count(),size);
+     assert((await text('#details')).includes(term));await fit();await click('#close');
    }
    await go('?study=R51');assert.equal(await loc('#details [data-do^="e:E51-"]').count(),511);
    assert((await text('#details')).includes('1,262'));

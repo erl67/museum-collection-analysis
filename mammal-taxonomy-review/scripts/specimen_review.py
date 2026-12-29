@@ -18,7 +18,7 @@ from research_b027 import DB
 sys.path.insert(0, str(ROOT.parent / 'review-style'))
 from review_layout import taxonomy
 import atlas_links
-import research_b030 as decisions
+import research_b032 as decisions
 
 TEMPLATE = Path(__file__).with_suffix('.html')
 OUT = ROOT / 'review' / 'index.html'

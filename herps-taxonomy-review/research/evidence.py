@@ -3,11 +3,12 @@ A locator in a specialist account refers to that account, not inspection of ever
 """
 from pathlib import Path
 import re
-DATE='2026-12-28'
-VERSION='H021'
+DATE='2026-12-29'
+ACCESSED='2026-12-28'
+VERSION='H025'
 SOURCES={}
 def cite(key,title,url,where):
-    SOURCES[key]=[title,url,where,DATE]
+    SOURCES[key]=[title,url,where,ACCESSED]
 cite('ss','Nicholson, K. E., ed. (2025). Scientific and Standard English Names of Amphibians and Reptiles of North America North of Mexico, 9th ed. SSAR, 26 March.',
      'https://ssarherps.org/wp-content/uploads/2025/03/9th-Edition-Scientific-and-Standard-English-Names-of-Amphibians-and-Reptiles.pdf','')
 cite('tt','Turtle Taxonomy Working Group (2025). Turtles of the World, 10th ed. Chelonian Research Monographs 10, 1–575.',
@@ -85,6 +86,37 @@ import twentieth
 twentieth.sources(cite)
 import twentyfirst
 twentyfirst.sources(cite)
+import types22,names22
+types22.sources(cite)
+names22.sources(cite)
+import names23,types23,hellbenders23
+def cite23(key,title,url,where):
+    assert key not in SOURCES,key
+    SOURCES[key]=[title,url,where,DATE]
+names23.sources(cite23)
+names23.extra_sources(cite23)
+types23.sources(cite23)
+hellbenders23.sources(cite23)
+import names24,types24
+names24.sources(cite23,SOURCES)
+types24.sources(cite23)
+import names25,types25
+names25.sources(cite23,SOURCES)
+types25.sources(cite23)
+HOLDS={**twentieth.HOLDS,**names22.HOLDS,**names23.HOLDS,**names24.HOLDS,**names25.HOLDS}
+assert len(HOLDS)==len(twentieth.HOLDS)+len(names22.HOLDS)+len(names23.HOLDS)+len(names24.HOLDS)+len(names25.HOLDS)
+
+def portions():
+    common=(opinion,refs,NO,PRO)
+    earlier=twentieth.portions(*common)
+    followup=names22.portions(*common)
+    assert not earlier.keys() & followup.keys()
+    current=names24.portions(names23.portions({**earlier,**followup},*common),*common)
+    return names25.portions(current,*common)
+
+def within(*args):
+    return twentieth.within(*args) or names22.within(*args) or names23.within(*args) or names24.within(*args) or names25.within(*args)
+
 NO='No change'
 PRO='Proposed change'
 HOLD='Needs review'
@@ -257,6 +289,11 @@ def opinions(groups):
     twentieth.names(add,refs,NO,PRO,HOLD)
     twentieth.reassess(groups,result,refs,opinion,NO,PRO)
     twentyfirst.names(add,refs,NO,PRO,HOLD)
+    names22.names(add,refs,NO,PRO,HOLD)
+    names23.names(add,refs,NO,PRO,HOLD)
+    names23.amend(result,groups,opinion,refs,NO)
+    names24.names(add,refs,NO,PRO,HOLD)
+    names25.names(add,refs,NO,PRO,HOLD)
     return result
 
 def individual():
@@ -391,4 +428,13 @@ def individual():
     nineteenth.cases(refs,out)
     twentieth.cases(item,refs,opinion,HOLD)
     twentyfirst.cases(item,refs)
+    types22.cases(item,refs,out)
+    names22.cases(item,refs,opinion,HOLD)
+    types23.cases(item,refs,out)
+    names23.cases(item,refs,opinion,HOLD,PRO,out)
+    hellbenders23.cases(item,refs)
+    types24.cases(refs,out)
+    names24.cases(item,opinion,refs,HOLD)
+    names25.cases(item,opinion,refs,HOLD)
+    types25.cases(item,opinion,refs,HOLD,out)
     return out

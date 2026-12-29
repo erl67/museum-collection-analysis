@@ -1,0 +1,2738 @@
+{
+  "date": "2026-12-28",
+  "reviewer": "Project owner",
+  "source": "47ab4b57a562aca431de614859fbcc0a40a5a16e4cd8eb8016de8ca871a80448",
+  "items": [
+    {
+      "row": 25,
+      "gid": "CMI-c9e24194ee01e7566e78",
+      "pid": "CMVP-B029-O0001",
+      "name": "Paradjidaumo minor",
+      "count": 62,
+      "topic": "Paradjidaumo synonymy",
+      "cell": "Decisions!D5101",
+      "level": "Species",
+      "before": "Species · minor",
+      "after": "Species · trilophus",
+      "decision": "Approved",
+      "note": "Montana only. Species synonym for the 62 listed records. Preserve the historical type of CM 735. Exclude CM 51890.",
+      "action": "Previously approved",
+      "parent": "CMVP-B003-O2017"
+    },
+    {
+      "row": 64,
+      "gid": "CMI-373f8e4b2987557e1b5b",
+      "pid": "CMVP-B007-O2194",
+      "name": "Promioclaenus · sp.",
+      "count": 91,
+      "topic": "Mioclaenid family",
+      "cell": "Decisions!D2125",
+      "level": "Family",
+      "before": "Family · Arctocyonidae",
+      "after": "Family · Mioclaenidae",
+      "decision": "Approved",
+      "note": "Family only. Use Mioclaenidae in this review. Keep the original genus, species, qualifiers, cast and material entries. No specimen redetermination.",
+      "action": "Approve"
+    },
+    {
+      "row": 65,
+      "gid": "CMI-d12ef86c258e5c658918",
+      "pid": "CMVP-B007-O2192",
+      "name": "Mioclaenus · sp.",
+      "count": 3,
+      "topic": "Mioclaenid family",
+      "cell": "Decisions!D2155",
+      "level": "Family",
+      "before": "Family · Arctocyonidae",
+      "after": "Family · Mioclaenidae",
+      "decision": "Pending",
+      "note": "",
+      "action": "Investigate"
+    },
+    {
+      "row": 66,
+      "gid": "CMI-98bd511cbf2526a8da8d",
+      "pid": "CMVP-B007-O2046",
+      "name": "Litomylus · sp.",
+      "count": 22,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2276",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 68,
+      "gid": "CMI-a8db2e52a08673c4a985",
+      "pid": "CMVP-B003-O3011",
+      "name": "Prosciurus relictus",
+      "count": 304,
+      "topic": "Altasciurus relictus",
+      "cell": "Decisions!D2235",
+      "level": "Genus",
+      "before": "Genus · Prosciurus",
+      "after": "Genus · Altasciurus",
+      "decision": "Approved",
+      "note": "2026-12-27 · Genus only. Prosciurus → Altasciurus. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 69,
+      "gid": "CMI-935d3cfe09a93b1fda72",
+      "pid": "CMVP-B003-O2025",
+      "name": "Adjidaumo douglassi",
+      "count": 8,
+      "topic": "Pseudadjidaumo",
+      "cell": "Decisions!D188",
+      "level": "Genus",
+      "before": "Genus · Adjidaumo",
+      "after": "Genus · Pseudadjidaumo",
+      "decision": "Approved",
+      "note": "2026-12-27 · Genus only. Adjidaumo → Pseudadjidaumo. Preserve original identification and qualifiers.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 90,
+      "gid": "CMI-46a47602095c54c686f3",
+      "pid": "CMVP-B001-O1011",
+      "name": "Canis indianensis",
+      "count": 1,
+      "topic": "Dire wolf",
+      "cell": "Decisions!D2195",
+      "level": "Genus · Species",
+      "before": "Genus · Canis\nSpecies · indianensis",
+      "after": "Genus · Aenocyon\nSpecies · dirus",
+      "decision": "Pending",
+      "note": "",
+      "action": "Investigate"
+    },
+    {
+      "row": 114,
+      "gid": "CMI-6d12959318f02150b1bd",
+      "pid": "CMVP-B005-O1025",
+      "name": "Epihippus parvus",
+      "count": 53,
+      "topic": "Epihippus synonymy",
+      "cell": "Decisions!D2253",
+      "level": "Species",
+      "before": "Species · parvus",
+      "after": "Species · gracilis",
+      "decision": "Pending",
+      "note": "",
+      "action": "Investigate"
+    },
+    {
+      "row": 128,
+      "gid": "CMI-fc994f05a2985c67c5a6",
+      "pid": "CMVP-B001-O1006",
+      "name": "Canis dirus",
+      "count": 37,
+      "topic": "Dire wolf",
+      "cell": "Decisions!D2126",
+      "level": "Genus",
+      "before": "Genus · Canis",
+      "after": "Genus · Aenocyon",
+      "decision": "Approved",
+      "note": "Genus only. Use Aenocyon for the 37 Canis dirus records. No species, cast, material or date changes. Exclude CM 2505.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 168,
+      "gid": "CMI-c4b23f32bb693306f1a7",
+      "pid": "CMVP-B004-O2053",
+      "name": "Heliscomys vetus cf",
+      "count": 94,
+      "topic": "Heliscomys family",
+      "cell": "Decisions!D2244",
+      "level": "Family",
+      "before": "Family · Heteromyidae",
+      "after": "Family · Heliscomyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Heteromyidae → Heliscomyidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 170,
+      "gid": "CMI-042889b8b4829c8f9b49",
+      "pid": "CMVP-B006-O1023",
+      "name": "Copedelphys titanelix",
+      "count": 43,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2258",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 180,
+      "gid": "CMI-245cf015532a2bf911b7",
+      "pid": "CMVP-B004-O2044",
+      "name": "Heliscomys · sp.",
+      "count": 52,
+      "topic": "Heliscomys family",
+      "cell": "Decisions!D2254",
+      "level": "Family",
+      "before": "Family · Heteromyidae",
+      "after": "Family · Heliscomyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Heteromyidae → Heliscomyidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 201,
+      "gid": "CMI-dbbeb9e47daffd81c8fc",
+      "pid": "CMVP-B007-O2049",
+      "name": "Phenacodaptes sabulosus",
+      "count": 16,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2286",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 215,
+      "gid": "CMI-ec6c5e86379219eb983a",
+      "pid": "CMVP-B007-O2045",
+      "name": "Haplomylus · sp.",
+      "count": 220,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2237",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 239,
+      "gid": "CMI-4a6d983ff2b87f55032a",
+      "pid": "CMVP-B004-O2052",
+      "name": "Heliscomys vetus",
+      "count": 11,
+      "topic": "Heliscomys family",
+      "cell": "Decisions!D2298",
+      "level": "Family",
+      "before": "Family · Heteromyidae",
+      "after": "Family · Heliscomyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Heteromyidae → Heliscomyidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 244,
+      "gid": "CMI-0975fcc07fb9787de6ce",
+      "pid": "CMVP-B003-O3030",
+      "name": "Spurimus scottii",
+      "count": 39,
+      "topic": "Spurimus family",
+      "cell": "Decisions!D178",
+      "level": "Family",
+      "before": "Family · Aplodontidae",
+      "after": "Family · Ischyromyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Aplodontidae → Ischyromyidae. Preserve original identification and qualifiers.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 245,
+      "gid": "CMI-a7e7fcdbf1a596a36f30",
+      "pid": "CMVP-B003-O3033",
+      "name": "Spurimus selbyi",
+      "count": 19,
+      "topic": "Spurimus family",
+      "cell": "Decisions!D179",
+      "level": "Family",
+      "before": "Family · Aplodontidae",
+      "after": "Family · Ischyromyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Aplodontidae → Ischyromyidae. Preserve original identification and qualifiers.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 250,
+      "gid": "CMI-d1b067640711c5289323",
+      "pid": "CMVP-B006-O3074",
+      "name": "Bunophorus grangeri",
+      "count": 3,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2380",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 268,
+      "gid": "CMI-156dd69ec67d8cc83f5f",
+      "pid": "CMVP-B007-O2057",
+      "name": "Litomylus dissentaneus",
+      "count": 54,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2250",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 273,
+      "gid": "CMI-e7910691eb3abde7610c",
+      "pid": "CMVP-B003-O2015",
+      "name": "Paradjidaumo hypsodus",
+      "count": 72,
+      "topic": "Paradjidaumo synonymy",
+      "cell": "Decisions!D183",
+      "level": "Species",
+      "before": "Species · hypsodus",
+      "after": "Species · trilophus",
+      "decision": "Approved",
+      "note": "2026-12-27 · Species only. hypsodus → trilophus. Retain the historical type association.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 280,
+      "gid": "CMI-45d96e7bde8105a4ae57",
+      "pid": "CMVP-B007-O2196",
+      "name": "Promioclaenus acolytus",
+      "count": 34,
+      "topic": "Mioclaenid family",
+      "cell": "Decisions!D2128",
+      "level": "Family",
+      "before": "Family · Arctocyonidae",
+      "after": "Family · Mioclaenidae",
+      "decision": "Approved",
+      "note": "Family only. Use Mioclaenidae in this review. Keep the original genus, species, qualifiers, cast and material entries. No specimen redetermination.",
+      "action": "Approve"
+    },
+    {
+      "row": 281,
+      "gid": "CMI-cdc74bb0256baea6dfa3",
+      "pid": "CMVP-B007-O2200",
+      "name": "Promioclaenus pipiringosi",
+      "count": 9,
+      "topic": "Mioclaenid family",
+      "cell": "Decisions!D2138",
+      "level": "Family",
+      "before": "Family · Arctocyonidae",
+      "after": "Family · Mioclaenidae",
+      "decision": "Approved",
+      "note": "Family only. Use Mioclaenidae in this review. Keep the original genus, species, qualifiers, cast and material entries. No specimen redetermination.",
+      "action": "Approve"
+    },
+    {
+      "row": 282,
+      "gid": "CMI-cb0a0a9ba87634f60057",
+      "pid": "CMVP-B007-O2044",
+      "name": "Haplaletes · sp.",
+      "count": 16,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2285",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 284,
+      "gid": "CMI-85943bf332315a06cbed",
+      "pid": "CMVP-B006-O0103",
+      "name": "Merycodus furcatus",
+      "count": 37,
+      "topic": "Verdigre pronghorns",
+      "cell": "Decisions!D2264",
+      "level": "Genus",
+      "before": "Genus · Merycodus",
+      "after": "Genus · Cosoryx",
+      "decision": "Pending",
+      "note": "",
+      "action": "Investigate"
+    },
+    {
+      "row": 289,
+      "gid": "CMI-151d224fbf2471f7913b",
+      "pid": "CMVP-B006-O3075",
+      "name": "Bunophorus macropternus",
+      "count": 16,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2284",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 301,
+      "gid": "CMI-7e20592b140d5ba6f530",
+      "pid": "CMVP-B006-O3072",
+      "name": "Bunophorus etsagicus",
+      "count": 5,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2339",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 302,
+      "gid": "CMI-41621d7796bc44a3910b",
+      "pid": "CMVP-B006-O3079",
+      "name": "Bunophorus sinclairi sinclairi",
+      "count": 98,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2243",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 313,
+      "gid": "CMI-4417304addcd08a14ec9",
+      "pid": "CMVP-B006-O3073",
+      "name": "Bunophorus grangeri",
+      "count": 8,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2310",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 319,
+      "gid": "CMI-d487a3e7509f37cc4cc2",
+      "pid": "CMVP-B003-O2033",
+      "name": "Leptodontomys stirtoni",
+      "count": 11,
+      "topic": "Pseudadjidaumo",
+      "cell": "Decisions!D2134",
+      "level": "Genus",
+      "before": "Genus · Leptodontomys",
+      "after": "Genus · Pseudadjidaumo",
+      "decision": "Approved",
+      "note": "2026-12-27 · Genus only. Leptodontomys → Pseudadjidaumo. Preserve original identification and qualifiers.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 385,
+      "gid": "CMI-beec454afe6870430a07",
+      "pid": "CMVP-B007-O2042",
+      "name": "Apheliscus · sp.",
+      "count": 20,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2279",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 391,
+      "gid": "CMI-9b102de0411a09c1afa8",
+      "pid": "CMVP-B003-O2031",
+      "name": "Adjidaumo quartzi",
+      "count": 5,
+      "topic": "Pseudadjidaumo",
+      "cell": "Decisions!D2141",
+      "level": "Genus",
+      "before": "Genus · Adjidaumo",
+      "after": "Genus · Pseudadjidaumo",
+      "decision": "Approved",
+      "note": "2026-12-27 · Genus only. Adjidaumo → Pseudadjidaumo. Preserve original identification and qualifiers.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 400,
+      "gid": "CMI-b396de001543b3079c11",
+      "pid": "CMVP-B006-O1033",
+      "name": "Herpetotherium fugax",
+      "count": 245,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2236",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 401,
+      "gid": "CMI-24ef873a0308e6c44aaa",
+      "pid": "CMVP-B006-O1039",
+      "name": "Herpetotherium valens cf",
+      "count": 10,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2301",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 402,
+      "gid": "CMI-ea0d73ebc777f869bcaf",
+      "pid": "CMVP-B006-O1022",
+      "name": "Copedelphys stevensoni",
+      "count": 5,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2344",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 433,
+      "gid": "CMI-319c13c0f3b930549b72",
+      "pid": "CMVP-B006-O3076",
+      "name": "Bunophorus robustus",
+      "count": 2,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2400",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 435,
+      "gid": "CMI-0af047e769d645d3c43f",
+      "pid": "CMVP-B006-O3069",
+      "name": "Bunophorus · sp.",
+      "count": 82,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2245",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 460,
+      "gid": "CMI-8da0ceaa91f80122647c",
+      "pid": "CMVP-B003-O2027",
+      "name": "Leptodontomys douglassi",
+      "count": 16,
+      "topic": "Pseudadjidaumo",
+      "cell": "Decisions!D2130",
+      "level": "Genus",
+      "before": "Genus · Leptodontomys",
+      "after": "Genus · Pseudadjidaumo",
+      "decision": "Approved",
+      "note": "2026-12-27 · Genus only. Leptodontomys → Pseudadjidaumo. Preserve original identification and qualifiers.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 465,
+      "gid": "CMI-f2214d563aff2e4259de",
+      "pid": "CMVP-B002-O3046",
+      "name": "Microsyops alfi",
+      "count": 65,
+      "topic": "Microsyops synonymy",
+      "cell": "Decisions!D2249",
+      "level": "Species",
+      "before": "Species · alfi",
+      "after": "Species · angustidens",
+      "decision": "Pending",
+      "note": "",
+      "action": "Investigate"
+    },
+    {
+      "row": 467,
+      "gid": "CMI-cd8f8429df8ea40038fb",
+      "pid": "CMVP-B007-O2043",
+      "name": "Apheliscus nitidus",
+      "count": 180,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2238",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 470,
+      "gid": "CMI-3562fcdcfb8a576f52a7",
+      "pid": "CMVP-B007-O2058",
+      "name": "Litomylus scaphicus",
+      "count": 6,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2322",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 471,
+      "gid": "CMI-3bfa18b0ad145297ad66",
+      "pid": "CMVP-B007-O2055",
+      "name": "Haplaletes pelicatus",
+      "count": 8,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2309",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 484,
+      "gid": "CMI-543c8a4a4f6076f8e1ce",
+      "pid": "CMVP-B006-O3070",
+      "name": "Bunophorus · sp.",
+      "count": 5,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2336",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 489,
+      "gid": "CMI-5c66278aaab9ddb61e77",
+      "pid": "CMVP-B006-O3063",
+      "name": "Diacodexidae · sp.",
+      "count": 4,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2352",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 491,
+      "gid": "CMI-a6136f00d81d8c50af66",
+      "pid": "CMVP-B007-O2198",
+      "name": "Promioclaenus lemuroides",
+      "count": 2,
+      "topic": "Mioclaenid family",
+      "cell": "Decisions!D2170",
+      "level": "Family",
+      "before": "Family · Arctocyonidae",
+      "after": "Family · Mioclaenidae",
+      "decision": "Approved",
+      "note": "Family only. Use Mioclaenidae in this review. Keep the original genus, species, qualifiers, cast and material entries. No specimen redetermination.",
+      "action": "Approve"
+    },
+    {
+      "row": 500,
+      "gid": "CMI-ecab913acaf2b19f8426",
+      "pid": "CMVP-B007-O2202",
+      "name": "Promioclaenus wilsoni",
+      "count": 1,
+      "topic": "Mioclaenid family",
+      "cell": "Decisions!D2121",
+      "level": "Family",
+      "before": "Family · Arctocyonidae",
+      "after": "Family · Mioclaenidae",
+      "decision": "Pending",
+      "note": "",
+      "action": "Investigate"
+    },
+    {
+      "row": 521,
+      "gid": "CMI-5f891a7520cfe8dbe2d0",
+      "pid": "CMVP-B006-O3078",
+      "name": "Bunophorus sinclairi",
+      "count": 4,
+      "topic": "Diacodexeidae spelling",
+      "cell": "Decisions!D2353",
+      "level": "Family",
+      "before": "Family · Diacodexidae",
+      "after": "Family · Diacodexeidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Diacodexidae → Diacodexeidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 537,
+      "gid": "CMI-4f4232886fec7c6eb3c7",
+      "pid": "CMVP-B003-O3024",
+      "name": "Spurimus · sp.",
+      "count": 14,
+      "topic": "Spurimus family",
+      "cell": "Decisions!D2113",
+      "level": "Family",
+      "before": "Family · Aplodontidae",
+      "after": "Family · Ischyromyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Aplodontidae → Ischyromyidae. Retain the open species designation.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 562,
+      "gid": "CMI-a976db7cee60a511a0e4",
+      "pid": "CMVP-B006-O1038",
+      "name": "Herpetotherium valens",
+      "count": 39,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2263",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 563,
+      "gid": "CMI-3d1239f2d90e99524085",
+      "pid": "CMVP-B006-O1035",
+      "name": "Herpetotherium marsupium",
+      "count": 3,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2366",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 564,
+      "gid": "CMI-eec94a45ad8f7ab5b0e2",
+      "pid": "CMVP-B003-O3027",
+      "name": "Spurimus hoffmani",
+      "count": 2,
+      "topic": "Spurimus family",
+      "cell": "Decisions!D181",
+      "level": "Family",
+      "before": "Family · Aplodontidae",
+      "after": "Family · Ischyromyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Aplodontidae → Ischyromyidae. Preserve original identification and qualifiers.",
+      "action": "Previously approved"
+    },
+    {
+      "row": 567,
+      "gid": "CMI-1b18084869e17c1a31e5",
+      "pid": "CMVP-B007-O2041",
+      "name": "Aletodon · sp.",
+      "count": 15,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2287",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 568,
+      "gid": "CMI-769a3b1a08b1e3b30b47",
+      "pid": "CMVP-B006-O1021",
+      "name": "Copedelphys · sp.",
+      "count": 69,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2248",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 569,
+      "gid": "CMI-cca9bdfb47027b6aa9fe",
+      "pid": "CMVP-B004-O2051",
+      "name": "Heliscomys ostranderi",
+      "count": 1,
+      "topic": "Heliscomys family",
+      "cell": "Decisions!D2588",
+      "level": "Family",
+      "before": "Family · Heteromyidae",
+      "after": "Family · Heliscomyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Heteromyidae → Heliscomyidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 577,
+      "gid": "CMI-02290aee334925f2a0f5",
+      "pid": "CMVP-B006-O1031",
+      "name": "Herpetotherium · sp.",
+      "count": 36,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2265",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 580,
+      "gid": "CMI-3eff3a9002b714427058",
+      "pid": "CMVP-B003-O2029",
+      "name": "Leptodontomys douglassi cf",
+      "count": 1,
+      "topic": "Pseudadjidaumo",
+      "cell": "Decisions!D2193",
+      "level": "Genus",
+      "before": "Genus · Leptodontomys",
+      "after": "Genus · Pseudadjidaumo",
+      "decision": "Approved",
+      "note": "2026-12-27 · Genus only. Leptodontomys → Pseudadjidaumo. Retain the tentative comparison (cf.).",
+      "action": "Previously approved"
+    },
+    {
+      "row": 585,
+      "gid": "CMI-285009e6637ef55b41a3",
+      "pid": "CMVP-B007-O2059",
+      "name": "Litomylus scaphiscus",
+      "count": 1,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2482",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 599,
+      "gid": "CMI-1a894aa8f39ebe14ee04",
+      "pid": "CMVP-B006-O1034",
+      "name": "Herpetotherium knighti cf",
+      "count": 30,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2268",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 601,
+      "gid": "CMI-7baa6c7ff0dccf9b038c",
+      "pid": "CMVP-B004-O2049",
+      "name": "Heliscomys gregoryi cf",
+      "count": 1,
+      "topic": "Heliscomys family",
+      "cell": "Decisions!D2536",
+      "level": "Family",
+      "before": "Family · Heteromyidae",
+      "after": "Family · Heliscomyidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Heteromyidae → Heliscomyidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 602,
+      "gid": "CMI-165d984d0d832a4f0a56",
+      "pid": "CMVP-B007-O2048",
+      "name": "Phenacodaptes · sp.",
+      "count": 1,
+      "topic": "Apheliscidae family",
+      "cell": "Decisions!D2464",
+      "level": "Family",
+      "before": "Family · Hyopsodontidae",
+      "after": "Family · Apheliscidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Hyopsodontidae → Apheliscidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    },
+    {
+      "row": 607,
+      "gid": "CMI-4a4bb36b1f29d13001ba",
+      "pid": "CMVP-B006-O1037",
+      "name": "Herpetotherium sp (large)",
+      "count": 2,
+      "topic": "Herpetotheriid family",
+      "cell": "Decisions!D2409",
+      "level": "Family",
+      "before": "Family · Didelphidae",
+      "after": "Family · Herpetotheriidae",
+      "decision": "Approved",
+      "note": "2026-12-27 · Family only. Didelphidae → Herpetotheriidae. Original identification and qualifiers retained.",
+      "action": "Retain"
+    }
+  ],
+  "wolves": [
+    {
+      "sid": "CMVP-1271932742",
+      "cat": "3994",
+      "occurrence": "urn:catalog:CM:VP:3994",
+      "place": "USA | CALIFORNIA | RANCHO LA BREA, LOS ANGELES"
+    },
+    {
+      "sid": "CMVP-1271932761",
+      "cat": "3995",
+      "occurrence": "urn:catalog:CM:VP:3995",
+      "place": "USA | CALIFORNIA | RANCHO LA BREA, LOS ANGELES"
+    },
+    {
+      "sid": "CMVP-1271932735",
+      "cat": "3996",
+      "occurrence": "urn:catalog:CM:VP:3996",
+      "place": "USA | CALIFORNIA | RANCHO LA BREA, LOS ANGELES"
+    },
+    {
+      "sid": "CMVP-1271932748",
+      "cat": "3997",
+      "occurrence": "urn:catalog:CM:VP:3997",
+      "place": "USA | CALIFORNIA | RANCHO LA BREA, LOS ANGELES"
+    },
+    {
+      "sid": "CMVP-1271938812",
+      "cat": "10194",
+      "occurrence": "urn:catalog:CM:VP:10194",
+      "place": "USA | CALIFORNIA | RANCHO LA BREA, LOS ANGELES"
+    },
+    {
+      "sid": "CMVP-1271939671",
+      "cat": "11024",
+      "occurrence": "urn:catalog:CM:VP:11024",
+      "place": "USA | PENNSYLVANIA | FRANKSTOWN CAVE"
+    },
+    {
+      "sid": "CMVP-1271939685",
+      "cat": "11025",
+      "occurrence": "urn:catalog:CM:VP:11025",
+      "place": "USA | PENNSYLVANIA | FRANKSTOWN CAVE"
+    },
+    {
+      "sid": "CMVP-1271939674",
+      "cat": "11026",
+      "occurrence": "urn:catalog:CM:VP:11026",
+      "place": "USA | PENNSYLVANIA | FRANKSTOWN CAVE"
+    },
+    {
+      "sid": "CMVP-1271941416",
+      "cat": "12625",
+      "occurrence": "urn:catalog:CM:VP:12625",
+      "place": "USA | KENTUCKY | WELCH CAVE"
+    },
+    {
+      "sid": "CMVP-1271952001",
+      "cat": "24327",
+      "occurrence": "urn:catalog:CM:VP:24327",
+      "place": "USA | WEST VIRGINIA | BONE CAVE?, RENNICK"
+    },
+    {
+      "sid": "CMVP-1271954370",
+      "cat": "26821",
+      "occurrence": "urn:catalog:CM:VP:26821",
+      "place": "USA | TENNESSEE | GUY WILSON CAVE"
+    },
+    {
+      "sid": "CMVP-1271954362",
+      "cat": "26822",
+      "occurrence": "urn:catalog:CM:VP:26822",
+      "place": "USA | MISSOURI | CAVE PUL-103"
+    },
+    {
+      "sid": "CMVP-1271954352",
+      "cat": "26823",
+      "occurrence": "urn:catalog:CM:VP:26823",
+      "place": "USA | MISSOURI | CAVE PUL-103"
+    },
+    {
+      "sid": "CMVP-1271957069",
+      "cat": "29611",
+      "occurrence": "urn:catalog:CM:VP:29611",
+      "place": "USA | VIRGINIA | CLARK'S CAVE"
+    },
+    {
+      "sid": "CMVP-1271957504",
+      "cat": "29919",
+      "occurrence": "urn:catalog:CM:VP:29919",
+      "place": "USA | MONTANA | ORR CAVE, SHEEP CANYON, BLACKTAIL RANGE"
+    },
+    {
+      "sid": "CMVP-1271958859",
+      "cat": "31265",
+      "occurrence": "urn:catalog:CM:VP:31265",
+      "place": "USA | PENNSYLVANIA | FRANKSTOWN CAVE"
+    },
+    {
+      "sid": "CMVP-1271967852",
+      "cat": "40400",
+      "occurrence": "urn:catalog:CM:VP:40400",
+      "place": "USA | VIRGINIA | STRAIT CANYON FISSURE"
+    },
+    {
+      "sid": "CMVP-1271968478",
+      "cat": "41243",
+      "occurrence": "urn:catalog:CM:VP:41243",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968459",
+      "cat": "41244",
+      "occurrence": "urn:catalog:CM:VP:41244",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968495",
+      "cat": "41245",
+      "occurrence": "urn:catalog:CM:VP:41245",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968483",
+      "cat": "41246",
+      "occurrence": "urn:catalog:CM:VP:41246",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968492",
+      "cat": "41247",
+      "occurrence": "urn:catalog:CM:VP:41247",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968515",
+      "cat": "41248",
+      "occurrence": "urn:catalog:CM:VP:41248",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968496",
+      "cat": "41249",
+      "occurrence": "urn:catalog:CM:VP:41249",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968490",
+      "cat": "41250",
+      "occurrence": "urn:catalog:CM:VP:41250",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968512",
+      "cat": "41251",
+      "occurrence": "urn:catalog:CM:VP:41251",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968484",
+      "cat": "41252",
+      "occurrence": "urn:catalog:CM:VP:41252",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968566",
+      "cat": "41253",
+      "occurrence": "urn:catalog:CM:VP:41253",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968557",
+      "cat": "41254",
+      "occurrence": "urn:catalog:CM:VP:41254",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968554",
+      "cat": "41255",
+      "occurrence": "urn:catalog:CM:VP:41255",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968529",
+      "cat": "41256",
+      "occurrence": "urn:catalog:CM:VP:41256",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968556",
+      "cat": "41257",
+      "occurrence": "urn:catalog:CM:VP:41257",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968548",
+      "cat": "41258",
+      "occurrence": "urn:catalog:CM:VP:41258",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968550",
+      "cat": "41260",
+      "occurrence": "urn:catalog:CM:VP:41260",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968546",
+      "cat": "41261",
+      "occurrence": "urn:catalog:CM:VP:41261",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968555",
+      "cat": "41262",
+      "occurrence": "urn:catalog:CM:VP:41262",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    },
+    {
+      "sid": "CMVP-1271968582",
+      "cat": "41280",
+      "occurrence": "urn:catalog:CM:VP:41280",
+      "place": "PERU | DEPT DE PIURA | TALARA TAR SEEPS"
+    }
+  ],
+  "members": [
+    {
+      "sid": "CMVP-1271929372",
+      "cat": "735",
+      "occurrence": "urn:catalog:CM:VP:735",
+      "place": "USA | MONTANA | PIPESTONE CREEK, NEAR WHITEHALL"
+    },
+    {
+      "sid": "CMVP-1271935607",
+      "cat": "6645",
+      "occurrence": "urn:catalog:CM:VP:6645",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271937555",
+      "cat": "8914",
+      "occurrence": "urn:catalog:CM:VP:8914",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271937689",
+      "cat": "8979",
+      "occurrence": "urn:catalog:CM:VP:8979",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271937963",
+      "cat": "9231",
+      "occurrence": "urn:catalog:CM:VP:9231",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271938012",
+      "cat": "9271",
+      "occurrence": "urn:catalog:CM:VP:9271",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271938500",
+      "cat": "9896",
+      "occurrence": "urn:catalog:CM:VP:9896",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271939181",
+      "cat": "9903",
+      "occurrence": "urn:catalog:CM:VP:9903",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271938587",
+      "cat": "10041",
+      "occurrence": "urn:catalog:CM:VP:10041",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271938603",
+      "cat": "10051",
+      "occurrence": "urn:catalog:CM:VP:10051",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271938715",
+      "cat": "10069",
+      "occurrence": "urn:catalog:CM:VP:10069",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271938722",
+      "cat": "10074",
+      "occurrence": "urn:catalog:CM:VP:10074",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271977477",
+      "cat": "51932",
+      "occurrence": "urn:catalog:CM:VP:51932",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271977497",
+      "cat": "51933",
+      "occurrence": "urn:catalog:CM:VP:51933",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271979982",
+      "cat": "55986",
+      "occurrence": "urn:catalog:CM:VP:55986",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1271979737",
+      "cat": "55987",
+      "occurrence": "urn:catalog:CM:VP:55987",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS, MAIN POCKET"
+    },
+    {
+      "sid": "CMVP-1272004594",
+      "cat": "86470",
+      "occurrence": "urn:catalog:CM:VP:86470",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272004600",
+      "cat": "86471",
+      "occurrence": "urn:catalog:CM:VP:86471",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272004179",
+      "cat": "86488",
+      "occurrence": "urn:catalog:CM:VP:86488",
+      "place": "USA | MONTANA | LITTLE PIPESTONE CREEK NORTH POCKET"
+    },
+    {
+      "sid": "CMVP-1272004517",
+      "cat": "86589",
+      "occurrence": "urn:catalog:CM:VP:86589",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272004507",
+      "cat": "86590",
+      "occurrence": "urn:catalog:CM:VP:86590",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005152",
+      "cat": "87321",
+      "occurrence": "urn:catalog:CM:VP:87321",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005114",
+      "cat": "87365",
+      "occurrence": "urn:catalog:CM:VP:87365",
+      "place": "USA | MONTANA | CANYON FERRY WHITE'S LOC 24LC16"
+    },
+    {
+      "sid": "CMVP-1272005218",
+      "cat": "87435",
+      "occurrence": "urn:catalog:CM:VP:87435",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005207",
+      "cat": "87436",
+      "occurrence": "urn:catalog:CM:VP:87436",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005221",
+      "cat": "87437",
+      "occurrence": "urn:catalog:CM:VP:87437",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005214",
+      "cat": "87438",
+      "occurrence": "urn:catalog:CM:VP:87438",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005228",
+      "cat": "87439",
+      "occurrence": "urn:catalog:CM:VP:87439",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005236",
+      "cat": "87440",
+      "occurrence": "urn:catalog:CM:VP:87440",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005220",
+      "cat": "87441",
+      "occurrence": "urn:catalog:CM:VP:87441",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005785",
+      "cat": "87534",
+      "occurrence": "urn:catalog:CM:VP:87534",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005210",
+      "cat": "87541",
+      "occurrence": "urn:catalog:CM:VP:87541",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET SOUTH"
+    },
+    {
+      "sid": "CMVP-1272005368",
+      "cat": "87595",
+      "occurrence": "urn:catalog:CM:VP:87595",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005376",
+      "cat": "87596",
+      "occurrence": "urn:catalog:CM:VP:87596",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005357",
+      "cat": "87597",
+      "occurrence": "urn:catalog:CM:VP:87597",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005371",
+      "cat": "87598",
+      "occurrence": "urn:catalog:CM:VP:87598",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005360",
+      "cat": "87599",
+      "occurrence": "urn:catalog:CM:VP:87599",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005841",
+      "cat": "88246",
+      "occurrence": "urn:catalog:CM:VP:88246",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005849",
+      "cat": "88247",
+      "occurrence": "urn:catalog:CM:VP:88247",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005840",
+      "cat": "88248",
+      "occurrence": "urn:catalog:CM:VP:88248",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005842",
+      "cat": "88249",
+      "occurrence": "urn:catalog:CM:VP:88249",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005812",
+      "cat": "88250",
+      "occurrence": "urn:catalog:CM:VP:88250",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005848",
+      "cat": "88251",
+      "occurrence": "urn:catalog:CM:VP:88251",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005843",
+      "cat": "88252",
+      "occurrence": "urn:catalog:CM:VP:88252",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005853",
+      "cat": "88253",
+      "occurrence": "urn:catalog:CM:VP:88253",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005844",
+      "cat": "88254",
+      "occurrence": "urn:catalog:CM:VP:88254",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005839",
+      "cat": "88255",
+      "occurrence": "urn:catalog:CM:VP:88255",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005603",
+      "cat": "88427",
+      "occurrence": "urn:catalog:CM:VP:88427",
+      "place": "USA | MONTANA | RATTLESNAKE CREEK"
+    },
+    {
+      "sid": "CMVP-1272005447",
+      "cat": "88463",
+      "occurrence": "urn:catalog:CM:VP:88463",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005610",
+      "cat": "88464",
+      "occurrence": "urn:catalog:CM:VP:88464",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272005604",
+      "cat": "88465",
+      "occurrence": "urn:catalog:CM:VP:88465",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007328",
+      "cat": "90400",
+      "occurrence": "urn:catalog:CM:VP:90400",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007327",
+      "cat": "90401",
+      "occurrence": "urn:catalog:CM:VP:90401",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007325",
+      "cat": "90402",
+      "occurrence": "urn:catalog:CM:VP:90402",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007334",
+      "cat": "90403",
+      "occurrence": "urn:catalog:CM:VP:90403",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007314",
+      "cat": "90404",
+      "occurrence": "urn:catalog:CM:VP:90404",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007331",
+      "cat": "90405",
+      "occurrence": "urn:catalog:CM:VP:90405",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007374",
+      "cat": "90454",
+      "occurrence": "urn:catalog:CM:VP:90454",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007363",
+      "cat": "90455",
+      "occurrence": "urn:catalog:CM:VP:90455",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007201",
+      "cat": "90489",
+      "occurrence": "urn:catalog:CM:VP:90489",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET NORTH"
+    },
+    {
+      "sid": "CMVP-1272007463",
+      "cat": "90599",
+      "occurrence": "urn:catalog:CM:VP:90599",
+      "place": "USA | MONTANA | LITTLE PIPESTONE CREEK HIGHWAY POCKET"
+    },
+    {
+      "sid": "CMVP-4455690125",
+      "cat": "90732",
+      "occurrence": "urn:catalog:CM:VP:90732",
+      "place": "USA | MONTANA | PIPESTONE SPRINGS MAIN POCKET SOUTH"
+    }
+  ],
+  "held": {
+    "sid": "CMVP-4455688390",
+    "cat": "51890",
+    "occurrence": "urn:catalog:CM:VP:51890",
+    "place": "USA | WYOMING | PILGRIM CREEK, TETON WILDERNESS"
+  },
+  "families": [
+    {
+      "sid": "CMVP-1271930293",
+      "pid": "CMVP-B007-O2194",
+      "cat": "1680",
+      "occurrence": "urn:catalog:CM:VP:1680",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "JAW FRAG, 1 L T/#;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961661",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34201",
+      "occurrence": "urn:catalog:CM:VP:34201",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961663",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34200",
+      "occurrence": "urn:catalog:CM:VP:34200",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961680",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34202",
+      "occurrence": "urn:catalog:CM:VP:34202",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961683",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34205",
+      "occurrence": "urn:catalog:CM:VP:34205",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961687",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34204",
+      "occurrence": "urn:catalog:CM:VP:34204",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961690",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34285",
+      "occurrence": "urn:catalog:CM:VP:34285",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961692",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34214",
+      "occurrence": "urn:catalog:CM:VP:34214",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961693",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34203",
+      "occurrence": "urn:catalog:CM:VP:34203",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961694",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34226",
+      "occurrence": "urn:catalog:CM:VP:34226",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961695",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34216",
+      "occurrence": "urn:catalog:CM:VP:34216",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961697",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34206",
+      "occurrence": "urn:catalog:CM:VP:34206",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961698",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34221",
+      "occurrence": "urn:catalog:CM:VP:34221",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961700",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34220",
+      "occurrence": "urn:catalog:CM:VP:34220",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961701",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34217",
+      "occurrence": "urn:catalog:CM:VP:34217",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961703",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34213",
+      "occurrence": "urn:catalog:CM:VP:34213",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961704",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34208",
+      "occurrence": "urn:catalog:CM:VP:34208",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961705",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34215",
+      "occurrence": "urn:catalog:CM:VP:34215",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961706",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34207",
+      "occurrence": "urn:catalog:CM:VP:34207",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961707",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34231",
+      "occurrence": "urn:catalog:CM:VP:34231",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961708",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34222",
+      "occurrence": "urn:catalog:CM:VP:34222",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961709",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34223",
+      "occurrence": "urn:catalog:CM:VP:34223",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961711",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34230",
+      "occurrence": "urn:catalog:CM:VP:34230",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961713",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34228",
+      "occurrence": "urn:catalog:CM:VP:34228",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961714",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34224",
+      "occurrence": "urn:catalog:CM:VP:34224",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961719",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34209",
+      "occurrence": "urn:catalog:CM:VP:34209",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961721",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34219",
+      "occurrence": "urn:catalog:CM:VP:34219",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961723",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34218",
+      "occurrence": "urn:catalog:CM:VP:34218",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961726",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34225",
+      "occurrence": "urn:catalog:CM:VP:34225",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961727",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34234",
+      "occurrence": "urn:catalog:CM:VP:34234",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961729",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34236",
+      "occurrence": "urn:catalog:CM:VP:34236",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961731",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34227",
+      "occurrence": "urn:catalog:CM:VP:34227",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961732",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34211",
+      "occurrence": "urn:catalog:CM:VP:34211",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961738",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34229",
+      "occurrence": "urn:catalog:CM:VP:34229",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961742",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34210",
+      "occurrence": "urn:catalog:CM:VP:34210",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961744",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34233",
+      "occurrence": "urn:catalog:CM:VP:34233",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961745",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34212",
+      "occurrence": "urn:catalog:CM:VP:34212",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961746",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34235",
+      "occurrence": "urn:catalog:CM:VP:34235",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271961747",
+      "pid": "CMVP-B007-O2194",
+      "cat": "34232",
+      "occurrence": "urn:catalog:CM:VP:34232",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970184",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42821",
+      "occurrence": "urn:catalog:CM:VP:42821",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970191",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42822",
+      "occurrence": "urn:catalog:CM:VP:42822",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M3/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970192",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42819",
+      "occurrence": "urn:catalog:CM:VP:42819",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970196",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42820",
+      "occurrence": "urn:catalog:CM:VP:42820",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970206",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42818",
+      "occurrence": "urn:catalog:CM:VP:42818",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970213",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42817",
+      "occurrence": "urn:catalog:CM:VP:42817",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970238",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42828",
+      "occurrence": "urn:catalog:CM:VP:42828",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970241",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42825",
+      "occurrence": "urn:catalog:CM:VP:42825",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970244",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42861",
+      "occurrence": "urn:catalog:CM:VP:42861",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970247",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42856",
+      "occurrence": "urn:catalog:CM:VP:42856",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M#/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970248",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42855",
+      "occurrence": "urn:catalog:CM:VP:42855",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970252",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42827",
+      "occurrence": "urn:catalog:CM:VP:42827",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970257",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42865",
+      "occurrence": "urn:catalog:CM:VP:42865",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/#;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970260",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42823",
+      "occurrence": "urn:catalog:CM:VP:42823",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M3/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970264",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42830",
+      "occurrence": "urn:catalog:CM:VP:42830",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970267",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42866",
+      "occurrence": "urn:catalog:CM:VP:42866",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970269",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42841",
+      "occurrence": "urn:catalog:CM:VP:42841",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970270",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42837",
+      "occurrence": "urn:catalog:CM:VP:42837",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970271",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42829",
+      "occurrence": "urn:catalog:CM:VP:42829",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970274",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42862",
+      "occurrence": "urn:catalog:CM:VP:42862",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970275",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42833",
+      "occurrence": "urn:catalog:CM:VP:42833",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970277",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42826",
+      "occurrence": "urn:catalog:CM:VP:42826",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/#;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970280",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42864",
+      "occurrence": "urn:catalog:CM:VP:42864",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R P4/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970281",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42863",
+      "occurrence": "urn:catalog:CM:VP:42863",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970282",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42824",
+      "occurrence": "urn:catalog:CM:VP:42824",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970283",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42843",
+      "occurrence": "urn:catalog:CM:VP:42843",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970285",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42836",
+      "occurrence": "urn:catalog:CM:VP:42836",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970286",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42832",
+      "occurrence": "urn:catalog:CM:VP:42832",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970287",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42844",
+      "occurrence": "urn:catalog:CM:VP:42844",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970288",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42831",
+      "occurrence": "urn:catalog:CM:VP:42831",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M/#;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970289",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42852",
+      "occurrence": "urn:catalog:CM:VP:42852",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M#/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970290",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42851",
+      "occurrence": "urn:catalog:CM:VP:42851",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970291",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42847",
+      "occurrence": "urn:catalog:CM:VP:42847",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M3/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970293",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42842",
+      "occurrence": "urn:catalog:CM:VP:42842",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970294",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42854",
+      "occurrence": "urn:catalog:CM:VP:42854",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970295",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42835",
+      "occurrence": "urn:catalog:CM:VP:42835",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970296",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42850",
+      "occurrence": "urn:catalog:CM:VP:42850",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970298",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42859",
+      "occurrence": "urn:catalog:CM:VP:42859",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970299",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42849",
+      "occurrence": "urn:catalog:CM:VP:42849",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M3/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970300",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42834",
+      "occurrence": "urn:catalog:CM:VP:42834",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M#/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970301",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42845",
+      "occurrence": "urn:catalog:CM:VP:42845",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970302",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42853",
+      "occurrence": "urn:catalog:CM:VP:42853",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970305",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42858",
+      "occurrence": "urn:catalog:CM:VP:42858",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M#/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970307",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42839",
+      "occurrence": "urn:catalog:CM:VP:42839",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970308",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42838",
+      "occurrence": "urn:catalog:CM:VP:42838",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M#/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970311",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42840",
+      "occurrence": "urn:catalog:CM:VP:42840",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970313",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42860",
+      "occurrence": "urn:catalog:CM:VP:42860",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970329",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42848",
+      "occurrence": "urn:catalog:CM:VP:42848",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M3/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970335",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42857",
+      "occurrence": "urn:catalog:CM:VP:42857",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271970337",
+      "pid": "CMVP-B007-O2194",
+      "cat": "42846",
+      "occurrence": "urn:catalog:CM:VP:42846",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "L M3/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271973600",
+      "pid": "CMVP-B007-O2194",
+      "cat": "46514",
+      "occurrence": "urn:catalog:CM:VP:46514",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R P/4-M/2;cast: YES"
+    },
+    {
+      "sid": "CMVP-1272000606",
+      "pid": "CMVP-B007-O2194",
+      "cat": "82308",
+      "occurrence": "urn:catalog:CM:VP:82308",
+      "name": "Promioclaenus",
+      "qualifier": "sp.",
+      "preparation": "R DENTARY: P/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946031",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18041",
+      "occurrence": "urn:catalog:CM:VP:18041",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M3/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946382",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18048",
+      "occurrence": "urn:catalog:CM:VP:18048",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L P/4;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946393",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18017",
+      "occurrence": "urn:catalog:CM:VP:18017",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L P/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946414",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18015",
+      "occurrence": "urn:catalog:CM:VP:18015",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L DP4/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946429",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18014",
+      "occurrence": "urn:catalog:CM:VP:18014",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R P/4;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946431",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18012",
+      "occurrence": "urn:catalog:CM:VP:18012",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L P/4;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946434",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18011",
+      "occurrence": "urn:catalog:CM:VP:18011",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946435",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18013",
+      "occurrence": "urn:catalog:CM:VP:18013",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R P/4;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946441",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18024",
+      "occurrence": "urn:catalog:CM:VP:18024",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946445",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18032",
+      "occurrence": "urn:catalog:CM:VP:18032",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946451",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18034",
+      "occurrence": "urn:catalog:CM:VP:18034",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946453",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18037",
+      "occurrence": "urn:catalog:CM:VP:18037",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M1/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946465",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18062",
+      "occurrence": "urn:catalog:CM:VP:18062",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946485",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18084",
+      "occurrence": "urn:catalog:CM:VP:18084",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946488",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18065",
+      "occurrence": "urn:catalog:CM:VP:18065",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946491",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18083",
+      "occurrence": "urn:catalog:CM:VP:18083",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946494",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18073",
+      "occurrence": "urn:catalog:CM:VP:18073",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946495",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18086",
+      "occurrence": "urn:catalog:CM:VP:18086",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946503",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18085",
+      "occurrence": "urn:catalog:CM:VP:18085",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946512",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18088",
+      "occurrence": "urn:catalog:CM:VP:18088",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946513",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18090",
+      "occurrence": "urn:catalog:CM:VP:18090",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946514",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18087",
+      "occurrence": "urn:catalog:CM:VP:18087",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946518",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18097",
+      "occurrence": "urn:catalog:CM:VP:18097",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946521",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18093",
+      "occurrence": "urn:catalog:CM:VP:18093",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946524",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18089",
+      "occurrence": "urn:catalog:CM:VP:18089",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946528",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18095",
+      "occurrence": "urn:catalog:CM:VP:18095",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946531",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18092",
+      "occurrence": "urn:catalog:CM:VP:18092",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946537",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18104",
+      "occurrence": "urn:catalog:CM:VP:18104",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946541",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18091",
+      "occurrence": "urn:catalog:CM:VP:18091",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1 OR M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946545",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18108",
+      "occurrence": "urn:catalog:CM:VP:18108",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946551",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18114",
+      "occurrence": "urn:catalog:CM:VP:18114",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "JAW, L M/2-M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271946552",
+      "pid": "CMVP-B007-O2196",
+      "cat": "18110",
+      "occurrence": "urn:catalog:CM:VP:18110",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271971367",
+      "pid": "CMVP-B007-O2196",
+      "cat": "43896",
+      "occurrence": "urn:catalog:CM:VP:43896",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "R M/1 OR M/2;cast: YES"
+    },
+    {
+      "sid": "CMVP-1271973731",
+      "pid": "CMVP-B007-O2196",
+      "cat": "46599",
+      "occurrence": "urn:catalog:CM:VP:46599",
+      "name": "Promioclaenus acolytus",
+      "qualifier": "",
+      "preparation": "L M/1-M/3;cast: YES"
+    },
+    {
+      "sid": "CMVP-1271946765",
+      "pid": "CMVP-B007-O2200",
+      "cat": "18745",
+      "occurrence": "urn:catalog:CM:VP:18745",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "R M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271949172",
+      "pid": "CMVP-B007-O2200",
+      "cat": "20973",
+      "occurrence": "urn:catalog:CM:VP:20973",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "R M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271996675",
+      "pid": "CMVP-B007-O2200",
+      "cat": "76958",
+      "occurrence": "urn:catalog:CM:VP:76958",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "R JAW M/1-2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271996701",
+      "pid": "CMVP-B007-O2200",
+      "cat": "76957",
+      "occurrence": "urn:catalog:CM:VP:76957",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "L JAW P/4-M/2;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271996854",
+      "pid": "CMVP-B007-O2200",
+      "cat": "76971",
+      "occurrence": "urn:catalog:CM:VP:76971",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "RM1/ OR M2/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1272000622",
+      "pid": "CMVP-B007-O2200",
+      "cat": "82362",
+      "occurrence": "urn:catalog:CM:VP:82362",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "R DENTARY: M/1-M/3;cast: NO"
+    },
+    {
+      "sid": "CMVP-1272004337",
+      "pid": "CMVP-B007-O2200",
+      "cat": "86676",
+      "occurrence": "urn:catalog:CM:VP:86676",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "R MAXILLA: P4/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1272006577",
+      "pid": "CMVP-B007-O2200",
+      "cat": "89730",
+      "occurrence": "urn:catalog:CM:VP:89730",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "R MAXILLA: P3/;cast: NO"
+    },
+    {
+      "sid": "CMVP-1272006651",
+      "pid": "CMVP-B007-O2200",
+      "cat": "89470",
+      "occurrence": "urn:catalog:CM:VP:89470",
+      "name": "Promioclaenus pipiringosi",
+      "qualifier": "",
+      "preparation": "R DENTARY: M/1;cast: NO"
+    },
+    {
+      "sid": "CMVP-1271971331",
+      "pid": "CMVP-B007-O2198",
+      "cat": "43897",
+      "occurrence": "urn:catalog:CM:VP:43897",
+      "name": "Promioclaenus lemuroides",
+      "qualifier": "",
+      "preparation": "M/# FRAG;cast: YES"
+    },
+    {
+      "sid": "CMVP-1271971396",
+      "pid": "CMVP-B007-O2198",
+      "cat": "43895",
+      "occurrence": "urn:catalog:CM:VP:43895",
+      "name": "Promioclaenus lemuroides",
+      "qualifier": "",
+      "preparation": "L M#/;cast: YES"
+    }
+  ]
+}

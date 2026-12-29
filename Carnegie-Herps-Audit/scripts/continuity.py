@@ -103,6 +103,78 @@ def check(version):
         assert len(now['people'])==len({p['name'] for p in now['people']})==15
         assert set(now['staff']) <= {p['name'] for p in now['people']}
         assert all(name in now['staff'] for name in ('Amy Henrici','Chase D. Mendenhall'))
+    if (version,VERSION)==('0.6.1','0.7'):
+        assert {key for key in old if old[key]!=new[key]}=={'E02-786117575','E51-786480662'}
+        assert changes=={(w,'Strong candidate','Confirmed','Morphometrics'):1 for w in ('R02','R51')}
+        assert len(new)-len(old)==58 and len(counted(new)-counted(old))==60
+        assert len({g for w,g in counted(new)}-{g for w,g in counted(old)})==55
+        assert {new[key][0] for key in new.keys()-old.keys()}=={'R96'}
+        def row(query):
+            return tuple(c.execute(query).fetchone())
+        assert row('select count(*),count(g),count(distinct g) from hellbenders')==(109,87,58)
+        assert {g for w,g in counted(new) if w=='R96'}=={t[0] for t in c.execute('select distinct g from hellbenders where g is not null')}
+        assert row('select count(*) from hellbender_summary')==(12,)
+        assert row('select count(*),count(distinct g) from catalogue_history')==(305,61)
+        assert row('select count(*),count(distinct cat) from number_screen')==(252,19)
+        assert row('select count(*),sum(compatible=7) from series_comparison')==(24,18)
+        assert row('select count(*),sum(quantity),sum(quantity>1),count(g) from specimen_sheet')==(2232,2344,20,144)
+        assert row('select count(*),sum(archived),sum(difference!=0) from sheet_counts')==(257,2342,10)
+        assert {t[0] for t in c.execute('select g from specimen_sheet where code="CM"')}=={t[0] for t in c.execute('select g from evidence where work="R95" and json_extract(public,"$.analysis")')}
+        assert row('select count(*) from appendix_tokens a join evidence e on e.id=a.evidence_id where a.decision!=e.grade')==(0,)
+        assert row('select * from yearly where y=2009')==(2009,12,507,507,0)
+        assert row('select * from yearly where y=2010')==(2010,6,151,151,0)
+        assert [sum(w==work for w,g in counted(new)) for work in ('R02','R51','R95','R96')]==[760,480,159,58]
+    if (version,VERSION)==('0.7','0.8'):
+        assert {k for k in old if old[k]!=new[k]}=={'E02-785968221','E51-785968221'}
+        assert changes=={(w,'Strong candidate','Confirmed','Morphometrics'):1 for w in ('R02','R51')}
+        assert len(new)-len(old)==780 and len(counted(new)-counted(old))==782
+        assert {g for _,g in counted(new)}-{g for _,g in counted(old)}=={'785968221'}
+        assert {new[k][0] for k in new.keys()-old.keys()}=={'R97','R98'}
+        def one(sql):
+            return tuple(c.execute(sql).fetchone())
+        def ids(w):
+            return {g for work,g in counted(new) if work==w}
+        assert [len(ids(w)) for w in ('R02','R51','R97','R98')]==[761,481,299,481]
+        assert ids('R97')<ids('R02') and ids('R98')==ids('R51')
+        assert len(ids('R02') & ids('R51'))==477 and len(ids('R97') | ids('R98'))==484
+        assert one('select count(*),sum(n),count(later_n),sum(later_n) from mean_comparison')==(190,1262,189,1258)
+        assert one('select name from mean_comparison where later_n is null')==('Eurycea latitans',)
+        assert one('select count(*),sum(decision="Single source"),sum(decision="Explicit mean of means") from size_sources')==(116,29,19)
+        assert {r[0] for r in c.execute('select evidence_id from reuse_links')}==new.keys()-old.keys()
+        assert all(new[a][1:3]==new[b][1:3] and new[b][3]=='Confirmed' for a,b in c.execute('select evidence_id,original from reuse_links'))
+        assert one('select count(*) from appendix_tokens a join evidence e on e.id=a.evidence_id where a.decision!=e.grade')==(0,)
+        assert one("select count(*) from exchange_checks where recipient='UMMZ 66688' and field='4181' and reported=3")==(1,)
+        assert one('select count(*),count(distinct gbif) from event_checks')==(2524,2521)
+        assert one('select * from yearly where y=2009')==(2009,13,511,807,0)
+        assert one('select * from yearly where y=2012')==(2012,5,523,523,0)
+    if (version,VERSION)==('0.8','0.9'):
+        assert len(old)==4378 and len(new)-len(old)==704 and len(counted(new)-counted(old))==714
+        assert changes=={('R02','Strong candidate','Confirmed','Morphometrics'):10,
+                         ('R02','Unresolved','Strong candidate','Morphometrics'):2,
+                         ('R51','Unresolved','Strong candidate','Morphometrics'):2}
+        assert {new[k][0] for k in new.keys()-old.keys()}=={'R99'}
+        pair={'135531','135532'}
+        newts=set('135757 135763 135764 135765 135767 135768 135769 135771 135775 135787'.split())
+        assert {new[k][2] for k in old if old[k]!=new[k]}==pair|newts
+        assert {g for _,g in counted(new)}-{g for _,g in counted(old)}=={g for w,g,cat,_,_ in new.values() if cat in newts}
+        assert {(w,k,s) for w,g,k,s,_ in new.values() if k in pair}=={(w,k,'Strong candidate')for w in ('R02','R51') for k in pair}
+        def cats(wid):
+            return {k for w,g,k,s,u in new.values() if w==wid and (w,g) in counted(new)}
+        assert [len(cats(w)) for w in ('R02','R51','R97','R98','R99','R100')]==[771,481,299,481,704,0]
+        assert newts<cats('R99')<cats('R02') and cats('R98')==cats('R51')
+        assert not cats('R99')&{'135531','135532','135533','135534','135786','96958','86858'}
+        def one(sql):return tuple(c.execute(sql).fetchone())
+        assert one('select count(*),sum(body!=""),sum(trunk!=""),sum(decision="Matched") from adult_ratios')==(516,201,62,164)
+        assert one("select body,svl,bw,n from adult_ratios where species='Pseudotriton montanus'")==('9.56','74.950','7.840',10)
+        assert one("select count(*),count(distinct source_row) from reuse_links where evidence_id like 'E99-%'")==(704,161)
+        assert {x[0] for x in c.execute("select evidence_id from reuse_links where evidence_id like 'E99-%'")}==new.keys()-old.keys()
+        assert all(new[a][1:3]==new[b][1:3] and new[b][3]=='Confirmed' for a,b in c.execute('select evidence_id,original from reuse_links'))
+        assert one("select count(*) from appendix_tokens a join evidence e on e.id=a.evidence_id where a.decision!=e.grade")==(0,)
+        assert one('select count(*),count(distinct started) from process_dates')==(461,460)
+        assert one("select reported,catalogue_rows,individuals from historic_counts where genus='Pseudotriton' and species='montanus'")==(224,168,221)
+        assert one('select count(*),sum(archived_versions),count(previous_name) from determination_checks')==(2,10,0)
+        assert one('select count(*) from number_tests')==(18,)
+        assert one("select count(*) from catalogue_history")==(305,)
     frozen={}
     with gzip.open(folder/'audit.jsonl.gz','rt',encoding='utf8') as file:
         for line in file:

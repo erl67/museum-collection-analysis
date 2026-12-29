@@ -27,14 +27,20 @@ OUTPUT = source.BOOK.with_name(source.BOOK.stem + '_Consolidated.xlsx')
 REPORT = ROOT / 'validation_consolidated.json'
 NEW = ['Review guide', 'Consolidated findings', 'Proposed changes', 'Finding details', 'References', 'Specimen finder']
 BATCH = json.loads(source.REPORT.read_text('utf8'))
-B030 = '--b030' in sys.argv
+B032 = '--b032' in sys.argv
+B031 = B032 or '--b031' in sys.argv
+B030 = B031 or '--b030' in sys.argv
 B029 = B030 or '--b029' in sys.argv
 B028 = B029 or '--b028' in sys.argv
 B027 = B028 or '--b027' in sys.argv
 COMPARISONS = 7383 if B030 else 7381 if B029 else 7375 if B027 else 7374
 APPROVED = {}
 if B027:
-    if B030:
+    if B032:
+        import research_b032 as latest
+    elif B031:
+        import research_b031 as latest
+    elif B030:
         import research_b030 as latest
     elif B029:
         import research_b029 as latest
@@ -55,7 +61,13 @@ if B027:
     if B030:
         OUTPUT = source.BOOK.with_name('CM_Mammal_Taxonomy_Review_B030.xlsx')
         REPORT = ROOT/'validation_B030.json'
-    assert len(APPROVED)==(50 if B030 else 49 if B029 else 48 if B028 else 38)
+    if B031:
+        OUTPUT = source.BOOK.with_name('CM_Mammal_Taxonomy_Review_B031.xlsx')
+        REPORT = ROOT/'validation_B031.json'
+    if B032:
+        OUTPUT = source.BOOK.with_name('CM_Mammal_Taxonomy_Review_B032.xlsx')
+        REPORT = ROOT/'validation_B032.json'
+    assert len(APPROVED)==(54 if B032 else 50 if B030 else 49 if B029 else 48 if B028 else 38)
 
 
 def sha(path):
@@ -264,7 +276,7 @@ def prepare():
             scoped[13:16]=[len(members),1,', '.join(r['cat'] for r in members)]
             scoped[18:21]=[latest.SCOPE,latest.EVIDENCE,latest.OP]
             scoped[22:24]=[', '.join(r['sid'] for r in members),latest.PARENT]
-            scoped[27]=latest.prior.DATE if B030 else latest.DATE
+            scoped[27]=latest.MONTANA if B031 else latest.prior.DATE if B030 else latest.DATE
             choices.append(scoped)
         for pid,item in APPROVED.items():
             control=payload['choices'][owners[pid]['row']-2]
@@ -325,11 +337,18 @@ def workbook_report(path):
     stats['counts']=tables
     if B027:
         stats.update(database_sha256=sha(latest.DB),inputs=latest.inputs())
-        stats['B030_sha256' if B030 else 'B029_sha256' if B029 else 'B028_sha256' if B028 else 'B027_sha256']=sha(latest.OUT)
+        stats['B032_sha256' if B032 else 'B031_sha256' if B031 else 'B030_sha256' if B030 else 'B029_sha256' if B029 else 'B028_sha256' if B028 else 'B027_sha256']=sha(latest.OUT)
         if B029:
             tables.update(new_approvals=1,new_approvals_records=37 if B030 else 62,restricted_proposals=1,exceptions=1,
                           individual_wolf_checks=len(set(d['wolfIds'])&d['recordChecks'].keys()) if B030 else len(d['recordChecks']),
                           open_priorities=10 if B030 else 11,open_priorities_records=296 if B030 else 333)
+            if B031:
+                tables.update(new_approvals=0,new_approvals_records=0,reexamined=10,reexamined_records=296)
+                assert len(d['lastQuestions'])==10
+                if B032:
+                    assert len(d['priorAssessments'])==10
+                    tables.update(new_approvals=4,new_approvals_records=136,reexamined=6,reexamined_records=160,
+                                  open_priorities=6,open_priorities_records=160)
             assert len(d['restrictedApproval'])==62 and latest.EXCEPT not in d['restrictedApproval']
             assert len(d['recordChecks'])==(11 if B030 else 8)
             if B030:
@@ -337,7 +356,7 @@ def workbook_report(path):
                 assert model['owners'][latest.WOLF]['row']==2126
             assert model['proposals'][23][2:4]==['Montana only',62] and model['proposals'][23][14]==latest.OP
             assert set(row[14]for row in model['proposals'] if row[7]=='Approved')==set(APPROVED)
-            for status,scope in [('Approved',(12,286) if B030 else (11,249)),('Pending',(10,296) if B030 else (11,333))]:
+            for status,scope in [('Approved',(16,422) if B032 else (12,286) if B030 else (11,249)),('Pending',(6,160) if B032 else (10,296) if B030 else (11,333))]:
                 selection=[x for x in model['proposals']if x[15] and x[7]==status]
                 assert (len(selection),sum(x[3]for x in selection))==scope
         elif B028:
@@ -353,7 +372,7 @@ def workbook_report(path):
                       priority_proposals=sum(bool(x[15]) for x in model['proposals']),
                       priority_records=sum(x[3]for x in model['proposals']if x[15]))
         assert [tables[k]for k in ('approved_records','pending_proposals','pending_records','priority_questions',
-                 'priority_proposals','priority_records')]==([2017,560,3665,8,22,582] if B030 else [1980,561,3702,8,22,582] if B029 else [1918,562,3765,8,22,583] if B028 else [1731,572,3952,8,22,583])
+                 'priority_proposals','priority_records')]==([2153,556,3529,8,22,582] if B032 else [2017,560,3665,8,22,582] if B030 else [1980,561,3702,8,22,582] if B029 else [1918,562,3765,8,22,583] if B028 else [1731,572,3952,8,22,583])
     tabs=source.TABS[:1]+NEW+source.TABS[1:]
     def xml(z,slot):
         return z.read(f'xl/worksheets/sheet{slot}.xml')
@@ -413,7 +432,7 @@ def workbook_report(path):
                 assert n==5101 and control['U'][0]==latest.OP
                 vals=latest.read(WORK/'workbook.json')['choices'][-1]
                 columns=list('ABCDEFGHIJKLMNOPQRSTUVWXYZ')+['AA','AB','AC','AD','AE']
-                vals[27]=(date.fromisoformat(latest.prior.DATE if B030 else latest.DATE)-date(1899,12,30)).days
+                vals[27]=(date.fromisoformat(latest.MONTANA if B031 else latest.prior.DATE if B030 else latest.DATE)-date(1899,12,30)).days
                 for k,v in zip(columns,vals,strict=True):
                     assert control.get(k,('',None))==('' if v is None else str(v),None), (k,control.get(k),v)
                 assert control['W'][0].split(', ')==[x['sid'] for x in latest.read(latest.REGISTER)['members']]
@@ -447,7 +466,7 @@ def workbook_report(path):
         assert summary['B6'][0]=='12048'
         if B027:
             assert [summary['B'+str(j)][0]for j in range(25,33)]==list(map(str,[140,134 if B029 else 135,74,65,53,41,38,37]))
-            assert [summary[k][0]for k in ['A22','B22','C22','D22','E22']]==(['50','2017','3665','10','296'] if B030 else ['49','1980','3702','11','333'] if B029 else ['48','1918','3765','12','396'] if B028 else ['38','1731','3952','22','583'])
+            assert [summary[k][0]for k in ['A22','B22','C22','D22','E22']]==(['54','2153','3529','6','160'] if B032 else ['50','2017','3665','10','296'] if B030 else ['49','1980','3702','11','333'] if B029 else ['48','1918','3765','12','396'] if B028 else ['38','1731','3952','22','583'])
         for actual,formula in summary.values():
             if formula and formula.startswith('HYPERLINK('):
                 assert any("#'"+x+"'!A1" in formula for x in tabs) or (B027 and "#'Proposed changes'!A" in formula and
@@ -539,7 +558,7 @@ def finish(install=False):
 
 if __name__=='__main__':
     if B027:
-        sys.argv.remove('--b030' if B030 else '--b029' if B029 else '--b028' if B028 else '--b027')
+        sys.argv.remove('--b032' if B032 else '--b031' if B031 else '--b030' if B030 else '--b029' if B029 else '--b028' if B028 else '--b027')
     if sys.argv[1:]==['prepare']:
         prepare()
     elif sys.argv[1:]==['assemble']:

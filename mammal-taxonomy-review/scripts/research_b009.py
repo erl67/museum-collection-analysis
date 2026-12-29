@@ -22,7 +22,8 @@ from research_b027 import historical_db
 from research_b028 import previous_db
 from research_b029 import previous_db as before_montana
 from research_b030 import previous_db as before_wolves
-DB = historical_db(previous_db(before_montana(before_wolves(ROOT / BASE["database"]))))
+from research_b032 import previous_db as before_families
+DB = historical_db(previous_db(before_montana(before_wolves(before_families(ROOT / BASE["database"])))))
 BOOK, = (ROOT / "outputs").rglob(BASE["workbook"])
 OLD_ZIP = ROOT / "transfer" / "CMVP-B008-results.zip"
 ARCHIVE = ROOT / "transfer" / "CMVP-B009-results.zip"

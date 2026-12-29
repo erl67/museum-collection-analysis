@@ -7,7 +7,8 @@ import {chromium} from 'playwright';
 
 const source=new URL('../review/index.html',import.meta.url);
 const individually=process.argv.includes('--individual');
-const exporting=process.argv.includes('--workbook'),comparisons=[];
+const comparing=process.argv.includes('--compare-saved');
+const exporting=comparing||process.argv.includes('--workbook'),comparisons=[];
 assert.ok(!(individually&&exporting));
 const packed=readFileSync(source,'utf8').split('<script id="payload" type="application/octet-stream">')[1].split('</script>')[0];
 const data=JSON.parse(gunzipSync(Buffer.from(packed,'base64')));
@@ -31,7 +32,7 @@ function checkSources(r,targets){
     if(x)marker(k==='CMVP-B004-R0009'&&x.url.endsWith('1337506105.pdf')?'https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/':x.url,x.doi);
  };
  for(const op of [g.opinion,...g.alt,...(ind.limited||[])])for(const [k] of data.opinions[op].refs)pub(k);
- for(const study of [data.separateCheck[sid]?null:data.priorityReview[g.id],data.intermediateQuestions[g.id],data.recentQuestions[g.id],data.recordChecks[sid],data.previousRecords[sid],data.previousQuestions[g.id]])for(const ref of study?.refs||[])marker(ref[2],ref[5]);
+ for(const study of [data.separateCheck[sid]?null:data.priorityReview[g.id],data.intermediateQuestions[g.id],data.priorAssessments[g.id],data.lastQuestions[g.id],data.recentQuestions[g.id],data.recordChecks[sid],data.previousRecords[sid],data.previousQuestions[g.id]])for(const ref of study?.refs||[])marker(ref[2],ref[5]);
  for(const line of (ind.check?.locators||'').split(' | '))pub(line.split(' ')[0]);
  for(const set of ['cases','ages','companions','followups','updates','evidence','rechecks','publications','revisit','further','reinvestigated','quarry','verdigre','detailed','focused','tests','investigations','castSources','conflictReview','traceReview']){
   for(const ref of data[set][sid]?.refs||[])if(ref.length===6)marker(ref[2],ref[5]);else add(ref[1]);
@@ -72,6 +73,13 @@ try{
         const links=[...d.querySelectorAll('.works a[data-loc]')].map(a=>a.getAttribute('href'));
         const refs=[...d.querySelectorAll('a.cite')],works=[...d.querySelectorAll('li.work')];
         const issues=[];
+        if(d.querySelector('summary .copy-url, summary a, .numbers .copy-url, .numbers svg'))issues.push('Unexpected overview action');
+        const footer=d.querySelector('.rowfoot');
+        if(!footer||footer.querySelector('button.copy-url')?.textContent!=='Copy link'||
+           footer.querySelector('a')?.textContent!==(sid?'Link to record':'Link to group'))issues.push('Footer actions');
+        if(!sid&&!footer.querySelector('a').hash.startsWith('#comparison='))issues.push('Group link missing');
+        const destination=footer.querySelector('.globe')?.href;
+        if(!sid&&destination)issues.push('Group has an arbitrary map');
         if(!refs.length||!works.length)issues.push('No bibliography');
         if(!d.querySelector('.findings>.finding'))issues.push('No primary finding');
         let catalogue;
@@ -123,7 +131,7 @@ try{
            mentions:refs.filter(a=>a.hash==='#'+w.id).map(a=>[!!a.closest('.history'),a.dataset.topic,a.dataset.where,a.dataset.part])
           }))
         }:null;
-        return [sid,d.dataset.comparison,members,d.querySelector('summary .cat').textContent,links,issues,refs.length,works.length,unmatched,dupes,report,catalogue];
+        return [sid,d.dataset.comparison,members,d.querySelector('summary .cat').textContent,links,issues,refs.length,works.length,unmatched,dupes,report,catalogue,destination];
       });
       const next=document.querySelector('#navBottom [data-go="1"]');
       const more=!next.disabled;
@@ -131,7 +139,7 @@ try{
       return {more,records};
     },exporting);
     pages++;
-    for(const [sid,id,items,title,links,issues,citations,pubs,unused,dupes,report,catalogue] of page.records){
+    for(const [sid,id,items,title,links,issues,citations,pubs,unused,dupes,report,catalogue,destination] of page.records){
       if(exporting)comparisons.push({items,...report});
       markers+=citations;works+=pubs;unmarked+=unused;duplicateLinks+=dupes;
       if(unused||dupes)console.log('review',rows[items[0][0]][2],unused,dupes,links.filter((k,j)=>links.indexOf(k)!==j));
@@ -147,6 +155,7 @@ try{
       }
       const first=rows[items[0][0]];
       for(const [i,link] of items){
+        if(sid)assert.equal(destination,rows[i][col.url]);
         const row=rows[i],s=row[col.sid],k=compact(row[col.cat]);
         assert.ok(!seen.has(s),'Duplicate '+s);
         seen.add(s);
@@ -190,10 +199,20 @@ try{
   console.log(JSON.stringify({pages,comparisons:n,combined,singles,markers,works,targets,unmarked,duplicateLinks,issueCount,biggest,types,records:seen.size,shared}));
   assert.deepEqual([issueCount,unmarked,duplicateLinks],[0,0,0]);
   if(exporting){
-    const work=new URL('../.work/B030/',import.meta.url);
+    const work=new URL('../.work/B032/',import.meta.url);
+    if(comparing){
+      const saved=JSON.parse(readFileSync(new URL('comparisons.json',work),'utf8'));
+      const release=JSON.parse(readFileSync(new URL('../validation_B032.json',import.meta.url),'utf8'));
+      assert.equal(saved.reader,release.reader_sha256);
+      for(const [k,v] of Object.entries({comparisons,markers,targets,works})){
+        assert.ok(JSON.stringify(v)===JSON.stringify(saved[k]),'Workbook content differs in '+k);
+      }
+      console.log('All findings, group memberships and references match the saved B032 export.');
+    }else{
     mkdirSync(work,{recursive:true});
     writeFileSync(new URL('comparisons.json',work),JSON.stringify({
       reader:createHash('sha256').update(readFileSync(source)).digest('hex'),comparisons,markers,targets,works
     }));
+    }
   }
 }finally{await browser.close()}

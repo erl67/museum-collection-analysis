@@ -6,11 +6,13 @@ import { FileBlob, SpreadsheetFile } from '@oai/artifact-tool';
 
 const guide='Review guide', comparisons='Consolidated findings', proposals='Proposed changes',
       details='Finding details', refs='References', finder='Specimen finder';
-const wolves=process.argv.some(a=>a==='b030'||a==='--b030');
+const families=process.argv.some(a=>a==='b032'||a==='--b032');
+const evidence=families||process.argv.some(a=>a==='b031'||a==='--b031');
+const wolves=evidence||process.argv.some(a=>a==='b030'||a==='--b030');
 const montana=wolves||process.argv.some(a=>a==='b029'||a==='--b029');
 const fresh=montana||process.argv.includes('b028')||process.argv.includes('--b028');
 const updated=fresh||process.argv.includes('b027')||process.argv.includes('--b027');
-const releaseTotals=wolves?[66463,7383,610,5682,560]:montana?[66463,7381,610,5682,561]:updated?[66463,7375,610,5683,fresh?562:572]:[66463,7374,610,5683,610];
+const releaseTotals=families?[66463,7383,610,5682,556]:wolves?[66463,7383,610,5682,560]:montana?[66463,7381,610,5682,561]:updated?[66463,7375,610,5683,fresh?562:572]:[66463,7374,610,5683,610];
 const tabs=[guide,comparisons,proposals,details,refs,finder];
 export function reserve(wb){
   for(const label of tabs)wb.worksheets.add(label);
@@ -190,7 +192,7 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
   };
   const nav=(tab,addr='A1',label=tab)=>hyperlink("#'"+tab+"'!"+addr,label);
   field('A1:E1','  Mammal taxonomy review',dark,font('#FFFFFF',true,19));h(1,39);
-  field('A2:E2','  Carnegie Museum  ·  Vertebrate Paleontology     /     2024 catalogue     /     Research through '+(wolves?'B030':montana?'B029':fresh?'B028':updated?'B027':'B026'),dark,font('#DAE9E7',false,11));h(2,24);
+  field('A2:E2','  Carnegie Museum  ·  Vertebrate Paleontology     /     2024 catalogue     /     Research through '+(families?'B032':evidence?'B031':wolves?'B030':montana?'B029':fresh?'B028':updated?'B027':'B026'),dark,font('#DAE9E7',false,11));h(2,24);
   const max=changes.length+1;
   const count=(sheet,col,n)=>'=COUNTA('+sourceRange(sheet,col,n+1)+')';
   const metrics=[
@@ -253,11 +255,29 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
       g.getRange(c+'22').setNumberFormat('#,##0');
     });
     h(21,25);h(22,29);
-    band(23,wolves?'Eight questions   /   286 approved records and 296 open   /   CM 51890 is separate   /   Select a question to open its first proposal':montana?'Eight questions   /   249 approved records and 333 open   /   CM 51890 is separate   /   Select a question to open its first proposal':fresh?'Eight questions   /   All 583 records, including 187 approved   /   Select a question to open its first proposal':'Eight questions for review   /   Select a question to open its first proposal');
+    band(23,families?'Eight questions   /   422 approved records and 160 open   /   CM 51890 is separate   /   Select a question to open its first proposal':wolves?'Eight questions   /   286 approved records and 296 open   /   CM 51890 is separate   /   Select a question to open its first proposal':montana?'Eight questions   /   249 approved records and 333 open   /   CM 51890 is separate   /   Select a question to open its first proposal':fresh?'Eight questions   /   All 583 records, including 187 approved   /   Select a question to open its first proposal':'Eight questions for review   /   Select a question to open its first proposal');
     field('A24','Question',paper,font(dark,true),'center');
     field('B24','Records',paper,font(dark,true),'center');
     field('C24:E24','Finding and limits',paper,font(dark,true),'center');h(24,24);
-    const notes=wolves?[
+    const notes=families?[
+      ['Mioclaenid family','Approved at family level for 136 Promioclaenus records. Hold CM 46515 and three Mioclaenus records, including the Wyoming jaw CM 11458.'],
+      ['Paradjidaumo synonymy','Approved for 72 hypsodus and 62 Montana minor records. Decisions row 5101 covers only the latter. CM 51890 stays separate.'],
+      ['Spurimus family','Approved for 74 records. Use Ischyromyidae at family level only. Keep open species designations.'],
+      ['Microsyops synonymy','Hold all 65. Compare CM 46617 with the opposite side of the angustidens type jaw. Verify the 16 P/5 entries before applying the cusp test.'],
+      ['Epihippus synonymy','Use gracilis for searches only. Compare the milk teeth CM 14531 and CM 18190 with AMNH FM2042 separately from adult teeth.'],
+      ['Pseudadjidaumo','Approved for 41 records at genus level only. The tentative comparison on CM 76296 is preserved.'],
+      ['Dire wolf','Genus approved for 37 dirus records. Hold CM 2505. Elbow width overlaps in both left and right humeri in the published wolf samples.'],
+      ['Verdigre pronghorns','Hold all 37. Check CM 19661 and CM 19650 for two lower molars in place. Compare jaws at similar stages of tooth wear.']
+    ]:evidence?[
+      ['Mioclaenid family','Consider family only for 136 Promioclaenus records under the narrower classification. Hold three Mioclaenus and the wilsoni cast.'],
+      ['Paradjidaumo synonymy','Approved for 72 hypsodus and 62 Montana minor records. Decisions row 5101 covers only the latter. CM 51890 stays separate.'],
+      ['Spurimus family','Approved for 74 records. Use Ischyromyidae at family level only. Keep open species designations.'],
+      ['Microsyops synonymy','Hold all 65. Harvard documents a copy of the alfi type UCMP 44777. Check both Carnegie casts and the 16 P/5 labels.'],
+      ['Epihippus synonymy','Consider gracilis as a search synonym only. Compare CM 14427 and CM 14429, right lower third molars from the same Badwater 6 crew.'],
+      ['Pseudadjidaumo','Approved for 41 records at genus level only. The tentative comparison on CM 76296 is preserved.'],
+      ['Dire wolf','Genus approved for 37 dirus records. Hold CM 2505 separately. Both gray and dire wolves occur at the site. Check the elbow against both.'],
+      ['Verdigre pronghorns','Hold all 37. Check the six upper teeth on CM 19649 and the jaws of CM 19661. Look for teeth with the paired horns of CM 19657.']
+    ]:wolves?[
       ['Mioclaenid family','Six proposals remain open. Compare CM 42864 and the paired molars in CM 18114 and CM 82362. Keep Mioclaenus separate.'],
       ['Paradjidaumo synonymy','Approved for 72 hypsodus and 62 Montana minor records. Decisions row 5101 covers only the latter. CM 51890 stays separate.'],
       ['Spurimus family','Approved for 74 records. Use Ischyromyidae at family level only. Keep open species designations.'],
@@ -300,7 +320,7 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
       field('B'+n,'=SUMIF('+topic+','+q(name)+','+size+')',bg,font(dark,true),'center');
       field('C'+n+':E'+n,txt,bg);h(n,56);
     });
-    field('A33:E33',wolves?'  For the ten remaining priorities, filter Proposed changes to Pending in H and nonblank questions in P. Find CM 12625 in the lookup above. Decisions row 2126 covers the genus alone.':montana?'  For the 11 open priorities, select Pending in column H of Proposed changes and nonblank questions in P. See Q and R for findings and next checks. Finding details includes eight individual wolf comparisons.':fresh?'  For the 12 open priorities, filter Proposed changes to Pending in H and nonblank questions in P. Read Q and R for the findings and limits. Use the specimen lookup above for CM 51890 and CM 2505.':'  These findings concern names and classifications. Only the 38 recorded decisions have approval. The 22 priority proposals remain open. See Finding details for the full comparisons and earlier evidence.',warm);h(33,40);
+    field('A33:E33',families?'  Filter Proposed changes to Pending in H and nonblank questions in P to see the six remaining proposals. Q and R give the findings and next checks. Finding details includes earlier evidence.':evidence?'  Filter Proposed changes to Pending in H and nonblank questions in P. Read Q and R for the ten open recommendations. No new approvals. Earlier evidence remains in Finding details.':wolves?'  For the ten remaining priorities, filter Proposed changes to Pending in H and nonblank questions in P. Find CM 12625 in the lookup above. Decisions row 2126 covers the genus alone.':montana?'  For the 11 open priorities, select Pending in column H of Proposed changes and nonblank questions in P. See Q and R for findings and next checks. Finding details includes eight individual wolf comparisons.':fresh?'  For the 12 open priorities, filter Proposed changes to Pending in H and nonblank questions in P. Read Q and R for the findings and limits. Use the specimen lookup above for CM 51890 and CM 2505.':'  These findings concern names and classifications. Only the 38 recorded decisions have approval. The 22 priority proposals remain open. See Finding details for the full comparisons and earlier evidence.',warm);h(33,40);
   }
   log('Recalculating review');
 }
@@ -311,7 +331,7 @@ export async function checkBeforeExport(book){
   assert.deepEqual(sheet.getRange('A4:E4').values[0],releaseTotals);
   if(updated){
     console.log('Decision counts',sheet.getRange('A22:E22').values);
-    assert.deepEqual(sheet.getRange('A22:E22').values[0],wolves?[50,2017,3665,10,296]:montana?[49,1980,3702,11,333]:fresh?[48,1918,3765,12,396]:[38,1731,3952,22,583]);
+    assert.deepEqual(sheet.getRange('A22:E22').values[0],families?[54,2153,3529,6,160]:wolves?[50,2017,3665,10,296]:montana?[49,1980,3702,11,333]:fresh?[48,1918,3765,12,396]:[38,1731,3952,22,583]);
     assert.deepEqual(sheet.getRange('B25:B32').values.flat(),[140,montana?134:135,74,65,53,41,38,37]);
   }
   assert.deepEqual(sheet.getRange('C6:E6').values[0],['CM 12048','Open findings','Open sources']);
@@ -321,7 +341,7 @@ export async function checkBeforeExport(book){
 // file never receives probe values. The full specimen block is tested by the
 // office reader after the standard assembly step.
 async function checkViews(){
-  const folder=wolves?'.work/B030/':montana?'.work/B029/':fresh?'.work/B028/':updated?'.work/B027/':'.work/consolidated/';
+  const folder=families?'.work/B032/':evidence?'.work/B031/':wolves?'.work/B030/':montana?'.work/B029/':fresh?'.work/B028/':updated?'.work/B027/':'.work/consolidated/';
   const data=JSON.parse(await fs.readFile(folder+'tables.json','utf8'));
   const book=await SpreadsheetFile.importXlsx(await FileBlob.load(folder+'layout.xlsx'));
   const cell=(tab,address)=>book.worksheets.getItem(tab).getRange(address);
@@ -342,6 +362,13 @@ async function checkViews(){
   assert.equal(read(guide,'C6'),'CM 12048');
   if(fresh){
     // Exercise the release-specific links in this disposable, reopened copy only.
+    if(families){
+      for(const [r,n] of [[64,91],[280,34],[281,9],[491,2]]){
+        assert.equal(read(proposals,'H'+r),'Approved');
+        assert.equal(read(proposals,'D'+r),n);
+      }
+      for(const r of [65,90,114,284,465,500])assert.equal(read(proposals,'H'+r),'Pending');
+    }
     if(wolves){
       assert.equal(read('Decisions','D2126'),'Approved');
       assert.equal(read(proposals,'H128'),'Approved');
@@ -373,11 +400,11 @@ async function checkViews(){
       book.recalculate();
       assert.equal(read(guide,'C6'),match);
       assert.equal(read(proposals,'H'+n),'Deferred');
-      assert.deepEqual(cell(guide,'A22:E22').values[0],wolves?[50,2017,3665-row[3],9,296-row[3]]:montana?[49,1980,3702-row[3],10,333-row[3]]:[48,1918,3765-row[3],11,396-row[3]]);
+      assert.deepEqual(cell(guide,'A22:E22').values[0],families?[54,2153,3529-row[3],5,160-row[3]]:wolves?[50,2017,3665-row[3],9,296-row[3]]:montana?[49,1980,3702-row[3],10,333-row[3]]:[48,1918,3765-row[3],11,396-row[3]]);
       control.values=[['Pending']];
     }
     book.recalculate();
-    assert.deepEqual(cell(guide,'A22:E22').values[0],wolves?[50,2017,3665,10,296]:montana?[49,1980,3702,11,333]:[48,1918,3765,12,396]);
+    assert.deepEqual(cell(guide,'A22:E22').values[0],families?[54,2153,3529,6,160]:wolves?[50,2017,3665,10,296]:montana?[49,1980,3702,11,333]:[48,1918,3765,12,396]);
   }
   const probes=['CM 12048','CM 15799','CM 34803'].map(k=>data.proposals.findIndex(r=>r[1]===k));
   const decisions=probes.map(i=>data.owners[data.proposals[i][14]]);
