@@ -31,6 +31,7 @@ function checkSources(r,targets){
     const x=data.pubs[k];
     if(x)marker(k==='CMVP-B004-R0009'&&x.url.endsWith('1337506105.pdf')?'https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/':x.url,x.doi);
  };
+ for(const ref of data.rankAudit[g.id]?.refs||[])marker(ref[2],ref[5]);
  for(const op of [g.opinion,...g.alt,...(ind.limited||[])])for(const [k] of data.opinions[op].refs)pub(k);
  for(const study of [data.separateCheck[sid]?null:data.priorityReview[g.id],data.intermediateQuestions[g.id],data.priorAssessments[g.id],data.lastQuestions[g.id],data.recentQuestions[g.id],data.recordChecks[sid],data.previousRecords[sid],data.previousQuestions[g.id]])for(const ref of study?.refs||[])marker(ref[2],ref[5]);
  for(const line of (ind.check?.locators||'').split(' | '))pub(line.split(' ')[0]);
@@ -121,7 +122,7 @@ try{
           cites:[...el.querySelectorAll('a.cite')].map(a=>text(a))
         });
         const report=exporting?{
-          badge:text(d.querySelector('summary .badges')),level:text(d.querySelector('summary .change-level')),
+          badge:text(d.querySelector('summary .badges')),level:d.querySelector('summary .change-level').dataset.ranks||'',checks:d.querySelector('summary .change-level').dataset.checks||'',
           findings:[...d.querySelectorAll('.findings>.finding')].map(section),
           history:[...d.querySelectorAll('.history>.finding')].map(section),
           related:text(d.querySelector('.see-also')),works:works.map(w=>({
@@ -199,15 +200,15 @@ try{
   console.log(JSON.stringify({pages,comparisons:n,combined,singles,markers,works,targets,unmarked,duplicateLinks,issueCount,biggest,types,records:seen.size,shared}));
   assert.deepEqual([issueCount,unmarked,duplicateLinks],[0,0,0]);
   if(exporting){
-    const work=new URL('../.work/B032/',import.meta.url);
+    const work=new URL('../.work/B033/',import.meta.url);
     if(comparing){
       const saved=JSON.parse(readFileSync(new URL('comparisons.json',work),'utf8'));
-      const release=JSON.parse(readFileSync(new URL('../validation_B032.json',import.meta.url),'utf8'));
+      const release=JSON.parse(readFileSync(new URL('../validation_B033.json',import.meta.url),'utf8'));
       assert.equal(saved.reader,release.reader_sha256);
       for(const [k,v] of Object.entries({comparisons,markers,targets,works})){
         assert.ok(JSON.stringify(v)===JSON.stringify(saved[k]),'Workbook content differs in '+k);
       }
-      console.log('All findings, group memberships and references match the saved B032 export.');
+      console.log('All findings, group memberships and references match the saved B033 export.');
     }else{
     mkdirSync(work,{recursive:true});
     writeFileSync(new URL('comparisons.json',work),JSON.stringify({

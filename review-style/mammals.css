@@ -351,3 +351,12 @@
 .share-note{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);color:white;background:#18483f;padding:10px 16px;border-radius:6px;z-index:1000;pointer-events:none}
 .share-note:empty{display:none}
 @media print{.rowfoot .copy-url,.rowfoot span,.share-note{display:none!important}}
+.change-level .level-stack{display:block;min-width:0;font-style:normal;overflow-wrap:anywhere}
+.change-level em{font-style:normal;font-size:11px;letter-spacing:.02em;font-weight:600}
+.change-level .suggest,.change-level .suggest+span{color:#205b8b}
+.change-level .check-topics{display:block;color:#784d22;font-size:12px;line-height:1.38;font-weight:500}
+.change-level .suggest+span+.check-topics,.change-level .adopted+span+.check-topics{margin-top:4px}
+.change-level em:after{content:" ·"}
+.finding .open-topics{color:#794b1b;background:#fcf6eb;padding:7px 10px;border-left:3px solid #cfa364;line-height:1.5}
+.finding .level-grid{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;font-size:13px;margin:8px 0}
+.finding .level-grid dd{margin:0;overflow-wrap:anywhere}

@@ -6,13 +6,14 @@ import { FileBlob, SpreadsheetFile } from '@oai/artifact-tool';
 
 const guide='Review guide', comparisons='Consolidated findings', proposals='Proposed changes',
       details='Finding details', refs='References', finder='Specimen finder';
-const families=process.argv.some(a=>a==='b032'||a==='--b032');
+const byRank=process.argv.some(a=>a==='b033'||a==='--b033');
+const families=byRank||process.argv.some(a=>a==='b032'||a==='--b032');
 const evidence=families||process.argv.some(a=>a==='b031'||a==='--b031');
 const wolves=evidence||process.argv.some(a=>a==='b030'||a==='--b030');
 const montana=wolves||process.argv.some(a=>a==='b029'||a==='--b029');
 const fresh=montana||process.argv.includes('b028')||process.argv.includes('--b028');
 const updated=fresh||process.argv.includes('b027')||process.argv.includes('--b027');
-const releaseTotals=families?[66463,7383,610,5682,556]:wolves?[66463,7383,610,5682,560]:montana?[66463,7381,610,5682,561]:updated?[66463,7375,610,5683,fresh?562:572]:[66463,7374,610,5683,610];
+const releaseTotals=byRank?[66463,7383,702,7684,648]:families?[66463,7383,610,5682,556]:wolves?[66463,7383,610,5682,560]:montana?[66463,7381,610,5682,561]:updated?[66463,7375,610,5683,fresh?562:572]:[66463,7374,610,5683,610];
 const tabs=[guide,comparisons,proposals,details,refs,finder];
 export function reserve(wb){
   for(const label of tabs)wb.worksheets.add(label);
@@ -148,11 +149,11 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
       }
     });
   grid(comparisons,teal,index,
-    ['Comparison · open details','Original name and qualifier','Records','Name review','Change level',updated?'Recorded → reviewed':'Recorded → proposed','Other findings','References','Main finding','Implications and next checks','Related records','Identification ID','Proposal ID','Group opinion ID'],
-    [24,32,14,22,22,42,36,18,78,66,49,32,24,25],'CMcomparisons',55,[
+    ['Comparison · open details','Original name and qualifier','Records','Name review','Change level',updated?'Recorded → reviewed':'Recorded → proposed','Other findings','References','Main finding','Implications and next checks','Related records','Identification ID','Proposal ID','Group opinion ID',...(byRank?['Check topics','Order review','Family review','Genus review','Species review','Subspecies review','Open name status']:[])],
+    [24,32,14,22,22,42,36,18,78,66,49,32,24,25,...(byRank?[38,27,30,29,29,27,22]:[])],'CMcomparisons',55,[
     [0,paper,link],[1,null,font(dark,true)],[2,paper,font(dark,true),total],[3,green,font(teal,true),focus],
     [4,null,font(blue,true),change],[5,tint,font(blue,true),change],[6,warm,null],[7,null,linkFont,focus],
-    [9,warm,null],[10,paper,null]],
+    [9,warm,null],[10,paper,null],...(byRank?[[14,warm,font(gold,true),{heading:gold}],[15,paper,null],[17,paper,null],[19,paper,null],[20,warm,font(gold,true)]]:[])],
     (row,n)=>{
       row[7]=jump(refs,'A',position(refs,'A'+n,row[0],works.length+1),row[7]);
       row[0]=jump(details,'A',position(details,q(row[0]),row[0],questions.length+1),row[0]);
@@ -192,7 +193,7 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
   };
   const nav=(tab,addr='A1',label=tab)=>hyperlink("#'"+tab+"'!"+addr,label);
   field('A1:E1','  Mammal taxonomy review',dark,font('#FFFFFF',true,19));h(1,39);
-  field('A2:E2','  Carnegie Museum  ·  Vertebrate Paleontology     /     2024 catalogue     /     Research through '+(families?'B032':evidence?'B031':wolves?'B030':montana?'B029':fresh?'B028':updated?'B027':'B026'),dark,font('#DAE9E7',false,11));h(2,24);
+  field('A2:E2','  Carnegie Museum  ·  Vertebrate Paleontology     /     2024 catalogue     /     Research through '+(byRank?'B033':families?'B032':evidence?'B031':wolves?'B030':montana?'B029':fresh?'B028':updated?'B027':'B026'),dark,font('#DAE9E7',false,11));h(2,24);
   const max=changes.length+1;
   const count=(sheet,col,n)=>'=COUNTA('+sourceRange(sheet,col,n+1)+')';
   const metrics=[
@@ -221,8 +222,8 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
   field('A7:E7','  Enter the catalogue number in the gold cell without CM. Keep any suffix. For a shared number, use the full entry from Specimen finder, such as 1159 / 1271968507.',warm);h(7,35);
   band(8,'Explore the review');
   const paths=[
-    [comparisons,'Open a comparison in column A for its evidence. A number after + counts the other records sharing that evidence. The change level opens the relevant proposal.'],
-    [proposals,wolves?'Filter H by decision. Pending means a proposal awaits the project owner’s decision. Open the decision in I. Columns P–R show priority questions, findings and next checks.':updated?'Filter H for Approved or Pending. Column I opens the decision. Columns P–R identify the eight questions, findings and next checks. The counts cover one row per proposal.':'Each decision appears once. Blue cells show the proposed values. Column H reads the decision. Select the sheet in column I to change it at its source.'],
+    [comparisons,byRank?'Open A for evidence and E for a change. Filter O for check topics, P–T for separate rank assessments and U for the open identification status. A comparison name is a lead.':'Open a comparison in column A for its evidence. A number after + counts the other records sharing that evidence. The change level opens the relevant proposal.'],
+    [proposals,byRank?'Filter C to Rank only for 92 new suggestions covering 2,002 records. Column H shows the decision. Open I to decide only the rank in E. The original assessment stays on file.':wolves?'Filter H by decision. Pending means a proposal awaits the project owner’s decision. Open the decision in I. Columns P–R show priority questions, findings and next checks.':updated?'Filter H for Approved or Pending. Column I opens the decision. Columns P–R identify the eight questions, findings and next checks. The counts cover one row per proposal.':'Each decision appears once. Blue cells show the proposed values. Column H reads the decision. Select the sheet in column I to change it at its source.'],
     [details,'Filter by comparison and stage. Current findings come first within each comparison. History retains earlier assessments. The decision link applies to that specific question.'],
     [refs,'Numbers such as [1] start over for each comparison. Match both the comparison and number. One paper can have several links to pages or figures. Some catalogue entries have no web address.'],
     [finder,'Find any catalogue number, including every member of a shared comparison. Column D identifies the exact GBIF occurrence.'],
@@ -235,7 +236,7 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
     field('B'+row+':E'+row,text,i%2?'#FFFFFF':'#F7FAF9');h(row,43);
   });
   band(16,'Scope and decisions');
-  field('A17:E17',wolves?'  Needs review calls for more research. Proposed means a decision is open. Approved records the project owner’s choice. These labels do not measure evidence strength or imply museum approval.':montana?'  Museum records are unchanged. The Montana decision covers only the 62 listed specimens. See Decisions row 5101 in the original sort. Row 184 preserves the earlier group proposal. Use the lookup for CM 51890.':'  The catalogue stays as recorded. A group decision covers its original identification. A specimen-only proposal concerns one record. Neither changes the catalogue automatically.',green);h(17,35);
+  field('A17:E17',byRank?'  A genus can change while the species remains unresolved. For CM 69, only the genus Stegodon is proposed. The family, species, locality and cast source need separate checks.':wolves?'  Needs review calls for more research. Proposed means a decision is open. Approved records the project owner’s choice. These labels do not measure evidence strength or imply museum approval.':montana?'  Museum records are unchanged. The Montana decision covers only the 62 listed specimens. See Decisions row 5101 in the original sort. Row 184 preserves the earlier group proposal. Use the lookup for CM 51890.':'  The catalogue stays as recorded. A group decision covers its original identification. A specimen-only proposal concerns one record. Neither changes the catalogue automatically.',green);h(17,35);
   field('A18:E18','  Clear filters on the destination sheet before following links. Use the comparison label to find all related rows after sorting. The original research and decision sheets follow Specimen finder, with Specimens on the first tab.',warm);h(18,35);
   ['Specimens','Taxonomy Review','Age Review','Holotype Review','Teeth and Casts'].forEach((name,j)=>field(letters(j)+'19',nav(name),paper,link,'center'));h(19,32);
   if(updated){
@@ -331,7 +332,7 @@ export async function checkBeforeExport(book){
   assert.deepEqual(sheet.getRange('A4:E4').values[0],releaseTotals);
   if(updated){
     console.log('Decision counts',sheet.getRange('A22:E22').values);
-    assert.deepEqual(sheet.getRange('A22:E22').values[0],families?[54,2153,3529,6,160]:wolves?[50,2017,3665,10,296]:montana?[49,1980,3702,11,333]:fresh?[48,1918,3765,12,396]:[38,1731,3952,22,583]);
+    assert.deepEqual(sheet.getRange('A22:E22').values[0],byRank?[54,2153,5531,6,160]:families?[54,2153,3529,6,160]:wolves?[50,2017,3665,10,296]:montana?[49,1980,3702,11,333]:fresh?[48,1918,3765,12,396]:[38,1731,3952,22,583]);
     assert.deepEqual(sheet.getRange('B25:B32').values.flat(),[140,montana?134:135,74,65,53,41,38,37]);
   }
   assert.deepEqual(sheet.getRange('C6:E6').values[0],['CM 12048','Open findings','Open sources']);
@@ -341,7 +342,7 @@ export async function checkBeforeExport(book){
 // file never receives probe values. The full specimen block is tested by the
 // office reader after the standard assembly step.
 async function checkViews(){
-  const folder=families?'.work/B032/':evidence?'.work/B031/':wolves?'.work/B030/':montana?'.work/B029/':fresh?'.work/B028/':updated?'.work/B027/':'.work/consolidated/';
+  const folder=byRank?'.work/B033/':families?'.work/B032/':evidence?'.work/B031/':wolves?'.work/B030/':montana?'.work/B029/':fresh?'.work/B028/':updated?'.work/B027/':'.work/consolidated/';
   const data=JSON.parse(await fs.readFile(folder+'tables.json','utf8'));
   const book=await SpreadsheetFile.importXlsx(await FileBlob.load(folder+'layout.xlsx'));
   const cell=(tab,address)=>book.worksheets.getItem(tab).getRange(address);
@@ -349,7 +350,7 @@ async function checkViews(){
   log('Reopened the saved layout');
   console.log((await book.inspect({kind:'sheet',include:'id,name',maxChars:450})).ndjson);
   for(const [tab,range,file] of [
-    [guide,'A1:E19','guide'],...(updated?[[guide,'A20:E33','priority'],[proposals,'F66:L69','approvals'],...(fresh?[...(wolves?[[proposals,'F127:L129','genus'],['Decisions','A2125:F2127','dire']]:[]),[proposals,'P89:R91','wolf'],[proposals,'P24:R26','tooth']]:[]),['Decisions','A2275:F2277','decisions']]:[]),[comparisons,'A1:H5','comparison'],[proposals,'A1:I5','changes'],
+    [guide,'A1:E19','guide'],...(byRank?[[comparisons,'O21:U23','ranks'],[proposals,'B613:I613','skull'],[comparisons,'O1:U4','levels']]:[]),...(updated?[[guide,'A20:E33','priority'],[proposals,'F66:L69','approvals'],...(fresh?[...(wolves?[[proposals,'F127:L129','genus'],['Decisions','A2125:F2127','dire']]:[]),[proposals,'P89:R91','wolf'],[proposals,'P24:R26','tooth']]:[]),['Decisions','A2275:F2277','decisions']]:[]),[comparisons,'A1:H5','comparison'],[proposals,'A1:I5','changes'],
     [details,'A1:H4','details'],[refs,'A1:G5','references'],[finder,'A1:D8','finder'],
     [refs,'A'+(data.refs.findIndex(r=>r[0]==='CM 12048')+2)+':G'+(data.refs.findIndex(r=>r[0]==='CM 12048')+5),'colbert']
   ]){
@@ -400,11 +401,26 @@ async function checkViews(){
       book.recalculate();
       assert.equal(read(guide,'C6'),match);
       assert.equal(read(proposals,'H'+n),'Deferred');
-      assert.deepEqual(cell(guide,'A22:E22').values[0],families?[54,2153,3529-row[3],5,160-row[3]]:wolves?[50,2017,3665-row[3],9,296-row[3]]:montana?[49,1980,3702-row[3],10,333-row[3]]:[48,1918,3765-row[3],11,396-row[3]]);
+      assert.deepEqual(cell(guide,'A22:E22').values[0],byRank?[54,2153,5531-row[3],5,160-row[3]]:families?[54,2153,3529-row[3],5,160-row[3]]:wolves?[50,2017,3665-row[3],9,296-row[3]]:montana?[49,1980,3702-row[3],10,333-row[3]]:[48,1918,3765-row[3],11,396-row[3]]);
       control.values=[['Pending']];
     }
     book.recalculate();
-    assert.deepEqual(cell(guide,'A22:E22').values[0],families?[54,2153,3529,6,160]:wolves?[50,2017,3665,10,296]:montana?[49,1980,3702,11,333]:[48,1918,3765,12,396]);
+    assert.deepEqual(cell(guide,'A22:E22').values[0],byRank?[54,2153,5531,6,160]:families?[54,2153,3529,6,160]:wolves?[50,2017,3665,10,296]:montana?[49,1980,3702,11,333]:[48,1918,3765,12,396]);
+  }
+  if(byRank){
+    assert.equal(read(comparisons,'R22'),'Propose Stegodon');
+    assert.equal(read(comparisons,'S22'),'Check');
+    assert.equal(read(comparisons,'U22'),'Unresolved');
+    assert.equal(read(proposals,'G613'),'Genus · Stegodon');
+    assert.equal(read(proposals,'H613'),'Pending');
+    const item=data.proposals[611],control=cell('Decisions','D'+data.owners[item[14]].row);
+    control.values=[['Deferred']];
+    cell(guide,'B6').values=[['69']];
+    book.recalculate();
+    assert.equal(read(guide,'C6'),'CM 69');
+    assert.equal(read(proposals,'H613'),'Deferred');
+    assert.equal(read(guide,'E4'),647);
+    control.values=[['Pending']];
   }
   const probes=['CM 12048','CM 15799','CM 34803'].map(k=>data.proposals.findIndex(r=>r[1]===k));
   const decisions=probes.map(i=>data.owners[data.proposals[i][14]]);

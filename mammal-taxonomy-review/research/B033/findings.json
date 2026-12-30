@@ -1,0 +1,4552 @@
+{
+  "CMVP-B001-O0031": {
+    "add": [
+      "Genus",
+      "Species",
+      "Locality",
+      "Geologic age",
+      "Cast source"
+    ],
+    "recorded": "Duchesneodus primitivus",
+    "group": "CMI-c737317fd9313dd48f2f"
+  },
+  "CMVP-B001-O0056": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Synaptomys borealis/cooperi",
+    "group": "CMI-7cc6140776786bcba2f0"
+  },
+  "CMVP-B001-O0061": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Synaptomys",
+    "group": "CMI-58f1f19b6f3ea11eabf5"
+  },
+  "CMVP-B001-O0067": {
+    "add": [
+      "Species",
+      "Material"
+    ],
+    "recorded": "Mictomys kansasensis/meltoni",
+    "group": "CMI-8842c28e17e3b8c4ca55"
+  },
+  "CMVP-B001-O0068": {
+    "add": [
+      "Catalogue",
+      "Identification"
+    ],
+    "recorded": "",
+    "group": "CMI-194baba4f717b73f3370"
+  },
+  "CMVP-B001-O0069": {
+    "add": [
+      "Catalogue",
+      "Identification"
+    ],
+    "recorded": "",
+    "group": "CMI-ac8c21a20b5fc9355b07"
+  },
+  "CMVP-B001-O0070": {
+    "add": [
+      "Catalogue",
+      "Identification"
+    ],
+    "recorded": "",
+    "group": "CMI-31e6d2f966423d75dd01"
+  },
+  "CMVP-B001-O0076": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "add": [
+      "Species"
+    ],
+    "recorded": "Sorex cinereus/fumeus",
+    "group": "CMI-371d2f2d157192a43e2e"
+  },
+  "CMVP-B001-O0077": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "add": [
+      "Species"
+    ],
+    "recorded": "Sorex cinereus? cf",
+    "group": "CMI-ba4063ca222c6f048f62"
+  },
+  "CMVP-B001-O0088": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Sorex",
+    "group": "CMI-dd4561799e9ac85e95cf"
+  },
+  "CMVP-B001-O0090": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "add": [
+      "Material"
+    ],
+    "recorded": "Sorex",
+    "group": "CMI-18531a18e51c44c06e5f"
+  },
+  "CMVP-B001-O0096": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "add": [
+      "Species",
+      "Spelling"
+    ],
+    "recorded": "Sorex kenwardi",
+    "group": "CMI-b0347647038684b64f71"
+  },
+  "CMVP-B001-O1003": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Geologic age"
+    ],
+    "recorded": "Canis",
+    "group": "CMI-bfa6c1cfe071063e967b"
+  },
+  "CMVP-B001-O1004": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Canis anceps",
+    "group": "CMI-9eba2fdbd94162280685"
+  },
+  "CMVP-B001-O1030": {
+    "add": [
+      "Species",
+      "Locality",
+      "Material"
+    ],
+    "recorded": "Canis rufus",
+    "group": "CMI-13cdc66af734b2047392"
+  },
+  "CMVP-B001-O1054": {
+    "add": [
+      "Genus",
+      "Family",
+      "Catalogue"
+    ],
+    "recorded": "Phlaocyon",
+    "group": "CMI-a5dad181a57960720fba"
+  },
+  "CMVP-B001-O1069": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Daphoenus sp indet",
+    "group": "CMI-9a8fd5ee7f46c169dbc7"
+  },
+  "CMVP-B001-O1071": {
+    "add": [
+      "Genus",
+      "Species",
+      "Cast source"
+    ],
+    "recorded": "Daphoenus felinus",
+    "group": "CMI-e1266cade4a5d971dcfb"
+  },
+  "CMVP-B001-O1078": {
+    "add": [
+      "Genus",
+      "Species",
+      "Type status"
+    ],
+    "recorded": "Daphoenus nebrascensis",
+    "group": "CMI-6916c0d86c3554fea4fb"
+  },
+  "CMVP-B001-O1083": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Amphicyonidae",
+    "group": "CMI-d8735699377566205ff7"
+  },
+  "CMVP-B001-O1084": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Cast source"
+    ],
+    "recorded": "Amphicyon confertus",
+    "group": "CMI-0401648b4d425192552b"
+  },
+  "CMVP-B001-O1085": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Amphicyon crucianus",
+    "group": "CMI-169f3dd643eecdc6cefc"
+  },
+  "CMVP-B001-O1089": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Amphicyon palaeolycos",
+    "group": "CMI-49fc6447e2a4654f5f45"
+  },
+  "CMVP-B001-O2023": {
+    "add": [
+      "Species",
+      "Type status"
+    ],
+    "recorded": "Brachycrus madisonius",
+    "group": "CMI-d213142b4b20f1168d52"
+  },
+  "CMVP-B001-O2025": {
+    "add": [
+      "Genus",
+      "Species",
+      "Type status"
+    ],
+    "recorded": "Merycochoerus compressidens",
+    "group": "CMI-40a7b6ead54a6e51ca1a"
+  },
+  "CMVP-B001-O2027": {
+    "add": [
+      "Genus",
+      "Species",
+      "Type status"
+    ],
+    "recorded": "Merycochoerus madisonius",
+    "group": "CMI-7e0c86a01b03d0bfbc3d"
+  },
+  "CMVP-B001-O2053": {
+    "add": [
+      "Species",
+      "Type status"
+    ],
+    "recorded": "Merycoidodon lewisi",
+    "group": "CMI-9f19b2a6d552cd2afcbc"
+  },
+  "CMVP-B001-O2071": {
+    "add": [
+      "Genus",
+      "Family",
+      "Species",
+      "Catalogue"
+    ],
+    "note": "The published insect name and the mammal filing point to different groups. Check the original Cyclopidius entry before treating this as a genus transfer.",
+    "recorded": "Mycterus",
+    "group": "CMI-7d9ca6c412f05d51937d"
+  },
+  "CMVP-B001-O2072": {
+    "add": [
+      "Genus",
+      "Family",
+      "Species",
+      "Catalogue"
+    ],
+    "recorded": "Mycterus",
+    "group": "CMI-a9ff1f4c6f6cf9964b79"
+  },
+  "CMVP-B001-O2073": {
+    "add": [
+      "Genus",
+      "Family",
+      "Species",
+      "Catalogue"
+    ],
+    "recorded": "Mycterus merychyus",
+    "group": "CMI-cab0e7d7d79f70ed5273"
+  },
+  "CMVP-B001-O2074": {
+    "add": [
+      "Genus",
+      "Family",
+      "Species",
+      "Catalogue"
+    ],
+    "recorded": "Mycterus simus",
+    "group": "CMI-e590ebac8307fc249377"
+  },
+  "CMVP-B001-O2088": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Merycochoerus medius",
+    "group": "CMI-b6ac6c3dd8872d6e0223"
+  },
+  "CMVP-B001-O2122": {
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Merychyus proprious",
+    "group": "CMI-dff0add22f93ead0f930"
+  },
+  "CMVP-B001-O2134": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Merycoidodon affinis",
+    "group": "CMI-9e4ffb1815a931a9235a"
+  },
+  "CMVP-B001-O3004": {
+    "add": [
+      "Species",
+      "Type status",
+      "Qualifier"
+    ],
+    "recorded": "Trogolemur new species",
+    "group": "CMI-44ef6bf5629b80193b38"
+  },
+  "CMVP-B001-O3030": {
+    "add": [
+      "Genus",
+      "Material",
+      "Catalogue"
+    ],
+    "recorded": "Uintanius ameghini",
+    "group": "CMI-637cfbbf30e2fe37e1ff"
+  },
+  "CMVP-B001-O3060": {
+    "add": [
+      "Genus",
+      "Species",
+      "Cast source"
+    ],
+    "recorded": "Tetonius sp nov",
+    "group": "CMI-595456529ac541b35f8f"
+  },
+  "CMVP-B001-O3062": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Anemorhysis tenuiculus",
+    "group": "CMI-7fee46104d6ecc7240af"
+  },
+  "CMVP-B001-O3077": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Geologic age",
+      "Cast source"
+    ],
+    "recorded": "Anemorhysis minutus",
+    "group": "CMI-fe568cd22b13dd778eff"
+  },
+  "CMVP-B001-O3097": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Shoshonius insignis",
+    "group": "CMI-209726937c4a6905c2f6"
+  },
+  "CMVP-B001-O3131": {
+    "add": [
+      "Genus",
+      "Family",
+      "Locality",
+      "Type status",
+      "Catalogue"
+    ],
+    "note": "The literature connects the type number to this maxilla. Family rank depends on whether the notharctines are treated as a separate family. That decision would not choose between Smilodectes and Cantius.",
+    "recorded": "Smilodectes gingerichi",
+    "group": "CMI-f0f2983e518e1c1dbf4e"
+  },
+  "CMVP-B002-O0034": {
+    "add": [
+      "Genus",
+      "Material"
+    ],
+    "recorded": "Acritoparamys atavus",
+    "group": "CMI-7330974892f75ffaed02"
+  },
+  "CMVP-B002-O0037": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Paramys atavus",
+    "group": "CMI-f82e4a9ddbfd0629401b"
+  },
+  "CMVP-B002-O0076": {
+    "add": [
+      "Spelling",
+      "Cast source"
+    ],
+    "recorded": "Leptotomus bridgeri",
+    "group": "CMI-d4eccab70f2c7fde8627"
+  },
+  "CMVP-B002-O0105": {
+    "add": [
+      "Species",
+      "Cast source",
+      "Qualifier"
+    ],
+    "recorded": "Microparamys sp a",
+    "group": "CMI-ad62f3305fbc50288d06"
+  },
+  "CMVP-B002-O0106": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Microparamys sp d",
+    "group": "CMI-aeba7730de9f3d8951d0"
+  },
+  "CMVP-B002-O0121": {
+    "add": [
+      "Genus",
+      "Material"
+    ],
+    "recorded": "Pseudotomus",
+    "group": "CMI-9df513695f347f71e9e3"
+  },
+  "CMVP-B002-O0122": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Pseudotomus",
+    "group": "CMI-9ffce54ad03c0237b609"
+  },
+  "CMVP-B002-O0123": {
+    "add": [
+      "Genus",
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Pseudotomus sp nov",
+    "group": "CMI-561386865a1e7210b975"
+  },
+  "CMVP-B002-O0125": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Pseudotomus",
+    "group": "CMI-9bcd9e380135cef18f96"
+  },
+  "CMVP-B002-O0152": {
+    "add": [
+      "Species"
+    ],
+    "recorded": "Ischyromyidae",
+    "group": "CMI-6669a3583724722f130d"
+  },
+  "CMVP-B002-O0157": {
+    "add": [
+      "Genus",
+      "Material",
+      "Catalogue"
+    ],
+    "recorded": "Ischyromyidae",
+    "group": "CMI-a230d87738c22c2363e8"
+  },
+  "CMVP-B002-O0158": {
+    "add": [
+      "Genus",
+      "Material",
+      "Catalogue"
+    ],
+    "recorded": "Ischyromyidae",
+    "group": "CMI-46483e9fa56ffaad3864"
+  },
+  "CMVP-B002-O0159": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Ischyromyidae",
+    "group": "CMI-1104180e28d0d85dcd12"
+  },
+  "CMVP-B002-O1021": {
+    "add": [
+      "Genus",
+      "Family",
+      "Species"
+    ],
+    "recorded": "Miacis",
+    "group": "CMI-d60e1d4673cd5c678ff7"
+  },
+  "CMVP-B002-O1023": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Miacis",
+    "group": "CMI-f6a810fd7751aa7c862d"
+  },
+  "CMVP-B002-O1032": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Simidectes",
+    "group": "CMI-725baee69281fa4de731"
+  },
+  "CMVP-B002-O1036": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Tapocyon",
+    "group": "CMI-522a0d2641b4fca2fcd9"
+  },
+  "CMVP-B002-O1042": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Miacidae",
+    "group": "CMI-6212ebc29c69c5a665c5"
+  },
+  "CMVP-B002-O1050": {
+    "add": [
+      "Genus",
+      "Family",
+      "Material"
+    ],
+    "recorded": "Uintacyon",
+    "group": "CMI-0d62093d783cec887d11"
+  },
+  "CMVP-B002-O1055": {
+    "add": [
+      "Family",
+      "Material"
+    ],
+    "recorded": "Vulpavus",
+    "group": "CMI-2ebef02d83eed12f7429"
+  },
+  "CMVP-B002-O1072": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Didymictis",
+    "group": "CMI-66aed2023f9dc5181bfb"
+  },
+  "CMVP-B002-O1083": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Viverravus",
+    "group": "CMI-37cfbe283fc501d787a4"
+  },
+  "CMVP-B002-O1097": {
+    "add": [
+      "Family",
+      "Material"
+    ],
+    "recorded": "Viverravus minutus",
+    "group": "CMI-c3bcfeda44ad7d02ce87"
+  },
+  "CMVP-B002-O1107": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Parictis",
+    "group": "CMI-1004adbab463fd53fc8d"
+  },
+  "CMVP-B002-O2039": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Protoreodon",
+    "group": "CMI-9d4c820ef1c9094c80b1"
+  },
+  "CMVP-B002-O2057": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Agriochoerus latifrons",
+    "group": "CMI-3277cd0083b3fb671f52"
+  },
+  "CMVP-B002-O2064": {
+    "add": [
+      "Genus",
+      "Type status"
+    ],
+    "recorded": "Protomeryx serus",
+    "group": "CMI-9aef556e680aad9e73e3"
+  },
+  "CMVP-B002-O2075": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Oxydactylus",
+    "group": "CMI-194568cd467a36cd4126"
+  },
+  "CMVP-B002-O2083": {
+    "add": [
+      "Locality"
+    ],
+    "recorded": "Stenomylus tyleri",
+    "group": "CMI-0fa7261b3c2e1d60e0c7"
+  },
+  "CMVP-B002-O2097": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Hemiauchenia sulcatus",
+    "group": "CMI-edee48469aa07a506fbc"
+  },
+  "CMVP-B002-O2101": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Pliauchenia",
+    "group": "CMI-20f42336ac7c43aa2216"
+  },
+  "CMVP-B002-O2102": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Pliauchenia",
+    "group": "CMI-15d0d42d35293fe5174d"
+  },
+  "CMVP-B002-O2108": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Camelidae",
+    "group": "CMI-c92ba6c34c06e51bf059"
+  },
+  "CMVP-B002-O3007": {
+    "add": [
+      "Species",
+      "Material",
+      "Qualifier"
+    ],
+    "recorded": "Picrodus sp nov",
+    "group": "CMI-2f41f9fa04c3a8ca59df"
+  },
+  "CMVP-B002-O3024": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Tinimomys sp nov",
+    "group": "CMI-8bb17cc172149c88e6e8"
+  },
+  "CMVP-B002-O3042": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Arctodontomys sp nov",
+    "group": "CMI-1a33d04dc87621e27a9b"
+  },
+  "CMVP-B002-O3050": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Microsyops lanqustidens",
+    "group": "CMI-01ed7fc4dc1ea95e5131"
+  },
+  "CMVP-B002-O3065": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Microsyopidae",
+    "group": "CMI-e5ebcbf64dcbec8b15a7"
+  },
+  "CMVP-B002-O3094": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Plesiadapidae",
+    "group": "CMI-fcfba65113d4e5125427"
+  },
+  "CMVP-B002-O3102": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Ignacius sp nov",
+    "group": "CMI-1f02d128f9016d6671a0"
+  },
+  "CMVP-B002-O3125": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Phenacolemur sp nov",
+    "group": "CMI-5329aa4148f3e217d6ea"
+  },
+  "CMVP-B003-O0024": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Cotimus medius",
+    "group": "CMI-0adf01336a0562730cc9"
+  },
+  "CMVP-B003-O0063": {
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Copemys risinnus",
+    "group": "CMI-e759aee1c2ea511f70d0"
+  },
+  "CMVP-B003-O0090": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Cast source"
+    ],
+    "note": "Leidymys nematodon is a John Day comparison. Confirm that this name and the historical Peromyscus entry refer to the same material before moving the cast.",
+    "recorded": "Peromyscus nematodon",
+    "group": "CMI-5b5ed3586fdda7551ee8"
+  },
+  "CMVP-B003-O0095": {
+    "add": [
+      "Genus",
+      "Species",
+      "Catalogue",
+      "Qualifier"
+    ],
+    "recorded": "Microtus 'arvaloid'",
+    "group": "CMI-33dd5c08d0ab085f0ca0"
+  },
+  "CMVP-B003-O0099": {
+    "add": [
+      "Species"
+    ],
+    "recorded": "Microtus arvalis/agrestis",
+    "group": "CMI-ad6a9f3c298d139868c0"
+  },
+  "CMVP-B003-O0102": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Microtus brandtioides",
+    "group": "CMI-f208e8ba05f8282d014f"
+  },
+  "CMVP-B003-O0134": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Microtus ungava",
+    "group": "CMI-6038d3f7049b39a7ed53"
+  },
+  "CMVP-B003-O0194": {
+    "add": [
+      "Species"
+    ],
+    "recorded": "Neotoma stephensi/floridana",
+    "group": "CMI-e22b0604910cd1dfdded"
+  },
+  "CMVP-B003-O0199": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Peromyscus leucopus",
+    "group": "CMI-6cfb5eccc2a7ff52347d"
+  },
+  "CMVP-B003-O0202": {
+    "add": [
+      "Species"
+    ],
+    "recorded": "Peromyscus leucopus/maniculatus",
+    "group": "CMI-4903f7762705334238ae"
+  },
+  "CMVP-B003-O0206": {
+    "add": [
+      "Species"
+    ],
+    "recorded": "Peromyscus maniculatus/leucopus",
+    "group": "CMI-cc3f9c25770ea5a11998"
+  },
+  "CMVP-B003-O1054": {
+    "add": [
+      "Genus",
+      "Material"
+    ],
+    "recorded": "Sciuravus",
+    "group": "CMI-4abc44ce789f7cb4ef34"
+  },
+  "CMVP-B003-O1076": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Sciuravus nitens",
+    "group": "CMI-bd1599390b5f41221e37"
+  },
+  "CMVP-B003-O1079": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Sciuravus parvus",
+    "group": "CMI-fce4820d01757132a94e"
+  },
+  "CMVP-B003-O1098": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Paramyidae",
+    "group": "CMI-79e02f38ff66b6037899"
+  },
+  "CMVP-B003-O2045": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Paradjidaumo sp nov",
+    "group": "CMI-3c315f98333e1c9e6172"
+  },
+  "CMVP-B003-O2054": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Adjidaumo sp nov",
+    "group": "CMI-a57396c83345ab928a43"
+  },
+  "CMVP-B003-O2073": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Metadjidaumo n sp",
+    "group": "CMI-c0e56a37a2010ec7f47d"
+  },
+  "CMVP-B003-O3066": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Prosciurus mengi",
+    "group": "CMI-2e90237366314a5ac1cd"
+  },
+  "CMVP-B003-O3072": {
+    "add": [
+      "Type status"
+    ],
+    "recorded": "Mylagaulus proximus",
+    "group": "CMI-97bb75e11603b86b396a"
+  },
+  "CMVP-B003-O3085": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Mesogaulus praecursor",
+    "group": "CMI-e13c633042898bc3fd8c"
+  },
+  "CMVP-B003-O3095": {
+    "add": [
+      "Type status"
+    ],
+    "recorded": "Euhapsis platyceps",
+    "group": "CMI-1220ddbe645425d0c89d"
+  },
+  "CMVP-B003-O3118": {
+    "add": [
+      "Genus",
+      "Spelling",
+      "Material"
+    ],
+    "recorded": "Eucastoroides lanei",
+    "group": "CMI-bccfb336e5cad6fac11c"
+  },
+  "CMVP-B004-O0001": {
+    "add": [
+      "Genus",
+      "Type status"
+    ],
+    "recorded": "Hyracodon medius",
+    "group": "CMI-15e0915fb88a0c6fa3b9"
+  },
+  "CMVP-B004-O0029": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Caenolophus pretiosa",
+    "group": "CMI-b201199b3eed4ac54ce4"
+  },
+  "CMVP-B004-O0054": {
+    "add": [
+      "Type status",
+      "Catalogue"
+    ],
+    "recorded": "Colodon cingulatus",
+    "group": "CMI-ed1987c752efa4f7a559"
+  },
+  "CMVP-B004-O0055": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Type status"
+    ],
+    "recorded": "Forstercooperia grandis",
+    "group": "CMI-b5f6adb62902c0c86840"
+  },
+  "CMVP-B004-O0067": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Colodon cingulatus",
+    "group": "CMI-da034f24be0dac9336d0"
+  },
+  "CMVP-B004-O0081": {
+    "add": [
+      "Genus",
+      "Locality"
+    ],
+    "recorded": "Forstercooperia jigniensis",
+    "group": "CMI-e6eadad23f6122d3ad9d"
+  },
+  "CMVP-B004-O0099": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Heptodon tianshanensis",
+    "group": "CMI-1bcd26faecf7024f13b8"
+  },
+  "CMVP-B004-O0102": {
+    "add": [
+      "Family",
+      "Cast source"
+    ],
+    "recorded": "Hyrachyus crassidens",
+    "group": "CMI-d5b233ab907504413673"
+  },
+  "CMVP-B004-O0120": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Homogalax calciculus",
+    "group": "CMI-df2839b7b85061ef05bd"
+  },
+  "CMVP-B004-O0132": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Systemodon singularis cf",
+    "group": "CMI-6c4ef568e857e2b7c762"
+  },
+  "CMVP-B004-O0138": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Cast source"
+    ],
+    "recorded": "Hyrachyus mackennai",
+    "group": "CMI-d53bac22717961c0c3d3"
+  },
+  "CMVP-B004-O0139": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Hyrachyus stehlini",
+    "group": "CMI-a6f1cd21e5d71fa054b0"
+  },
+  "CMVP-B004-O0158": {
+    "add": [
+      "Genus",
+      "Locality"
+    ],
+    "recorded": "Aceratherium habereri",
+    "group": "CMI-5bda4c4ca42622a60328"
+  },
+  "CMVP-B004-O0164": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Diceratherium croijeti",
+    "group": "CMI-62c473e59c390f3ef973"
+  },
+  "CMVP-B004-O0165": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Diceratherium gregorii",
+    "group": "CMI-fc43854a0f16d52cfed5"
+  },
+  "CMVP-B004-O0166": {
+    "add": [
+      "Genus",
+      "Spelling",
+      "Cast source"
+    ],
+    "recorded": "Diceratherium trugnianum",
+    "group": "CMI-aa7326b0da8af4f5ec77"
+  },
+  "CMVP-B004-O0180": {
+    "add": [
+      "Genus",
+      "Spelling",
+      "Cast source"
+    ],
+    "recorded": "Indricotherium asuatucyn",
+    "group": "CMI-adb3f6bb41b77eb08143"
+  },
+  "CMVP-B004-O0193": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Subhyracodon tridactylus",
+    "group": "CMI-6007ac4d8ad9aafbc5b1"
+  },
+  "CMVP-B004-O0201": {
+    "add": [
+      "Genus",
+      "Family",
+      "Catalogue"
+    ],
+    "note": "Menodus and the Titanotherium filing both suggest Brontotheriidae. The recorded family is Tapiridae. Check whether the name or the family was copied onto the wrong record.",
+    "recorded": "Menodus occidentalis",
+    "group": "CMI-793c1b0791c677c5e214"
+  },
+  "CMVP-B004-O0208": {
+    "add": [
+      "Genus",
+      "Material",
+      "Cast source"
+    ],
+    "recorded": "Tapiravus rarus",
+    "group": "CMI-3ef8b4824405ef8a917f"
+  },
+  "CMVP-B004-O1029": {
+    "add": [
+      "Genus",
+      "Type status"
+    ],
+    "recorded": "Spermophilus primitivus",
+    "group": "CMI-0790d8100c3970b7af6e"
+  },
+  "CMVP-B004-O1148": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Pteromys xanthipus cf",
+    "group": "CMI-2c6d4f4867daabc2b543"
+  },
+  "CMVP-B004-O2030": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Cupidinimus continentalis",
+    "group": "CMI-d36e15b1e2fc2f2ca2e9"
+  },
+  "CMVP-B004-O2058": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Griphomys",
+    "group": "CMI-8b69021b927dfef2207c"
+  },
+  "CMVP-B004-O2092": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Proheteromys magnus",
+    "group": "CMI-544036bcc3a653f330c4"
+  },
+  "CMVP-B004-O2096": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Proheteromys sulculus",
+    "group": "CMI-86d82754b88f11b9d832"
+  },
+  "CMVP-B004-O3014": {
+    "add": [
+      "Genus",
+      "Type status"
+    ],
+    "recorded": "Desmatolagus dicei",
+    "group": "CMI-0c3d69f3d10f76e27918"
+  },
+  "CMVP-B004-O3017": {
+    "add": [
+      "Genus",
+      "Type status"
+    ],
+    "recorded": "Desmatolagus gazini",
+    "group": "CMI-bcac0fd6edcd441f2d6c"
+  },
+  "CMVP-B004-O3021": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Desmatolagus dicei",
+    "group": "CMI-06440fa51dc865b0e0aa"
+  },
+  "CMVP-B004-O3063": {
+    "add": [
+      "Genus",
+      "Species"
+    ],
+    "recorded": "Lepus sylvaticus",
+    "group": "CMI-84695aecee143c62b234"
+  },
+  "CMVP-B004-O3064": {
+    "add": [
+      "Locality",
+      "Material",
+      "Catalogue"
+    ],
+    "recorded": "Lepus wongi",
+    "group": "CMI-639d3c9ba82798e0db2f"
+  },
+  "CMVP-B004-O3094": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Sinolagomys minor",
+    "group": "CMI-b26424c3f2e807b8bbdb"
+  },
+  "CMVP-B004-O3101": {
+    "add": [
+      "Spelling",
+      "Cast source"
+    ],
+    "recorded": "Ochotona gyilongensis",
+    "group": "CMI-c5e4a6dba92682f6a945"
+  },
+  "CMVP-B005-O0029": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Lutra libyca",
+    "group": "CMI-bf73a87a021bc96160f9"
+  },
+  "CMVP-B005-O0058": {
+    "add": [
+      "Genus",
+      "Species"
+    ],
+    "recorded": "Mustela erminea/frenata",
+    "group": "CMI-459aa0a9504d4bce6e51"
+  },
+  "CMVP-B005-O0079": {
+    "rank": "Family",
+    "before": "Mustelidae",
+    "target": "Mephitidae",
+    "reason": "The spotted skunk comparison belongs in Mephitidae. Updating its family leaves the original comparison and any alternatives intact.",
+    "refs": [
+      "sk",
+      "sk2"
+    ],
+    "confidence": "High",
+    "add": [
+      "Genus",
+      "Catalogue",
+      "Qualifier"
+    ],
+    "note": "The word OR may separate Spilogale from Brachyprotoma. Both are skunk comparisons. Check the original card before reading the second word as a species.",
+    "recorded": "Spilogale brachyprotoma",
+    "group": "CMI-525dee16fc0d02be50ea"
+  },
+  "CMVP-B005-O0081": {
+    "rank": "Family",
+    "before": "Mustelidae",
+    "target": "Mephitidae",
+    "reason": "The spotted skunk comparison belongs in Mephitidae. Updating its family leaves the original comparison and any alternatives intact.",
+    "refs": [
+      "sk",
+      "sk2"
+    ],
+    "confidence": "High",
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "note": "The label may combine two species. The family can be assessed without turning putorius into a subspecies.",
+    "recorded": "Spilogale gracilis putorius",
+    "group": "CMI-af41041a02a74bc0a33d"
+  },
+  "CMVP-B005-O0098": {
+    "add": [
+      "Genus",
+      "Family",
+      "Spelling"
+    ],
+    "recorded": "Aelurictis intermedius",
+    "group": "CMI-43dd55db35cb630df004"
+  },
+  "CMVP-B005-O0118": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Machairodus neogaeus",
+    "group": "CMI-9c3ed43f28b512e9b146"
+  },
+  "CMVP-B005-O0130": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Proailurus robusta",
+    "group": "CMI-505b5ff5cd29d7fcc143"
+  },
+  "CMVP-B005-O0132": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Cast source"
+    ],
+    "recorded": "Pseudaelurus edwardsi",
+    "group": "CMI-943568175f0471c1f2b2"
+  },
+  "CMVP-B005-O0133": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Pseudaelurus martini",
+    "group": "CMI-3ebfaed6b5a6b93e7ebf"
+  },
+  "CMVP-B005-O0143": {
+    "add": [
+      "Genus",
+      "Family",
+      "Type status"
+    ],
+    "recorded": "Eosictis avinoffi",
+    "group": "CMI-1101a06633d67f0029e1"
+  },
+  "CMVP-B005-O0155": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Borophagus dubius",
+    "group": "CMI-d4af755e772ffe87f06c"
+  },
+  "CMVP-B005-O0157": {
+    "add": [
+      "Spelling",
+      "Locality",
+      "Cast source"
+    ],
+    "recorded": "Borophagus mathewi",
+    "group": "CMI-2c4b4cf529b0da2df758"
+  },
+  "CMVP-B005-O0165": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Cynodictis compressidens",
+    "group": "CMI-5925ede07ed1a3668358"
+  },
+  "CMVP-B005-O0177": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hesperocyon paterculus",
+    "group": "CMI-b23658344038a95205c6"
+  },
+  "CMVP-B005-O0185": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Nothocyon gregorii",
+    "group": "CMI-167ebdc6d1294cd2ce40"
+  },
+  "CMVP-B005-O0192": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tomarctus contortus",
+    "group": "CMI-90ead77248b1ade2b66f"
+  },
+  "CMVP-B005-O0215": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Cephalogale brevirostris",
+    "group": "CMI-02d25f2da0166bef19da"
+  },
+  "CMVP-B005-O0231": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Herpestes lemanensis",
+    "group": "CMI-6c38d6d8dba55f218317"
+  },
+  "CMVP-B005-O0234": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Viverra ambigua",
+    "group": "CMI-9450163338ddc923f58f"
+  },
+  "CMVP-B005-O1001": {
+    "add": [
+      "Genus",
+      "Type status"
+    ],
+    "recorded": "Anchitherium minimus",
+    "group": "CMI-faf414aae87d61d118de"
+  },
+  "CMVP-B005-O1024": {
+    "add": [
+      "Species",
+      "Material",
+      "Catalogue",
+      "Qualifier"
+    ],
+    "note": "This number points to two other entries. Establish which parts the label covers before interpreting the name.",
+    "recorded": "Epihippus merychyus",
+    "group": "CMI-ff4227e126e5708c12bc"
+  },
+  "CMVP-B005-O1045": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Mesohippus longipes",
+    "group": "CMI-ee5a5352c3b4ddf06ac0"
+  },
+  "CMVP-B005-O1090": {
+    "add": [
+      "Genus",
+      "Species",
+      "Spelling"
+    ],
+    "recorded": "Hyracotherium 'cuniculum'",
+    "group": "CMI-17180733ce33c5da8bbd"
+  },
+  "CMVP-B005-O1091": {
+    "add": [
+      "Genus",
+      "Species",
+      "Locality",
+      "Geologic age",
+      "Cast source"
+    ],
+    "recorded": "Hyracotherium 'leporinum'",
+    "group": "CMI-9563cb9f22c4c5fb77da"
+  },
+  "CMVP-B005-O1092": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hyracotherium annectens",
+    "group": "CMI-31a9ce0eeb0459d21b0b"
+  },
+  "CMVP-B005-O1095": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hyracotherium borealis",
+    "group": "CMI-adcc6a1b273f716613fc"
+  },
+  "CMVP-B005-O1097": {
+    "add": [
+      "Genus",
+      "Material",
+      "Qualifier"
+    ],
+    "recorded": "Hyracotherium craspedotum+",
+    "group": "CMI-5e82afa97168d99dbe3f"
+  },
+  "CMVP-B005-O1098": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hyracotherium medius",
+    "group": "CMI-65f233ec9f9fe775de6c"
+  },
+  "CMVP-B005-O1124": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Propachynolophus hengyangensis",
+    "group": "CMI-16175da4f3d2bcabca37"
+  },
+  "CMVP-B005-O1137": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Palaeotherium annectens",
+    "group": "CMI-ac9d42dcfe5b14af1e9f"
+  },
+  "CMVP-B005-O1148": {
+    "add": [
+      "Genus",
+      "Material"
+    ],
+    "recorded": "Protohippus",
+    "group": "CMI-edb7140b9499c3835953"
+  },
+  "CMVP-B005-O1161": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Geologic age",
+      "Cast source"
+    ],
+    "recorded": "Hipparion elegans",
+    "group": "CMI-6f0176a91e1a51cf2530"
+  },
+  "CMVP-B005-O1162": {
+    "add": [
+      "Genus",
+      "Locality"
+    ],
+    "recorded": "Hipparion gracile",
+    "group": "CMI-f11984ee7e48b0ef91c5"
+  },
+  "CMVP-B005-O1163": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hipparion minus",
+    "group": "CMI-f65ac1ff946768ab4abf"
+  },
+  "CMVP-B005-O1164": {
+    "add": [
+      "Genus",
+      "Locality"
+    ],
+    "recorded": "Hipparion richthofeni",
+    "group": "CMI-c5678a671ea46d92082c"
+  },
+  "CMVP-B005-O2007": {
+    "add": [
+      "Genus",
+      "Order",
+      "Type status"
+    ],
+    "recorded": "Ictops tenuis",
+    "group": "CMI-191a4733b16b40059215"
+  },
+  "CMVP-B005-O2091": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Proteutheria",
+    "group": "CMI-47875b986d46f6bd857c"
+  },
+  "CMVP-B005-O2093": {
+    "add": [
+      "Genus",
+      "Family",
+      "Catalogue"
+    ],
+    "recorded": "Asioryctes gobiensis",
+    "group": "CMI-22498ce9dd33e7237921"
+  },
+  "CMVP-B005-O3037": {
+    "rank": "Order",
+    "before": "Creodonta",
+    "target": "Hyaenodonta",
+    "reason": "Use Hyaenodonta for the Hyaenodon comparison. The older Creodonta also included other lineages. Keep tentative identifications and evaluate the species separately.",
+    "refs": [
+      "hya"
+    ],
+    "confidence": "High",
+    "add": [
+      "Material"
+    ],
+    "recorded": "Hyaenodon vulpinus",
+    "group": "CMI-7c9c67edf2d9eecc52f5"
+  },
+  "CMVP-B005-O3057": {
+    "add": [
+      "Genus",
+      "Family",
+      "Order"
+    ],
+    "recorded": "Proviverroides robustus",
+    "group": "CMI-9305f4be58a8964ed581"
+  },
+  "CMVP-B005-O3072": {
+    "add": [
+      "Genus",
+      "Family",
+      "Order"
+    ],
+    "recorded": "Proviverra cayluxi",
+    "group": "CMI-5df3940572b2d2db080e"
+  },
+  "CMVP-B005-O3099": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Creodonta",
+    "group": "CMI-710134bbeb35cd881453"
+  },
+  "CMVP-B005-O3100": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Creodonta",
+    "group": "CMI-9149198180940dded086"
+  },
+  "CMVP-B005-O3101": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Creodonta",
+    "group": "CMI-dc961065f23cd8388204"
+  },
+  "CMVP-B005-O3102": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Creodonta",
+    "group": "CMI-ef7b437c2ecac988ef01"
+  },
+  "CMVP-B005-O3125": {
+    "add": [
+      "Genus",
+      "Family",
+      "Order",
+      "Spelling",
+      "Locality",
+      "Cast source"
+    ],
+    "recorded": "Puercolestes paercensis",
+    "group": "CMI-40d208d9f38ca5e119af"
+  },
+  "CMVP-B006-O0124": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Palaeomeryx",
+    "group": "CMI-0d65865cc718c5098111"
+  },
+  "CMVP-B006-O0131": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Amphitragulus gracilis",
+    "group": "CMI-4c795baa54f9c8db96b1"
+  },
+  "CMVP-B006-O0132": {
+    "add": [
+      "Spelling",
+      "Material"
+    ],
+    "recorded": "Amphitragulus lemarunsis",
+    "group": "CMI-1877ee54715ad0919a00"
+  },
+  "CMVP-B006-O0142": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Palaeomeryx curineas",
+    "group": "CMI-aa8089ab84de88f05528"
+  },
+  "CMVP-B006-O0143": {
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Palaeomeryx enimeus",
+    "group": "CMI-bd7bb3df21c6ce604157"
+  },
+  "CMVP-B006-O0174": {
+    "add": [
+      "Genus",
+      "Family",
+      "Order"
+    ],
+    "recorded": "Cervavus",
+    "group": "CMI-548373cb6bc8ae953c57"
+  },
+  "CMVP-B006-O0175": {
+    "add": [
+      "Genus",
+      "Family",
+      "Order",
+      "Locality"
+    ],
+    "recorded": "Cervavus oweni",
+    "group": "CMI-daabceb9db2e1c967297"
+  },
+  "CMVP-B006-O0186": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Sangamona furtiva",
+    "group": "CMI-e7ef7354f2fab2b4743a"
+  },
+  "CMVP-B006-O0187": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Sangamona whitneyi",
+    "group": "CMI-af0d14a08ade6f2676bb"
+  },
+  "CMVP-B006-O0229": {
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Gazella qandryi",
+    "group": "CMI-85549341dac676ce3952"
+  },
+  "CMVP-B006-O0231": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Prodamaliscus gracilidens",
+    "group": "CMI-ac3cbe3a0cd1cc22e02c"
+  },
+  "CMVP-B006-O0233": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Protoryx hentscheli",
+    "group": "CMI-d3a1f99ad8ea50e3e846"
+  },
+  "CMVP-B006-O0246": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Gazella donadoides",
+    "group": "CMI-f4c87fa704a4c65c8626"
+  },
+  "CMVP-B006-O0247": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Gazella palaeosinensis",
+    "group": "CMI-55d93a0327ff3b2bbcd6"
+  },
+  "CMVP-B006-O0253": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tragelaphus annectens",
+    "group": "CMI-aacca260840bc1173705"
+  },
+  "CMVP-B006-O0254": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tragelaphus procursor",
+    "group": "CMI-cc563d1abbc1e54b949d"
+  },
+  "CMVP-B006-O0256": {
+    "add": [
+      "Genus",
+      "Locality"
+    ],
+    "recorded": "Giraffa parva",
+    "group": "CMI-3790354b421f6a2bc20a"
+  },
+  "CMVP-B006-O1014": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Didelphidae",
+    "group": "CMI-0f8fc50b0b311ac16249"
+  },
+  "CMVP-B006-O1016": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Didelphidae",
+    "group": "CMI-5aabeee3593be03cf977"
+  },
+  "CMVP-B006-O1041": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Peratherium",
+    "group": "CMI-12c68e8f8d65b1641ffd"
+  },
+  "CMVP-B006-O1043": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Peratherium",
+    "group": "CMI-f0ab9f5bd00604cef73d"
+  },
+  "CMVP-B006-O1044": {
+    "add": [
+      "Genus",
+      "Family",
+      "Species",
+      "Cast source",
+      "Qualifier"
+    ],
+    "recorded": "Peratherium sp nov",
+    "group": "CMI-b0126b83eea56f818161"
+  },
+  "CMVP-B006-O1051": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Peratherium huntii",
+    "group": "CMI-cbbd8cc8a7a4862e0cbf"
+  },
+  "CMVP-B006-O1063": {
+    "rank": "Family",
+    "before": "Didelphidae",
+    "target": "Herpetotheriidae",
+    "reason": "The competing North American referrals to Copedelphys and Herpetotherium share Herpetotheriidae. This family proposal leaves the generic combinations and species boundaries open.",
+    "refs": [
+      "mars"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Genus",
+      "Material"
+    ],
+    "note": "The two candidate genera share a family. The Badwater teeth still need to be matched to their respective published series.",
+    "recorded": "Peratherium knighti cf",
+    "group": "CMI-a79f6cd3bb29e086f78b"
+  },
+  "CMVP-B006-O1089": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Delphodon",
+    "group": "CMI-92120e701e0457f8a544"
+  },
+  "CMVP-B006-O1096": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Marsupialia",
+    "group": "CMI-3ef9f4af1ef5d28f6b60"
+  },
+  "CMVP-B006-O1099": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Marsupialia",
+    "group": "CMI-f539079af309661bcbf4"
+  },
+  "CMVP-B006-O1101": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Pediomys",
+    "group": "CMI-5aedb0a818cfa141ed03"
+  },
+  "CMVP-B006-O1102": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Pediomys",
+    "group": "CMI-5d4a7def1e5e02347779"
+  },
+  "CMVP-B006-O1155": {
+    "add": [
+      "Genus",
+      "Material"
+    ],
+    "recorded": "Mesodma",
+    "group": "CMI-7ec05a58c6c44f27a0ba"
+  },
+  "CMVP-B006-O1193": {
+    "add": [
+      "Genus",
+      "Order",
+      "Spelling",
+      "Catalogue"
+    ],
+    "recorded": "Morganucodon heikuopengensis",
+    "group": "CMI-39c509bbd3924d7b41e9"
+  },
+  "CMVP-B006-O2052": {
+    "add": [
+      "Family",
+      "Species"
+    ],
+    "recorded": "Adapisoricidae",
+    "group": "CMI-a5df87a0cefe842d96c9"
+  },
+  "CMVP-B006-O2054": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Adapisoricidae",
+    "group": "CMI-5862f04147ae46bd54d9"
+  },
+  "CMVP-B006-O2153": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Apternodontidae",
+    "group": "CMI-e6425de81d159c700c81"
+  },
+  "CMVP-B006-O2154": {
+    "add": [
+      "Genus",
+      "Family",
+      "Material"
+    ],
+    "recorded": "Eoryctes",
+    "group": "CMI-0dc974dce9348d2a533b"
+  },
+  "CMVP-B006-O2155": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Eoryctes",
+    "group": "CMI-580f4ff09f24dee75144"
+  },
+  "CMVP-B006-O2180": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Oligoryctes occisolus",
+    "group": "CMI-413530f1cbaf306f9445"
+  },
+  "CMVP-B006-O2209": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Cryptoryctes kayi cf",
+    "group": "CMI-e649f623547ec6ad2828"
+  },
+  "CMVP-B006-O3026": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hylomeryx simplicidens",
+    "group": "CMI-e8c95695dd1f325b37b1"
+  },
+  "CMVP-B006-O3039": {
+    "add": [
+      "Spelling",
+      "Cast source"
+    ],
+    "recorded": "Parahyus abberans",
+    "group": "CMI-82d96de9d462ea036313"
+  },
+  "CMVP-B006-O3077": {
+    "add": [
+      "Genus",
+      "Family",
+      "Cast source",
+      "Catalogue"
+    ],
+    "recorded": "Bunophorus simpsonodus",
+    "group": "CMI-54cb69fc431df1648182"
+  },
+  "CMVP-B006-O3103": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Ancodus bovinus",
+    "group": "CMI-9d5c0a2045feda277766"
+  },
+  "CMVP-B006-O3106": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Bothriodon",
+    "group": "CMI-d76c22cd6a67d1ed66af"
+  },
+  "CMVP-B006-O3108": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Bothriodon priscidens",
+    "group": "CMI-9bbd3eba5e44ef6565e4"
+  },
+  "CMVP-B006-O3110": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Bothriodon waterhousi",
+    "group": "CMI-6d6b6b0ddc1557ceef69"
+  },
+  "CMVP-B006-O3124": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Merycopotamus petrocchi",
+    "group": "CMI-dde6da7748c720b348c8"
+  },
+  "CMVP-B006-O3129": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Pilgrimella pilgrimi",
+    "group": "CMI-2430f7256332d93460be"
+  },
+  "CMVP-B006-O3145": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Cebochoerus lautricense",
+    "group": "CMI-78c8f83bba9659fe513f"
+  },
+  "CMVP-B006-O3176": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Mylohyus temerarius",
+    "group": "CMI-2c179425ba6ce7cecb01"
+  },
+  "CMVP-B006-O3196": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tayassu",
+    "group": "CMI-75ccea5281544d48d30a"
+  },
+  "CMVP-B006-O3197": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tayassu pennsylvanicus",
+    "group": "CMI-c8d43dca34beb5513664"
+  },
+  "CMVP-B007-O0019": {
+    "add": [
+      "Genus",
+      "Spelling",
+      "Cast source"
+    ],
+    "recorded": "Notharctus limnosus",
+    "group": "CMI-16c332590b6e61802eec"
+  },
+  "CMVP-B007-O0074": {
+    "add": [
+      "Genus",
+      "Spelling",
+      "Cast source"
+    ],
+    "recorded": "Anchomomys puercyi",
+    "group": "CMI-63c70b208ac58f520539"
+  },
+  "CMVP-B007-O0078": {
+    "add": [
+      "Genus",
+      "Family",
+      "Order"
+    ],
+    "recorded": "Anchomomys latidens",
+    "group": "CMI-0524808216286684a8d1"
+  },
+  "CMVP-B007-O0116": {
+    "add": [
+      "Genus",
+      "Family",
+      "Spelling",
+      "Material",
+      "Cast source",
+      "Catalogue"
+    ],
+    "recorded": "Homo kanapai",
+    "group": "CMI-b0825d8ffcff7118d4a1"
+  },
+  "CMVP-B007-O0153": {
+    "add": [
+      "Identification"
+    ],
+    "recorded": "Mammalia",
+    "group": "CMI-8644f9f8bae1d87eb4b8"
+  },
+  "CMVP-B007-O0165": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Stenanagale xiangensis",
+    "group": "CMI-b9924b9edde20c00d005"
+  },
+  "CMVP-B007-O0188": {
+    "add": [
+      "Genus",
+      "Material"
+    ],
+    "recorded": "Gobionyus",
+    "group": "CMI-bb5c631676ee292085a0"
+  },
+  "CMVP-B007-O0189": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Gobionyus orientalis cf",
+    "group": "CMI-44e1363ecfc2f16cadf9"
+  },
+  "CMVP-B007-O0270": {
+    "add": [
+      "Identification"
+    ],
+    "recorded": "Mammalia",
+    "group": "CMI-90def0de7d036b324e99"
+  },
+  "CMVP-B007-O0272": {
+    "add": [
+      "Identification"
+    ],
+    "recorded": "Mammalia",
+    "group": "CMI-d021de74f4806fcd4016"
+  },
+  "CMVP-B007-O0273": {
+    "add": [
+      "Identification"
+    ],
+    "recorded": "Mammalia",
+    "group": "CMI-f645bb8ac3681135e962"
+  },
+  "CMVP-B007-O0274": {
+    "add": [
+      "Identification"
+    ],
+    "recorded": "Mammalia",
+    "group": "CMI-fdc7a7bebc11381bf391"
+  },
+  "CMVP-B007-O0282": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Cimolesta",
+    "group": "CMI-10e7f0381466b0069d91"
+  },
+  "CMVP-B007-O0284": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Creodonta",
+    "group": "CMI-111efda909cbd1ca33e0"
+  },
+  "CMVP-B007-O0291": {
+    "add": [
+      "Identification"
+    ],
+    "recorded": "Mammalia",
+    "group": "CMI-e7cd1495d10055becd54"
+  },
+  "CMVP-B007-O0295": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Pholidota",
+    "group": "CMI-0257c7e7798f6f57dc0f"
+  },
+  "CMVP-B007-O0309": {
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Palaeochoerus meisurri",
+    "group": "CMI-fe5461006cf37d56f5eb"
+  },
+  "CMVP-B007-O1050": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Myotis almulus cf",
+    "group": "CMI-f1eb28b111749d894674"
+  },
+  "CMVP-B007-O1066": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Vespertilionidae",
+    "group": "CMI-b1b31e0f09d8c50eb0f1"
+  },
+  "CMVP-B007-O1079": {
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Domnina n sp",
+    "group": "CMI-d776fe6918605b06c1f7"
+  },
+  "CMVP-B007-O1087": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Limnoecus infectus",
+    "group": "CMI-2e191988c018f63faaae"
+  },
+  "CMVP-B007-O1088": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Limnoecus",
+    "group": "CMI-623d736ec9e645092139"
+  },
+  "CMVP-B007-O1117": {
+    "add": [
+      "Genus",
+      "Genus",
+      "Species",
+      "Family"
+    ],
+    "note": "The competing readings point to a shrew and a rodent. Resolve the name on the original label before updating even the order.",
+    "recorded": "Crocidura wongi",
+    "group": "CMI-16ab0971c79e68d48956"
+  },
+  "CMVP-B007-O1127": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Insectivora",
+    "group": "CMI-ccf013e0b25576f48eaa"
+  },
+  "CMVP-B007-O1129": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Insectivora",
+    "group": "CMI-d5b3f7e07ee1e4b41fc0"
+  },
+  "CMVP-B007-O1130": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Insectivora",
+    "group": "CMI-f99a7cc22a8375f7dc3f"
+  },
+  "CMVP-B007-O1139": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Proscalopidae",
+    "group": "CMI-de8b7acd1ff46080c8b8"
+  },
+  "CMVP-B007-O1177": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Parascalops maniculatus cf",
+    "group": "CMI-540a791ce9f362eb07a2"
+  },
+  "CMVP-B007-O2039": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Litomylus alphamon",
+    "group": "CMI-90ac2cde78435304fbc4"
+  },
+  "CMVP-B007-O2062": {
+    "add": [
+      "Family",
+      "Cast source"
+    ],
+    "note": "Apheliscidae is a published family placement for Litomylus. The uncertain identification and competing placement warrant keeping the family open.",
+    "recorded": "Litomylus osceolae",
+    "group": "CMI-d21e00e84391ba2b52f3"
+  },
+  "CMVP-B007-O2074": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Condylarthra",
+    "group": "CMI-c350c26b47ec8d3d657e"
+  },
+  "CMVP-B007-O2075": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Condylarthra",
+    "group": "CMI-23bd30740fffed893438"
+  },
+  "CMVP-B007-O2139": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Oxyacodon tecumsae",
+    "group": "CMI-2c91cd906ad6f0db5f37"
+  },
+  "CMVP-B007-O2144": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Pseudanisonchus antelios",
+    "group": "CMI-ff5cc6ca9a51b75f4c81"
+  },
+  "CMVP-B007-O2183": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Metachriacus provocator",
+    "group": "CMI-ad686a1bc8fac4bf08d9"
+  },
+  "CMVP-B007-O2189": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Mimotricentes mirielae",
+    "group": "CMI-5a56cf2cac417206646b"
+  },
+  "CMVP-B007-O2205": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Oxyclaenus thalion",
+    "group": "CMI-5758e82ca4c566c6e17d"
+  },
+  "CMVP-B007-O3007": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Type status",
+      "Material",
+      "Catalogue"
+    ],
+    "recorded": "Haplomastodon waringi",
+    "group": "CMI-b86e538b55e39b2d3215"
+  },
+  "CMVP-B007-O3024": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Moropus matthewi",
+    "group": "CMI-29fa0a12a382d4fb769d"
+  },
+  "CMVP-B007-O3041": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Brontotherium curtum",
+    "group": "CMI-87068e19caca872f6718"
+  },
+  "CMVP-B007-O3046": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Menodus avus",
+    "group": "CMI-ccb263989c4706946939"
+  },
+  "CMVP-B007-O3047": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Menodus proutii",
+    "group": "CMI-8375d90b6192ba74d81e"
+  },
+  "CMVP-B007-O3077": {
+    "add": [
+      "Genus",
+      "Species",
+      "Cast source"
+    ],
+    "recorded": "Gomphotherium serridens cimarronis",
+    "group": "CMI-c59950055705ba1ed094"
+  },
+  "CMVP-B007-O3086": {
+    "add": [
+      "Genus",
+      "Locality",
+      "Cast source"
+    ],
+    "recorded": "Rhynchotherium humboldii",
+    "group": "CMI-e444774c2a69ff4ecb69"
+  },
+  "CMVP-B007-O3087": {
+    "add": [
+      "Genus",
+      "Material"
+    ],
+    "recorded": "Rhynchotherium praecursor",
+    "group": "CMI-2674cc638038fe5aec43"
+  },
+  "CMVP-B007-O3100": {
+    "rank": "Genus",
+    "before": "Mammuthus",
+    "target": "Stegodon",
+    "reason": "The published alternatives for ganesa all fall within Stegodon. This supports updating the genus on the label. It does not identify the animal represented by the cast.",
+    "refs": [
+      "tur",
+      "steg",
+      "alt"
+    ],
+    "confidence": "High",
+    "override": [
+      "Family",
+      "Species",
+      "Locality",
+      "Cast source"
+    ],
+    "note": "Keep ganesa provisional. Authors disagree over whether it is distinct from S. insignis, and some original material was reassigned to S. bombifrons. Some classifications use Stegodontidae, others include Stegodon in Elephantidae. Keep the order Proboscidea. The original skull and its locality are unknown.",
+    "recorded": "Mammuthus ganesa",
+    "group": "CMI-fff46f6a5eea85e47c77"
+  },
+  "CMVP-B007-O3109": {
+    "add": [
+      "Spelling",
+      "Locality",
+      "Cast source"
+    ],
+    "recorded": "Mammut oligobunis",
+    "group": "CMI-599fed95bfdfcce1a5b0"
+  },
+  "CMVP-B007-O3110": {
+    "add": [
+      "Species",
+      "Locality",
+      "Cast source"
+    ],
+    "recorded": "Mammut oligobunis progressa",
+    "group": "CMI-b85f0acb50dcbe669f4a"
+  },
+  "CMVP-B007-O3126": {
+    "add": [
+      "Genus",
+      "Family",
+      "Order"
+    ],
+    "recorded": "Anthracobune subathuensis",
+    "group": "CMI-5585df571921f1703665"
+  },
+  "CMVP-B007-O3128": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Halitherium schinzi",
+    "group": "CMI-03cee74838f928d251f8"
+  },
+  "CMVP-B007-O3130": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "note": "The name points toward manatees, but the family field says Dugongidae. A change to Trichechus would assume that the name is the reliable part of the record. Check the original Bone Valley material first.",
+    "override": [
+      "Genus",
+      "Family",
+      "Species"
+    ],
+    "recorded": "Manatus americanus",
+    "group": "CMI-bd1a06107fdf0d4cf92a"
+  },
+  "CMVP-B007-O3166": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Edentata",
+    "group": "CMI-69e9ef5406a3aff77dbc"
+  },
+  "CMVP-B007-O3185": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Proasmodeus",
+    "group": "CMI-e38d99662755a5d22eda"
+  },
+  "CMVP-B008-O0001": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Chapattimys ibrahimshahi",
+    "group": "CMI-10e86e087a54065bf53a"
+  },
+  "CMVP-B008-O0006": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Saykanomys chalchae",
+    "group": "CMI-06359641de92fa57e836"
+  },
+  "CMVP-B008-O0012": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Saykanomys lavocati",
+    "group": "CMI-cee976ba1d46227057c0"
+  },
+  "CMVP-B008-O0028": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Steiromys riparius",
+    "group": "CMI-69bb2531fb54a5e6e148"
+  },
+  "CMVP-B008-O0043": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Rodentia",
+    "group": "CMI-669e50906ceee24001fe"
+  },
+  "CMVP-B008-O0044": {
+    "add": [
+      "Order"
+    ],
+    "recorded": "Rodentia",
+    "group": "CMI-789179d454389de34f24"
+  },
+  "CMVP-B008-O0057": {
+    "add": [
+      "Genus",
+      "Locality"
+    ],
+    "recorded": "Phiomys andrewsi",
+    "group": "CMI-cec94e93cb5671e91ff2"
+  },
+  "CMVP-B008-O0064": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Phiomys phiomyoides",
+    "group": "CMI-525849cc756fd85d621c"
+  },
+  "CMVP-B008-O0088": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Bathyergoides tertiarius",
+    "group": "CMI-4a543a2e64eeca3b49f5"
+  },
+  "CMVP-B008-O0103": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Sayimys obliquidens",
+    "group": "CMI-6dabce315594c87fd871"
+  },
+  "CMVP-B008-O1104": {
+    "add": [
+      "Genus",
+      "Family",
+      "Catalogue"
+    ],
+    "recorded": "Rhagapodemus tourkobouniensis",
+    "group": "CMI-e558acf876059549dd30"
+  },
+  "CMVP-B008-O1105": {
+    "add": [
+      "Genus",
+      "Family",
+      "Spelling",
+      "Catalogue"
+    ],
+    "recorded": "Rhagopodemus tourkobouniensis",
+    "group": "CMI-f0eb75dab5c771a44c45"
+  },
+  "CMVP-B008-O2019": {
+    "add": [
+      "Cast source"
+    ],
+    "recorded": "Cricetidae",
+    "group": "CMI-5a96c0930d7f06027f10"
+  },
+  "CMVP-B008-O2039": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Cricetodon decadens",
+    "group": "CMI-ef88cd4464409e8fc901"
+  },
+  "CMVP-B008-O2052": {
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Democricetodon romieui",
+    "group": "CMI-1db65778601b843b2346"
+  },
+  "CMVP-B008-O2102": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Bensonomys adamsi",
+    "group": "CMI-d9c64ef5919bc28fbc74"
+  },
+  "CMVP-B008-O2117": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Cimmarronomys mastacalis",
+    "group": "CMI-4449e347d994d615160f"
+  },
+  "CMVP-B008-O3023": {
+    "add": [
+      "Genus",
+      "Family",
+      "Material",
+      "Cast source"
+    ],
+    "recorded": "Plesiosminthus huangshuiensis",
+    "group": "CMI-9809918872164b7a0fa7"
+  },
+  "CMVP-B008-O3024": {
+    "add": [
+      "Genus",
+      "Family",
+      "Material",
+      "Cast source"
+    ],
+    "recorded": "Plesiosminthus xiningensis",
+    "group": "CMI-e11cec6ef748d30ec6ed"
+  },
+  "CMVP-B008-O3047": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Dryomys braillon",
+    "group": "CMI-875ea98cecd6dcba5f3c"
+  },
+  "CMVP-B008-O3050": {
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Eliomys querci",
+    "group": "CMI-4b22f6a16f132053fc2b"
+  },
+  "CMVP-B008-O3074": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Adelomys",
+    "group": "CMI-8a557554cd6395ebd7b7"
+  },
+  "CMVP-B001-O0047": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Sphenocoelus hyognathus aff",
+    "group": "CMI-250708bf98819bd15d0c"
+  },
+  "CMVP-B001-O0072": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Sorex cinereus",
+    "group": "CMI-429dc9f7f6b54800e627"
+  },
+  "CMVP-B001-O0074": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Sorex cinereus",
+    "group": "CMI-26c01a594681f908819c"
+  },
+  "CMVP-B001-O0075": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Sorex cinereus cf",
+    "group": "CMI-ae0edfd78c26fecce929"
+  },
+  "CMVP-B001-O0079": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Sorex arcticus",
+    "group": "CMI-461e164058e6b4a4b82c"
+  },
+  "CMVP-B001-O0081": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Sorex fumeus cf",
+    "group": "CMI-5c4f097286cd9e81b011"
+  },
+  "CMVP-B001-O0084": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "add": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Sorex dispar cf",
+    "group": "CMI-ec61e22d94e053c530a0"
+  },
+  "CMVP-B001-O0086": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Sorex hoyi cf",
+    "group": "CMI-e99331b4da38f9c4c76e"
+  },
+  "CMVP-B001-O0091": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Sorex palustris",
+    "group": "CMI-f1390d0442bcab1adf15"
+  },
+  "CMVP-B001-O0092": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Sorex palustris cf",
+    "group": "CMI-816cd798d7680b10f9e8"
+  },
+  "CMVP-B001-O1047": {
+    "rank": "Family",
+    "before": "Canidae",
+    "target": "Amphicyonidae",
+    "reason": "Hunt directly identifies CM 1918 in the bear-dog family. Borocyon is treated within Daphoenodon. The ending of robustum and the formation need separate consideration.",
+    "refs": [
+      "dog"
+    ],
+    "confidence": "High",
+    "override": [
+      "Species",
+      "Spelling",
+      "Geologic age",
+      "Material"
+    ],
+    "recorded": "Daphoenodon robustum",
+    "group": "CMI-fa2d9d67b88b5d9c9f32"
+  },
+  "CMVP-B001-O3078": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Anemorhysis minutus",
+    "group": "CMI-651dbb4b89bf61559005"
+  },
+  "CMVP-B001-O3087": {
+    "override": [
+      "Genus",
+      "Species",
+      "Material"
+    ],
+    "note": "The finer published identifications concern specific numbers. Keep the remaining Omomyidae entries separate from those proposals.",
+    "recorded": "Omomyidae",
+    "group": "CMI-09891fa83b1551e299cc"
+  },
+  "CMVP-B002-O0009": {
+    "rank": "Family",
+    "before": "Ischyromyidae",
+    "target": "Eutypomyidae",
+    "reason": "Janimus is included in Eutypomyidae. This placement is independent of the final vowel of the species name. Preserve the recorded rhinophilos.",
+    "refs": [
+      "jan"
+    ],
+    "confidence": "High",
+    "override": [
+      "Species",
+      "Spelling"
+    ],
+    "recorded": "Janimus rhinophilos",
+    "group": "CMI-0a2ca7711a2c0c4d20ae"
+  },
+  "CMVP-B002-O0012": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Leptotomus guildayi nr",
+    "group": "CMI-2dbfc64326b4fb79272c"
+  },
+  "CMVP-B002-O0041": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Apatosciuravus atwateri",
+    "group": "CMI-195bfab42e590b591d0c"
+  },
+  "CMVP-B002-O0077": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Leptotomus parvus cf",
+    "group": "CMI-2a9c58aafb8c90041e71"
+  },
+  "CMVP-B002-O0079": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Leptotomus burkei nr",
+    "group": "CMI-b3a59335f8272af22511"
+  },
+  "CMVP-B002-O0080": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Leptotomus caryophilus",
+    "group": "CMI-c60b5367379b90d0002d"
+  },
+  "CMVP-B002-O0081": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Leptotomus caryophilus cf",
+    "group": "CMI-64b5038806e0b07b3b22"
+  },
+  "CMVP-B002-O0086": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Quadrotomus sundelli",
+    "group": "CMI-daa37f2d19d93f69530e"
+  },
+  "CMVP-B002-O0108": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Microparamys wyomingensis",
+    "group": "CMI-be4f3f9fad7e8a7e606c"
+  },
+  "CMVP-B002-O0118": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Mytonomys coloradensis",
+    "group": "CMI-e9c9524ab87c74dcaf81"
+  },
+  "CMVP-B002-O0119": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Pseudotomus coloradensis",
+    "group": "CMI-d58957c1056efa37b6f4"
+  },
+  "CMVP-B002-O1028": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Miacis uintensis",
+    "group": "CMI-cc07bf219c0365170bad"
+  },
+  "CMVP-B002-O1041": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Miacidae",
+    "group": "CMI-3312af602616fb8815a2"
+  },
+  "CMVP-B002-O1046": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Miacis latidens",
+    "group": "CMI-204ac10b3bd71c482276"
+  },
+  "CMVP-B002-O1057": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Vulpavus australis",
+    "group": "CMI-519dcd4468e5d1e9981d"
+  },
+  "CMVP-B002-O1061": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Ictidopappus",
+    "group": "CMI-280a4b5d0a1a6a078990"
+  },
+  "CMVP-B002-O1062": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Protictis",
+    "group": "CMI-32223923625489510db8"
+  },
+  "CMVP-B002-O1070": {
+    "add": [
+      "Material",
+      "Family"
+    ],
+    "note": "Do not extend a family transfer across the six records listing a third lower molar until their identity and association are clear.",
+    "recorded": "Didymictis",
+    "group": "CMI-92e6a0b21c111d0ad022"
+  },
+  "CMVP-B002-O1073": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Didymictis altidens",
+    "group": "CMI-1913a60d7b300f1e2ee7"
+  },
+  "CMVP-B002-O1075": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Didymictis protenus",
+    "group": "CMI-7dea6ea71e604a5f5fa4"
+  },
+  "CMVP-B002-O1077": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Didymictis protenus",
+    "group": "CMI-c9fffb3f8945d857829a"
+  },
+  "CMVP-B002-O1078": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Didymictis protenus cf",
+    "group": "CMI-f922fa4bc45fca478619"
+  },
+  "CMVP-B002-O1079": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Didymictis proteus",
+    "group": "CMI-e9c2c06a108f1dcb3627"
+  },
+  "CMVP-B002-O1081": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Viverravus",
+    "group": "CMI-e26e5bc4e25f6b1cfe34"
+  },
+  "CMVP-B002-O1084": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Viverravus acutis",
+    "group": "CMI-81f1c49def20c664cda6"
+  },
+  "CMVP-B002-O1086": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Viverravus bowni",
+    "group": "CMI-a4ba07c48d40c5cb7211"
+  },
+  "CMVP-B002-O1089": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Viverravus dawkinsianus",
+    "group": "CMI-b6066c57a55b7558beb6"
+  },
+  "CMVP-B002-O1091": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Viverravus gracilis",
+    "group": "CMI-59122f7f6cbd2165bfc3"
+  },
+  "CMVP-B002-O1092": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Viverravus gracilis cf",
+    "group": "CMI-66be055fbf29d3cb2c5e"
+  },
+  "CMVP-B002-O1093": {
+    "add": [
+      "Material",
+      "Family"
+    ],
+    "recorded": "Viverravus lutosus",
+    "group": "CMI-10a94d66068e6bbb898e"
+  },
+  "CMVP-B002-O1095": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Viverravus minutus",
+    "group": "CMI-6b967fbd0ef4e3c2e01f"
+  },
+  "CMVP-B002-O1098": {
+    "rank": "Family",
+    "before": "Miacidae",
+    "target": "Viverravidae",
+    "reason": "The recorded genus is treated as a viverravid in the systematic literature. This placement does not settle the species, its spelling or the identification of individual teeth.",
+    "refs": [
+      "viv"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Viverravus politus",
+    "group": "CMI-c1839fb5cbed025cc4d7"
+  },
+  "CMVP-B002-O2094": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hemiauchenia blancoensis",
+    "group": "CMI-405cfdcfcdbea8d039ca"
+  },
+  "CMVP-B002-O2107": {
+    "add": [
+      "Subfamily"
+    ],
+    "recorded": "Camelidae",
+    "group": "CMI-46f328a5a50f621b2002"
+  },
+  "CMVP-B002-O3064": {
+    "add": [
+      "Subfamily"
+    ],
+    "recorded": "Microsyopidae",
+    "group": "CMI-62ee0eb248f6be9e2221"
+  },
+  "CMVP-B002-O3092": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Plesiadapidae",
+    "group": "CMI-062e5dec7b816969fa37"
+  },
+  "CMVP-B003-O0069": {
+    "add": [
+      "Type status"
+    ],
+    "recorded": "Microtus cumberlandensis",
+    "group": "CMI-858109505ad6b52e3f5a"
+  },
+  "CMVP-B003-O0070": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Microtus cumberlandensis cf",
+    "group": "CMI-69875c410b7a34e5ed5c"
+  },
+  "CMVP-B003-O0077": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Microtus guildayi cf",
+    "group": "CMI-9cd69867a56edde77601"
+  },
+  "CMVP-B003-O0111": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Microtus gregalis aff",
+    "group": "CMI-9f35c5ff4aa2c4e63ff7"
+  },
+  "CMVP-B003-O0125": {
+    "add": [
+      "Species"
+    ],
+    "note": "Check the specimen localities and diagnostic features against the revised species limits before dividing this historical meadow vole series.",
+    "recorded": "Microtus pennsylvanicus",
+    "group": "CMI-7a0892c3a85a8854b554"
+  },
+  "CMVP-B003-O0151": {
+    "add": [
+      "Genus"
+    ],
+    "note": "This group lacks the second genus label that supports the gapperi entries. Confirm the intended use of Myodes before changing it.",
+    "recorded": "Myodes",
+    "group": "CMI-08a59d4fa935701aefcc"
+  },
+  "CMVP-B003-O0153": {
+    "rank": "Genus",
+    "before": "Myodes",
+    "target": "Clethrionomys",
+    "reason": "Both the museum classification and the published naming history support Clethrionomys for the red-backed vole comparison. Keep gapperi and all tentative identifications as recorded.",
+    "refs": [
+      "vole",
+      "gapper"
+    ],
+    "confidence": "High",
+    "override": [
+      "Species",
+      "Qualifier"
+    ],
+    "add": [
+      "Species"
+    ],
+    "note": "Keep the ten published Robinson Cave comparisons tentative. The group decision concerns the genus spelling on the scientific name only.",
+    "recorded": "Myodes gapperi",
+    "group": "CMI-4f837335c2a96fd42078"
+  },
+  "CMVP-B003-O0155": {
+    "rank": "Genus",
+    "before": "Myodes",
+    "target": "Clethrionomys",
+    "reason": "Both the museum classification and the published naming history support Clethrionomys for the red-backed vole comparison. Keep gapperi and all tentative identifications as recorded.",
+    "refs": [
+      "vole",
+      "gapper"
+    ],
+    "confidence": "High",
+    "override": [
+      "Species",
+      "Qualifier"
+    ],
+    "add": [
+      "Species"
+    ],
+    "note": "Keep the comparison qualifier from the classification. The proposed genus does not turn the two teeth into a confirmed species record.",
+    "recorded": "Myodes gapperi",
+    "group": "CMI-6d3da72603fdbcf7f2ce"
+  },
+  "CMVP-B003-O0197": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Peromyscus floridanus cf",
+    "group": "CMI-62029b08434de148a897"
+  },
+  "CMVP-B003-O1047": {
+    "add": [
+      "Type status",
+      "Material",
+      "Species"
+    ],
+    "recorded": "Tuscahomys walshi",
+    "group": "CMI-a3b3b4ca52db61927766"
+  },
+  "CMVP-B003-O1106": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Cyclomylus turgaicus",
+    "group": "CMI-40211b30b24fa7901622"
+  },
+  "CMVP-B003-O2059": {
+    "add": [
+      "Catalogue",
+      "Material"
+    ],
+    "recorded": "Metanoiamys",
+    "group": "CMI-2fa0ce19bf55400ef0da"
+  },
+  "CMVP-B003-O2087": {
+    "add": [
+      "Genus",
+      "Qualifier"
+    ],
+    "recorded": "Eomyidae",
+    "group": "CMI-f6924e583b40ba0965e4"
+  },
+  "CMVP-B003-O3036": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Spurimus scottii cf",
+    "group": "CMI-edaa407f135a5af6b5d0"
+  },
+  "CMVP-B003-O3087": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Mylagaulus monodon cf",
+    "group": "CMI-b2abf81dce9a2194002e"
+  },
+  "CMVP-B003-O3108": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Castoroides ohioensis",
+    "group": "CMI-000631eab4382d19d1d4"
+  },
+  "CMVP-B004-O0035": {
+    "add": [
+      "Locality",
+      "Genus"
+    ],
+    "recorded": "Hyracodontidae",
+    "group": "CMI-e53fbab0f678a3e7eaa4"
+  },
+  "CMVP-B004-O0187": {
+    "add": [
+      "Genus",
+      "Spelling",
+      "Material"
+    ],
+    "note": "Check the historical genus against Subhyracodon and the ending occidentale against occidentalis. The molars do not establish a replacement. Rhinocerotidae is already recorded.",
+    "recorded": "Aceratherium occidentalis",
+    "group": "CMI-f7e52270e1e71404bafc"
+  },
+  "CMVP-B004-O0195": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Trigonias",
+    "group": "CMI-ecd92614cd3845a5f4e7"
+  },
+  "CMVP-B004-O1040": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Glaucomys volans cf",
+    "group": "CMI-3ebc6069960a4729e8bf"
+  },
+  "CMVP-B004-O1081": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tamias minimus",
+    "group": "CMI-21513957476c9bc799f4"
+  },
+  "CMVP-B004-O1083": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tamias minimus cf",
+    "group": "CMI-66dd5730c125f90cd171"
+  },
+  "CMVP-B004-O1085": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tamias minimus cf",
+    "group": "CMI-75939b3c38949f815bd8"
+  },
+  "CMVP-B004-O1087": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Spermophilus",
+    "group": "CMI-0bc1b0af3b2aa3136632"
+  },
+  "CMVP-B004-O1088": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Spermophilus",
+    "group": "CMI-2aab7887e1c159b425f4"
+  },
+  "CMVP-B004-O1091": {
+    "add": [
+      "Genus",
+      "Species",
+      "Qualifier"
+    ],
+    "note": "The deposit contains more than one ground squirrel. Separate the tooth series and verify the original comparisons before any species decision.",
+    "rank": "Genus",
+    "before": "Spermophilus",
+    "target": "Urocitellus",
+    "reason": "Update only the genus of the comparison target to Urocitellus. Keep cf. elegans tentative for every record. This does not assign the fossils to that species.",
+    "refs": [
+      "el"
+    ],
+    "confidence": "Moderate",
+    "override": [
+      "Species",
+      "Qualifier"
+    ],
+    "recorded": "Spermophilus elegans cf",
+    "group": "CMI-c4ed6db4c896a5241a83"
+  },
+  "CMVP-B004-O1093": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Spermophilus lateralis",
+    "group": "CMI-41f9decfc05e45505f26"
+  },
+  "CMVP-B004-O1107": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Miopetaurista grimmi aff",
+    "group": "CMI-6ff9f46c04e00f93adc7"
+  },
+  "CMVP-B004-O1135": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Spermophilus gidleyi",
+    "group": "CMI-7b9f6c7b63c97812f7b1"
+  },
+  "CMVP-B004-O2028": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Cupidinimus",
+    "group": "CMI-e77cf97a4e9883039daa"
+  },
+  "CMVP-B004-O2036": {
+    "add": [
+      "Locality",
+      "Type status"
+    ],
+    "recorded": "Cupidinimus madisonensis",
+    "group": "CMI-7d211aa8d448ffaed189"
+  },
+  "CMVP-B004-O2095": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Proheteromys nebraskensis cf",
+    "group": "CMI-131e432e345f31eee808"
+  },
+  "CMVP-B004-O2116": {
+    "add": [
+      "Genus",
+      "Geologic age"
+    ],
+    "recorded": "Heteromyidae",
+    "group": "CMI-c35b3aba30b44cb50a5a"
+  },
+  "CMVP-B004-O3033": {
+    "add": [
+      "Species",
+      "Locality",
+      "Catalogue",
+      "Qualifier",
+      "Genus"
+    ],
+    "note": "The reported genus exception on CM 78351 needs its own check. The five published species referrals cannot be applied to the rest of the series.",
+    "recorded": "Palaeolagus",
+    "group": "CMI-b917eedf7fa2873a9ea2"
+  },
+  "CMVP-B004-O3037": {
+    "add": [
+      "Locality",
+      "Type status",
+      "Catalogue",
+      "Species"
+    ],
+    "note": "Keep CM 725 A distinct from CM 725. The question about the type number and station applies to the type record. Species referrals elsewhere require their own evidence.",
+    "recorded": "Palaeolagus temnodon",
+    "group": "CMI-8e41091665ef1c50294e"
+  },
+  "CMVP-B005-O0014": {
+    "add": [
+      "Subfamily"
+    ],
+    "note": "The subfamily label suggests a skunk. Verify that it belongs with the dental material before using it for a family proposal.",
+    "recorded": "Mustelidae",
+    "group": "CMI-ebfbc560abf88d5af7c3"
+  },
+  "CMVP-B005-O0015": {
+    "rank": "Family",
+    "before": "Mustelidae",
+    "target": "Mephitidae",
+    "reason": "Mephitis belongs in the skunk family. This updates the classification of the tentative comparison only. The question mark on the genus remains important.",
+    "refs": [
+      "sk"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Mephitis",
+    "group": "CMI-5fd1fd022a8eb7cfb803"
+  },
+  "CMVP-B005-O0017": {
+    "rank": "Family",
+    "before": "Mustelidae",
+    "target": "Mephitidae",
+    "reason": "Mephitis belongs in the skunk family. This updates the classification of the tentative comparison only. The question mark on the genus remains important.",
+    "refs": [
+      "sk"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Mephitis mephitis",
+    "group": "CMI-81abac7674db56668281"
+  },
+  "CMVP-B005-O0045": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Martes kinseyi cf",
+    "group": "CMI-538a446aab304b66416e"
+  },
+  "CMVP-B005-O0054": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Mustela sp a",
+    "group": "CMI-5f1d6a09bde721f4bdc1"
+  },
+  "CMVP-B005-O0078": {
+    "rank": "Family",
+    "before": "Mustelidae",
+    "target": "Mephitidae",
+    "reason": "The spotted skunk comparison belongs in Mephitidae. Updating its family leaves the original comparison and any alternatives intact.",
+    "refs": [
+      "sk",
+      "sk2"
+    ],
+    "confidence": "High",
+    "recorded": "Spilogale",
+    "group": "CMI-5d10998e40e58f479ff6"
+  },
+  "CMVP-B005-O0080": {
+    "rank": "Family",
+    "before": "Mustelidae",
+    "target": "Mephitidae",
+    "reason": "The spotted skunk comparison belongs in Mephitidae. Updating its family leaves the original comparison and any alternatives intact.",
+    "refs": [
+      "sk",
+      "sk2"
+    ],
+    "confidence": "High",
+    "recorded": "Spilogale gracilis cf",
+    "group": "CMI-0a356eb9400232ba3024"
+  },
+  "CMVP-B005-O0082": {
+    "rank": "Family",
+    "before": "Mustelidae",
+    "target": "Mephitidae",
+    "reason": "The spotted skunk comparison belongs in Mephitidae. Updating its family leaves the original comparison and any alternatives intact.",
+    "refs": [
+      "sk",
+      "sk2"
+    ],
+    "confidence": "High",
+    "recorded": "Spilogale putorius",
+    "group": "CMI-6565f8e37499f6dccd66"
+  },
+  "CMVP-B005-O0104": {
+    "rank": "Genus",
+    "before": "Felis",
+    "target": "Panthera",
+    "reason": "The jaguar name Felis onca corresponds to Panthera onca. The subspecies label augusta and the attribution of this skeleton still require comparison.",
+    "refs": [
+      "cat"
+    ],
+    "confidence": "High",
+    "override": [
+      "Species",
+      "Subspecies",
+      "Geologic age"
+    ],
+    "add": [
+      "Species"
+    ],
+    "recorded": "Felis onca augusta",
+    "group": "CMI-9e9a62ffcf850c71281f"
+  },
+  "CMVP-B005-O0206": {
+    "rank": "Genus",
+    "before": "Hyaena",
+    "target": "Crocuta",
+    "reason": "Published treatments place the cave hyena in Crocuta whether they recognize spelaea as a species or as a subspecies. Preserve the original epithet while that distinction is open.",
+    "refs": [
+      "cave",
+      "cave2"
+    ],
+    "confidence": "High",
+    "override": [
+      "Species",
+      "Subspecies",
+      "Geologic age"
+    ],
+    "recorded": "Hyaena spelaea",
+    "group": "CMI-fc73366380c3a139f62e"
+  },
+  "CMVP-B005-O0224": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Ursus americanus",
+    "group": "CMI-2bc17fd014831d53270c"
+  },
+  "CMVP-B005-O1033": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Mesohippus brachystylus",
+    "group": "CMI-7970192ea50fa977f490"
+  },
+  "CMVP-B005-O1034": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Mesohippus brachystylus",
+    "group": "CMI-e12a46d47bc5f5f3312a"
+  },
+  "CMVP-B005-O1071": {
+    "add": [
+      "Geologic age"
+    ],
+    "recorded": "Equidae",
+    "group": "CMI-a6a4c1e28df58976d6a3"
+  },
+  "CMVP-B005-O1072": {
+    "add": [
+      "Geologic age"
+    ],
+    "recorded": "Equidae",
+    "group": "CMI-e5fafdfd64c5e4429697"
+  },
+  "CMVP-B005-O1089": {
+    "add": [
+      "Species",
+      "Locality",
+      "Genus",
+      "Family",
+      "Material",
+      "Cast source"
+    ],
+    "note": "The North American material filed under Hyracotherium spans more than one possible genus. Separate the localities and tooth sets before proposing a replacement. The family placement depends on which usage is intended.",
+    "recorded": "Hyracotherium",
+    "group": "CMI-eb8794c682d591c12fea"
+  },
+  "CMVP-B005-O1093": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hyracotherium augustidens",
+    "group": "CMI-8459fa68466ef564a7a0"
+  },
+  "CMVP-B005-O1113": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Xenicohippus osborni cf",
+    "group": "CMI-6728fac6903985a7cd45"
+  },
+  "CMVP-B005-O1127": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Propalactherium sinense",
+    "group": "CMI-823a04925da1963436dd"
+  },
+  "CMVP-B005-O1153": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hipparion africanum",
+    "group": "CMI-90a49d2614231b81974c"
+  },
+  "CMVP-B005-O1157": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Hipparion koenigswald",
+    "group": "CMI-a65e0db7bf21cd0e5f5c"
+  },
+  "CMVP-B005-O1174": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Equus crenidens",
+    "group": "CMI-5fc4f495d99e69e96673"
+  },
+  "CMVP-B005-O2011": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Leptictidae",
+    "group": "CMI-def9c3e2b29b1d6bdbac"
+  },
+  "CMVP-B005-O2079": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Apatemys kayi",
+    "group": "CMI-85a601e05c49c6225892"
+  },
+  "CMVP-B005-O3015": {
+    "rank": "Order",
+    "before": "Creodonta",
+    "target": "Hyaenodonta",
+    "reason": "Use Hyaenodonta for the Hyaenodon comparison. The older Creodonta also included other lineages. Keep tentative identifications and evaluate the species separately.",
+    "refs": [
+      "hya"
+    ],
+    "confidence": "High",
+    "recorded": "Hyaenodon montanus",
+    "group": "CMI-577e4e52b5aa061a9ea9"
+  },
+  "CMVP-B005-O3016": {
+    "rank": "Order",
+    "before": "Creodonta",
+    "target": "Hyaenodonta",
+    "reason": "Use Hyaenodonta for the Hyaenodon comparison. The older Creodonta also included other lineages. Keep tentative identifications and evaluate the species separately.",
+    "refs": [
+      "hya"
+    ],
+    "confidence": "High",
+    "recorded": "Hyaenodon microdon",
+    "group": "CMI-95b30ed3f7ab162f2503"
+  },
+  "CMVP-B005-O3019": {
+    "rank": "Order",
+    "before": "Creodonta",
+    "target": "Hyaenodonta",
+    "reason": "Use Hyaenodonta for the Hyaenodon comparison. The older Creodonta also included other lineages. Keep tentative identifications and evaluate the species separately.",
+    "refs": [
+      "hya"
+    ],
+    "confidence": "High",
+    "recorded": "Hyaenodon",
+    "group": "CMI-a54fa3c3448870530fc8"
+  },
+  "CMVP-B005-O3028": {
+    "rank": "Order",
+    "before": "Creodonta",
+    "target": "Hyaenodonta",
+    "reason": "Use Hyaenodonta for the Hyaenodon comparison. The older Creodonta also included other lineages. Keep tentative identifications and evaluate the species separately.",
+    "refs": [
+      "hya"
+    ],
+    "confidence": "High",
+    "recorded": "Hyaenodon cruentus",
+    "group": "CMI-6c382e8b56e2be4ef352"
+  },
+  "CMVP-B005-O3030": {
+    "rank": "Order",
+    "before": "Creodonta",
+    "target": "Hyaenodonta",
+    "reason": "Use Hyaenodonta for the Hyaenodon comparison. The older Creodonta also included other lineages. Keep tentative identifications and evaluate the species separately.",
+    "refs": [
+      "hya"
+    ],
+    "confidence": "High",
+    "recorded": "Hyaenodon cruentus cf",
+    "group": "CMI-c43490cf8c31ab99c258"
+  },
+  "CMVP-B005-O3031": {
+    "rank": "Order",
+    "before": "Creodonta",
+    "target": "Hyaenodonta",
+    "reason": "Use Hyaenodonta for the Hyaenodon comparison. The older Creodonta also included other lineages. Keep tentative identifications and evaluate the species separately.",
+    "refs": [
+      "hya"
+    ],
+    "confidence": "High",
+    "recorded": "Hyaenodon ambiguus",
+    "group": "CMI-b36c4abe04adc12bed44"
+  },
+  "CMVP-B005-O3035": {
+    "rank": "Order",
+    "before": "Creodonta",
+    "target": "Hyaenodonta",
+    "reason": "Use Hyaenodonta for the Hyaenodon comparison. The older Creodonta also included other lineages. Keep tentative identifications and evaluate the species separately.",
+    "refs": [
+      "hya"
+    ],
+    "confidence": "High",
+    "recorded": "Hyaenodon compressus",
+    "group": "CMI-684212ca8602b7304a42"
+  },
+  "CMVP-B005-O3053": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Prolimnocyon atavus",
+    "group": "CMI-16bb372cb03e45be36f5"
+  },
+  "CMVP-B005-O3092": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Lestes rotundus",
+    "group": "CMI-f092297d2ea97ec6f19a"
+  },
+  "CMVP-B005-O3118": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Patriofelis tigrinus",
+    "group": "CMI-34b7e2a015fb6150b7cc"
+  },
+  "CMVP-B006-O0023": {
+    "add": [
+      "Genus",
+      "Qualifier"
+    ],
+    "recorded": "Leptomerycidae",
+    "group": "CMI-e59454f2bfb11ae2a36d"
+  },
+  "CMVP-B006-O0063": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Simimeryx hudsoni",
+    "group": "CMI-bcd6d54a631ba2b028b9"
+  },
+  "CMVP-B006-O0110": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Palaeomeryx americanus",
+    "group": "CMI-32bf542d7c2a8801ea5f"
+  },
+  "CMVP-B006-O0113": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Palaeomeryx madisonius",
+    "group": "CMI-0aac40cb5e9273cc30a2"
+  },
+  "CMVP-B006-O0120": {
+    "rank": "Family",
+    "before": "Palaeomerycidae",
+    "target": "Dromomerycidae",
+    "reason": "The North American dromomerycids are treated here as a separate family. The revised generic combinations and species referrals need independent checks.",
+    "refs": [
+      "drom"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Cranioceras skinneri",
+    "group": "CMI-6bf33ea37c62c7150c9d"
+  },
+  "CMVP-B006-O0121": {
+    "rank": "Family",
+    "before": "Palaeomerycidae",
+    "target": "Dromomerycidae",
+    "reason": "The North American dromomerycids are treated here as a separate family. The revised generic combinations and species referrals need independent checks.",
+    "refs": [
+      "drom"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Cranioceras skinneri cf",
+    "group": "CMI-b734255c1d7f43a379b5"
+  },
+  "CMVP-B006-O0123": {
+    "rank": "Family",
+    "before": "Palaeomerycidae",
+    "target": "Dromomerycidae",
+    "reason": "The North American dromomerycids are treated here as a separate family. The revised generic combinations and species referrals need independent checks.",
+    "refs": [
+      "drom"
+    ],
+    "confidence": "Moderate",
+    "recorded": "Dromomeryx borealis",
+    "group": "CMI-3ab8f14ac40ae0c030f8"
+  },
+  "CMVP-B006-O0145": {
+    "add": [
+      "Catalogue",
+      "Material",
+      "Locality"
+    ],
+    "recorded": "Cervidae",
+    "group": "CMI-dfc3950ff053c7ad2338"
+  },
+  "CMVP-B006-O0149": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Cervus elaphus",
+    "group": "CMI-d4cb5a41b2e141515011"
+  },
+  "CMVP-B006-O0164": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Odocoileus virginianus",
+    "group": "CMI-c8ce139385d0918e8a62"
+  },
+  "CMVP-B006-O0226": {
+    "add": [
+      "Spelling",
+      "Locality"
+    ],
+    "recorded": "Bovidae",
+    "group": "CMI-d0e22f6b079c25354fe9"
+  },
+  "CMVP-B006-O0236": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Pachytragus crassicornis",
+    "group": "CMI-85cf73f2fa12661b7641"
+  },
+  "CMVP-B006-O0250": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Protetraceros qandryi",
+    "group": "CMI-7dff4b9e70a2ea069e82"
+  },
+  "CMVP-B006-O1042": {
+    "add": [
+      "Species",
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Peratherium",
+    "group": "CMI-381589cc8df2dd3bba7e"
+  },
+  "CMVP-B006-O1048": {
+    "rank": "Family",
+    "before": "Didelphidae",
+    "target": "Herpetotheriidae",
+    "reason": "The competing North American referrals to Copedelphys and Herpetotherium share Herpetotheriidae. This family proposal leaves the generic combinations and species boundaries open.",
+    "refs": [
+      "mars"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Peratherium donohoei",
+    "group": "CMI-ad2fe35ebe893aa7f548"
+  },
+  "CMVP-B006-O1049": {
+    "add": [
+      "Family"
+    ],
+    "recorded": "Peratherium fugax",
+    "group": "CMI-9fc919c26746218a44ee"
+  },
+  "CMVP-B006-O1054": {
+    "rank": "Family",
+    "before": "Didelphidae",
+    "target": "Herpetotheriidae",
+    "reason": "The competing North American referrals to Copedelphys and Herpetotherium share Herpetotheriidae. This family proposal leaves the generic combinations and species boundaries open.",
+    "refs": [
+      "mars"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Peratherium innominatum",
+    "group": "CMI-e37aabbdd4f3a03ad0b0"
+  },
+  "CMVP-B006-O1056": {
+    "rank": "Family",
+    "before": "Didelphidae",
+    "target": "Herpetotheriidae",
+    "reason": "The competing North American referrals to Copedelphys and Herpetotherium share Herpetotheriidae. This family proposal leaves the generic combinations and species boundaries open.",
+    "refs": [
+      "mars"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Peratherium innominatum macgrewi",
+    "group": "CMI-2c48292c55bc927cd132"
+  },
+  "CMVP-B006-O1059": {
+    "rank": "Family",
+    "before": "Didelphidae",
+    "target": "Herpetotheriidae",
+    "reason": "The competing North American referrals to Copedelphys and Herpetotherium share Herpetotheriidae. This family proposal leaves the generic combinations and species boundaries open.",
+    "refs": [
+      "mars"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Spelling",
+      "Genus"
+    ],
+    "recorded": "Peratherium macgrewi",
+    "group": "CMI-a8aef21cc4c685387e16"
+  },
+  "CMVP-B006-O1062": {
+    "rank": "Family",
+    "before": "Didelphidae",
+    "target": "Herpetotheriidae",
+    "reason": "The competing North American referrals to Copedelphys and Herpetotherium share Herpetotheriidae. This family proposal leaves the generic combinations and species boundaries open.",
+    "refs": [
+      "mars"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Peratherium knighti",
+    "group": "CMI-7c7928a3857b7e0f6bdd"
+  },
+  "CMVP-B006-O1067": {
+    "rank": "Family",
+    "before": "Didelphidae",
+    "target": "Herpetotheriidae",
+    "reason": "The competing North American referrals to Copedelphys and Herpetotherium share Herpetotheriidae. This family proposal leaves the generic combinations and species boundaries open.",
+    "refs": [
+      "mars"
+    ],
+    "confidence": "Moderate",
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Peratherium spindleri cf",
+    "group": "CMI-f586499af6c56f687f89"
+  },
+  "CMVP-B006-O2017": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Centetodon alticuspidens",
+    "group": "CMI-eb64db1c741c097612a1"
+  },
+  "CMVP-B006-O2020": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Naranius americanus",
+    "group": "CMI-2cba18e5f3aecb27722b"
+  },
+  "CMVP-B006-O2048": {
+    "add": [
+      "Genus",
+      "Family"
+    ],
+    "recorded": "Dormaaliidae",
+    "group": "CMI-5ffb683369bd967d4976"
+  },
+  "CMVP-B006-O2114": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Brachyerix",
+    "group": "CMI-80a05540ccae2be2a666"
+  },
+  "CMVP-B006-O2115": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Brachyerix incertis",
+    "group": "CMI-6d0e3d7272fb55541a92"
+  },
+  "CMVP-B006-O2117": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Galerix atticus",
+    "group": "CMI-b7a34853b738e1a363fa"
+  },
+  "CMVP-B006-O2119": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Galerix exilis",
+    "group": "CMI-71a8864cb33ddc70722a"
+  },
+  "CMVP-B006-O2124": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Pseudogalerix stehlini",
+    "group": "CMI-4a6868bd1787e04d00c6"
+  },
+  "CMVP-B006-O2127": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Lanthanotherium",
+    "group": "CMI-f36ada3451f78b22df62"
+  },
+  "CMVP-B006-O2129": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Lanthanotherium sawini",
+    "group": "CMI-5b85928c4387af98067e"
+  },
+  "CMVP-B006-O2141": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Neurogymnurus cayluxi",
+    "group": "CMI-3f795f439b9628b039ac"
+  },
+  "CMVP-B006-O2146": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Palaeoerinaceus arvernensis",
+    "group": "CMI-a66d03e150cae8cc008e"
+  },
+  "CMVP-B006-O3041": {
+    "rank": "Genus",
+    "before": "Dinohyus",
+    "target": "Daeodon",
+    "reason": "Lucas and colleagues treat Dinohyus as a later name for Daeodon. Their proposed merger of the species is tentative. Keep the original species entries separate.",
+    "refs": [
+      "dae"
+    ],
+    "confidence": "High",
+    "add": [
+      "Geologic age",
+      "Species",
+      "Material",
+      "Cast source"
+    ],
+    "note": "CM 1594 anchors the historical name hollandi. Keep that name and its type label separate from the identification of the other records.",
+    "recorded": "Dinohyus hollandi",
+    "group": "CMI-0429973754fe39242db1"
+  },
+  "CMVP-B006-O3045": {
+    "rank": "Genus",
+    "before": "Dinohyus",
+    "target": "Daeodon",
+    "reason": "Lucas and colleagues treat Dinohyus as a later name for Daeodon. Their proposed merger of the species is tentative. Keep the original species entries separate.",
+    "refs": [
+      "dae"
+    ],
+    "confidence": "High",
+    "add": [
+      "Cast source",
+      "Species",
+      "Material"
+    ],
+    "recorded": "Dinohyus leidyanus",
+    "group": "CMI-7054094d918fd798a1c3"
+  },
+  "CMVP-B006-O3060": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Diacodexis minutus",
+    "group": "CMI-bc01cf920c6621245543"
+  },
+  "CMVP-B006-O3086": {
+    "add": [
+      "Qualifier",
+      "Species",
+      "Subspecies"
+    ],
+    "recorded": "Diacodexis secans-kelleyi",
+    "group": "CMI-7bdef5bc74dd6730bfd4"
+  },
+  "CMVP-B006-O3087": {
+    "add": [
+      "Qualifier",
+      "Species",
+      "Subspecies"
+    ],
+    "recorded": "Diacodexis secans-metsiacus",
+    "group": "CMI-f04ebb0d1e04c310b041"
+  },
+  "CMVP-B006-O3088": {
+    "add": [
+      "Qualifier",
+      "Species",
+      "Subspecies"
+    ],
+    "recorded": "Diacodexis secans-primus",
+    "group": "CMI-ed79fff8450439ac9f3f"
+  },
+  "CMVP-B006-O3089": {
+    "add": [
+      "Qualifier",
+      "Species",
+      "Subspecies"
+    ],
+    "recorded": "Diacodexis secans-secans",
+    "group": "CMI-945fe29588b6994ab8c1"
+  },
+  "CMVP-B006-O3095": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Cebochoerus dawsoni",
+    "group": "CMI-ae4c398fae8050d41a69"
+  },
+  "CMVP-B007-O0020": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Notharctus nuniensis",
+    "group": "CMI-903bb3f3382e23ce5ce8"
+  },
+  "CMVP-B007-O0025": {
+    "add": [
+      "Species",
+      "Genus"
+    ],
+    "recorded": "Pelycodus",
+    "group": "CMI-5d03e70e21af0111fc6c"
+  },
+  "CMVP-B007-O0136": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Amphipithecus mogaungensis",
+    "group": "CMI-f0804a24289be62bfcde"
+  },
+  "CMVP-B007-O0233": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Altilambda tenuis",
+    "group": "CMI-a4d39b728e38ea924b9b"
+  },
+  "CMVP-B007-O0310": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Palaeochoerus typus",
+    "group": "CMI-e702e4479fb312a6c776"
+  },
+  "CMVP-B007-O1021": {
+    "rank": "Family",
+    "before": "Vespertilionidae",
+    "target": "Miniopteridae",
+    "reason": "Phylogenetic studies recognize Miniopterus in its own family. The recorded spelling and the identity of the Zhoukoudian jaws are separate questions.",
+    "refs": [
+      "bat"
+    ],
+    "confidence": "High",
+    "add": [
+      "Spelling"
+    ],
+    "recorded": "Miniopterus schrebersi",
+    "group": "CMI-2164898addba265fe470"
+  },
+  "CMVP-B007-O1043": {
+    "add": [
+      "Species"
+    ],
+    "recorded": "Pipistrellus",
+    "group": "CMI-c8deef7fbf72e5c9ccc1"
+  },
+  "CMVP-B007-O1045": {
+    "add": [
+      "Species"
+    ],
+    "recorded": "Plecotus",
+    "group": "CMI-19d4470796f532a5b7f9"
+  },
+  "CMVP-B007-O1059": {
+    "rank": "Family",
+    "before": "Phyllostomatidae",
+    "target": "Phyllostomidae",
+    "reason": "Use the current family spelling for the leaf-nosed bat genus on the label. This spelling update does not resolve the Cuban subspecies.",
+    "refs": [
+      "fruit"
+    ],
+    "confidence": "High",
+    "override": [
+      "Subspecies"
+    ],
+    "recorded": "Artibeus jamaicensis parvipes",
+    "group": "CMI-9329e904a68971a24f1d"
+  },
+  "CMVP-B007-O1061": {
+    "rank": "Family",
+    "before": "Phyllostomatidae",
+    "target": "Phyllostomidae",
+    "reason": "Use the current family spelling for the leaf-nosed bat genus on the label. This spelling update does not resolve the Cuban subspecies.",
+    "refs": [
+      "leaf"
+    ],
+    "confidence": "High",
+    "override": [
+      "Subspecies"
+    ],
+    "recorded": "Macrotus waterhousii minor",
+    "group": "CMI-86fc9e8eda211f5a02d1"
+  },
+  "CMVP-B007-O1089": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Limnoecus infectus",
+    "group": "CMI-623f462d0fe23edaf7b7"
+  },
+  "CMVP-B007-O1119": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Crocidura russula",
+    "group": "CMI-889069364509b7286339"
+  },
+  "CMVP-B007-O1120": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Crocidura suaveolens",
+    "group": "CMI-aa24999309461636e2b5"
+  },
+  "CMVP-B007-O1126": {
+    "add": [
+      "Locality",
+      "Geologic age",
+      "Material",
+      "Family"
+    ],
+    "note": "An unqualified order update would assume that all historical insectivores belong to the same modern group. No family is recorded to support that inference.",
+    "recorded": "Insectivora",
+    "group": "CMI-714cc46dbf942fed7ff8"
+  },
+  "CMVP-B007-O1144": {
+    "add": [
+      "Locality"
+    ],
+    "recorded": "Oligoscalops",
+    "group": "CMI-4a5bbbf36e3d93b9c68d"
+  },
+  "CMVP-B007-O1156": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Domninoides platybrachys",
+    "group": "CMI-aadb91f1a5def2e804b4"
+  },
+  "CMVP-B007-O1157": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Domninoides leptos",
+    "group": "CMI-bc0a917d43cacefb10a7"
+  },
+  "CMVP-B007-O1159": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Domninoides",
+    "group": "CMI-fe3dd5eb2003690153e2"
+  },
+  "CMVP-B007-O1166": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "recorded": "Scaptochirus primitivus",
+    "group": "CMI-50ef79d3c4c1307eb076"
+  },
+  "CMVP-B007-O1178": {
+    "rank": "Order",
+    "before": "Insectivora",
+    "target": "Eulipotyphla",
+    "reason": "The recorded family belongs to Eulipotyphla in the classification used here. The order follows that family even where the exact genus or species is uncertain. Keep the original qualifiers.",
+    "refs": [
+      "eul"
+    ],
+    "confidence": "High",
+    "override": [
+      "Subspecies",
+      "Material"
+    ],
+    "recorded": "Scalopus aquaticus machrinus",
+    "group": "CMI-6843f1441858e5bbb1e0"
+  },
+  "CMVP-B007-O3082": {
+    "add": [
+      "Material"
+    ],
+    "recorded": "Haplomastodon",
+    "group": "CMI-f828d3e5503ede4ef01d"
+  },
+  "CMVP-B007-O3098": {
+    "rank": "Genus",
+    "before": "Elephas",
+    "target": "Mammuthus",
+    "reason": "Falconer’s Elephas columbi is now called Mammuthus columbi. The spelling of the species stays the same. The name history alone cannot identify this tusk.",
+    "refs": [
+      "col"
+    ],
+    "confidence": "High",
+    "add": [
+      "Species",
+      "Material"
+    ],
+    "recorded": "Elephas columbi",
+    "group": "CMI-601d6f1d07b14a65ff04"
+  },
+  "CMVP-B007-O3119": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Physeteridae",
+    "group": "CMI-6883ee63fe233b802321"
+  },
+  "CMVP-B007-O3135": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Cingulata",
+    "reason": "The recorded armadillo or glyptodont lineage belongs to Cingulata. No species reassignment follows from this narrower placement.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Dasypus bellus cf",
+    "group": "CMI-66b348db0b6d894b70ba"
+  },
+  "CMVP-B007-O3148": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Cingulata",
+    "reason": "The recorded armadillo or glyptodont lineage belongs to Cingulata. No species reassignment follows from this narrower placement.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Glyptodon typus",
+    "group": "CMI-e0e85c4a4734686271c9"
+  },
+  "CMVP-B007-O3149": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Pilosa",
+    "reason": "The ground sloth lineage on the label belongs to Pilosa. Retain the recorded name and assess the material independently.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Megalonychidae",
+    "group": "CMI-2c5b4a1b926d0463dc91"
+  },
+  "CMVP-B007-O3151": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Pilosa",
+    "reason": "The ground sloth lineage on the label belongs to Pilosa. Retain the recorded name and assess the material independently.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Megalonyx dissimilis",
+    "group": "CMI-5c3468275099082183e3"
+  },
+  "CMVP-B007-O3153": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Pilosa",
+    "reason": "The ground sloth lineage on the label belongs to Pilosa. Retain the recorded name and assess the material independently.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Megalonyx jeffersonii cf",
+    "group": "CMI-dc87debae6bfa89025fa"
+  },
+  "CMVP-B007-O3154": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Pilosa",
+    "reason": "The ground sloth lineage on the label belongs to Pilosa. Retain the recorded name and assess the material independently.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Megalonyx wheatleyi",
+    "group": "CMI-c9b0629a7e6da9e8f252"
+  },
+  "CMVP-B007-O3155": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Pilosa",
+    "reason": "The ground sloth lineage on the label belongs to Pilosa. Retain the recorded name and assess the material independently.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Nothrotherium",
+    "group": "CMI-371eeea907b204361126"
+  },
+  "CMVP-B007-O3157": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Pilosa",
+    "reason": "The ground sloth lineage on the label belongs to Pilosa. Retain the recorded name and assess the material independently.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Eremotherium carolinense",
+    "group": "CMI-86213902791b214edfe0"
+  },
+  "CMVP-B007-O3162": {
+    "rank": "Order",
+    "before": "Edentata",
+    "target": "Pilosa",
+    "reason": "The ground sloth lineage on the label belongs to Pilosa. Retain the recorded name and assess the material independently.",
+    "refs": [
+      "xen"
+    ],
+    "confidence": "High",
+    "recorded": "Grypotherium",
+    "group": "CMI-c5edfd1002c4c5869d24"
+  },
+  "CMVP-B008-O0022": {
+    "refs": [
+      "neo"
+    ],
+    "note": "A phylogenetic analysis including all three Neoreomys species argued against a close relationship with Dasyproctidae. Keep the family open despite its use in earlier comparisons. The species question on the skull remains separate.",
+    "recorded": "Neoreomys australis",
+    "group": "CMI-bef8ec2d5df616f2217d"
+  },
+  "CMVP-B008-O1042": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Rhizomyoides pinjoricus",
+    "group": "CMI-0f431c7d10ade7894d27"
+  },
+  "CMVP-B008-O1077": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Mastomys colberti",
+    "group": "CMI-90b34345d55e219774cc"
+  },
+  "CMVP-B008-O2012": {
+    "add": [
+      "Catalogue"
+    ],
+    "recorded": "Cricetidae",
+    "group": "CMI-3374ed0ebafcfbd47052"
+  },
+  "CMVP-B008-O2013": {
+    "add": [
+      "Species"
+    ],
+    "recorded": "Cricetidae",
+    "group": "CMI-6266e3ac2278b4e8f9d3"
+  },
+  "CMVP-B008-O2015": {
+    "add": [
+      "Genus",
+      "Cast source"
+    ],
+    "recorded": "Cricetidae",
+    "group": "CMI-68f1be345315cdfb0ad9"
+  },
+  "CMVP-B008-O2016": {
+    "add": [
+      "Locality"
+    ],
+    "recorded": "Cricetidae",
+    "group": "CMI-7e93a9680bd6f195a04c"
+  },
+  "CMVP-B008-O2061": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Democricetodon schaubi",
+    "group": "CMI-470f27378c5b7bbd4810"
+  },
+  "CMVP-B008-O2080": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Tyrrhenicola henseli",
+    "group": "CMI-11d99b476f629f584ac2"
+  },
+  "CMVP-B008-O2116": {
+    "add": [
+      "Genus",
+      "Spelling"
+    ],
+    "recorded": "Prosiphoreus ericksoni",
+    "group": "CMI-473b7df91ca59116cc92"
+  },
+  "CMVP-B008-O3077": {
+    "add": [
+      "Genus"
+    ],
+    "recorded": "Sciuroides quercyi",
+    "group": "CMI-f607bf2cdead8a99115d"
+  }
+}

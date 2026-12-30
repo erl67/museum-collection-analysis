@@ -1,25 +1,44 @@
 {
-  "h024_effective_results": {
+  "h026_field_numbers": {
+    "Paratype to check": {
+      "blank": 12,
+      "unique": 20,
+      "shared": 13
+    },
+    "Transfer to check": {
+      "unique": 8,
+      "blank": 17
+    },
+    "Type conflict": {
+      "unique": 6,
+      "blank": 3
+    }
+  },
+  "h025_effective_results": {
     "Needs review": {
-      "Needs review": 17162,
-      "No change": 1028,
-      "Proposed change": 235
+      "Needs review": 17807,
+      "No change": 254,
+      "Proposed change": 128
     },
     "No change": {
-      "No change": 71533
+      "No change": 75639
     },
     "Proposed change": {
-      "Proposed change": 50450
+      "Proposed change": 52819
     },
     "Unresolved": {
       "Unresolved": 79
     },
     "Unreviewed": {
-      "Needs review": 1027,
-      "No change": 3078,
-      "Proposed change": 2134,
-      "Unreviewed": 23314
+      "Needs review": 997,
+      "No change": 1959,
+      "Proposed change": 1229,
+      "Unreviewed": 19129
     }
+  },
+  "h025_changes": {
+    "Transfer to check to Transfer evidence": 5,
+    "Transfer to check to Transfer documented": 1
   },
   "h024_changes": {
     "Type conflict to Paralectotype evidence": 1,
@@ -86,10 +105,13 @@
     "AMBYSTOMA TIGRINUM TIGRINUM": 124,
     "CROTALUS VIRIDIS VIRIDIS": 18,
     "AMBYSTOMA TIGRINUM MELANOSTICTUM": 46,
+    "GASTROPHRYNE OLIVACEA": 169,
     "BUFO VALLICEPS": 51,
+    "SCELOPORUS MAGISTER BIMACULOSUS": 29,
     "PLETHODON WEHRLEI": 257,
     "LEPTODACTYLUS PODICIPINUS": 71,
     "DESMOGNATHUS AURICULATUS": 51,
+    "PLETHODON HOFFMANI": 65,
     "SCELOPORUS UNDULATUS HYACINTHINUS": 461,
     "ELAPHE OBSOLETA OBSOLETA": 235,
     "ELAPHE OBSOLETA QUADRIVITTATA": 36,
@@ -112,22 +134,32 @@
     "PLETHODON RICHMONDI": 129,
     "SCELOPORUS UNDULATUS UNDULATUS": 50,
     "PSEUDACRIS FERIARUM": 108,
+    "DRYMARCHON CORAIS COUPERI": 12,
     "DESMOGNATHUS FUSCUS CONANTI": 355,
+    "BATRACHOSEPS ATTENUATUS ATTENUATUS": 9,
     "BUFO MARINUS": 52,
+    "PSEUDIS PARADOXA": 19,
     "DIPSOSAURUS DORSALIS DORSALIS": 42,
     "ECHIS CARINATUS": 50,
     "MACROCLEMYS TEMMINCKII": 298,
     "HOLBROOKIA MACULATA APPROXIMANS": 177,
     "ANOLIS SAGREI ORDINATUS": 282,
+    "PSEUDACRIS REGILLA": 20,
+    "LEPTODACTYLUS BOLIVIANUS": 1,
     "CERBERUS RYNCHOPS": 55,
     "BOA CONSTRICTOR IMPERATOR": 6,
     "MANNOPHRYNE TRINITATIS": 28,
     "SPHAERODACTYLUS CINEREUS": 16,
     "ASCAPHUS TRUEI": 14,
     "SCINAX RUBRA": 52,
+    "CNEMIDOPHORUS SEPTEMVITTATUS SCALARIS": 29,
+    "POLYCHRUS MARMORATUS": 12,
     "AGKISTRODON CONTORTRIX PHAEOGASTER": 39,
+    "CNEMIDOPHORUS OCELLIFER": 4,
+    "BUFO REGULARIS REGULARIS": 70,
     "RANA ANGOLENSIS": 72,
-    "TROPIDOPHIS PARDALIS": 12
+    "TROPIDOPHIS PARDALIS": 12,
+    "DENDRELAPHIS CAUDOLINEATUS": 25
   },
   "h018_followup": {
     "Type conflict": {
@@ -152,18 +184,18 @@
       "Date conflict": 10
     },
     "Transfer to check": {
-      "Transfer to check": 30,
-      "Transfer documented": 15,
-      "Transfer evidence": 76
+      "Transfer to check": 24,
+      "Transfer documented": 16,
+      "Transfer evidence": 81
     }
   },
   "griffin_table_records": 163,
   "harvard_1916": 15,
   "focused_worklist": {
-    "partial_transfers": 116,
+    "partial_transfers": 121,
     "disputes": 282,
-    "transfers": 31,
-    "flagged_transfers": 22,
+    "transfers": 25,
+    "flagged_transfers": 17,
     "paratypes": 45,
     "type_disputes": 9
   },
@@ -181,11 +213,11 @@
     "R198": "Paratype evidence",
     "R216": "Holotype evidence"
   },
-  "version": "H025",
-  "date": "2026-12-29",
-  "sha256": "1074eed7348ad97b8c88b63721af399f0b1962552f93ee887af58d5b6937218b",
-  "size": 5939590,
-  "payload": "b0f57dab17a4d30095f9cf259163c38e13558500fe7670e84f9aa1972056a0ac",
+  "version": "H026",
+  "date": "2026-12-30",
+  "sha256": "ff0d2498b017651684890636c7df6c1b11fe0f561319c73d8f7cc6019c96fd90",
+  "size": 5980890,
+  "payload": "be050ebf99439cf04dae9e7310c4bf2a81c2269a31a93e1441173e2e4806b335",
   "icon": "352c690a491044c772269a03f35a1260f82e4fd50d2120384944c607628dd706",
   "atlas_icon": "044610848625573f35389082b464268ebb90776947d2c4b5c45ee60922b70a78",
   "unique_atlas_numbers": 170040,
@@ -193,7 +225,7 @@
   "baseline": "cfaba88b1ae34d96aafc1e2f0d1bcb7ea6b9e171a1fa5213b56838f7affa7458",
   "records": 170040,
   "groups": 5452,
-  "comparisons": 11622,
+  "comparisons": 11676,
   "types": {
     "non-type": 168044,
     "paratype": 1822,
@@ -217,17 +249,17 @@
   "mapped": 166191,
   "undated": 9726,
   "group_status": {
-    "Needs review": 256,
-    "No change": 570,
-    "Unreviewed": 4147,
-    "Proposed change": 470,
+    "Needs review": 295,
+    "No change": 645,
+    "Unreviewed": 3988,
+    "Proposed change": 515,
     "Unresolved": 9
   },
   "group_coverage": {
-    "Needs review": 41447,
-    "No change": 61507,
-    "Unreviewed": 23314,
-    "Proposed change": 43693,
+    "Needs review": 42490,
+    "No change": 63462,
+    "Unreviewed": 19129,
+    "Proposed change": 44880,
     "Unresolved": 79
   },
   "groups_with_type": {
@@ -243,10 +275,10 @@
     "syntype": 22
   },
   "effective_status": {
-    "No change": 75639,
-    "Proposed change": 52819,
-    "Unreviewed": 23314,
-    "Needs review": 18189,
+    "No change": 77852,
+    "Proposed change": 54176,
+    "Unreviewed": 19129,
+    "Needs review": 18804,
     "Unresolved": 79
   },
   "restricted": [
@@ -298,6 +330,9 @@
   ],
   "restricted_holds": [
     "107285",
+    "107471",
+    "107478",
+    "107479",
     "10996",
     "116094",
     "116095",
@@ -316,6 +351,7 @@
     "119949",
     "119950",
     "123209",
+    "124211",
     "127720",
     "134982",
     "134983",
@@ -350,9 +386,30 @@
     "29367",
     "32664",
     "32665",
+    "37899",
+    "37900",
+    "37901",
+    "37902",
+    "37903",
+    "37904",
+    "37905",
+    "37906",
+    "37907",
+    "37908",
+    "37909",
+    "37910",
+    "37911",
+    "37912",
+    "37913",
+    "37914",
+    "37915",
+    "37916",
+    "37917",
+    "37918",
     "38813",
     "38814",
     "39328",
+    "40220",
     "40456",
     "40549",
     "4357",
@@ -379,6 +436,8 @@
     "64620",
     "64621",
     "64623",
+    "64817",
+    "66841",
     "69046",
     "72001",
     "72002",
@@ -405,6 +464,9 @@
     "91033",
     "91035",
     "91037",
+    "94578",
+    "94633",
+    "94634",
     "95995",
     "P1087",
     "P2220",
@@ -416,26 +478,32 @@
     "P817",
     "P868",
     "P910",
+    "S4554",
+    "S4555",
+    "S4633",
+    "S4665",
+    "S5447",
     "S7230",
     "S7472",
+    "S8937",
     "S9651"
   ],
-  "conflict_filter": 18190,
+  "conflict_filter": 18156,
   "groups_by_rank": {
-    "Genus": 234,
-    "Family": 112,
-    "Species": 161,
-    "Subspecies": 154
+    "Genus": 257,
+    "Family": 121,
+    "Species": 173,
+    "Subspecies": 167
   },
   "records_by_rank": {
-    "Subspecies": 26677,
-    "Genus": 25495,
-    "Species": 13089,
-    "Family": 3400
+    "Subspecies": 27164,
+    "Genus": 26200,
+    "Species": 13584,
+    "Family": 3627
   },
-  "multiple_ranks": 13633,
+  "multiple_ranks": 14091,
   "proposals": {
-    "non-type": 51897,
+    "non-type": 53254,
     "paratype": 827,
     "holotype": 74,
     "syntype": 21
@@ -448,7 +516,7 @@
   "individual_checks": {
     "paratype": 1822,
     "holotype": 152,
-    "non-type": 2064,
+    "non-type": 2116,
     "syntype": 22
   },
   "reviewed_topotypes": {
@@ -464,11 +532,11 @@
     "Later determination": 58,
     "Date conflict": 78,
     "Paratype to check": 45,
-    "Identification conflict": 141,
+    "Identification conflict": 177,
     "Clutch uncertainty": 5,
     "Paralectotype evidence": 2,
+    "Voucher comparison": 183,
     "Voucher conflict": 7,
-    "Voucher comparison": 167,
     "Locality conflict": 93,
     "Catalogue conflict": 38,
     "Published comparison": 293,
@@ -483,17 +551,17 @@
     "Comparison only": 77,
     "Locality reference": 14,
     "Field number to check": 32,
-    "Transfer to check": 31,
+    "Transfer to check": 25,
     "Allotype evidence": 1,
     "Comparative material": 30,
     "Citation conflict": 43,
-    "Transfer documented": 158,
+    "Transfer documented": 159,
     "Lot comparison": 5,
     "Count conflict": 8,
     "Series comparison": 1,
     "Mixed preparation": 5,
     "Descriptive usage": 8,
-    "Transfer evidence": 116,
+    "Transfer evidence": 121,
     "Field number conflict": 4,
     "Untagged egg": 2,
     "Jar identity to check": 2,
@@ -567,11 +635,11 @@
     "S5724": "Unflagged paratype"
   },
   "types_without_individual_check": {},
-  "used_sources": 1806,
+  "used_sources": 1950,
   "queue": {
     "record": 0,
-    "follow-up": 2961,
-    "identification": 4819
+    "follow-up": 2997,
+    "identification": 4699
   },
   "partner_evidence": 2723,
   "exact_companion_links": 2723

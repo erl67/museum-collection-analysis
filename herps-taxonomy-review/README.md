@@ -35,6 +35,38 @@ Dates below are UTC. All editions retain all 170,040 records, including 9,726 wi
 | H023 | 2026-12-29 | 1,056 | 135,574 | 3,998 | 1,996 |
 | H024 | 2026-12-29 | 1,138 | 140,487 | 4,007 | 1,996 |
 | H025 | 2026-12-29 | 1,305 | 146,726 | 4,060 | 1,996 |
+| H026 | 2026-12-30 | 1,464 | 150,911 | 4,112 | 1,996 |
+
+### H026 findings and coverage
+
+H026 assessed 4,185 more records in 159 identification groups. The review now covers 150,911 of the 170,040 records. The reader has 11,676 comparisons, 1,950 cited sources and 2,723 exact literature links. The 52 new individual checks include 36 exclusions from group decisions. All 4,060 prior individual checks, 1,305 group opinions and 23,332 existing regional assignments were retained.
+
+| Name review | Groups | Records before exceptions | Records after exceptions |
+| --- | ---: | ---: | ---: |
+| No change | 645 | 63,462 | 77,852 |
+| Proposed change | 515 | 44,880 | 54,176 |
+| Needs review | 295 | 42,490 | 18,804 |
+| Unresolved | 9 | 79 | 79 |
+| Unreviewed | 3,988 | 19,129 | 19,129 |
+
+The combined no-change and proposed totals increased by 3,570 to 132,028. Of those additions, 3,188 came from the unreviewed queue and 382 from existing review cases. Another 997 new assessments need more evidence. That leaves 615 more records in Needs review than at H025. These are recommendations on recorded names. No owner decisions or physical examinations are implied.
+
+#### Transfer and type evidence
+
+The [documentary checks](research/types26.py) and [private register generator](scripts/priority26.py) cover the 85 priority records from H025. The private file `private/H026/priority-85.csv` compares both findings, preserves the catalogue strings, identifies other records with the same field number, and gives the evidence and sources. Twenty-eight findings have revised text. Six changed category. Field-number counts use exact stripped strings across the full collection, so an unsuffixed number and a lettered tag remain distinct. A unique value in CM need not be unique at the receiving institution.
+
+* **CM 6825** is a documented transfer on the strength of Boulton’s number in [FMNH 21222](https://www.gbif.org/occurrence/668587456/verbatim) and Carnegie’s statement that Schmidt retained it. Chicago records 12 January 1931. CM gives 16 January, as for 6823. Both the day and the application of *uzungwensis* still merit a tag check.
+* **CM 33516** was the only member of the six Mathews types sent to Haas. [HUJ 7920](https://www.gbif.org/occurrence/5000896829/verbatim) matches the collecting event and Haas identification. CAS 93034 accounts for the other departure, CM 33518. HUJ has no former number on this record.
+* **P1770 and P1773** match the two Mindoro entries [UIMNH 57329](https://www.gbif.org/occurrence/120641156/verbatim) and [57330](https://www.gbif.org/occurrence/120641161/verbatim) by collector, trinomial and month within the Carnegie shipment. The recipient year 1952 is incompatible with a collection for the 1922 description. Preserve 1916 at CM and leave both individual pairings open.
+* **CM 40317 and 40328** are the two Cholla Bay entries sent to Kansas. [KU 95795](https://www.gbif.org/occurrence/686802382/verbatim) and [95796](https://www.gbif.org/occurrence/686802383/verbatim) form a matching pair in the March Sonora return. Neither records the CJM number or type role. These four paired leads and the single HUJ lead count as partial evidence only. In a separate catalogue conflict, [UCM 52144](https://www.gbif.org/occurrence/1061374634/verbatim) matches R2722 by Steinbach, Buena Vista and August 1918, without an explicit donor number.
+* **Type conflicts** remain at nine. The 1922 count for *curtirostris* accommodates a Lake Mainit series but does not establish inclusion in 1915. Gadow’s [1906 account](https://archive.org/details/proceedingsofzoo19061462zool) illustrates Ixtla and Iguala together. Figure numbers do not establish an individual receipt from FM 1026. Keep the former lot and the CM split separate.
+* **Paratypes** remain at 45. Of these, 20 have field numbers unique in CM, 13 share field numbers with other entries and 12 have none. All 13 repeated codes concern Greer’s *Lankascincus gansi*. USNMFS 092513 occurs on the holotype, six putative paratypes and CM 67879, a frog. Likewise, [ZFMK 34213](https://lacertilia.de/AS/Taxon.php?Genus=38&Species=153) accounts for UM 12235 and cannot verify either Malugwe Pan number.
+
+#### Name decisions
+
+The [name comparisons](research/names26.py) add 464 bounded assignments in 13 groups. The largest retain *Gastrophryne olivacea* on 169 central US records, propose *Sclerophrys pusilla* for the 70 later Angolan determinations and retain *Plethodon hoffmani* in 65 Pennsylvania and Maryland records. The field comments take precedence over a superficially uniform name. CM 37899–37918 preserve the dominicensis × aurifer wording. CM 40220 and 66841 retain separate subspecies questions. The later determination at CM 107471 crosses turtle families.
+
+The [Frost account for campi](https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Brachycephaloidea/Eleutherodactylidae/Eleutherodactylinae/Eleutherodactylus/Eleutherodactylus-campi) and SSAR support species rank for the Texas series. The [molitor account](https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Hylidae/Dendropsophus/Dendropsophus-molitor) documents a nomenclatural disagreement relevant to the Colombian labialis records. Reptile comparisons use the October 2026 checklist with specialist accounts, SSAR and the turtle checklist. Some specialist pages were readable through web search only. The private inputs include the checklist and the retrieved amphibian accounts. They do not include an offline copy of every cited reptile page.
 
 ### H025 findings and coverage
 
@@ -408,7 +440,7 @@ The configured Darwin Core archive, metadata, dataset XML, rights, citation and 
 
 * `private/herps.sqlite` freezes the paired rows, verbatim determinations, headers and later comparison with triggers. A stable CMH key uses the GBIF occurrence number within the checked dataset. A CMHI key uses the first 24 hex digits of SHA-256 of the versioned UTF-8 determination defined in `scripts/intake.py`. The 30 ordered fields in `baseline.json` preserve rank, qualifiers, authorship, classification, remarks and stated sources. They distinguish 5,452 groups from 5,408 name strings. There are 1,932 qualifiers and 691 records with previous identifications.
 * [CM IPT 9.3](https://ipt.carnegiemnh.org/ipt/resource?r=cm_herps&v=9.3) of 18 December 2026 is a separate comparison. All 170,040 occurrence and catalogue pairs have a unique match. The other 14,665 rows remain outside the baseline. There are 58,373 name differences and 2,077 differences in type wording after trimming and case folding. Expanded designations are common. Among records previously without a flag, 70 topotypes and 11 other status leads require separate interpretation.
-* `private/H025/assessment.sqlite` links the crosswalk, records, individual findings, sources, locators, revision and queue. The paired record keys in `research/H025-bindings.json` guard against attaching findings to a different occurrence. All prior identity files are checked before a later edition is built. Earlier editions remain in their own private folders. Research inputs and earlier reasoning belong in the private workspace. Keep downloads, database contents, logs, screenshots and release snapshots out of public Git and the site.
+* `private/H026/assessment.sqlite` links the crosswalk, records, individual findings, sources, locators, revision and queue. The paired record keys in `research/H026-bindings.json` guard against attaching findings to a different occurrence. All prior identity files are checked before a later edition is built. Earlier editions remain in their own private folders. Research inputs and earlier reasoning belong in the private workspace. Keep downloads, database contents, logs, screenshots and release snapshots out of public Git and the site.
 
 ## Authority and evidence
 
@@ -416,7 +448,16 @@ As checked 28 December 2026, no current section-wide checklist could be establis
 
 The guide separates the original determination, GBIF interpretation, later CM evidence, working treatment and zoological authorship. The independent working choices are [Frost, ASW 6.2](https://amphibiansoftheworld.amnh.org/) for amphibian name histories, [The Reptile Database, October 2026](https://www.reptile-database.org/data/index.html) for reptile comparisons, [SSAR 9th edition](https://ssarherps.org/publications/north-american-checklist/) for North America north of Mexico and [TTWG 10th edition](https://doi.org/10.3854/crm.10.checklist.atlas.v10.2025) for turtles. Use original descriptions, revisions and the Code for disputed cases. The 2,620 groups with a binomial screening match have no automatic decision. [AmphibiaWeb data access](https://amphibiaweb.org/data/access.html) returned a human verification page for the download. Its [terms](https://amphibiaweb.org/data/datause.html) and [ASW conditions](https://amphibiansoftheworld.amnh.org/Copyright-and-terms-of-use) were checked. The reptile checklist terms page was unavailable. Do not redistribute source databases or article files. The dated source declarations, type entries and locators are in `research/evidence.py`, its edition modules from `second.py` through `twentyfirst.py`, `series.py` and the H004 and H005 text tables. The associated identity lists preserve the complete catalogue value. The research input digests include the digitized Annals and Philippine Journal texts as well as downloaded articles and specialist accounts. A secondary report remains a secondary report even when its citation is precise.
 
-## H025 continuation and evidence gaps
+## H026 continuation and evidence gaps
+
+Resume from H026. There are 3,988 unreviewed groups and 19,129 unreviewed records, 18,804 needing review and 79 unresolved. The individual follow-up queue has 2,997 entries. The 282 flagged records with a conflict include nine disputed type assignments. Worklists overlap.
+
+1. Seek contemporary documentation for Taylor P2253–56 and P2404, the Gadow loan and split records for S8113–15, and the ENCB distribution of JLL 7 for CM 45933.
+2. Prioritize the 21 Greer skinks, the original lists for Grobman and Wallach and Boundy, and Broadley’s UM 12191 and 12273. The field-code audit narrows the searches but does not establish type status.
+3. Of 25 outstanding transfers, 17 concern flagged types. Check the seven untraced Enslow Park gifts, four remaining Sonora exchanges, CM 20143, R137, R2796 and the Lillo transfers. Seek numbered receipts for the 121 partial cases separately. The documented total is 159.
+4. Continue with the remaining 22-record groups, including *Kinosternon acutum* and *Leiocephalus loxogrammus loxogrammus*. Revisit Indian and Sri Lankan rice frogs, southern mountain salamanders and legacy labels for split species. Preserve existing geographic subsets. The H025-to-H026 transitions are in `h025_effective_results` in validation.json.
+
+## H025 continuation and evidence gaps, retained for comparison
 
 Resume from the verified H025 register. There are 4,147 unreviewed groups covering 23,314 records. A further 18,189 need review and 79 are unresolved. Of all 170,040 records, 165,980 have no individual documentary check. The follow-up queue contains 2,961 earlier checks. Every flagged type has an individual check. The 282 flagged records with a conflict include nine remaining disputes about type membership. Worklists overlap.
 
@@ -507,6 +548,7 @@ python -B scripts/review.py
 python -B scripts/historic.py
 python -B scripts/build.py
 python -B scripts/validate.py
+python -B scripts/priority26.py  # H026 only
 $env:NODE_PATH = (Get-Item -LiteralPath '../mammal-taxonomy-review/node_modules').Target
 node scripts/test.cjs offline
 node scripts/check_atlas.cjs

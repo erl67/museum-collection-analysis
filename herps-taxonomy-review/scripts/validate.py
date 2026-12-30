@@ -146,7 +146,12 @@ def validate():
           'CROTALUS VIRIDIS VIRIDIS':18,'CERBERUS RYNCHOPS':55,'DIPSOSAURUS DORSALIS DORSALIS':42,
           'AGKISTRODON CONTORTRIX PHAEOGASTER':39,'BOA CONSTRICTOR IMPERATOR':6,'PLETHODON JORDANI':113,
           'DESMOGNATHUS AURICULATUS':51,'ELAPHE OBSOLETA QUADRIVITTATA':36,'ELAPHE OBSOLETA LINDHEIMERI':22,
-          'DESMOGNATHUS QUADRAMACULATUS':173,'MACROCLEMYS TEMMINCKII':298},'limited name comparisons')
+          'DESMOGNATHUS QUADRAMACULATUS':173,'MACROCLEMYS TEMMINCKII':298,
+          'GASTROPHRYNE OLIVACEA':169,'BUFO REGULARIS REGULARIS':70,'DRYMARCHON CORAIS COUPERI':12,
+          'PLETHODON HOFFMANI':65,'PSEUDACRIS REGILLA':20,'SCELOPORUS MAGISTER BIMACULOSUS':29,
+          'DENDRELAPHIS CAUDOLINEATUS':25,'CNEMIDOPHORUS SEPTEMVITTATUS SCALARIS':29,
+          'PSEUDIS PARADOXA':19,'BATRACHOSEPS ATTENUATUS ATTENUATUS':9,'LEPTODACTYLUS BOLIVIANUS':1,
+          'POLYCHRUS MARMORATUS':12,'CNEMIDOPHORUS OCELLIFER':4},'limited name comparisons')
     # Check the printed checklist pages independently of the web addresses.
     ssar=(PRIVATE/'ssar.txt').read_text(encoding='utf8').split('---PAGE ')[8:]
     for label,term in [('BUFO VALLICEPS','valliceps'),('PHRYNOSOMA HERNANDEZI','hernandesi'),
@@ -213,6 +218,9 @@ def validate():
             if cat in ('40214','40215','40217','40218'):
                 check((count,kind)==('0','Transfer evidence') and
                       {'cat17'+str(i) for i in range(36363,36367)}<=ev_catalogue[cat]['refs'].keys(),cat)
+            elif cat in ('40317','40328'):
+                check((count,kind)==('0','Transfer evidence') and
+                      {'cat1795795','cat1795796','ku26'}<=ev_catalogue[cat]['refs'].keys(),cat)
             elif cat in ('40319','40337'):
                 check((count,kind)==('0','Transfer documented') and 'mx17' in ev_catalogue[cat]['refs'],cat)
             else:
@@ -474,8 +482,9 @@ def validate():
           'retain H024 limited memberships')
     check(not q("""select 1 from h24.portion a join x.portion b using(gid)
                 where a.rank_changes!=b.rank_changes""").fetchone(),'preserve H024 limited rank changes')
+    con.execute('attach database ? as h25',((PRIVATE/'H025'/'assessment.sqlite').as_uri()+'?mode=ro',))
     changes24=Counter(a+' to '+b for a,b in q("""select a.kind,b.kind from h24.finding a
-                    join x.finding b using(sid,gid) where a.kind!=b.kind"""))
+                    join h25.finding b using(sid,gid) where a.kind!=b.kind"""))
     check(changes24=={'Type conflict to Paralectotype evidence':1,'Transfer to check to Transfer evidence':3},
           'H024 changed findings')
     for c,kind,ref,word in [('10937','Paralectotype evidence','br25','449'),
@@ -513,14 +522,55 @@ def validate():
                    left join {schema}.finding f using(sid,gid)
                    left join {schema}.included i using(sid,gid)
                    left join {schema}.portion p on p.gid=i.gid"""
+    check(q("select count(*) from h25.finding join x.finding using(sid,gid)").fetchone()[0]==4060,
+          'retain H025 individual checks')
+    check(q("""select count(*) from h25.crosswalk a join x.crosswalk b using(gid,original,n)
+             where a.status!='Unreviewed' and a.opinion=b.opinion and a.rank_changes=b.rank_changes""").fetchone()[0]==1305,
+          'preserve H025 group opinions')
+    check(q("select count(*) from h25.included join x.included using(sid,gid)").fetchone()[0]==23332,
+          'retain H025 limited memberships')
+    check(not q("""select 1 from h25.portion a left join x.portion b using(gid)
+                where a.rank_changes is not b.rank_changes or a.opinion is not b.opinion""").fetchone(),'retain H025 portions')
+    # Repeated field labels in other taxa can invalidate apparent one-to-one matches.
+    field_idx=headers[0].index('fieldNumber')
+    codes={cat:raw.split('\t')[field_idx].strip() for cat,raw in q('select cat,verbatim from records')}
+    uses26=Counter(codes.values())
+    field_audit={}
+    for kind,expected in [('Paratype to check',(12,20,13)),('Transfer to check',(17,8,0)),('Type conflict',(3,6,0))]:
+        subset=[codes[c] for c, in q("select cat from x.finding join x.record using(sid) where kind=?",(kind,))]
+        counts=Counter('blank' if not x else 'unique' if uses26[x]==1 else 'shared' for x in subset)
+        check(tuple(counts[k] for k in ('blank','unique','shared'))==expected,kind)
+        field_audit[kind]=counts
+    for tag,n in [('092509',4),('092510',2),('092511',4),('092513',8),('092514',6),('092515',1),('092516',2)]:
+        check(uses26['USNMFS '+tag]==n,tag)
+    changes25=Counter(a+' to '+b for a,b in q("""select a.kind,b.kind from h25.finding a
+                    join x.finding b using(sid,gid) where a.kind!=b.kind"""))
+    check(changes25=={'Transfer to check to Transfer documented':1,'Transfer to check to Transfer evidence':5},
+          'H025 changed findings')
+    for c,kind,ref,word in [('6825','Transfer documented','fm21222','16 January'),
+                            ('R2722','Catalogue conflict','uc26','52144'),
+                            ('33516','Transfer evidence','hu26','93034'),
+                            ('40317','Transfer evidence','ku26','5784'),
+                            ('40328','Transfer evidence','ku26','5801'),
+                            ('P1770','Transfer evidence','ill19','1952'),
+                            ('P1773','Transfer evidence','ill19','1916'),
+                            ('67931','Paratype to check','skin19','67879'),
+                            ('60583','Paratype to check','nu26','12235'),
+                            ('S8114','Type conflict','gad22','1901'),
+                            ('40220','Identification conflict','ipt','5861')]:
+        d=ev_catalogue[c]
+        check(d['kind']==kind and ref in d['refs'] and word in d['text'],c)
+    for c in range(37899,37919):
+        d=ev_catalogue[str(c)]
+        check('aurifer' in d['text'] and d['specific']['status']==ev.HOLD,str(c))
     decisions={}
-    for before,after,total in q(f"""with a as ({effective('h24')}), b as ({effective('x')})
+    for before,after,total in q(f"""with a as ({effective('h25')}), b as ({effective('x')})
              select a.status,b.status,count(*) from a join b using(sid) group by a.status,b.status"""):
         decisions.setdefault(before,{})[after]=total
     check(sum(sum(d.values()) for d in decisions.values())==len(data['rows']) and
           {s:sum(d.get(s,0) for d in decisions.values()) for s in by_result}==by_result,
-          'H024 to current effective results by occurrence')
-    report=dict(h024_effective_results=decisions,h024_changes=changes24,transition_checks=sorted(boundaries),h023_changes=changes23,h022_changes=changes22,h022_revised_text_or_status=revised,h022_new_links=len(linked-earlier),h021_changes=changes21,h020_record_screen=screened,limited_name_comparisons=regional,h018_followup=priority,griffin_table_records=len(rows18|numbers18),harvard_1916=len(MC),focused_worklist=focused,boulton_reptile_records=len(boulton),additional_skinks_outside_archive=6,supplement_numbered_records=len(explicit),supplement_individually_checked=completed,checked_status_remarks=status_checks,outstanding_status_remarks=pending_leads,status_discrepancies=disagreements,version=ev.VERSION,date=ev.DATE,sha256=digest(OUT),size=OUT.stat().st_size,payload=sha256(capsule).hexdigest(),
+          'H025 to current effective results by occurrence')
+    report=dict(h026_field_numbers=field_audit,h025_effective_results=decisions,h025_changes=changes25,h024_changes=changes24,transition_checks=sorted(boundaries),h023_changes=changes23,h022_changes=changes22,h022_revised_text_or_status=revised,h022_new_links=len(linked-earlier),h021_changes=changes21,h020_record_screen=screened,limited_name_comparisons=regional,h018_followup=priority,griffin_table_records=len(rows18|numbers18),harvard_1916=len(MC),focused_worklist=focused,boulton_reptile_records=len(boulton),additional_skinks_outside_archive=6,supplement_numbered_records=len(explicit),supplement_individually_checked=completed,checked_status_remarks=status_checks,outstanding_status_remarks=pending_leads,status_discrepancies=disagreements,version=ev.VERSION,date=ev.DATE,sha256=digest(OUT),size=OUT.stat().st_size,payload=sha256(capsule).hexdigest(),
         icon=digest(TURTLE),atlas_icon=digest(ATLAS/'dist/art/atlas-icon.svg'),unique_atlas_numbers=len(data['rows']),atlas_manifest=digest(ATLAS/'dist/data/records.json'),baseline=digest(ROOT/'baseline.json'),
         records=len(data['rows']),groups=len(groups),comparisons=len(comps),types=types,layers=layers,mapped=mapped,undated=undated,
         group_status=group_stats,group_coverage=coverage,groups_with_type=group_types,types_in_assessed_groups=types_assessed,

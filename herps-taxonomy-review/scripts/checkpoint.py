@@ -21,7 +21,7 @@ def freeze():
                WORK/'selection.json',WORK/'assessment.sqlite',WORK/'reader.gz']}
     material['hosted.html']=FILE
     material[checked.name]=checked
-    for name in ('outside.json','historical-candidates.json','historical-exclusions.json'):
+    for name in ('outside.json','historical-candidates.json','historical-exclusions.json','priority-85.csv'):
         if (WORK/name).is_file():material[name]=WORK/name
     for location in [ROOT/'scripts',ROOT/'research',ROOT.parent/'review-style']:
         for p in location.iterdir():

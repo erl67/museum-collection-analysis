@@ -41,7 +41,7 @@ def review():
         sha.update({p.name:digest(p) for p in PRIVATE.glob(pattern) if not p.name.startswith('t19')})
     for file in ['fein20.doc','ssar.txt','ttwg.txt','kauf20.txt']:
         sha[file]=digest(PRIVATE/file)
-    for pattern in ('h22*','n22*.urls','h23*','h24*','h25*'):
+    for pattern in ('h22*','n22*.urls','h23*','h24*','h25*','h26*'):
         sha.update({p.name:digest(p) for p in PRIVATE.glob(pattern) if p.suffix in ('.txt','.jpg','.json','.urls') or p.name in ('h25br0.pdf','h25wv.pdf')})
     if INPUTS.exists():
         for file,h in json.loads(INPUTS.read_bytes()).items():check(sha.get(file)==h,file)

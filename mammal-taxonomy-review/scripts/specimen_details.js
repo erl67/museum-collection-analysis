@@ -118,7 +118,13 @@ function detail(i){
  // a group proposal. Only the recorded change index supplies group ranks.
  const rankRows=rankList(g).map(rank=>[rank,changes[g.id][rank]]);
  const scope=g.n>1?'Shared name review · '+many(g.n,'record'):'Name review';
- const status=g.status;
+ const audit=g.audit,checks=openTopics(g,sid);
+ const reviewed=audit?.rank, status=reviewed?'Proposed change':g.status;
+ const studyMarks=audit?.refs.length?mark(audit.refs,'Rank assessment'):'';
+ const topics=checks.length?'<p class="open-topics"><b>Check'+(g.n>1&&!g.approvalHeld?' in this group':'')+'</b> · '+html(checks.join(' · '))+'</p>':'';
+ const rankNote=one(audit?.note,'note',reviewed?'':studyMarks);
+ const rankEvidence=reviewed?one(audit.reason,'',studyMarks):'';
+ const trail=audit?fold('Review by rank','<dl class="level-grid">'+Object.entries(audit.assessment).map(([k,v])=>'<dt>'+html(k)+'</dt><dd>'+html(v)+'</dd>').join('')+'</dl><p class="note">“Same in review” means the existing assessment used the same name. “Recorded only” means the assessment gave no independent confirmation. A comparison is a lead to check.</p>'):'';
  const guidance=(o,early=false)=>{
     const different=unique([o.name,o.genus,o.family,o.ord].filter(value=>value&&
       ![g.name,g.label,g.family,g.ord].some(v=>norm(v)===norm(value))));
@@ -131,6 +137,7 @@ function detail(i){
  const newMarks=review?mark(review.refs,'Name review'):'';
  const mainMarks=mark(groupRefs,review?'Earlier name assessment':'Name review');
  const suppressGroup=special||!!family;
+ if(suppressGroup&&audit)add(false,'Review by rank',g.status,'',topics+rankNote+trail,'','rank-study');
  const typeChecked=cases[sid]&&(cases[sid].result==='Agreement'||f?.result==='Supported');
  const stale=typeChecked&&/(?:remain(?:s)? unchecked|not (?:yet )?(?:checked|traced|examined|verified|consulted)|check (?:the )?(?:original|type number|type description)|verify (?:the )?(?:type|number|description|formation))/i.test(main.evidence);
  const mainClaim=one(main.evidence,'',mainMarks);
@@ -140,6 +147,13 @@ function detail(i){
      (held?one(held,'next-step','','Specimen exception'):'')+
      one(review.text,'',newMarks,review.result+' ·')+one(held?'Check the crown against figure 5M, the roots and the original label before changing the species or tooth code.':review.action,'next-step','',g.approved?'Scope and limits':'Recommendation') :stale?
      '<p>'+txt(main.standing)+'. '+txt(main.change)+'.'+mainMarks+'</p>':mainClaim);
+   if(audit||held){
+     if(reviewed){
+       body=rankBox(rankRows)+rankEvidence+topics+rankNote;
+       add(true,'Earlier name assessment',g.status,'grey',mainClaim,main.confidence+' confidence','name-study');
+     }else body=topics+rankNote+body;
+     body+=trail;
+   }
    const assessment=D.priorAssessments[g.id];
    if(assessment&&!held)add(true,'Earlier recommendation',assessment.result,'grey',
       one(assessment.text,'',mark(assessment.refs,'Earlier recommendation'))+one(assessment.action,'next-step','','Suggested at that time'),'','name-study');
@@ -155,15 +169,15 @@ function detail(i){
    const earlier=D.previousQuestions[g.id];
    if(earlier)add(true,'Previous comparison',earlier.result,'grey',
       one(earlier.text,'',mark(earlier.refs,'Previous comparison'))+one(earlier.action,'next-step','','Earlier recommendation'),'','name-study');
-   if(stale||review)add(true,'Earlier name assessment',main.standing,'grey',mainClaim,'','name-study');
-   const revised=rankRows.some(([key])=>['Genus','Species','Subspecies'].includes(key))&&main.name&&norm(main.name)!==norm(g.name);
+   if(!reviewed&&(stale||review))add(true,'Earlier name assessment',main.standing,'grey',mainClaim,'','name-study');
+   const revised=!reviewed&&rankRows.some(([key])=>['Genus','Species','Subspecies'].includes(key))&&main.name&&norm(main.name)!==norm(g.name);
    if(revised&&main.name.includes(' '))body='<p class="proposed-taxon"><b>'+(held?'Group proposal only':g.approved?'Approved name':'Proposed name')+'</b> <i>'+txt(main.name)+'</i></p>'+body;
    const historyNote=one(g.history,'note','','Name history');
    const extra=guidance(main,!rankRows.length);
    body+=(g.approved?'<p class="note">The project owner approved this change for this review at the '+txt(rankRows[0][0].toLowerCase())+' level only. The museum record and any qualifiers are unchanged.</p>':'')+
          (g.subset?'<p class="note">Only the 62 listed Montana specimens are included.</p>':g.n>1&&!held?'<p class="note">Applies to the identification shared by '+many(g.n,'record')+'.</p>':'')+
          fold('Scope and name history',historyNote+extra);
-   add(false,'Name review',status,'',body,review?review.title:main.confidence?main.confidence+' confidence':'','name-study');
+   add(false,'Name review',status,'',body,reviewed?audit.confidence+' confidence for '+audit.rank.toLowerCase()+' only · '+g.status+' overall':review?review.title:main.confidence?main.confidence+' confidence':'','name-study');
  }else{
    add(true,scope,g.status,'',mainClaim+one(g.history,'note','','Name history')+guidance(main,false),main.confidence+' confidence','name-study');
  }

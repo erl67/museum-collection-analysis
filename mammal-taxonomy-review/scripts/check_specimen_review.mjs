@@ -37,16 +37,30 @@ try{
  const optionFor=async(id,value)=>p.locator('#'+id+' option[value="'+value+'"]');
  const assertMenu=async(id,v,label)=>assert.equal(await (await optionFor(id,v)).textContent(),label);
  await assertMenu('type','yes','Holotype (336)');
- await assertMenu('changeLevel','Family','Family (3,110)');
+ await assertMenu('changeLevel','Family','Family (3,669)');
  await assertMenu('status','Approved change','Approved change (2,153)');
- await assertMenu('changeLevel','proposed','Still proposed (3,529)');
+ await assertMenu('changeLevel','proposed','Still proposed (5,531)');
  await pick('status','Approved change');await count(2153,54);
  await assertMenu('changeLevel','Family','Family (1,637)');
  await pick('changeLevel','Genus');await count(382,7);
  await p.locator('.record>summary').first().click();
  assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Approved change.*(Altasciurus|Pseudadjidaumo|Aenocyon)/s);
  await reset();
- await pick('changeLevel','proposed');await count(3529,552);
+ await pick('changeLevel','openNames');await count(23709,2025);
+ await pick('changeLevel','check:Locality');await count(6149,138);
+ assert.ok((await p.locator('.record>summary .change-level').evaluateAll(els=>els.map(x=>x.dataset.checks))).every(v=>v.includes('Locality')));
+ await pick('changeLevel','rankSuggestions');await count(2002,92);
+ await pick('status','Unresolved');await count(58,13);
+ await reset();
+ await p.goto(url+'?record=69');await count(1,1);
+ const skull=p.locator('.record[open]');
+ assert.equal(await skull.locator('summary .change-level').getAttribute('data-ranks'),'Genus');
+ assert.equal(await skull.locator('summary .change-level').getAttribute('data-checks'),'Family · Species · Locality · Cast source');
+ assert.equal(await skull.locator('.change-note strong').innerText(),'Stegodon');
+ assert.match(await skull.locator('.findings>.name-study').innerText(),/High confidence for genus only.*ganesa provisional/s);
+ assert.ok(await skull.locator('.works a[href*="10116065"]').count());
+ await reset();
+ await pick('changeLevel','proposed');await count(5531,644);
  await pick('filter','question:all');await count(160,6);
  await reset();
  await pick('filter','question:Open priority proposals');await count(160,6);
@@ -206,7 +220,7 @@ try{
  assert.deepEqual(await p.locator('.filters select').evaluateAll(els=>els.map(x=>x.id)),['type','status','changeLevel','material','filter','age']);
  for(const id of ['status','material','filter'])assert.ok(await p.locator('#'+id).isVisible());
  for(const id of ['group','order','family'])assert.ok(await p.locator('#'+id).isHidden());
- for(const [key,n,g] of [['any',5682,606],['Order',401,70],['Family',3110,263],['Subfamily',2,2],['Genus',2121,267],
+ for(const [key,n,g] of [['any',7684,698],['Order',700,120],['Family',3669,296],['Subfamily',2,2],['Genus',3265,276],
     ['Species',672,158],['Subspecies',25,8],['Higher placement',1,1],['Record type',1,1],['Qualifier',2,1],['Multiple ranks',638,152]]){
    await pick('changeLevel',key);await count(n,g);
    const labels=await p.locator('.record>summary .change-level span').allTextContents();
@@ -356,7 +370,7 @@ try{
  }
  await pick('filter','');await count(66463,4128);
  await pick('material','Teeth');await count(43436,2153);await pick('material','');
- await pick('status','Proposed change');await count(3524,551);await reset();
+ await pick('status','Proposed change');await count(5526,643);await reset();
 
  await p.click('#guide-open');assert.ok(await p.locator('#guide').isVisible());
  await checkWording('#guide');
@@ -517,7 +531,7 @@ try{
  await reset();await p.click('#more');await pick('rock','WHITE RIVER');await count(4781);
  await pick('rock','');await pick('formation','WIND RIVER');await count(9789);
  await pick('formation','');await pick('material','Teeth');await count(43436,2153);
- await pick('material','');await pick('status','Proposed change');await count(3524,551);
+ await pick('material','');await pick('status','Proposed change');await count(5526,643);
  await pick('status','');
  for(const [v,n] of [['screened',726],['nameset',753],['screenonly',64593],['exception',670],['individual',5084],['candidate',32],['cast',8],['age',95],['other',235],
                     ['period',143],['interval',47],['mixed',49],['geo',330],['extra',10],['broad',4676]]) {

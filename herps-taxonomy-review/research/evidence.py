@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 DATE='2026-12-29'
 ACCESSED='2026-12-28'
-VERSION='H025'
+VERSION='H026'
 SOURCES={}
 def cite(key,title,url,where):
     SOURCES[key]=[title,url,where,ACCESSED]
@@ -103,8 +103,12 @@ types24.sources(cite23)
 import names25,types25
 names25.sources(cite23,SOURCES)
 types25.sources(cite23)
-HOLDS={**twentieth.HOLDS,**names22.HOLDS,**names23.HOLDS,**names24.HOLDS,**names25.HOLDS}
-assert len(HOLDS)==len(twentieth.HOLDS)+len(names22.HOLDS)+len(names23.HOLDS)+len(names24.HOLDS)+len(names25.HOLDS)
+import names26,types26
+DATE='2026-12-30'
+names26.sources(cite23,SOURCES)
+types26.sources(cite23)
+HOLDS={**twentieth.HOLDS,**names22.HOLDS,**names23.HOLDS,**names24.HOLDS,**names25.HOLDS,**names26.HOLDS}
+assert len(HOLDS)==len(twentieth.HOLDS)+len(names22.HOLDS)+len(names23.HOLDS)+len(names24.HOLDS)+len(names25.HOLDS)+len(names26.HOLDS)
 
 def portions():
     common=(opinion,refs,NO,PRO)
@@ -112,10 +116,10 @@ def portions():
     followup=names22.portions(*common)
     assert not earlier.keys() & followup.keys()
     current=names24.portions(names23.portions({**earlier,**followup},*common),*common)
-    return names25.portions(current,*common)
+    return names26.portions(names25.portions(current,*common),*common)
 
 def within(*args):
-    return twentieth.within(*args) or names22.within(*args) or names23.within(*args) or names24.within(*args) or names25.within(*args)
+    return twentieth.within(*args) or names22.within(*args) or names23.within(*args) or names24.within(*args) or names25.within(*args) or names26.within(*args)
 
 NO='No change'
 PRO='Proposed change'
@@ -294,6 +298,7 @@ def opinions(groups):
     names23.amend(result,groups,opinion,refs,NO)
     names24.names(add,refs,NO,PRO,HOLD)
     names25.names(add,refs,NO,PRO,HOLD)
+    names26.names(add,refs,NO,PRO,HOLD)
     return result
 
 def individual():
@@ -437,4 +442,6 @@ def individual():
     names24.cases(item,opinion,refs,HOLD)
     names25.cases(item,opinion,refs,HOLD)
     types25.cases(item,opinion,refs,HOLD,out)
+    names26.cases(item,opinion,refs,HOLD)
+    types26.cases(refs,out)
     return out

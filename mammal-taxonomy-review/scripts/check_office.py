@@ -12,7 +12,8 @@ with (root/'CM_Mammal_Identifications.csv').open(encoding='utf-8-sig',newline=''
     ids=list(csv.DictReader(f))
 book=next(root.glob('outputs/*/CM_Mammal_Taxonomy_Review.xlsx'))
 ninth='--b009' in sys.argv
-families='--b032' in sys.argv
+by_rank='--b033' in sys.argv
+families=by_rank or '--b032' in sys.argv
 evidence=families or '--b031' in sys.argv
 wolves=evidence or '--b030' in sys.argv
 montana=wolves or '--b029' in sys.argv
@@ -21,8 +22,8 @@ latest=newdecisions or '--b027' in sys.argv
 consolidated=latest or '--consolidated' in sys.argv
 integrated='--b008' in sys.argv or ninth
 if consolidated:
-    work=work/('B032' if families else 'B031' if evidence else 'B030' if wolves else 'B029' if montana else 'B028' if newdecisions else 'B027' if latest else 'consolidated')
-    book=work/('CM_Mammal_Taxonomy_Review_B032.xlsx' if families else 'CM_Mammal_Taxonomy_Review_B031.xlsx' if evidence else 'CM_Mammal_Taxonomy_Review_B030.xlsx' if wolves else 'CM_Mammal_Taxonomy_Review_B029.xlsx' if montana else 'CM_Mammal_Taxonomy_Review_B028.xlsx' if newdecisions else 'CM_Mammal_Taxonomy_Review_B027.xlsx' if latest else 'CM_Mammal_Taxonomy_Review_B026_Consolidated.xlsx')
+    work=work/('B033' if by_rank else 'B032' if families else 'B031' if evidence else 'B030' if wolves else 'B029' if montana else 'B028' if newdecisions else 'B027' if latest else 'consolidated')
+    book=work/('CM_Mammal_Taxonomy_Review_B033.xlsx' if by_rank else 'CM_Mammal_Taxonomy_Review_B032.xlsx' if families else 'CM_Mammal_Taxonomy_Review_B031.xlsx' if evidence else 'CM_Mammal_Taxonomy_Review_B030.xlsx' if wolves else 'CM_Mammal_Taxonomy_Review_B029.xlsx' if montana else 'CM_Mammal_Taxonomy_Review_B028.xlsx' if newdecisions else 'CM_Mammal_Taxonomy_Review_B027.xlsx' if latest else 'CM_Mammal_Taxonomy_Review_B026_Consolidated.xlsx')
 elif ninth:
     work=work/'B009'/'excel'
     book=book.with_name('CM_Mammal_Taxonomy_Review_B009.xlsx')
@@ -130,14 +131,14 @@ try:
     if consolidated:
         content=json.loads((work/'tables.json').read_text(encoding='utf-8'))
         for name,cell,value in [('Review guide','A4',66463),('Review guide','B4',7383 if wolves else 7381 if montana else 7375 if latest else 7374),
-            ('Review guide','C4',610),('Review guide','D4',5682 if montana else 5683),('Review guide','E4',556 if families else 560 if wolves else 561 if montana else 562 if newdecisions else 572 if latest else 610),
+            ('Review guide','C4',702 if by_rank else 610),('Review guide','D4',7684 if by_rank else 5682 if montana else 5683),('Review guide','E4',648 if by_rank else 556 if families else 560 if wolves else 561 if montana else 562 if newdecisions else 572 if latest else 610),
             ('Review guide','C6','CM 12048'),('Review guide','D6','Open findings'),
             ('Review guide','E6','Open sources'),('Summary','G387',7),('Teeth and Casts','D8','Pending')]:
             x=tabs.getByName(name).getCellRangeByName(cell)
             assert not x.Error and (x.Value if isinstance(value,int) else x.String)==value,(name,cell,x.String,x.Error)
             results[name+'!'+cell]=x.String
         if latest:
-            for addr,nums in [('A22:E22',[54,2153,3529,6,160] if families else [50,2017,3665,10,296] if wolves else [49,1980,3702,11,333] if montana else [48,1918,3765,12,396] if newdecisions else [38,1731,3952,22,583]),('B25:B32',[140,134 if montana else 135,74,65,53,41,38,37])]:
+            for addr,nums in [('A22:E22',[54,2153,5531,6,160] if by_rank else [54,2153,3529,6,160] if families else [50,2017,3665,10,296] if wolves else [49,1980,3702,11,333] if montana else [48,1918,3765,12,396] if newdecisions else [38,1731,3952,22,583]),('B25:B32',[140,134 if montana else 135,74,65,53,41,38,37])]:
                 values=tabs.getByName('Review guide').getCellRangeByName(addr).getDataArray()
                 assert [v for row in values for v in row]==nums,values
                 results[addr]=nums
@@ -183,7 +184,7 @@ try:
             rows=tabs.getByName(tab).getCellRangeByName(addr).getDataArray()
             for n,(ref,v) in enumerate(zip(expected,rows),2):
                 assert (ref or '')==(v[0] or ''),(tab,n,col,ref,v)
-        for tab,key,cols in [('Consolidated findings','index','AEH'),('Proposed changes','proposals','BHILPQR' if newdecisions else 'BHIL'),
+        for tab,key,cols in [('Consolidated findings','index','AEHOPQRSTU' if by_rank else 'AEH'),('Proposed changes','proposals','BHILPQR' if newdecisions else 'BHIL'),
                             ('Finding details','details','GH'),('References','refs','DEHIJKL'),('Specimen finder','finder','ABCD')]:
             for col in cols:
                 vals=[row[ord(col)-65]for row in content[key]]

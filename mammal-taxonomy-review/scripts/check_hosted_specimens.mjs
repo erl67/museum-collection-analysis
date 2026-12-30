@@ -73,7 +73,7 @@ try{
    assert.ok(await p.evaluate(()=>document.querySelector('.projects-home img').naturalWidth>0));
    assert.ok(loaded.has(base+'assets/analytics.js?v=11'));
    await p.locator('#guide-open').focus();await p.keyboard.press('Enter');await p.locator('#guide').waitFor({state:'visible'});
-   assert.match(await p.locator('#guide').textContent(),/Who decides.*project owner.*Proposed change.*Needs review.*further check.*2,153.*3,529/s);
+   assert.match(await p.locator('#guide').textContent(),/Who decides.*project owner.*Proposed change.*Needs review.*further check.*2,153.*5,531/s);
    await p.keyboard.press('Escape');
    assert.equal(await p.locator('.mast').evaluate(el=>getComputedStyle(el).borderTopWidth),'0px');
    const opened=async(cat,id,suffix='')=>{
@@ -109,7 +109,7 @@ try{
      assert.match(await box.innerText(),phrase);
      if(cat===51890)assert.doesNotMatch(await box.innerText(),/Approved name|Proposed name|Group proposal only/);
      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-     if(pre==='/birds/')await box.screenshot({path:'.work/B032/CM'+cat+'-'+width+'.png'});
+     if(pre==='/birds/')await box.screenshot({path:'.work/B033/CM'+cat+'-'+width+'.png'});
    }
    await p.goto(dest+'?record=12625');
    const wolf=p.locator('.record[open] .record-study').first();
@@ -120,7 +120,7 @@ try{
    for(const [name,h]of [['Page 249','#page=259'],['Page 274','#page=284'],['Page 281','#page=291']])
      assert.ok(scans.some(([txt,hash])=>txt===name&&hash===h),JSON.stringify(scans));
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   if(pre==='/birds/')await wolf.screenshot({path:'.work/B032/cave-'+width+'.png'});
+   if(pre==='/birds/')await wolf.screenshot({path:'.work/B033/cave-'+width+'.png'});
    await p.goto(dest+'?record=33');await p.waitForSelector('.record[open] .museum');
    const museum=p.locator('.record[open] .museum');
    assert.equal(await museum.locator('dl').count(),1);
@@ -154,7 +154,7 @@ try{
    assert.equal(await footer26.locator('a').first().innerText(),'Link to record');
    await footer26.locator('.copy-url').click();
    assert.equal(await p.evaluate(()=>window.copied),dest+'?record=26');
-   if(pre==='/birds/')await footer26.screenshot({path:'.work/B032/footer-'+width+'.png'});
+   if(pre==='/birds/')await footer26.screenshot({path:'.work/B033/footer-'+width+'.png'});
    await p.click('#clear');await count('66,463');assert.equal(p.url(),dest);
    assert.equal(await p.isChecked('#consolidate'),true);
    await p.fill('#search','CMI-710874269726eb4ab2ea');await count('38');
@@ -279,10 +279,18 @@ try{
    await p.locator('.rhino-context').scrollIntoViewIfNeeded();
    await p.screenshot({path:'.work/reader-layout/hosted/rhino'+width+'.png'});
    await p.click('#clear');await count('66,463');
-   await p.selectOption('#changeLevel','Family');await count('3,110');
+   await p.selectOption('#changeLevel','rankSuggestions');await count('2,002');
+   await p.goto(dest+'?record=69');await opened('69','1271928645');
+   const skull=p.locator('.record[open]');
+   assert.equal(await skull.locator('.change-note strong').innerText(),'Stegodon');
+   assert.match(await skull.locator('.open-topics').innerText(),/Family · Species · Locality · Cast source/);
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   if(pre==='/birds/')await skull.locator('.findings>.name-study').screenshot({path:'.work/B033/skull-'+width+'.png'});
+   await p.click('#clear');await count('66,463');
+   await p.selectOption('#changeLevel','Family');await count('3,669');
    await p.focus('[data-sort=change]');await p.keyboard.press('Enter');
    assert.ok((await p.locator('.change-level span').allTextContents()).every(x=>x.includes('Family')));
-   await p.selectOption('#changeLevel','Genus');await count('2,121');
+   await p.selectOption('#changeLevel','Genus');await count('3,265');
    await p.selectOption('#changeLevel','Species');await count('672');
    await p.click('#clear');await count('66,463');
    await p.locator('#lower').focus();await p.keyboard.press('ArrowRight');

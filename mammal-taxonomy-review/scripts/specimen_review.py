@@ -432,6 +432,9 @@ def generate(evidence=EVIDENCE):
             and set(x['related'])<=known.keys() and all(v[1].startswith('https://')for v in x['refs']),k)
     decisions.attach(data)
     stamp.append(digest(decisions.OUT))
+    import research_b033 as levels
+    levels.attach(data)
+    stamp.append(digest(levels.OUT))
     template=TEMPLATE.read_text(encoding='utf-8')
     require(template.count('%PAYLOAD%')==1 and MARKER in template,'Review template')
     for token, filename in [('%CITATIONS%', 'specimen_citations.js'),
