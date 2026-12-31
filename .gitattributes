@@ -1,0 +1,6 @@
+# Suppress line diffs for generated readers only. Keep existing text and EOL settings.
+"AviList Taxonomy Review/review/index.html" -diff
+Carnegie-Herps-Audit/deliverables/Carnegie_Herps_Audit_2005-2026.html -diff
+herps-taxonomy-review/review/index.html -diff
+mammal-taxonomy-review/research/B009/B009_review.html -diff
+mammal-taxonomy-review/review/index.html -diff

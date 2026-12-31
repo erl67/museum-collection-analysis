@@ -77,14 +77,41 @@ before research. The former Collection Analysis folder has no working copy.
 Run each project's commands from its own folder. A fresh checkout lacks the
 private archives and cannot reproduce a complete research release on its own.
 
-Keep working data in ignored folders. The Paleo allowlist covers its ignore
-file, [public note](Carnegie-Paleo-Audit/PUBLIC.md) and the two public reader
-scripts only. Preserve both ignore rules and historical checkpoints. Never
+### Git checks for every new project and release
+
+The originating chat owns these checks from project setup through every
+reader update. Apply them without waiting for a separate request.
+
+1. Before collecting data, check the root and project `.gitignore` files.
+   Put private inputs, downloaded papers, drafts, databases, working
+   spreadsheets, logs, caches, exports and checkpoints in ignored folders
+   such as `private/` or `.work/`. Add exclusions before writing new material.
+   For mixed projects, ignore the project contents by default and allow only
+   reviewed public files by name. Keep private data out of embedded HTML,
+   public scripts and the website too.
+2. At each build, check the size of each generated HTML reader intended for
+   Git. At **1 MiB (1,048,576 bytes) or larger**, add its exact repository-relative
+   path with `-diff` to the root `.gitattributes` in each repository that tracks
+   it. Check the standalone reader here and its prepared `dist/` copy in
+   `ericlaslo-website` separately. Cover first releases, renamed files and
+   readers that grow past the threshold. Quote paths containing spaces.
+   Preserve existing text and line-ending settings. Keep normal diffs for
+   templates, handwritten pages and code. Never use a blanket HTML rule.
+   Leave local-only readers ignored. `-diff` provides no privacy protection.
+3. Verify each large public path with `git check-attr diff text eol -- "<path>"`
+   and expect `diff: unset`. Check private paths with
+   `git check-ignore -v -- "<path>"` and confirm `git ls-files -- "<path>"`
+   lists no private files. Review `git status --short --untracked-files=all`
+   and `git diff --cached --name-status` in each affected repository. Report
+   unexpected tracked private files to the owner. Ignore rules cannot untrack
+   them. Preserve existing work and leave changes unstaged and uncommitted.
+
+Keep the AviList review workbooks visible to Git, including future public
+workbooks. Keep mammal workbooks and database snapshots local and preserve
+the tracked mammal specimen CSV. The Paleo allowlist covers its ignore file,
+[public note](Carnegie-Paleo-Audit/PUBLIC.md) and two public reader scripts
+only. Preserve both Paleo ignore rules and historical checkpoints. Never
 force-add research material or clean ignored files from this checkout.
-Check `git status --short --untracked-files=all` and `git check-ignore -v`
-for each new input and output path. Already tracked files still appear in Git.
-Keep future mammal workbooks and database snapshots local. Do not replace or
-remove previously tracked exports as part of unrelated work.
 
 ## Literature studies
 
