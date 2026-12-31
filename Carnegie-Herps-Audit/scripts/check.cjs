@@ -91,7 +91,7 @@ async function check(browser,base,full=false){
    for(const doi of ['lxe6h4','dl.rdcpx2'])assert.ok(await loc('#details a[href="https://doi.org/10.15468/'+doi+'"]').isVisible());
    await page.keyboard.press('Escape');
    assert.equal(await page.evaluate(()=>document.activeElement.id),'guide-open');
-   assert.equal(await loc('#series').inputValue(),'works');assert.equal(await loc('#hist button').count(),22);
+   assert.equal(await loc('#series,.citationBar').count(),0);assert.equal(await text('.data-date'),'(as of 28 Dec 2026)');assert.equal(await loc('#hist button').count(),22);
    const totals=async key=>{
      const out=await page.evaluate(()=>[...document.querySelectorAll('.metrics strong')].map(x=>Number(x.textContent.replaceAll(',',''))));
      assert.deepEqual(out,expected.ranges[key].metrics,key);
@@ -102,15 +102,15 @@ async function check(browser,base,full=false){
      for (const [grade,num] of Object.entries(expected.credit[label]))
        assert.equal(Number(await text('#gradeBar [data-do="credit:'+grade+'"]')),num);
    }
-   await click('#gradeBar [data-do="credit:Partial"]');assert((await text('#summary')).endsWith('of '+expected.credit.all.Partial));await click('#creditClear');
+   await click('#gradeBar [data-do="credit:Partial"]');assert.equal(await page.evaluate(()=>filtered.length),expected.credit.all.Partial);await click('#creditClear');
    assert.equal(await loc('#classify').inputValue(),'');
    const thesisCount=await page.evaluate(()=>A.filter(p=>p.individual&&!p.exact).length);
    if(thesisCount){
     await loc('#extra').selectOption('Other specimen works');
-    assert((await text('#summary')).endsWith('of '+thesisCount));
+    assert.equal(await text('#summary'),thesisCount+' of 100 reviewed works');
     await click('#clear');
    }
-   assert((await text('#ylive')).includes((await page.evaluate(()=>A.filter(p=>p.individual).length))+' works with confirmed use'));
+   assert.equal(await text('#ylive'),'2005–2026 · 100 reviewed works · 73 articles with confirmed specimen use');
    assert.match(await text('#pairsLabel'),new RegExp('^'+expected.ranges['2005-2026'].repeats+' '));
    await click('#pairsLabel');assert.equal(await loc('#repeat [data-specimen]').count(),expected.ranges['2005-2026'].repeats);await click('#pairsLabel');
    await click('#topNav [data-do=next]');assert.match(await text('#summary'),/^21/);await click('#topNav [data-do=prev]');
@@ -120,9 +120,12 @@ async function check(browser,base,full=false){
    await action('yr:2005-2009');await totals('2005-2009');
    for(let y=2005;y<=2026;y++){
      await loc('#hist button').nth(y-2005).click();await totals(y+'-'+y);
+     const works=expected.ranges[y+'-'+y].metrics[2];
+     assert.equal(await page.evaluate(()=>filtered.length),works);
+     assert.equal(await loc('#hist button').nth(y-2005).getAttribute('title'),y+' · '+works+' reviewed work'+(works===1?'':'s'));
      assert.equal(await loc('#ys').inputValue(),String(y));assert.equal(await loc('#ye').inputValue(),String(y));
    }
-   await loc('#series').selectOption('combined');await click('#all');await totals('2005-2026');
+   await click('#all');await totals('2005-2026');
    const download=async(mode,period)=>{
      const [dl]=await Promise.all([page.waitForEvent('download',{timeout:40000}),click('#download')]);
      const csv=fs.readFileSync(await dl.path());

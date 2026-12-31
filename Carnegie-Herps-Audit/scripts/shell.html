@@ -4,7 +4,7 @@
 <div class="axis" title="Number of works by publication year. Select a bar to isolate a year."><div id="hist" role="group" aria-label="Works by year"></div><div class="rail" id="rail"><div class="track"><div id="activeRange"></div></div><input type="range" id="lower" min="2005" max="2026" value="2005" step="1" aria-label="Start publication year">
 <input type="range" id="upper" min="2005" max="2026" value="2026" step="1" aria-label="End publication year"></div><div class="ticks" aria-hidden="true"><span>2005</span><span>2010</span><span>2015</span><span>2020</span><span>2026</span></div></div><div class="quick"><button data-do="yr:2005-2009">2005–2009</button><button data-do="yr:2010-2016">2010–2016</button><button data-do="yr:2017-2026">2017–2026</button><button id="all" data-do="yr:2005-2026">All years</button></div>
 </section>
-<div class="onlyjs statusline"><label for="series">Annual bars &nbsp;</label><select id="series"><option value="works">Reviewed works</option><option value="combined">Reviewed works and GBIF leads</option></select> <span id="seriesHint" style="display:inline-block;margin:4px 0 0 4px">Leads show possible data use. Select a year to explore it.</span></div><p class="statusline onlyjs" id="ylive" aria-live="polite"></p>
+<p class="statusline onlyjs" id="ylive" aria-live="polite"></p>
 <section id="creditPanel" class="onlyjs" aria-labelledby="creditHead">
 <div class="creditHeading"><div><h2 id="creditHead">Attribution</h2> <span id="gradeTotal"></span></div>
 <div class="creditToggle" role="group" aria-label="Works included in attribution totals"><button id="creditExact" data-do="scope:exact" aria-pressed="true">Articles with specimens</button><button id="creditAll" data-do="scope:all" aria-pressed="false">All graded works</button></div></div>
@@ -25,7 +25,7 @@
 <select id="order" aria-label="Sort results"><option value="">Default order</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="cat">Catalogue number</option></select><button id="clear" title="Reset years, search and filters">Reset</button><button class="act" id="download">Export CSV</button></div>
 <div class="bar"><span id="summary" role="status"></span><span class="pager" id="topNav"></span></div>
 <div class="wrap" id="table"></div><div class="bar"><span id="bottomText"></span><span id="bottomNav" class="pager"></span></div></div>
-<div id="static"><h2>Reviewed outputs</h2><p>Enable JavaScript to open the catalogue and study details.</p></div>
+<div id="static"><h2>Reviewed works</h2><p>Enable JavaScript to open the catalogue and study details.</p></div>
 <dialog id="info" aria-labelledby="dkey"><div class="top"><span class="ref" id="dkey"></span><button id="close">Close ×</button></div><div id="details"></div></dialog>
 </main>
 

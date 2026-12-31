@@ -3,11 +3,11 @@ import base64,sys,html,json,re,sqlite3,hashlib,collections
 from baseline import HOME, PRIVATE, ATLAS, DB, KEY, atlas, read, sha
 STYLE=HOME.parent/'review-style'
 sys.path.insert(0,str(STYLE))
-from review_layout import literature
+from review_layout import literature, data_stamp
 from review_matches import component
 from people import people_index
 VERSION='0.9'
-DATE='28 December 2026'
+DATE='2026-12-28'
 SOURCE=HOME/'deliverables/Carnegie_Herps_Audit_2005-2026.html'
 SITE=ATLAS.parent/'ericlaslo-website'
 ICON=SITE/'dist/assets/snake.svg'
@@ -121,8 +121,7 @@ def build():
 <section class="metrics" aria-label="Totals for the selected years">'''
     shell+=''.join(f'<div><strong id="{k}">{v:,}</strong><span>{label}</span></div>' for k,v,label in zip(('mb','me','ma','mq'),d['totals'],('Confirmed records','Confirmed links','Reviewed works','GBIF research leads')) )+'</section>'
     shell+=inp('shell.html').replace('%HIGHLIGHTS%',findings(d)).replace('%GUIDE%',inp('guide.html'))
-    shell+=f'<footer>Edition {VERSION} · {DATE}</footer>'
-    page=literature(shell+MARK+jd(d)+'</script>\n<script>\n'+inp('app.js')+'\n</script></body></html>',PROJECT)
+    page=literature(shell+MARK+jd(d)+'</script>\n<script>\n'+inp('app.js')+'\n</script></body></html>',PROJECT,as_of=DATE,edition=VERSION)
     validate(page,c)
     tmp=PRIVATE/'portable.tmp'
     tmp.write_text(page,encoding='utf8',newline='\n')
@@ -132,7 +131,7 @@ def validate(page,c):
     payload=page.split(MARK)[1].split('</script>',1)[0]
     data=json.loads(payload)
     head=page.split(MARK)[0]
-    assert f'<div class="citationBar">Edition {VERSION} · {DATE}</div>' in head
+    assert data_stamp(DATE,VERSION) in head and 'class="citationBar"' not in head
     assert not re.search(r'(?i)\b(?:work|research) in progress\b',head)
     guide=head.split('id="methodsGuide"',1)[1].split('</details>',1)[0]
     assert all(f'https://doi.org/10.15468/{code}' in guide for code in ['lxe6h4','dl.rdcpx2'])

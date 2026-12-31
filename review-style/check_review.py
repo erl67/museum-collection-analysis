@@ -83,6 +83,9 @@ def check(project, source, website):
     if family == "literature":
         for page in (offline, hosted):
             require(page.count(read("study-index.js")) == 1, "Stale study metadata script")
+            require(page.count(read("literature-years.js")) == 1, "Stale publication year filters")
+            require(page.count('class="data-date"') == 1 and 'class="citationBar"' not in page,
+                    "Check the research date and footer")
             discovery.study_paths(name, page)
         master = (dist / "sitemap.xml").read_bytes()
         for part, content in discovery.study_files(name, hosted, master).items():

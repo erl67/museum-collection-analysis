@@ -167,6 +167,9 @@ dialog.specimen-picker button { margin-top:12px }
   .mast #guide-open { display:none }
   #about { break-inside:avoid }
 }
+/* The research date belongs with the subtitle, independent of layout revisions. */
+.mast .data-date{display:inline-block;font-size:.87em;color:#bfd5cd;white-space:nowrap}
+@media print{.mast .data-date{color:inherit}}
 :root{--print:var(--forest);--grey:var(--muted)}
 h2,h3,main p,dialog p{margin:0 0 .64em}
 h2,h3{line-height:1.15;font-weight:500;font-family:var(--serif)}
@@ -391,7 +394,7 @@ p[data-doi] small{display:block;margin:3px 0;color:var(--teal)}
   <div class="review-heading">
    <div class="brand">Carnegie Museum of Natural History <span aria-hidden="true">·</span> Herpetology</div>
    <h1><img class="mark" width="44" height="44" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8dGl0bGU+U25ha2Ugc2tlbGV0b24sIHdpbmRpbmc8L3RpdGxlPgogIDxyZWN0IHg9Ii41IiB5PSIuNSIgd2lkdGg9IjMxIiBoZWlnaHQ9IjMxIiByeD0iNi41IiBmaWxsPSIjODczYjIzIi8+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmMGQ2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggc3Ryb2tlLXdpZHRoPSIyIiBkPSJNMjMuMSA2LjJDMTIuMSAyLjggNCA3IDguNSAxMi41YzMuNCA0LjEgMTYuMiAxLjIgMTYuNSA4LjEuNCA3LjQtMTMuMiA0LjgtMTkuOSA4Ii8+CiAgICA8cGF0aCBzdHJva2Utd2lkdGg9IjEuMzUiIGQ9Ik0yMC4zIDUuNXEtMi4xIDEuNC0xLjkgNC40TTE2LjEgNS4ycS0yLjUgMS41LTEuOSA0LjRNMTIuMiA2cS0xLjggMi40LS4xIDQuM004LjggMTIuM3EtMyAuOS0zLjggMy41TTEyLjEgMTQuNHEtMi45IDEuNS0yLjYgNC4xTTE2LjEgMTUuMnEtMi40IDEuNS0yLjEgNC4zTTIwLjIgMTYuMXEtMi4zIDEuMy0yLjYgNC4xTTIzLjYgMTcuOHEtMi4xIDEtMi42IDMuNk0yMy44IDIzLjhsMS40IDIuM00yMC4yIDI1LjVsLjUgMi40TTE2LjEgMjYuMmwtLjEgMS44Ii8+CiAgICA8cGF0aCBmaWxsPSIjZmZmMGQ2IiBzdHJva2U9Im5vbmUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTIyLjQgNS45cS4zLTMuMSAzLjktMi4zbDMuNiAyLjFxLjcuNy0uMyAxLjNsLTMuMiAxLjRxLTQuMS42LTQtMi41Wm0yLS4xYTEgMSAwIDEgMCAyIDAgMSAxIDAgMSAwLTIgMFoiLz4KICA8L2c+Cjwvc3ZnPgo="><span>Amphibian and reptile specimens in published research</span></h1>
-   <p class="subtitle">2005–2026 · Specimen evidence from the herpetology collection</p>
+   <p class="subtitle">2005–2026 · How researchers used and credited Carnegie’s herpetology collection <small class="data-date">(as of <time datetime="2026-12-28" data-edition="0.9">28 Dec 2026</time>)</small></p>
    <button id="guide-open" aria-haspopup="dialog" aria-controls="info"><span class="qmark" aria-hidden="true">?</span>Review guide</button>
   </div>
   <section class="metrics" aria-label="Totals for the selected years"><div><strong id="mb">2,395</strong><span>Confirmed records</span></div><div><strong id="me">4,642</strong><span>Confirmed links</span></div><div><strong id="ma">100</strong><span>Reviewed works</span></div><div><strong id="mq">2</strong><span>GBIF research leads</span></div></section>
@@ -575,10 +578,10 @@ p[data-doi] small{display:block;margin:3px 0;color:var(--teal)}
 </script>
 <section class="years onlyjs" aria-label="Filter by publication year">
 <div class="yearhead"><strong>Publication years</strong><span class="bounds"><select id="ys" aria-label="First publication year"><option>2005</option><option>2006</option><option>2007</option><option>2008</option><option>2009</option><option>2010</option><option>2011</option><option>2012</option><option>2013</option><option>2014</option><option>2015</option><option>2016</option><option>2017</option><option>2018</option><option>2019</option><option>2020</option><option>2021</option><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option>2026</option></select> <span aria-hidden="true">–</span> <select id="ye" aria-label="Last publication year"><option>2005</option><option>2006</option><option>2007</option><option>2008</option><option>2009</option><option>2010</option><option>2011</option><option>2012</option><option>2013</option><option>2014</option><option>2015</option><option>2016</option><option>2017</option><option>2018</option><option>2019</option><option>2020</option><option>2021</option><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option>2026</option></select></span></div>
-<div class="axis" title="Number of works by publication year. Select a bar to isolate a year."><div id="hist" role="group" aria-label="Works by year"></div><div class="rail" id="rail"><div class="track"><div id="activeRange"></div></div><input type="range" id="lower" min="2005" max="2026" value="2005" step="1" aria-label="Start publication year">
+<div class="axis" title="Reviewed works by publication year. Select a bar to isolate a year."><div id="hist" role="group" aria-label="Reviewed works by publication year"></div><div class="rail" id="rail"><div class="track"><div id="activeRange"></div></div><input type="range" id="lower" min="2005" max="2026" value="2005" step="1" aria-label="Start publication year">
 <input type="range" id="upper" min="2005" max="2026" value="2026" step="1" aria-label="End publication year"></div><div class="ticks" aria-hidden="true"><span>2005</span><span>2010</span><span>2015</span><span>2020</span><span>2026</span></div></div><div class="quick"><button data-do="yr:2005-2009">2005–2009</button><button data-do="yr:2010-2016">2010–2016</button><button data-do="yr:2017-2026">2017–2026</button><button id="all" data-do="yr:2005-2026">All years</button></div>
 </section>
-<div class="onlyjs statusline"><label for="series">Annual bars &nbsp;</label><select id="series"><option value="works">Reviewed works</option><option value="combined">Reviewed works and GBIF leads</option></select> <span id="seriesHint" style="display:inline-block;margin:4px 0 0 4px">Leads show possible data use. Select a year to explore it.</span></div><p class="statusline onlyjs" id="ylive" aria-live="polite"></p>
+<p class="statusline onlyjs" id="ylive" aria-live="polite"></p>
 <section id="creditPanel" class="onlyjs" aria-labelledby="creditHead">
 <div class="creditHeading"><div><h2 id="creditHead">Attribution</h2> <span id="gradeTotal"></span></div>
 <div class="creditToggle" role="group" aria-label="Works included in attribution totals"><button id="creditExact" data-do="scope:exact" aria-pressed="true">Articles with specimens</button><button id="creditAll" data-do="scope:all" aria-pressed="false">All graded works</button></div></div>
@@ -623,7 +626,7 @@ p[data-doi] small{display:block;margin:3px 0;color:var(--teal)}
 <div class="grid"><div>
 <p><b>Scope.</b> The 7 December 2026 download contains 170,040 CM Herps catalogue records. A record may describe one animal, a lot or a preparation. All 152 holotypes, 22 syntypes and 1,822 paratypes are indexed, as are 3,849 records without map positions.</p>
 <p><b>Later identifications.</b> For 381 records, the review also checked Carnegie data that GBIF collected on 18 December 2026. Each comparison used the full catalogue number and both occurrence identifiers. The index keeps the 7 December names and type fields. The evidence notes explain differences that affect a match.</p>
-<p><b>Years.</b> Select a bar for one year or adjust either end of the range. An assigned issue year takes precedence over online publication. Supplements belong with the work. Only the full range shows the entire catalogue. A narrower range shows records with evidence in those years.</p>
+<p><b>Years.</b> Bars count reviewed works by publication year. GBIF leads appear separately. Select a bar for one year or adjust either end of the range. An assigned issue year takes precedence over online publication. Supplements belong with the work. Only the full range shows the entire catalogue. A narrower range shows records with evidence in those years.</p>
 <p><b>Counts.</b> Each confirmed use counts once per work and record. Different tissues, illustrations and measurements can share a record. The totals include theses and dissertations. A study that reuses a published species average counts only when the source table and specimen list identify contributing records. The evidence filter calls this “Reuse of species means”. Each source record counts once in the later study. The average gives no individual measurement. Reprinting a paper in a thesis adds no use by itself. Table filters affect rows and CSV exports. The four totals follow the year selection.</p>
 </div><div>
 <p><b>Evidence.</b> A confirmed link requires a verified identifier or a documented chain to the record. A field number can connect a published sequence to a catalogue entry when the original voucher list and collection details agree. Strong candidates need a missing step, such as a label connecting a lettered animal to its lot. Unresolved links have insufficient or conflicting evidence. Type citations alone, records found only in a supporting archive, downloads and unnumbered material stay outside use totals. A documented search, count comparison or reconstruction of exchanges can establish use of a record without a physical loan. A paper’s designation may differ from the collection’s type field.</p>
@@ -645,9 +648,9 @@ p[data-doi] small{display:block;margin:3px 0;color:var(--teal)}
 <select id="order" aria-label="Sort results"><option value="">Default order</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="cat">Catalogue number</option></select><button id="clear" title="Reset years, search and filters">Reset</button><button class="act" id="download">Export CSV</button></div>
 <div class="bar"><span id="summary" role="status"></span><span class="pager" id="topNav"></span></div>
 <div class="wrap" id="table"></div><div class="bar"><span id="bottomText"></span><span id="bottomNav" class="pager"></span></div></div>
-<div id="static"><h2>Reviewed outputs</h2><p>Enable JavaScript to open the catalogue and study details.</p></div>
+<div id="static"><h2>Reviewed works</h2><p>Enable JavaScript to open the catalogue and study details.</p></div>
 <dialog id="info" aria-labelledby="dkey"><div class="top"><span class="ref" id="dkey"></span><button id="close">Close ×</button></div><div id="details"></div></dialog>
-</main><div class="citationBar">Edition 0.9 · 28 December 2026</div>
+</main>
 <footer id="about">
     <div class="guide-wrap">
       <div class="guide-contact">
@@ -950,6 +953,48 @@ function literatureLinks({keys, number, identity, describe, birds, overview, com
     }
   };
 }
+// Use the same reviewed works as the first tab. GBIF leads have their own tab.
+function plotReviewedYears(works) {
+  const counts = Array(last - first + 1).fill(0);
+  for (const paper of works) counts[Number(paper.year) - first]++;
+  const peak = Math.max(1, ...counts);
+  $('hist').innerHTML = counts.map((count, i) => {
+    const year = first + i;
+    const label = year + ' · ' + countWord(count, 'reviewed work');
+    const height = count ? Math.max(3, Math.round(count * 30 / peak)) : 0;
+    return '<button type="button" title="' + label + '" aria-label="Select ' + label +
+      '" data-do="yr:' + year + '-' + year + '"><i style="height:' + height + 'px"></i></button>';
+  }).join('');
+  return counts;
+}
+
+function showReviewYears(works) {
+  for (const [i, button] of Array.from($('hist').children).entries()) {
+    const selected = first + i >= lo && first + i <= hi;
+    button.classList.toggle('in', selected);
+    button.setAttribute('aria-pressed', String(selected));
+  }
+  $('ylive').textContent = rangeLabel() + ' · ' + countWord(works.length, 'reviewed work') +
+    ' · ' + countWord(works.filter(isSpecimenArticle).length, 'article') + ' with confirmed specimen use';
+}
+
+function describeAttribution(works, total, exact, grade) {
+  $('gradeTotal').textContent = n(total) + ' of ' + countWord(works.length, 'reviewed work');
+  const ungraded = works.length - total;
+  const scope = exact ? 'Journal articles and museum serials with confirmed specimen use. ' :
+    ungraded ? countWord(ungraded, 'work') + (ungraded === 1 ? ' has' : ' have') + ' no attribution grade. ' : '';
+  const action = grade ? 'Filtering the list by ' + grade + '.' :
+    total ? 'Select a grade to filter the list.' : 'No graded works in this group.';
+  $('gradeCaption').textContent = scope + action;
+}
+
+// The year and attribution totals stay fixed when a search narrows the table.
+function reviewedPageSummary(pageText, matches, total) {
+  if (matches === total) return pageText;
+  if (!matches) return '0 results from ' + countWord(total, 'reviewed work');
+  if (matches <= limit) return n(matches) + ' of ' + countWord(total, 'reviewed work');
+  return pageText + ' matches · ' + countWord(total, 'reviewed work') + ' in ' + rangeLabel();
+}
 
 document.getElementById('guide-open').addEventListener('click', () => {
   const guide = document.getElementById('methodsGuide');
@@ -958,7 +1003,7 @@ document.getElementById('guide-open').addEventListener('click', () => {
         + content.map(node => node.outerHTML).join(''));
 });
 function modal(k,v){$('dkey').textContent=k;$('details').innerHTML=v;if(!$('info').open)$('info').showModal();$('info').scrollTop=0;$('close').focus()}
-const routes=['Reviewed outputs','Specimen evidence','GBIF research leads','Occurrence index'];
+const routes=['Reviewed works','Specimen evidence','GBIF research leads','Occurrence index'];
 const options=(obj,map,first)=>{obj.innerHTML='<option value="">'+h(first)+'</option>'+map.map(([v,t])=>'<option value="'+h(v)+'">'+h(t)+'</option>').join('');obj.value='';obj.hidden=map.length===0};
 const pairs=arr=>arr.map(x=>[x,x]);
 const countWord=(v,a,b=a+'s')=>n(v)+' '+(v===1?a:b);
@@ -990,11 +1035,12 @@ const rangeLabel=()=>lo===hi?String(lo):lo+'–'+hi,within=p=>p.year>=lo&&p.year
 const relevant=g=>unique((refs[g]||[]).map(e=>e.work)).filter(k=>within(P[k]));
 const sections=p=>unique([...p.section.split('|').map(v=>v.trim()),...p.evidence.map(e=>e.section)]);
 const uses=e=>e.use.split('|').map(t=>t.trim());
+const isSpecimenArticle=p=>p.exact;
 function credits(){
- const a=mode===0&&$('classify').value!=='Ungraded'?$('classify').value:'',exact=creditScope==='exact',works=slice[0],pool=works.filter(p=>(!exact||p.exact)&&p.credit!=='Ungraded'&&!p.contributor_only),total=pool.length;
+ const a=mode===0&&$('classify').value!=='Ungraded'?$('classify').value:'',exact=creditScope==='exact',works=slice[0],pool=works.filter(p=>(!exact||isSpecimenArticle(p))&&p.credit!=='Ungraded'&&!p.contributor_only),total=pool.length;
   $('creditAll').setAttribute('aria-pressed',String(!exact));
  $('creditExact').setAttribute('aria-pressed',String(exact));
- $('gradeTotal').textContent=countWord(total,exact?'article or serial':'reviewed work',exact?'articles and serials':'reviewed works')+' · '+rangeLabel();
+ describeAttribution(works,total,exact,a);
  let bars='',key='';
  for(const [name,color,desc] of definitions){
   let num=pool.filter(item=>item.attrib===name).length;
@@ -1010,7 +1056,7 @@ function credits(){
  if($('gradeKey').innerHTML!==key)$('gradeKey').innerHTML=key;
  if(old&&old.startsWith('credit:')&&['gradeBar','gradeKey'].includes(which)&&!focus.isConnected)$(which).querySelector('[data-do="'+old+'"]')?.focus({preventScroll:true});
  $('creditClear').hidden=!a;
- $('gradeCaption').textContent=(a?'Filtering by '+a+'. ':total?'Select a segment or label to filter studies. ':'No graded works in this group. ')+(exact?'Articles and museum serials with confirmed specimens. ':'All graded works. ')+works.filter(p=>p.contributor_only).length+' contributor-only works excluded.'+(works.some(p=>!p.contributor_only&&p.credit==='Ungraded')?' Other ungraded works are excluded too.':'');
+
  $('examples').hidden=!showAll||!!a;
 }
 function syncTabs(){
@@ -1028,11 +1074,10 @@ function periods(a,b,trigger=''){
  $('ys').value=$('lower').value=lo;$('ye').value=$('upper').value=hi;
  $('lower').style.zIndex=lo===hi&&hi===last?'3':'1';$('upper').style.zIndex='2';
  $('activeRange').style.left=(lo-first)*100/21+'%';$('activeRange').style.right=(last-hi)*100/21+'%';
- for(const [i,b] of [...$('hist').children].entries())b.classList.toggle('in',first+i>=lo&&first+i<=hi);
  slice=[A.filter(within),E.filter(e=>within(P[e.work])),Q.filter(within),showAll?X:X.filter(x=>relevant(x[0]).length)];
- const c=slice[1].filter(ok),rec=unique(c.map(e=>e.record)),repeat=rec.filter(g=>refs[g].filter(e=>ok(e)&&within(P[e.work])).length>1),overlap=slice[0].filter(p=>G[p.id]).length;
+ const c=slice[1].filter(ok),rec=unique(c.map(e=>e.record)),repeat=rec.filter(g=>refs[g].filter(e=>ok(e)&&within(P[e.work])).length>1);
  [$('mb'),$('me'),$('ma'),$('mq')].forEach((el,i)=>el.textContent=n([rec.length,c.length,slice[0].length,slice[2].length][i]));
- $('ylive').textContent=rangeLabel()+' · '+countWord(slice[0].filter(p=>p.individual).length,'work')+' with confirmed use · '+countWord(repeat.length,'record')+' used more than once · Partial coverage through 28 December 2026';
+ showReviewYears(slice[0]);
  document.querySelectorAll('.quick button').forEach(el=>el.classList.toggle('active',el.dataset.do==='yr:'+lo+'-'+hi));
  $('pairsGuide').hidden=!repeat.length;$('pairsLabel').textContent=countWord(repeat.length,'record')+' used in more than one work';
  $('repeat').innerHTML=repeat.sort((a,b)=>refs[b].length-refs[a].length).map(g=>'<div>'+catalogue(g)+'<br>'+refs[g].filter(e=>ok(e)&&within(P[e.work])).map(e=>act('e:'+e.id,tag(e.work))).join(' &nbsp; ')+'</div>').join('');
@@ -1085,6 +1130,7 @@ function render(reset=true){
  if(order==='cat')filtered.sort((a,b)=>String(mode===1?a.cat:a[1]).localeCompare(mode===1?b.cat:b[1],'en',{numeric:true}));else if(order)filtered.sort((a,b)=>(order==='new'?-1:1)*(yr(a)-yr(b)));
  let z=filtered.length,off=page*limit,sub=filtered.slice(off,off+limit),msg=z?n(off+1)+'–'+n(off+sub.length)+' of '+n(z):'0 results';
  if(mode===1)msg+=' · '+n(unique(filtered.filter(ok).map(e=>e.record)).length)+' distinct confirmed records';
+ if(mode===0)msg=reviewedPageSummary(msg,z,slice[0].length);
  $('summary').textContent=msg;$('download').disabled=!z;
  let pg=z>limit?'<button data-do="prev" '+(!page?'disabled':'')+'>← Previous</button> <button data-do="next" '+(off+limit>=z?'disabled':'')+'>Next →</button>':'';
  $('topNav').innerHTML=$('bottomNav').innerHTML=pg;$('bottomText').textContent=pg?msg:'';
@@ -1172,7 +1218,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-do]');if(!b)return;if(b.tagName==='A'){if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault()}
  const [k,v,offset]=b.dataset.do.split(':');
 
- if(k==='yr'){let [a,z]=v.split('-');periods(a,z);if(!slice[mode].length&&slice[2].length)change(2);return}
+ if(k==='yr'){let [a,z]=v.split('-');periods(a,z);return}
  if(k==='scope'){creditScope=v;if(mode===0&&$('classify').value)$('extra').value=v==='exact'?'Articles with specimens':'';render();return}
  if(k==='credit'){
   const val=v==='clear'||(mode===0&&$('classify').value===v)?'':v;change(0);
@@ -1196,13 +1242,7 @@ for(const key of [...filters,'order'])$(key).onchange=()=>{if(key==='classify'&&
 $('term').oninput=()=>render();
 for(const key of ['ys','ye','lower','upper'])$(key)[key.length===2?'onchange':'oninput']=()=>key==='ys'||key==='lower'?periods(+$(key).value,hi,key):periods(lo,+$(key).value,key);
 $('rail').onclick=e=>{if(e.target!==$('rail'))return;const r=$('rail').getBoundingClientRect(),y=Math.round(first+21*(e.clientX-r.left-10)/(r.width-20));if(Math.abs(y-lo)<Math.abs(y-hi)||lo===hi&&y<lo)periods(y,hi,'lower');else periods(lo,y,'upper')};
-function plotYears(){
-const series=$('series').value;
-$('seriesHint').textContent=series==='works'?'Select a bar to explore one year.':'Leads indicate possible data use. Select a bar to explore a year.';
-$('hist').innerHTML=D.annual.map(v=>{const msg=v.year+' · '+countWord(v.combined,'work')+' · '+v.works+' reviewed · '+v.gbif_leads+' GBIF leads';return '<button type="button" title="'+msg+'" aria-label="Select '+msg+'" data-do="yr:'+v.year+'-'+v.year+'"><i style="height:'+Math.max(3,Math.round(v[series]*30/Math.max(1,...D.annual.map(o=>o[series]))))+'px"></i></button>'}).join('');
-for(const [i,b] of [...$('hist').children].entries())b.classList.toggle('in',first+i>=lo&&first+i<=hi)
-}
-$('series').addEventListener('change',plotYears);plotYears();
+plotReviewedYears(A);
 $('personLabel').textContent='People and roles · '+D.people.length+' people with dated sources';
 $('roster').innerHTML=D.people.map((r,i)=>{
  const count=A.filter(p=>p.roles.some(x=>x.name===r.name)).length;
@@ -1231,7 +1271,7 @@ window.addEventListener('popstate',()=>{
  if(lo!==a||hi!==b)periods(a,b);
 });
 let params=new URLSearchParams(location.search),min=+params.get('from')||first,max=+params.get('to')||last;
-periods(Math.min(min,max),Math.max(min,max));change(slice[0].length||!slice[2].length?0:2);
+periods(Math.min(min,max),Math.max(min,max));change(0);
 $('static').remove();document.body.classList.add('active');
 for(const el of document.querySelectorAll('#examples [data-catalogue]'))el.innerHTML=catalogue(el.dataset.catalogue);
 $('info').addEventListener('close',()=>{if(!$('info').open&&studyId())studyAddress(null)});

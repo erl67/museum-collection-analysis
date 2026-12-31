@@ -2,7 +2,7 @@ const h=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceA
 const anchor=(u,t,c='')=>'<a class="'+c+'" href="'+h(u)+'" rel="noopener noreferrer" target="_blank">'+h(t)+'</a>',act=(key,text)=>'<button class="action" data-do="'+h(key)+'">'+h(text)+'</button>',sep='<span class="sep">·</span>',label=(k,v)=>'<div><span class="label">'+h(k)+'</span>'+h(v||'Not reported')+'</div>';
 const pill=x=>'<span class="pill '+(x==='Partial'||x==='Strong candidate'?'amber':x==='Unresolved'?'grey':x==='Dataset-only'?'soft':'')+'">'+h(x)+'</span>';
 function modal(k,v){$('dkey').textContent=k;$('details').innerHTML=v;if(!$('info').open)$('info').showModal();$('info').scrollTop=0;$('close').focus()}
-const routes=['Reviewed outputs','Specimen evidence','GBIF research leads','Occurrence index'];
+const routes=['Reviewed works','Specimen evidence','GBIF research leads','Occurrence index'];
 const options=(obj,map,first)=>{obj.innerHTML='<option value="">'+h(first)+'</option>'+map.map(([v,t])=>'<option value="'+h(v)+'">'+h(t)+'</option>').join('');obj.value='';obj.hidden=map.length===0};
 const pairs=arr=>arr.map(x=>[x,x]);
 const countWord=(v,a,b=a+'s')=>n(v)+' '+(v===1?a:b);
@@ -34,11 +34,12 @@ const rangeLabel=()=>lo===hi?String(lo):lo+'–'+hi,within=p=>p.year>=lo&&p.year
 const relevant=g=>unique((refs[g]||[]).map(e=>e.work)).filter(k=>within(P[k]));
 const sections=p=>unique([...p.section.split('|').map(v=>v.trim()),...p.evidence.map(e=>e.section)]);
 const uses=e=>e.use.split('|').map(t=>t.trim());
+const isSpecimenArticle=p=>p.exact;
 function credits(){
- const a=mode===0&&$('classify').value!=='Ungraded'?$('classify').value:'',exact=creditScope==='exact',works=slice[0],pool=works.filter(p=>(!exact||p.exact)&&p.credit!=='Ungraded'&&!p.contributor_only),total=pool.length;
+ const a=mode===0&&$('classify').value!=='Ungraded'?$('classify').value:'',exact=creditScope==='exact',works=slice[0],pool=works.filter(p=>(!exact||isSpecimenArticle(p))&&p.credit!=='Ungraded'&&!p.contributor_only),total=pool.length;
   $('creditAll').setAttribute('aria-pressed',String(!exact));
  $('creditExact').setAttribute('aria-pressed',String(exact));
- $('gradeTotal').textContent=countWord(total,exact?'article or serial':'reviewed work',exact?'articles and serials':'reviewed works')+' · '+rangeLabel();
+ describeAttribution(works,total,exact,a);
  let bars='',key='';
  for(const [name,color,desc] of definitions){
   let num=pool.filter(item=>item.attrib===name).length;
@@ -54,7 +55,7 @@ function credits(){
  if($('gradeKey').innerHTML!==key)$('gradeKey').innerHTML=key;
  if(old&&old.startsWith('credit:')&&['gradeBar','gradeKey'].includes(which)&&!focus.isConnected)$(which).querySelector('[data-do="'+old+'"]')?.focus({preventScroll:true});
  $('creditClear').hidden=!a;
- $('gradeCaption').textContent=(a?'Filtering by '+a+'. ':total?'Select a segment or label to filter studies. ':'No graded works in this group. ')+(exact?'Articles and museum serials with confirmed specimens. ':'All graded works. ')+works.filter(p=>p.contributor_only).length+' contributor-only works excluded.'+(works.some(p=>!p.contributor_only&&p.credit==='Ungraded')?' Other ungraded works are excluded too.':'');
+
  $('examples').hidden=!showAll||!!a;
 }
 function syncTabs(){
@@ -72,11 +73,10 @@ function periods(a,b,trigger=''){
  $('ys').value=$('lower').value=lo;$('ye').value=$('upper').value=hi;
  $('lower').style.zIndex=lo===hi&&hi===last?'3':'1';$('upper').style.zIndex='2';
  $('activeRange').style.left=(lo-first)*100/21+'%';$('activeRange').style.right=(last-hi)*100/21+'%';
- for(const [i,b] of [...$('hist').children].entries())b.classList.toggle('in',first+i>=lo&&first+i<=hi);
  slice=[A.filter(within),E.filter(e=>within(P[e.work])),Q.filter(within),showAll?X:X.filter(x=>relevant(x[0]).length)];
- const c=slice[1].filter(ok),rec=unique(c.map(e=>e.record)),repeat=rec.filter(g=>refs[g].filter(e=>ok(e)&&within(P[e.work])).length>1),overlap=slice[0].filter(p=>G[p.id]).length;
+ const c=slice[1].filter(ok),rec=unique(c.map(e=>e.record)),repeat=rec.filter(g=>refs[g].filter(e=>ok(e)&&within(P[e.work])).length>1);
  [$('mb'),$('me'),$('ma'),$('mq')].forEach((el,i)=>el.textContent=n([rec.length,c.length,slice[0].length,slice[2].length][i]));
- $('ylive').textContent=rangeLabel()+' · '+countWord(slice[0].filter(p=>p.individual).length,'work')+' with confirmed use · '+countWord(repeat.length,'record')+' used more than once · Partial coverage through 28 December 2026';
+ showReviewYears(slice[0]);
  document.querySelectorAll('.quick button').forEach(el=>el.classList.toggle('active',el.dataset.do==='yr:'+lo+'-'+hi));
  $('pairsGuide').hidden=!repeat.length;$('pairsLabel').textContent=countWord(repeat.length,'record')+' used in more than one work';
  $('repeat').innerHTML=repeat.sort((a,b)=>refs[b].length-refs[a].length).map(g=>'<div>'+catalogue(g)+'<br>'+refs[g].filter(e=>ok(e)&&within(P[e.work])).map(e=>act('e:'+e.id,tag(e.work))).join(' &nbsp; ')+'</div>').join('');
@@ -129,6 +129,7 @@ function render(reset=true){
  if(order==='cat')filtered.sort((a,b)=>String(mode===1?a.cat:a[1]).localeCompare(mode===1?b.cat:b[1],'en',{numeric:true}));else if(order)filtered.sort((a,b)=>(order==='new'?-1:1)*(yr(a)-yr(b)));
  let z=filtered.length,off=page*limit,sub=filtered.slice(off,off+limit),msg=z?n(off+1)+'–'+n(off+sub.length)+' of '+n(z):'0 results';
  if(mode===1)msg+=' · '+n(unique(filtered.filter(ok).map(e=>e.record)).length)+' distinct confirmed records';
+ if(mode===0)msg=reviewedPageSummary(msg,z,slice[0].length);
  $('summary').textContent=msg;$('download').disabled=!z;
  let pg=z>limit?'<button data-do="prev" '+(!page?'disabled':'')+'>← Previous</button> <button data-do="next" '+(off+limit>=z?'disabled':'')+'>Next →</button>':'';
  $('topNav').innerHTML=$('bottomNav').innerHTML=pg;$('bottomText').textContent=pg?msg:'';
@@ -216,7 +217,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-do]');if(!b)return;if(b.tagName==='A'){if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault()}
  const [k,v,offset]=b.dataset.do.split(':');
 
- if(k==='yr'){let [a,z]=v.split('-');periods(a,z);if(!slice[mode].length&&slice[2].length)change(2);return}
+ if(k==='yr'){let [a,z]=v.split('-');periods(a,z);return}
  if(k==='scope'){creditScope=v;if(mode===0&&$('classify').value)$('extra').value=v==='exact'?'Articles with specimens':'';render();return}
  if(k==='credit'){
   const val=v==='clear'||(mode===0&&$('classify').value===v)?'':v;change(0);
@@ -240,13 +241,7 @@ for(const key of [...filters,'order'])$(key).onchange=()=>{if(key==='classify'&&
 $('term').oninput=()=>render();
 for(const key of ['ys','ye','lower','upper'])$(key)[key.length===2?'onchange':'oninput']=()=>key==='ys'||key==='lower'?periods(+$(key).value,hi,key):periods(lo,+$(key).value,key);
 $('rail').onclick=e=>{if(e.target!==$('rail'))return;const r=$('rail').getBoundingClientRect(),y=Math.round(first+21*(e.clientX-r.left-10)/(r.width-20));if(Math.abs(y-lo)<Math.abs(y-hi)||lo===hi&&y<lo)periods(y,hi,'lower');else periods(lo,y,'upper')};
-function plotYears(){
-const series=$('series').value;
-$('seriesHint').textContent=series==='works'?'Select a bar to explore one year.':'Leads indicate possible data use. Select a bar to explore a year.';
-$('hist').innerHTML=D.annual.map(v=>{const msg=v.year+' · '+countWord(v.combined,'work')+' · '+v.works+' reviewed · '+v.gbif_leads+' GBIF leads';return '<button type="button" title="'+msg+'" aria-label="Select '+msg+'" data-do="yr:'+v.year+'-'+v.year+'"><i style="height:'+Math.max(3,Math.round(v[series]*30/Math.max(1,...D.annual.map(o=>o[series]))))+'px"></i></button>'}).join('');
-for(const [i,b] of [...$('hist').children].entries())b.classList.toggle('in',first+i>=lo&&first+i<=hi)
-}
-$('series').addEventListener('change',plotYears);plotYears();
+plotReviewedYears(A);
 $('personLabel').textContent='People and roles · '+D.people.length+' people with dated sources';
 $('roster').innerHTML=D.people.map((r,i)=>{
  const count=A.filter(p=>p.roles.some(x=>x.name===r.name)).length;
@@ -275,7 +270,7 @@ window.addEventListener('popstate',()=>{
  if(lo!==a||hi!==b)periods(a,b);
 });
 let params=new URLSearchParams(location.search),min=+params.get('from')||first,max=+params.get('to')||last;
-periods(Math.min(min,max),Math.max(min,max));change(slice[0].length||!slice[2].length?0:2);
+periods(Math.min(min,max),Math.max(min,max));change(0);
 $('static').remove();document.body.classList.add('active');
 for(const el of document.querySelectorAll('#examples [data-catalogue]'))el.innerHTML=catalogue(el.dataset.catalogue);
 $('info').addEventListener('close',()=>{if(!$('info').open&&studyId())studyAddress(null)});

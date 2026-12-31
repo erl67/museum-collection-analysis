@@ -35,7 +35,7 @@ def save():
     components=folder/'review-style'
     components.mkdir()
     for name in ('base.css','literature.css','header.html','footer.html','herps_literature.css','herps.py',
-                 'review_matches.py','review_layout.py','specimen-links.js','literature-links.js','study-index.js'):
+                 'review_matches.py','review_layout.py','specimen-links.js','literature-links.js','literature-years.js','study-index.js'):
         shutil.copyfile(STYLE/name,components/name)
     from review_matches import declaration
     (components/'herps_literature-partner.js').write_text(declaration(page),encoding='utf8')

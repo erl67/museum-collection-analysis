@@ -24,7 +24,7 @@ def render():
     assert payload==jd(build_data(c)), 'The register or current Atlas changed. Revalidate the portable build.'
     assert styles('literature', (STYLE/'herps_literature.css').read_text('utf8').strip()) in head
     for name in ['specimen-links.js','literature-links.js']:assert js.count(link_script(PROJECT,name))==1
-    assert f'<div class="citationBar">Edition {VERSION} · {DATE}</div>' in head
+    assert js.count(link_script(PROJECT,'literature-years.js'))==1
     head,n=re.subn(r'<script id="embedded-contact">.*?</script>\s*','',head,flags=re.S)
     assert n==1
     for suffix in ['','licensing/']:
@@ -34,7 +34,7 @@ def render():
 <script src="../../../assets/contact.js" defer></script>
 </head>'''
     head=only(hosted_graph(head),'</head>',meta)
-    head=only(head,'<div class="citationBar">','<div class="citationBar"><a href="../../#studies">Literature Reviews</a> · <a href="../../../atlas/herps">Herpetology in the Collection Atlas</a><br>')
+
     js=only(js,'https://cmbirds.org/atlas/?layer=herps-','../../../atlas/?layer=herps-')
     result=rf.contact_fallback((head+MARK+payload+'</script>'+js).encode())
     assert result.split(MARK.encode())[1].split(b'</script>',1)[0]==payload.encode()

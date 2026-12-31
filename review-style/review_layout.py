@@ -1,6 +1,7 @@
 """Build-time components only. All resources used on load stay inside the HTML."""
 from base64 import b64encode
 from pathlib import Path
+from datetime import date
 import json
 import re
 from string import Template
@@ -20,7 +21,7 @@ PAGES = {
         "Catalogue identifications, type specimens and proposed name changes"),
     "herps_literature": (
         "Herpetology", "Amphibian and reptile specimens in published research",
-        "2005–2026 · Specimen evidence from the herpetology collection"),
+        "2005–2026 · How researchers used and credited Carnegie’s herpetology collection"),
     "mammals": (
         "Vertebrate Paleontology", "Mammal specimen review",
         "Fossil mammal identifications, type specimens and geologic ages"),
@@ -48,10 +49,18 @@ def styles(family, extra=""):
     return "\n".join([read("base.css"), read(family + ".css"), extra.strip()]).strip()
 
 
-def mast(project, icon, summary):
+def data_stamp(as_of, edition):
+    """Use the research release date supplied by the project, never the build date."""
+    day = date.fromisoformat(as_of)
+    label = f"{day.day} {day:%b %Y}"
+    return (f'<small class="data-date">(as of <time datetime="{day.isoformat()}" '
+            f'data-edition="{escape(str(edition))}">{label}</time>)</small>')
+
+
+def mast(project, icon, summary, stamp=""):
     collection, title, subtitle = PAGES[project]
     return Template(read("header.html")).substitute(
-        collection=collection, title=title, subtitle=subtitle, icon=icon, summary=summary,
+        collection=collection, title=title, subtitle=subtitle + (" " + stamp if stamp else ""), icon=icon, summary=summary,
         icon_class=" dodo" if project == "avilist" else "",
         dialog="info" if project in ("birds", "paleo", "herps_literature") else "guide")
 
@@ -79,7 +88,7 @@ def taxonomy(template, project):
             + end.replace("%FOOTER%", read("footer.html") + "\n" + routes))
 
 
-# Both literature readers use the same dialog helper. Reuse live methods text
+# Literature readers share the dialog helper. Reuse live methods text
 # so a change in the description of the evidence reaches both access points.
 GUIDE = """
 document.getElementById('guide-open').addEventListener('click', () => {
@@ -129,8 +138,8 @@ def study_index(project, register):
             + "\n".join(rows) + '\n</details>\n<script id="study-metadata">\n' + read("study-index.js") + '\n</script>')
 
 
-def literature(html, project):
-    """Unify the two audit shells without rewriting any register or study links."""
+def literature(html, project, *, as_of, edition):
+    """Unify the audit shells without rewriting any register or study links."""
     if project not in ("birds", "paleo", "herps_literature"):
         raise ValueError(project)
     # Manipulate only the shell. In particular never search/replace in the JSON.
@@ -156,14 +165,13 @@ def literature(html, project):
               .replace("Confirmed specimen links", "Confirmed links")
               .replace("Reviewed works and resources", "Reviewed works")
               .replace("GBIF-linked studies", "GBIF research leads"))
-    heading = mast(project, favicon(before), totals)
+    heading = mast(project, favicon(before), totals, data_stamp(as_of, edition))
     body = body[:metrics.start()] + body[metrics.end():]
-    if project in ("paleo", "herps_literature"):
-        body = body.replace("<footer>", '<div class="citationBar">').replace("</footer>", "</div>")
-    else:
-        body = re.sub(r'<footer id="about">.*?</footer>', '', body, flags=re.S)
-    if 'class="citationBar"' not in body or '<footer' in body:
-        raise ValueError("Expected one audit citation section")
+    if 'class="citationBar"' in body or '<footer' in body:
+        raise ValueError("The shared site footer is added by the layout")
+    body = (body.replace("Number of works by publication year.", "Reviewed works by publication year.")
+            .replace('aria-label="Works by year"', 'aria-label="Reviewed works by publication year"')
+            .replace('>All reviewed works</button>', '>All graded works</button>'))
     register = json.loads(data)
     if body.count("<main>") != 1 or 'rel="canonical"' in before:
         raise ValueError("Expected one literature main and no competing canonical")
@@ -173,4 +181,5 @@ def literature(html, project):
             + "\n" + marker + data + "</script>"
             + script.replace("function modal(k,v){", "\n" + embedded(project, register) + "\n"
                              + link_script(project, "specimen-links.js") + "\n"
-                             + link_script(project, "literature-links.js") + "\n" + GUIDE + "function modal(k,v){", 1))
+                             + link_script(project, "literature-links.js") + "\n"
+                             + read("literature-years.js") + "\n" + GUIDE + "function modal(k,v){", 1))

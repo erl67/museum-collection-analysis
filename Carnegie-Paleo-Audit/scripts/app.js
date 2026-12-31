@@ -23,10 +23,10 @@ const rangeLabel=()=>lo===hi?String(lo):lo+'–'+hi,within=p=>p.year>=lo&&p.year
 const relevant=g=>unique((refs[g]||[]).map(e=>e.work)).filter(k=>within(P[k]));
 const sections=p=>unique([...p.section.split('|').map(v=>v.trim()),...p.evidence.map(e=>e.section)]);
 const uses=e=>e.use.split('|').map(t=>t.trim());
+const isSpecimenArticle=p=>p.exact;
 function credits(){
- const a=mode===0&&$('classify').value!=='Ungraded'?$('classify').value:'',exact=creditScope==='exact',works=slice[0],pool=works.filter(p=>(!exact||p.exact)&&p.credit!=='Ungraded'&&!p.contributor_only),total=pool.length;
+ const a=mode===0&&$('classify').value!=='Ungraded'?$('classify').value:'',exact=creditScope==='exact',works=slice[0],pool=works.filter(p=>(!exact||isSpecimenArticle(p))&&p.credit!=='Ungraded'&&!p.contributor_only),total=pool.length;
  /*BAR*/
- $('gradeCaption').textContent=(a?'Filtering by '+a+'. ':total?'Select a segment or label to filter studies. ':'No graded works in this group. ')+(exact?'Articles and museum serials with confirmed specimens. ':'All graded works. ')+works.filter(p=>p.contributor_only).length+' contributor-only works excluded.'+(works.some(p=>!p.contributor_only&&p.credit==='Ungraded')?' Other ungraded works are excluded too.':'');
  $('examples').hidden=!showAll||!!a;
 }
 function syncTabs(){
@@ -40,11 +40,19 @@ function periods(a,b,trigger=''){
  $('ys').value=$('lower').value=lo;$('ye').value=$('upper').value=hi;
  $('lower').style.zIndex=lo===hi&&hi===last?'3':'1';$('upper').style.zIndex='2';
  $('activeRange').style.left=(lo-first)*100/21+'%';$('activeRange').style.right=(last-hi)*100/21+'%';
- for(const [i,b] of [...$('hist').children].entries())b.classList.toggle('in',first+i>=lo&&first+i<=hi);
  slice=[A.filter(within),E.filter(e=>within(P[e.work])),Q.filter(within),showAll?X:X.filter(x=>relevant(x[0]).length)];
  const c=slice[1].filter(ok),rec=unique(c.map(e=>e.record)),repeat=rec.filter(g=>refs[g].filter(e=>ok(e)&&within(P[e.work])).length>1),overlap=slice[0].filter(p=>G[p.id]).length;
  [$('mb'),$('me'),$('ma'),$('mq')].forEach((el,i)=>el.textContent=n([rec.length,c.length,slice[0].length,slice[2].length][i]));
- $('ylive').textContent=rangeLabel()+' · '+rec.filter(g=>O[g]).length+' in the VP export · '+rec.filter(g=>!O[g]&&D.outside[g][0]==='VP').length+' other VP · '+rec.filter(g=>!O[g]&&D.outside[g][0]!=='VP').length+' in other sections · '+repeat.length+' used more than once · '+overlap+' in both registers · Working review through 28 December 2026';
+ showReviewYears(slice[0]);
+ const inExport=rec.filter(g=>O[g]).length;
+ const otherVP=rec.filter(g=>!O[g]&&D.outside[g][0]==='VP').length;
+ const otherSections=rec.length-inExport-otherVP;
+ $('methodsGuide').querySelector('.record-breakdown').textContent=
+  rangeLabel()+' · '+countWord(rec.length,'distinct record')+'. '+
+  n(inExport)+' in the VP catalogue export, '+n(otherVP)+' additional VP records and '+
+  n(otherSections)+' from other museum sections. '+
+  countWord(repeat.length,'record')+' used in multiple works. '+
+  countWord(overlap,'reviewed work')+' also listed among GBIF research leads.';
  $('pairsGuide').hidden=!repeat.length;$('pairsLabel').textContent=countWord(repeat.length,'record')+' used in more than one work';
  $('repeat').innerHTML=repeat.sort((a,b)=>refs[b].length-refs[a].length).map(g=>'<div>'+catalogue(g)+'<br>'+refs[g].filter(e=>ok(e)&&within(P[e.work])).map(e=>act('e:'+e.id,tag(e.work))).join(' &nbsp; ')+'</div>').join('');
  try{let u=new URL(location.href);for(const [k,v] of [['from',lo],['to',hi]])if(showAll)u.searchParams.delete(k);else u.searchParams.set(k,v);history.replaceState(null,'',u.href)}catch{}
@@ -92,6 +100,7 @@ function render(reset=true){
  if(order==='cat')filtered.sort((a,b)=>String(mode===1?a.cat:a[1]).localeCompare(mode===1?b.cat:b[1],'en',{numeric:true}));else if(order)filtered.sort((a,b)=>(order==='new'?-1:1)*(yr(a)-yr(b)));
  let z=filtered.length,off=page*limit,sub=filtered.slice(off,off+limit),msg=z?n(off+1)+'–'+n(off+sub.length)+' of '+n(z):'0 results';
  if(mode===1)msg+=' · '+n(unique(filtered.filter(ok).map(e=>e.record)).length)+' distinct confirmed records';
+ if(mode===0)msg=reviewedPageSummary(msg,z,slice[0].length);
  $('summary').textContent=msg;$('download').disabled=!z;
  let pg=z>limit?'<button data-do="prev" '+(!page?'disabled':'')+'>← Previous</button> <button data-do="next" '+(off+limit>=z?'disabled':'')+'>Next →</button>':'';
  $('topNav').innerHTML=$('bottomNav').innerHTML=pg;$('bottomText').textContent=pg?msg:'';
@@ -173,7 +182,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-do]');if(!b)return;
  const [k,v,offset]=b.dataset.do.split(':');
 
- if(k==='yr'){let [a,z]=v.split('-');periods(a,z);if(!slice[mode].length&&slice[2].length)change(2);return}
+ if(k==='yr'){let [a,z]=v.split('-');periods(a,z);return}
  if(k==='scope'){creditScope=v;if(mode===0&&$('classify').value)$('extra').value=v==='exact'?'Articles with specimens':'';render();return}
  if(k==='credit'){
   const val=v==='clear'||(mode===0&&$('classify').value===v)?'':v;change(0);
@@ -196,12 +205,7 @@ for(const key of [...filters,'order'])$(key).onchange=()=>{if(key==='classify'&&
 $('term').oninput=()=>render();
 for(const key of ['ys','ye','lower','upper'])$(key)[key.length===2?'onchange':'oninput']=()=>key==='ys'||key==='lower'?periods(+$(key).value,hi,key):periods(lo,+$(key).value,key);
 $('rail').onclick=e=>{if(e.target!==$('rail'))return;const r=$('rail').getBoundingClientRect(),y=Math.round(first+21*(e.clientX-r.left-10)/(r.width-20));if(Math.abs(y-lo)<Math.abs(y-hi)||lo===hi&&y<lo)periods(y,hi,'lower');else periods(lo,y,'upper')};
-function plotYears(){
-const series=$('series').value;
-$('hist').innerHTML=D.annual.map(v=>{const msg=v.year+' · '+countWord(v.combined,'work')+' · '+v.works+' reviewed · '+v.gbif_leads+' GBIF leads';return '<button type="button" title="'+msg+'" aria-label="Select '+msg+'" data-do="yr:'+v.year+'-'+v.year+'"><i style="height:'+Math.max(3,Math.round(v[series]*30/Math.max(1,...D.annual.map(o=>o[series]))))+'px"></i></button>'}).join('');
-for(const [i,b] of [...$('hist').children].entries())b.classList.toggle('in',first+i>=lo&&first+i<=hi)
-}
-$('series').addEventListener('change',plotYears);plotYears();
+plotReviewedYears(A);
 contributors.roster();
 const specimenNav=literatureLinks({
  keys:[...Object.keys(O),...Object.keys(D.outside)],number:num,identity:g=>g,
@@ -219,7 +223,7 @@ const specimenNav=literatureLinks({
  }
 });
 let params=new URLSearchParams(location.search),min=+params.get('from')||first,max=+params.get('to')||last;
-periods(Math.min(min,max),Math.max(min,max));change(slice[0].length||!slice[2].length?0:2);
+periods(Math.min(min,max),Math.max(min,max));change(0);
 $('static').remove();document.body.classList.add('active');
 for(const el of document.querySelectorAll('#examples [data-catalogue]'))el.innerHTML=catalogue(el.dataset.catalogue);
 $('info').addEventListener('close',()=>{if(!$('info').open&&studyId())studyAddress(null)});

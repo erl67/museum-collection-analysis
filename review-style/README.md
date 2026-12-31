@@ -16,6 +16,7 @@ search metadata. It has no runtime dependency on this folder.
 | [specimen-links.js](specimen-links.js) | Catalogue number lookup, shared numbers, browser history and shareable URLs |
 | [taxonomy-links.js](taxonomy-links.js) and [literature-links.js](literature-links.js) | Expanded records and specimen evidence dialogs |
 | [taxonomy.css](taxonomy.css) | Review tabs, date controls, catalogue filters, expandable records and dialogs |
+| [literature-years.js](literature-years.js) | Reviewed works by publication year, article totals, attribution scope and filtered result counts |
 | [literature.css](literature.css) | Publication years, attribution, study lists, evidence tables and dialogs |
 | [avilist.css](avilist.css), [mammals.css](mammals.css), [birds.css](birds.css) and [paleo.css](paleo.css) | Details particular to one collection, such as the source index and geologic time controls |
 
@@ -25,12 +26,22 @@ embedded favicon. Keep the original tab markup between `%HEADER%` and
 The old AviList `scripts/review.css` retains only the historical footer excerpt
 used by the archived bird literature builder.
 
-The literature builders call `literature(html, project)` once on their
-original reader shell, before final validation. The function moves the existing
-live counters to the header, keeps each citation and edition statement, and
-opens the reader's own methods text from **Review guide**. The register stays
-inside the existing `script#data` element. Update the date range in the header
-together with the register, chart and directory labels when coverage changes.
+The literature builders call `literature(html, project, as_of=..., edition=...)`
+with the research cutoff in ISO format and the checkpoint or edition number.
+Only a data update changes the muted date in the subtitle. The shared site footer
+is the only footer. Keep source citations in the guide or study details.
+The builder moves the live counters to the header and opens the reader's
+methods from **Review guide**. The register stays in `script#data`.
+
+The bars and **Reviewed works** tab count the same publications. Preserve
+the separate GBIF tab and use each project's article classification for
+the subset with confirmed specimen use. In Birds use `scope === 'Exact'`.
+Its numeric `exact` field also covers other formats. In the other two
+readers `exact` is the article flag. Table filters narrow the result count
+and exports while keeping the year totals visible. VP's guide includes
+a breakdown of the selected specimen records. Run `node check-years.cjs`
+from this folder to check each bar, the unfiltered works, and attribution
+on all three standalone readers and both intercepted website layouts.
 
 The Paleo builder embeds [triceratops.svg](triceratops.svg) in the favicon and
 header. Include the SVG in build archives. The website check compares the
@@ -49,7 +60,7 @@ layouts use the same ID. Only https://cmbirds.org/ supplies the canonical addres
    Birds skips `scope == "Queue"`, including GBIF-only entries. A reviewed bird work
    with candidate evidence stays eligible. Herpetology keeps its leads separately.
    VP uses reviewed papers, including works that also have a GBIF trail.
-2. Build with `literature()` and archive `study-index.js` with the other layout inputs.
+2. Build with `literature()` and archive `study-index.js` and `literature-years.js` with the other layout inputs.
    Map title, authors, year, source URL, optional DOI and published review summary
    in `study_index()`. It emits a keyboard-accessible bibliography and ordinary
    links before the large register. Keep one `main`, one title and description,

@@ -1,3 +1,6 @@
+/* The research date belongs with the subtitle, independent of layout revisions. */
+.mast .data-date{display:inline-block;font-size:.87em;color:#bfd5cd;white-space:nowrap}
+@media print{.mast .data-date{color:inherit}}
 :root{--print:var(--forest);--grey:var(--muted)}
 h2,h3,main p,dialog p{margin:0 0 .64em}
 h2,h3{line-height:1.15;font-weight:500;font-family:var(--serif)}
