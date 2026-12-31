@@ -12,7 +12,9 @@ const projects = {
   mammals:['research/vp/mammals/', 'mammal-taxonomy-review/review/index.html','37'],
   avilist:['research/avilist/', 'AviList Taxonomy Review/review/index.html','S11606'],
   birds:['research/literature/', 'Carnegie-Birds-Audit/deliverables/Carnegie_Birds_Audit_2005-2026.html','S11606'],
-  paleo:['research/vp/literature/', process.argv[2],'37']
+  paleo:['research/vp/literature/',
+    process.argv[2] && process.argv[2] !== 'unused' ? process.argv[2] :
+      'Carnegie-Paleo-Audit/deliverables/Carnegie_Paleo_Audit_2005-2026.html', '37']
 };
 const bases = {file:null,root:'https://cmbirds.org/',parent:'https://ericlaslo.com/birds/'};
 async function check(browser, project, base) {

@@ -4,9 +4,16 @@
 
 Collection Analysis now handles local website preparation in the chat that
 creates or updates each public HTML page. This covers bird and mammal taxonomy,
-bird and Paleo literature, and future projects. Each chat is responsible for
+Birds, Herpetology and Paleo literature, and future projects. Each chat is responsible for
 its own validated copy in `ericlaslo-website/dist/`, its icon, links, web-only
 registration and local checks. Each new project gets its own Dippy-style icon.
+
+The working VP literature project is `museum-collection-analysis/Carnegie-Paleo-Audit/`.
+Run its commands from that local directory. Its public reader, URLs, sitemap
+and publisher selection are independent of the research folder's location.
+Use `python -B scripts/website.py --check` to compare without writing. For
+a new validated reader use `--local` first, then repeat `--check`. Keep the
+private project files out of the website checkout.
 
 The [review layout](review-style/README.md) is embedded by the review builders.
 Webpage needs no shared stylesheet or data files for these readers. Keep bird
@@ -18,7 +25,13 @@ review on the homepage. Show the AviList Eggs, Fluids and Types shortcuts only
 on the Research directory page. The bird taxonomy reader lives at
 `research/avilist/` and mammal taxonomy at `research/vp/mammals/` on both sites.
 
-Keep the query string when linking to the four reviews. They accept
+Follow the [study indexing standard](review-style/README.md#study-indexing).
+The Herpetology reader uses `/research/herps/literature/` and the snake.
+Preserve every existing study link, including VP's mixed identifiers. Each
+department owns its bibliography, prepared HTML and local study map checks.
+The owner’s ordinary full web-only publication refreshes all partitions.
+
+Keep the query string when linking to reviews. They accept
 [`?record=` specimen links](review-style/README.md#linking-to-a-specimen)
 on both hosts. Use the full bird prefix, or the VP number and the GBIF
 occurrence key for a repeated number. The readers handle lookup locally.

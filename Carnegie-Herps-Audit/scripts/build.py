@@ -120,8 +120,7 @@ def build():
 <style></style></head><body><header></header>
 <section class="metrics" aria-label="Totals for the selected years">'''
     shell+=''.join(f'<div><strong id="{k}">{v:,}</strong><span>{label}</span></div>' for k,v,label in zip(('mb','me','ma','mq'),d['totals'],('Confirmed records','Confirmed links','Reviewed works','GBIF research leads')) )+'</section>'
-    static=''.join(f'<p><a href="?study={p["id"]}">{p["id"]}</a> · {p["year"]} · {html.escape(p["title"])}</p>' for p in d['papers'])
-    shell+=inp('shell.html').replace('%LIST%',static).replace('%HIGHLIGHTS%',findings(d)).replace('%GUIDE%',inp('guide.html'))
+    shell+=inp('shell.html').replace('%HIGHLIGHTS%',findings(d)).replace('%GUIDE%',inp('guide.html'))
     shell+=f'<footer>Edition {VERSION} · {DATE}</footer>'
     page=literature(shell+MARK+jd(d)+'</script>\n<script>\n'+inp('app.js')+'\n</script></body></html>',PROJECT)
     validate(page,c)

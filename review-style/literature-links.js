@@ -45,6 +45,14 @@ function literatureLinks({keys, number, identity, describe, birds, overview, com
     }
   }
   if (typeof window!=='undefined') {
+    $('study-index').addEventListener('click', event => {
+      const link = event.target.closest('a[href^="?study="]');
+      if (!link || event.ctrlKey || event.shiftKey || event.metaKey || event.altKey) return;
+      event.preventDefault();
+      const id = new URL(link.href).searchParams.get('study');
+      if (birds) selectStudy(id);
+      else study(P[id]);
+    });
     info.addEventListener('close',()=>{ if (!info.open) routes.clear() });
     document.addEventListener('click',event=>{
       if (event.ctrlKey||event.shiftKey||event.metaKey||event.altKey) return;

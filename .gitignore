@@ -218,3 +218,47 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local review inputs, caches and new bulk exports. Existing tracked files stay tracked.
+private/
+.work/
+checkpoints/
+node_modules/
+transfer/
+outputs/
+*.sqlite*
+*.db
+*.db-*
+*.duckdb*
+*.xlsx
+*.xlsm
+*.xls
+# AviList review workbooks belong in Git. Private folders and Excel lock files stay ignored.
+!/AviList Taxonomy Review/**/*.xlsx
+!/AviList Taxonomy Review/**/*.xlsm
+!/AviList Taxonomy Review/**/*.xls
+*.zip
+*.7z
+*.tar
+*.gz
+*.pdf
+*.parquet
+*.jsonl
+*.ndjson
+*.bak
+~$*
+/*/reference/
+/*/*.csv
+/*/*.tsv
+/*/review/*
+!/*/review/index.html
+/*/research/
+/*/deliverables/
+# Keep the existing public Herpetology reader available for new checkouts.
+!/Carnegie-Herps-Audit/deliverables/
+/Carnegie-Herps-Audit/deliverables/*
+!/Carnegie-Herps-Audit/deliverables/Carnegie_Herps_Audit_2005-2026.html
+
+# Fail closed even if the Paleo project's own allowlist is absent.
+/Carnegie-Paleo-Audit/*
+!/Carnegie-Paleo-Audit/.gitignore

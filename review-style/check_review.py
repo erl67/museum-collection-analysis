@@ -3,7 +3,6 @@ import argparse
 from pathlib import Path
 import re
 import sys
-from types import SimpleNamespace
 
 from review_layout import HERE, favicon, paleo_icon, read, styles, link_script
 from review_matches import PARTNER, ROUTES, component
@@ -77,23 +76,22 @@ def check(project, source, website):
             "Standalone reader has external dependencies")
     relative = "../" * route.count("/")
     for marker in (f'href="{relative}licensing/"', f'href="{relative}"',
-                   f'src="{relative}assets/analytics.js?', f'rel="canonical" href="{discovery.HOME}{route}"'):
+                   f'src="{relative}assets/analytics.js?',):
         require(hosted.count(marker) == 1, f"Check website markup around {marker}")
     require(reader_files.contact_fallback(hosted.encode()) == hosted.encode(), "Stale contact fallback")
 
-    if project == "birds":
-        studies = list(discovery.Catalogues.studies(SimpleNamespace(dist=dist)))
-        require(studies and len(studies) == len(set(studies)), "Missing or repeated bird study URLs")
-        require(discovery.xml(studies) == (dist / "sitemap-studies-1.xml").read_bytes(), "Bird study sitemap is stale")
-        print(f"{len(studies)} study links checked")
-    if project == "herps_literature":
-        studies = list(discovery.Catalogues.herps_studies(SimpleNamespace(dist=dist)))
-        require(studies and len(studies) == len(set(studies)), "Missing or repeated Herps study URLs")
-        sitemap = "sitemap-herps_studies-1.xml"
-        require(discovery.xml(studies) == (dist / sitemap).read_bytes(), "Herps study sitemap is stale")
-        require(sitemap in (dist / "sitemap.xml").read_text("utf8"), "Unlisted Herps study sitemap")
-        require(files.index("assets/snake.svg") < files.index(name), "Missing or out-of-order Herps icon")
-        print(f"{len(studies)} Herps study links checked")
+    if family == "literature":
+        for page in (offline, hosted):
+            require(page.count(read("study-index.js")) == 1, "Stale study metadata script")
+            discovery.study_paths(name, page)
+        master = (dist / "sitemap.xml").read_bytes()
+        for part, content in discovery.study_files(name, hosted, master).items():
+            require((dist / part).read_bytes() == content, f"Missing or stale {part}")
+        print(f"{len(discovery.study_paths(name, hosted))} study links checked")
+        if project == "herps_literature":
+            require(files.index("assets/snake.svg") < files.index(name), "Missing or out-of-order Herps icon")
+    else:
+        require(hosted.count(f'rel="canonical" href="{discovery.HOME}{route}"') == 1, "Check canonical")
     print(f"{project} matches dist/{name} and is selected by web-only")
     other = PARTNER[project]
     if other.startswith("herps_") and not (dist / ROUTES[other] / "index.html").is_file():

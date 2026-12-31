@@ -1,0 +1,8 @@
+# This is a local research archive. Expose only this list of public reader files.
+*
+!/.gitignore
+!/PUBLIC.md
+!/scripts/
+/scripts/*
+!/scripts/app.js
+!/scripts/contributors.js

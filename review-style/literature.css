@@ -199,3 +199,6 @@ dialog .top{top:-16px}
 .review-share button:hover{background:#dfece5}
 .review-share input{flex-basis:100%;min-width:0}
 @media print{.review-share{display:none}}
+#study-index p,main>p[data-doi]{overflow-wrap:anywhere;line-height:1.5}
+#study-index p+p{border-top:1px solid var(--line);padding-top:12px}
+p[data-doi] small{display:block;margin:3px 0;color:var(--teal)}

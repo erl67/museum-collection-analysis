@@ -58,15 +58,42 @@ pages in `dist/` and does not run any of these conversions.
 | AviList bird taxonomy | `AviList Taxonomy Review/review/index.html` | Check `validation.json` size and SHA-256. Run `python publish_webpage.py prepare --avilist` for `dist/research/avilist/index.html`. |
 | Mammal taxonomy | `mammal-taxonomy-review/review/index.html` | Verify the latest completed batch against `cm-inputs`. Run `python publish_webpage.py prepare --mammals` for `dist/research/vp/mammals/index.html`. |
 | Bird literature | `Carnegie-Birds-Audit/deliverables/Carnegie_Birds_Audit_2005-2026.html` | Use `scripts/prepare_birds.py` with the checked release, preview and `--apply`, then `--check` for `dist/research/literature/index.html`. Preserve study permalinks, year filters, ORNIS and Atlas links and study sitemap entries. |
-| Paleo literature | `Carnegie-Paleo-Audit/deliverables/Carnegie_Paleo_Audit_2005-2026.html` in the Collection Analysis workspace | Keep the edition and validation checks in `scripts/website.py` current. Run it with `--local`, then `--check` for `dist/research/vp/literature/index.html`. Keep the mammal `#literature` view separate. |
+| Herpetology literature | `Carnegie-Herps-Audit/deliverables/Carnegie_Herps_Audit_2005-2026.html` | Run `scripts/website.py` for preview, then `--apply` and `--check` for `dist/research/herps/literature/index.html`. Keep the snake icon. |
+| Paleo literature | `Carnegie-Paleo-Audit/deliverables/Carnegie_Paleo_Audit_2005-2026.html` | Keep the edition and validation checks in `scripts/website.py` current. Run it with `--local`, then `--check` for `dist/research/vp/literature/index.html`. Keep the mammal `#literature` view separate. |
 
 Use the current output from the owning project. A copy supplied as another
 project's reference is not the source of future updates. Preserve hosted
-features when refreshing either literature review. Where no importer exists,
+features when refreshing any literature review. Where no importer exists,
 make the conversion repeatable in the owning project. Keep website-only
 analytics, canonical and Open Graph metadata, relative navigation, contact,
 licensing and the site's independence notice in the hosted copy. Verify the
 embedded data and representative records against the standalone version.
+
+## Review storage and Git
+
+The three literature projects live side by side in this checkout. Use
+`Carnegie-Paleo-Audit/` here for VP. Read its local README and CHECKPOINT
+before research. The former Collection Analysis folder has no working copy.
+Run each project's commands from its own folder. A fresh checkout lacks the
+private archives and cannot reproduce a complete research release on its own.
+
+Keep working data in ignored folders. The Paleo allowlist covers its ignore
+file, [public note](Carnegie-Paleo-Audit/PUBLIC.md) and the two public reader
+scripts only. Preserve both ignore rules and historical checkpoints. Never
+force-add research material or clean ignored files from this checkout.
+Check `git status --short --untracked-files=all` and `git check-ignore -v`
+for each new input and output path. Already tracked files still appear in Git.
+Keep future mammal workbooks and database snapshots local. Do not replace or
+remove previously tracked exports as part of unrelated work.
+
+## Literature studies
+
+For every current and future department follow the [study indexing standard](review-style/README.md#study-indexing).
+Keep existing IDs and ?study= links. Build the shared inline bibliography and metadata,
+preserve offline use, register the route and sitemap group in Webpage, and have the
+single-page importer verify the complete partition set and master references.
+Never promote a queue, lead, draft or rejected item for search. Run the shared check,
+the website study tests and the intercepted browser suite before reporting readiness.
 
 ## First release and icons
 
@@ -82,7 +109,8 @@ Invent a distinct subject for each new project. Use the correspondence
 style reference. Draw a 32 × 32 SVG with a rounded rust tile (`#873b23`),
 warm ivory (`#fff0d6`) linework and a recognizable, simple silhouette.
 Keep the mammoth for mammal taxonomy and the selected dodo for AviList.
-The literature reviews use a passenger pigeon for birds and a Triceratops for Paleo.
+The literature reviews use a passenger pigeon for Birds, a snake for Herpetology
+and a Triceratops for Paleo.
 The AviList importer's legacy `flamingo.svg` filename currently contains the
 dodo. Check the artwork before assigning or replacing an icon. Reuse the
 project's icon for the standalone favicon, page header where present, hosted

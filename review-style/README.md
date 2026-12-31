@@ -36,6 +36,49 @@ The Paleo builder embeds [triceratops.svg](triceratops.svg) in the favicon and
 header. Include the SVG in build archives. The website check compares the
 same artwork on the homepage, Research directory and vertebrate paleontology overview.
 
+## Study indexing
+
+Use the existing directory URL plus one percent-encoded `?study=ID`. Keep each ID
+unchanged through corrections and sorting. Never recycle a retired ID. Both host
+layouts use the same ID. Only https://cmbirds.org/ supplies the canonical address.
+
+1. Register a new department in `review_matches.ROUTES`, the layout, and the shared
+   link and partner helpers. Supply the department's own stable IDs. Keep the reviewed
+   public register in `script#data`. Exclude private and rejected items at the source.
+   The directory uses `papers`, never the queue or the confidence of a specimen match.
+   Birds skips `scope == "Queue"`, including GBIF-only entries. A reviewed bird work
+   with candidate evidence stays eligible. Herpetology keeps its leads separately.
+   VP uses reviewed papers, including works that also have a GBIF trail.
+2. Build with `literature()` and archive `study-index.js` with the other layout inputs.
+   Map title, authors, year, source URL, optional DOI and published review summary
+   in `study_index()`. It emits a keyboard-accessible bibliography and ordinary
+   links before the large register. Keep one `main`, one title and description,
+   the `active` body class, and `#info #details h2[data-study-id]` for an open work.
+   Use the shared directory click handler and the reader's history and sharing
+   methods. Retain existing record, comparison and legacy hash routes.
+3. Use `hosted_graph()` in the converter. Leave the canonical and Open Graph URL
+   to the embedded script. It reads the selected public row before the detailed
+   register loads, then follows the dialog, including history changes. It resets
+   landing metadata on close, an unknown ID, a lead or a specimen. JSON-LD describes
+   a review page about a separate CreativeWork. Preserve the verbatim byline instead
+   of inferring authors or claiming the museum published the work.
+4. In the website register the page in `reader_files.RESEARCH_PAGES` and a unique
+   group in `discovery.STUDY_PAGES`. Match the eligibility, ID validation and release
+   count in `study_paths()`. Plan the local files with
+   `discovery.study_files(name, prepared_html, master_bytes)`. Check for concurrent
+   edits and write only the changed page, study parts and necessary master update.
+   Keep private files out of dist. The full owner command regenerates maps from dist.
+5. Compare data and IDs with the approved release. Run `check_review.py`, then
+   `python -B -m unittest qa.test_studies` and `node qa/study-browser.cjs` in
+   Webpage. Add representative cases for a new department. Verify both hosts, mobile,
+   keyboard, refresh, history, invalid IDs, exports, partner links and repeat builds.
+   Do not use a networked website preparation or transfer command for these checks.
+
+Static hosting serves identical initial bytes for all queries. The bibliography
+remains accessible without scripting. Selecting one work, its canonical, structured
+data and individual social preview require JavaScript. A client that skips JavaScript
+can show the review title instead. Search engines control crawling and indexing.
+
 ## Linking to a specimen
 
 Append `?record=` and the catalogue number to the reader path on either
@@ -75,8 +118,11 @@ Keep the two required JavaScript sources in each project's archived build
 inputs. The finished reader embeds them, so they stay out of the website
 file list. The browser test uses local copies, intercepts both public paths
 and blocks analytics. From this directory, with Playwright and Edge available,
-run `node check-links.cjs "path/to/Carnegie_Paleo_Audit_2005-2026.html"`.
-The optional next argument selects one reader, e.g. `mammals`.
+run `node check-links.cjs` for all readers. The default VP file is
+`Carnegie-Paleo-Audit/deliverables/Carnegie_Paleo_Audit_2005-2026.html`
+under the analysis checkout. The first argument can still supply a different
+absolute VP filename. To select just VP at its usual path, run
+`node check-links.cjs unused paleo`.
 
 ## Links between reviews
 
@@ -150,7 +196,8 @@ python -B review-style/check_review.py birds "Carnegie-Birds-Audit/deliverables/
 ```
 
 The check reads the embedded styles, icon, data, links and web-only selection.
-For bird literature it also checks the study sitemap and allows the documented
+For all literature reviews it checks the directory, metadata script and study maps.
+For Birds it allows the documented
 website host change for ORNIS and Atlas links. Keep the individual project's
 own validation and browser checks. For a shared design change, coordinate with
 each affected chat so it rebuilds, verifies and stages its own version.

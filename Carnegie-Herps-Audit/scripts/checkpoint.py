@@ -17,7 +17,8 @@ def save():
     d=json.loads(page.split(MARK)[1].split('</script>',1)[0])
     assert len(d['papers'])==c.execute('select count(*) from works').fetchone()[0]
     assert TARGET.read_text('utf8').split(MARK)[1].split('</script>',1)[0]==jd(d)
-    assert discovery.xml([ROUTE+'?study='+p['id'] for p in d['papers']])==(DIST/MAP).read_bytes()
+    maps=discovery.study_files(NAME,TARGET.read_text('utf8'),(DIST/'sitemap.xml').read_bytes())
+    assert all((DIST/n).read_bytes()==v for n,v in maps.items())
     assert (PRIVATE/'selection.txt').read_text('utf8').splitlines().count(NAME)==1
     folder=PRIVATE/'checkpoints'/VERSION
     folder.mkdir(parents=True,exist_ok=False)
@@ -34,14 +35,15 @@ def save():
     components=folder/'review-style'
     components.mkdir()
     for name in ('base.css','literature.css','header.html','footer.html','herps_literature.css','herps.py',
-                 'review_matches.py','review_layout.py','specimen-links.js','literature-links.js'):
+                 'review_matches.py','review_layout.py','specimen-links.js','literature-links.js','study-index.js'):
         shutil.copyfile(STYLE/name,components/name)
     from review_matches import declaration
     (components/'herps_literature-partner.js').write_text(declaration(page),encoding='utf8')
     shutil.copyfile(ICON,components/'snake.svg')
     shutil.copyfile(SOURCE,folder/'portable.html')
     shutil.copyfile(TARGET,folder/'hosted.html')
-    shutil.copyfile(DIST/MAP,folder/MAP)
+    for n in maps:
+        if n!='sitemap.xml':shutil.copyfile(DIST/n,folder/n)
     # Immutable snapshot tables are shared. Save every mutable row for this edition.
     with gzip.open(folder/'audit.jsonl.gz','wt',encoding='utf8') as out:
         for t, in c.execute("select name from sqlite_master where type='table' and name not in ('snapshot','headers','occurrence','verbatim','records','atlas') order by name"):

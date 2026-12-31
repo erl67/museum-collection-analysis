@@ -6,13 +6,13 @@ import publish_webpage as publisher,discovery_publish
 from urllib.parse import urlparse
 def inspect():
     assert __debug__
-    catalogues=discovery.Catalogues(DIST,None)
     sitemap_names=[node.text.removeprefix(discovery.HOME) for node in
         ET.parse(DIST/'sitemap.xml').iter('{'+discovery.NS+'}loc')]
     assert sitemap_names.count(MAP)==1
     assert discovery.xml(discovery.PAGES)==(DIST/'sitemap-pages-1.xml').read_bytes()
-    assert discovery.xml(list(catalogues.herps_studies()))==(DIST/MAP).read_bytes()
-    assert discovery.xml(list(catalogues.studies()))==(DIST/'sitemap-studies-1.xml').read_bytes(), 'Bird study sitemap needs a refresh by its owning chat'
+    for name in discovery.STUDY_PAGES.values():
+        plan=discovery.study_files(name,(DIST/name).read_text('utf8'),(DIST/'sitemap.xml').read_bytes())
+        assert all((DIST/key).read_bytes()==raw for key,raw in plan.items()),name
     assert all((DIST/f).is_file() for f in sitemap_names)
     def unchanged(path,data):
         if path.read_bytes()!=data:

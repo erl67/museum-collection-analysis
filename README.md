@@ -4,6 +4,16 @@ Jupyter notebooks and visualizations for exploring natural history collection da
 
 The notebooks use **pandas**, **matplotlib**, and **NumPy** to examine when specimens were collected, who collected them, and where they originated. Saved graphs can be viewed without running the notebooks; rerunning an analysis requires the source collection CSV.
 
+## Literature reviews
+
+- [Birds](Carnegie-Birds-Audit/README.md)
+- [Herpetology](Carnegie-Herps-Audit/README.md)
+- [Vertebrate Paleontology](Carnegie-Paleo-Audit/PUBLIC.md)
+
+The three projects use the [shared reader layout](review-style/README.md).
+This repository includes selected public materials. Private research libraries
+and release archives stay on the owner's computer.
+
 ## Taxonomy reviews
 
 - [Bird specimen review](AviList%20Taxonomy%20Review/review/index.html) compares all 207,377 ORNIS records with AviList v2026. [Methods and earlier workbooks](AviList%20Taxonomy%20Review/README.md) include the egg, fluid and type reviews.
