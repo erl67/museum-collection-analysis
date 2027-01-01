@@ -1,6 +1,402 @@
 # Carnegie Herpetology literature review
 
+## Edition 0.13.2 · 31 December 2026
+
+Of nine works previously marked Ungraded, six remain Contributor only and
+are excluded from attribution percentages. R78 receives Partial for the
+grouped credit to Stephen P. Rogers. R19 and R20 receive Complete.
+
+* R19 Table S1 identifies 13 southern leopard frogs used for morphometrics.
+* R20 Supplementary Table 1 identifies 65 COI vouchers. CM 158363 and
+  CM 158364 also occur in R55. The other 63 match later records by number,
+  field number and species. Keep them outside the original catalogue totals.
+  R20 appears under both Articles with specimens and Outside snapshot.
+
+The 219 works now document 17,362 confirmed uses of 14,744 distinct records.
+Four works have 70 additional uses of 67 records outside the snapshot.
+The search cutoff and 170,040 catalogue rows are unchanged.
+
+| Scope | Complete | Partial | Dataset-only | Unresolved | Contributor only |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| All 219 works | 189 | 13 | 7 | 4 | 6 |
+| 174 articles and serials with confirmed catalogue use | 156 | 10 | 6 | 2 | 0 |
+
+Preserve `prior_works_contributors`, `private/contributor-review-2026-12-31/`
+and the earlier checkpoints. Verify with `python -B scripts/check_seal.py 0.13.2 --current`.
+Refresh the taxonomy reader’s reciprocal links in its own project. Local preparation only.
+
+## Edition 0.13.1 · 31 December 2026
+
+The search cutoff, 219 reviewed works, 17,347 confirmed uses of 14,731 catalogue
+records and seven uses outside the snapshot are unchanged. The working register
+and local website include these credit decisions.
+
+* R01, R29, R32, R42, R72, R93, R94, R105, R109, R120, R197, R210 and R219 move from Partial to Complete. Each study applies an explicitly cited museum code standard that identifies CM as Carnegie Museum of Natural History in Pittsburgh. Each credit note records the source. A bare code with no established meaning still needs evidence.
+* R200 moves from Partial to Dataset-only. The separate VenomMaps v1.2 occurrence workbooks identify the collection. The paper names GBIF.
+
+| Scope | Complete | Partial | Dataset-only | Unresolved | Ungraded |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| All 219 works | 187 | 12 | 7 | 4 | 9 |
+| 172 articles and serials with confirmed catalogue use | 154 | 10 | 6 | 2 | 0 |
+
+The comparison view now describes a verified passing reference as a citation
+or archive listing. The same 268 mentions remain outside confirmed use.
+The private CSV check verifies the displayed label and independently checks
+the confirmed-use flag and every evidence ID.
+
+Use `private/audit.sqlite` and retain `prior_works_attribution` with its 14 original
+rows. Keep the private amendment records in `private/attribution-2026-12-31/`
+and both seals. Compare the new data to 0.13 with `python -B scripts/continuity.py 0.13`.
+The earlier standalone remains a historical reader. R220 and G03 remain available.
+The website preparation is local only.
+
 [Open the standalone reader](deliverables/Carnegie_Herps_Audit_2005-2026.html) · [Local preparation and validation](README.md)
+
+## Edition 0.13 · 31 December 2026
+
+The research cutoff is **31 December 2026 at 10:57:27 EST** (15:57:27 UTC). This is the local preparation for the [Herpetology literature reader](https://cmbirds.org/research/herps/literature/). The next work ID is **R220**. **G03** remains available for a qualifying download lead.
+
+**219 works reviewed.** In the 7 December catalogue, 176 works account for **17,347 confirmed uses of 14,731 distinct records**. These are 172 articles and museum serials, three dissertations and one public attribution dataset. The 175 works outside R149 account for 5,705 uses of 3,307 records. R149 contributes 11,642 collector and determiner associations, including 218 records in the other works. A further seven uses in three works involve four salamanders absent from the catalogue download. They have their own count and evidence.
+
+| Measure | 0.12 | 0.13 |
+| --- | ---: | ---: |
+| Indexed catalogue records | 170,040 | 170,040 |
+| Reviewed works | 202 | 219 |
+| Works with confirmed use in the snapshot | 167 | 176 |
+| Articles and museum serials with confirmed use in the snapshot | 163 | 172 |
+| Confirmed uses outside R149 in the snapshot | 5,446 | 5,705 |
+| Distinct records outside R149 with confirmed use | 3,064 | 3,307 |
+| Confirmed uses in the snapshot | 17,088 | 17,347 |
+| Distinct confirmed records in the snapshot | 14,536 | 14,731 |
+| Records with use in multiple works | 1,109 | 1,173 |
+| Confirmed mentions excluded from use | 266 | 268 |
+| Strong candidates, links / records | 171 / 145 | 174 / 147 |
+| Unresolved, links / records | 37 / 32 | 37 / 32 |
+| Snapshot decisions / distinct records | 17,562 / 14,841 | 17,826 / 15,037 |
+| Species mean uses / distinct records | 1,517 / 777 | 1,517 / 777 |
+| Verified uses / records outside the snapshot, separate | 0 / 0 | 7 / 4 |
+| Public GBIF leads requiring evidence of retention | 2 | 2 |
+| Logged searches and comparisons | 651 | 759 |
+
+The 17 new studies contribute 259 confirmed uses of 243 snapshot records. Of these, 195 enter the confirmed set for the first time and 48 already had a collector or determiner association. Six records show no remaining quantity. Two are marked as types. There are 264 new snapshot decisions in all, including two citations and three candidates. Of the 246 distinct records involved, 196 had no previous decision. The combined open set contains 211 decisions on 179 records. A record can carry different grades in different papers.
+
+The register covers 207 journal articles including notes, six museum serials, three dissertations, two chapters and one public dataset. The 202 prior study records and 17,562 decisions are preserved. No earlier grade or use changed. Three names on the R201 reader card now include the middle initials used in R217. Four authors appear in both papers. The institutional affiliations also match for Espinal, Solís and Valle. The bylines are unchanged. The reader lists 712 searchable names and 26 roster entries.
+
+| Carnegie credit | Complete | Partial | Dataset-only | Unresolved |
+| --- | ---: | ---: | ---: | ---: |
+| 172 articles and serials with confirmed snapshot use | 142 | 23 | 5 | 2 |
+| All 210 graded works | 174 | 26 | 6 | 4 |
+
+Nine works remain ungraded. The first row is limited to the frozen catalogue. The second includes R217–R219 and studies that establish collection assistance or a type citation only.
+
+### Anoles in two collections
+
+[McCranie and Köhler’s 2015 monograph](https://doi.org/10.3099/0027-4100-14.1.1) is R210. The [scanned volume](https://archive.org/details/bulletin-museum-comparative-zoology-161-011-001-280) ends at printed p. 292. The DOI record ends at 280. On pp. 14, 17 and 156 the lists include Carnegie lots and Field Museum specimens. The 23 Field Museum records from 53807 through 53829 give the original CM numbers in the field number column. All identify A. C. Twomey, Honduras and 1947.
+
+| Carnegie number | Original | Remaining | Traced in Chicago | Evidence |
+| --- | ---: | ---: | ---: | --- |
+| 27600 | 22 | 20 | 2 | FMNH 53807–53808 |
+| 27601 | 22 | 18 | 4 | FMNH 53809–53812 |
+| 27604 | 9 | 4 | 5 | FMNH 53813–53817 |
+| 27605 | 10 | 6 | 4 | FMNH 53818–53821 |
+| 27612 | 15 | 9 | 6 | FMNH 53822–53827 |
+| 27598 | — | 0 | 1 | [FMNH 53828](https://www.gbif.org/occurrence/668701998) |
+| 27602 | — | 0 | 1 | [FMNH 53829](https://www.gbif.org/occurrence/668701999) |
+
+**An 18-animal lot.** The [printed page](https://archive.org/download/bulletin-museum-comparative-zoology-161-011-001-280/bulletin-museum-comparative-zoology-161-011-001-280.pdf#page=18) gives 26701. That number identifies a red salamander from West Virginia. [CM 27601](https://www.gbif.org/occurrence/786083158) agrees with the Oak Ridge locality, species, adjacent series and count. The four Chicago field numbers independently corroborate the reading, including [FMNH 53810](https://www.gbif.org/occurrence/668617446). The parenthesis following FMNH 53807 is preserved in the source and is unsuitable for calculating any Carnegie lot size.
+
+**Two former numbers.** The monograph lists FMNH 53828–29 under *Norops roatanensis*. Carnegie recorded the two transfers under *Anolis sagrei*. The receiving institution’s field numbers make it possible to identify both Carnegie records despite the name difference and zero balance. Five split lots plus these two records yield seven links. The individual transfers do not multiply the count. The catalogue search accepts every receiving number.
+
+**Conflicting assignments.** [The 2010 appendix](https://www.prf.upol.cz/fileadmin/users/243/14_Habilitace_komplet_zmensena.pdf#page=113) places 64613 from Trujillo and 64604 from Erandique under *unilobatus*. The 2015 monograph retains 64613 there and lists 64604 under *wellbornae*. It separately gives 64614 under *laeviventris* from Erandique. The species matches the catalogue for 64614, but Carnegie gives Trujillo. That match remains a candidate. In [the 2016 revision](https://www.mesoamericanherpetology.com/uploads/3/4/7/9/34798824/kohler_et_al_mar_2016.pdf), p. 38, the authors list 64613–16 under *wilsoni*. The first two are candidates. The other two and the separately listed 64618, 64620–21 and 64623 have support from the earlier *tropidonotus* list and the later Carnegie names. The 18 December provider gives *wilsoni* for 59122, 59123, 64602 and 64603. Page 36 places all four under *mccraniei*. The evidence identifies the records without resolving the species assignments.
+
+### Additional studies of snapshot material
+
+| ID | Confirmed uses | Where the evidence leads |
+| --- | ---: | --- |
+| R203 | 15 | [Zug and colleagues, 2006](https://webapps.fhsu.edu/ksherp/bibFiles/24832.pdf#page=34), pp. 60, 68. The appendix gives the former CM numbers 152066–067 under USNM. Carnegie records exchanges in 2005. [USNM 563009](https://www.gbif.org/occurrence/1317454261) and [563010](https://www.gbif.org/occurrence/1322169516) match the place, date and species. The destination numbers cannot be assigned individually from the public records examined. |
+| R204 | 2 | [Langstroth, 2006](https://museonoelkempff.org/sitio/Informacion/KEMPFFIANA/Kempffiana%202%281%29/154-172.pdf#page=17), pp. 156, 161, 163 and 170. The sex, collector, province, year and original type designation resolve the printed 985 and 988 to P985 and P988. Figure 9 shows the female holotype. |
+| R205 | 0 | [Silva and Rodrigues, 2008](https://doi.org/10.11606/issn.2316-9079.v7i1p45-90), p. 64. R2728 is a type citation. MZUSP 6478 is the paratype explicitly discussed as examined. The publisher gives June and the print issue September. |
+| R206 | 39 | [Köhler and Sunyer, 2008](https://doi.org/10.1655/07-027.1), pp. 106–107. Thirty-three Canal Zone records require the S prefix. Four later Panamanian numbers and two Costa Rican comparisons complete the set. Eight of the 37 Panamanian records now carry *apletophallus* in the later data. |
+| R207 | 19 | [Köhler and Vesely, 2010](https://doi.org/10.1655/07-074r1.1), pp. 222 and 224–227. The examined list includes two field series from Belize. The university compilation preserves the original article pages. |
+| R208 | 8 | [Köhler and colleagues, 2012](https://doi.org/10.11646/zootaxa.3348.1.1), Appendix I. The six *cupreus* specimens accompany CM 47531 and 41509 under two different names. The separate sequencing appendix does not establish molecular use of these eight. |
+| R209 | 2 | [Nicholson and Köhler, 2014](https://mapress.com/zt/article/download/zootaxa.3895.2.5/31562#page=12), pp. 235–237. The comparison separates 64619 under *beckeri* and 22978 under *pentaprion*. |
+| R210 | 42 | [McCranie and Köhler, 2015](https://doi.org/10.3099/0027-4100-14.1.1). In addition to the lists, the authors name CM 64619 in the male sample and CM 64598 in the female sample. A further decision is open. |
+| R211 | 0 | [Köhler and colleagues, 2015](https://doi.org/10.11646/zootaxa.3915.1.5), p. 120. The acknowledgment identifies Carnegie assistance. No individual CM number was verified. |
+| R212 | 0 | [Wilson and Mata-Silva, 2015](https://mesoamericanherpetology.com/uploads/3/4/7/9/34798824/mh_2-4_wilson_and_mata-silva.pdf), p. 441. The holotype of *Tantilla johnsoni* is cited. The locality analysis remains credited to R202. |
+| R213 | 103 | [Köhler, Townsend and Petersen, 2016](https://www.mesoamericanherpetology.com/uploads/3/4/7/9/34798824/kohler_et_al_mar_2016.pdf), pp. 34, 36–38. The 81 La Unión records omit 57504, a different species. CM 57505 alone contains 21 animals. Two additional Trujillo numbers are candidates. |
+| R214 | 0 | [Lara-Tufiño and colleagues, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5090164/). Rogers sent data on Belizean material. Three CM records qualify geographically and all three now carry *ustus*. The published list specifies London and Kansas numbers for Belize. |
+| R215 | 29 | [Murphy and colleagues, 2017](https://amphibian-reptile-conservation.org/pdfs/Volume/Vol_11_no_1/ARC_11_1_%5BGeneral_Section%5D_1-16_e132_low_res.pdf), pp. 7, 11–13. The 1945 exchange of S7412 matches [USNM 121185](https://www.gbif.org/occurrence/1322878520) by recipient number, date and locality. The authors separately discuss CM 22797’s dewlap. S7882 cites this paper in its later identification history but is absent from the list. |
+| R216 | 0 | [Barquero and Arguedas, 2019](https://amphibian-reptile-conservation.org/pdfs/Volume/Vol_13_no_2/ARC_13_2_%5BGeneral_Section%5D_227-238_e208.pdf), pp. 228 and 238. The total of 12 agrees with the current genus count. Two providers list CM 38919. An individual list is still needed. |
+
+### Three studies of four salamanders outside the snapshot
+
+The 18 December 2026 Carnegie data supply an occurrence ID and catalogue URN for each of four *Oedipina* records. All four are absent from the 7 December archive by number and ID. The reader preserves seven study associations separately. Select **Outside snapshot** in Reviewed works, or search by catalogue number, GBIF ID or accession. The works CSV keeps their identifiers and evidence separate. These records have no link into the frozen catalogue, taxonomy or Atlas index.
+
+- **R217.** [Solís and colleagues, 2016](https://salamandra-journal.org/images/salamandra/articles/2016/52-2/SAL-2016-52-2-125.pdf#page=5), pp. 126 and 129–131, table 1 and figures 2–5. JHT 3600 connects [CM 158386](https://www.gbif.org/occurrence/6954777049), the male holotype of *Oedipina capitalina*, with [KU495731](https://www.ncbi.nlm.nih.gov/nuccore/KU495731). JHT 3602 connects the subadult paratype [CM 158387](https://www.gbif.org/occurrence/6954785785) with [KU495730](https://www.ncbi.nlm.nih.gov/nuccore/KU495730). The paper gives 13 June 2014 for female paratype [CM 158388](https://www.gbif.org/occurrence/6954778358), JHT 3507. Carnegie gives 12 June. The photograph and description support use. No sequence is assigned. UNAH 5669 and 5670 are separate.
+- **R218.** [Hofmann and colleagues, 2016](https://www.researchgate.net/publication/308788034_A_new_locality_for_the_Nicaraguan_highland_endemic_Oedipina_nica_Caudata_Plethodontidae_with_comments_on_its_distribution_and_conservation), pp. 794–797, figures 2–4 and table 1. The male *Oedipina nica* from El Jaguar, Nicaragua, collected on 27 May 2016, is [CM 158768](https://www.gbif.org/occurrence/6954778423). The authors photographed and measured this animal. [KX686567](https://www.ncbi.nlm.nih.gov/nuccore/KX686567) preserves its voucher number. The comparison includes the sequence from CM 158386. The authors credit José Padial and Steve Rogers with accessioning the Nicaraguan specimen.
+- **R219.** [Saldarriaga-Gómez and colleagues, 2025](https://doi.org/10.15560/21.3.515). The [archived article](https://zenodo.org/records/15401585) lists CM 158386 and CM 158768 alongside their accessions in table 1 on p. 518. The 16S tree on p. 527 uses the labels JHT3600 and CM158768. Both are sequence comparisons in a study of Gorgona, Colombia. The study supplies no evidence for a new examination of either animal.
+
+### Checks on evidence and coverage
+
+The 108 additional logged searches and comparisons include 93 web searches and 15 local checks. Of 362 retrieval attempts, 342 produced archived responses. The 16 page-separated PDF texts bring the private source inventory to 2,327 files. Screening the entire catalogue across 380 text and XML inputs produced 369 possible identifier matches on 289 records. A surname with a year or a measurement can mimic a field number. This screen cannot substitute for individual searches of every record.
+
+The 254 provider comparisons cover every new snapshot decision, additional controls and the disputed Scioto County series. There are 43 differences in name strings after case normalization. Four repeated observations leave 250 additions to the cumulative table of 631. These differences are evidence for further investigation. No catalogue or taxonomic changes were made.
+
+The archives cited by a [Georgia cave study](https://doi.org/10.4311/2019lsc0125) and a [Neotropical snake study](https://doi.org/10.1111/geb.12679) preserve 1,982 and 18,152 Carnegie input rows respectively. The [Georgia download](https://doi.org/10.15468/dl.k9t2s8) includes surface localities. An entry southeast of Cave Spring does not establish cave use. The other archive includes occurrences outside the region studied. The 20,134 rows remain separate from evidence of use pending retained identifiers. Neither download received a new public lead ID.
+
+The full appendices of R206 and R208 were readable through indexed copies. The local publisher file for R208 supplies only the opening page. The original journal links for R212, R213 and R218 returned 404. Their page readings rely on indexed texts. Obtain stable scans for comparison when possible. The relocated journal PDF for R217 and the publisher download for R209 were recovered. Coverage is open for work appearing after the cutoff on 31 December and for delayed indexing in earlier years.
+
+### Where to resume
+
+1. **CM 135531 and CM 135532 remain strong candidates in R02 and R51.** The later records still give *Gyrinophilus* and no previous identification. The snapshot preserves the Pfingsten determination in 2010. CM 135533–135534 are separate *Pseudotriton*. Seek numbered labels before the redetermination for the 31 May 1962 Scioto County series, individual Wiens and Hoverman measurements, the Adams, Berns, Kozak and Wiens remeasurement key and the R51 publisher supplement for comparison with the 37-page facsimile.
+2. Find the partner of CM 86857, the tenth *Eurycea multiplicata* and the lettered specimens of CM 30643 and 5873. Continue the seven R99 groups, the R100 retained tips and the R103 Dryad input. Look for retained keys for G01, G02, R148 and the two new archive checks.
+3. Seek the exchange ledger and tags for R313 versus R373, the intended R199 rattlesnake at R2924, a clean reading of the R200 range around 41785–96 and the R198 denominator rules. Keep the other unresolved evidence in 0.12 active.
+4. Check island lot counts and the exchange records for Twomey’s 1947 collection. Seek loans and redeterminations for CM 64613–14, the 1969 exchange record for 41674, the original field date of JHT 3507, the Belize data supplied for R214 and the authors’ 755 entries for R216. Look for the individual USNM assignments of 152066–67.
+5. Continue the 2005–09 serials and comparative material, amphibian and reptile searches independent of museum names, normalized DOI leads and the remainder of 2026. Use **R220** for the next reviewed work and **G03** for a qualifying new GBIF lead.
+
+### Local preparation and validation
+
+The standalone reader and the prepared copy contain the same 33,734,008 bytes of research data. The snake icon is unchanged. It was checked at 16, 32 and 44 pixels. The reader retains three featured studies and now offers 45 more examples. Search accepts the 23 Field Museum numbers and USNM 121185. The private replay reproduced all 74 mutable tables before the new coverage scan. The 0.9 through 0.12 seals were checked again. The six original tables and the 170,040 catalogue identities are unchanged.
+
+The offline and intercepted site tests covered the 253 inclusive year ranges, credit scopes, search, filters, keyboard navigation, history and CSV exports. The separate download checks covered species means, the R149 split, 21 previous studies and all 264 new decisions across 11 study exports. Shared link, year, navigation, Atlas and intercepted analytics tests passed. The website and shared matching suites passed 24 unit tests in all. The 219 public IDs work on both host layouts and appear in the inline bibliography without scripting. The study metadata, sitemap and master references agree. G01 and G02 remain outside the study index.
+
+The converter updated only the Herps literature HTML and its single study sitemap. A second application and check found no further changes. The offline web-only selection included 172 local files plus four search metadata targets. The snake asset comes before the reader and the reader before its directory and homepage links. All 49 sitemaps and the index were selected. The owner’s usual `python publish_webpage.py publish --web-only` will include the prepared files. No upload, staging or commit was performed here.
+
+**Reciprocal links through 0.13.** The 2,928 targets in 0.10 grew by 11,539 in 0.11, 374 in 0.12 and 196 in 0.13. Both taxonomy copies contained all 14,841 earlier pairs when checked. The new total is **15,037**. All have matching targets on the taxonomy side. It still needs **196 additional links back to literature**, with no missing links from the two preceding editions and no extra pairs. The shared comparison identified the literature reader as current. The AviList and mammal taxonomy notices concern other projects.
+
+The browser followed the previous returns on both layouts, including CM R313, 157706 and 41785. S7412 already had a link through an earlier study. P988, 27601, 57505 and 64613 reached the correct taxonomy cards and were awaiting returns. CM 157693 remained unlinked. The private comparison records both taxonomy file digests. Recompute from the prepared literature reader when refreshing taxonomy. Use the exact GBIF ID and catalogue string for every graded specimen decision, including citations, candidates and unresolved links. Exclude unretained downloads and the four later salamanders. Leave taxonomy preparation to its owner.
+
+## Edition 0.12 · 31 December 2026
+
+Research cutoff **31 December 2026 at 10:06:14 EST** (15:06:14 UTC), including local comparisons. The next work ID is **R203**. G03 is available for a qualifying new download lead. The public route is [Herpetology literature](https://cmbirds.org/research/herps/literature/). This checkpoint describes the local preparation only.
+
+**202 reviewed works.** There are **17,088 confirmed uses of 14,536 distinct catalogue records** across 167 works. Of these, 163 articles and museum serials plus three dissertations account for 5,446 uses of 3,064 records. R149 adds 11,642 uses for collector and determiner attribution. Its records overlap the other works by 170. The register distinguishes these forms of use.
+
+| Measure | 0.11 | 0.12 |
+| --- | ---: | ---: |
+| Catalogue records | 170,040 | 170,040 |
+| Reviewed works | 193 | 202 |
+| Works with confirmed use | 158 | 167 |
+| Articles and museum serials with confirmed use | 154 | 163 |
+| Confirmed uses outside R149 | 5,002 | 5,446 |
+| Distinct records outside R149 with confirmed use | 2,691 | 3,064 |
+| Confirmed uses | 16,644 | 17,088 |
+| Distinct confirmed records | 14,171 | 14,536 |
+| Distinct records used in multiple works | 1,055 | 1,109 |
+| Confirmed mentions excluded from use | 266 | 266 |
+| Strong candidates, links / distinct records | 159 / 133 | 171 / 145 |
+| Unresolved, links / distinct records | 37 / 32 | 37 / 32 |
+| All decisions / distinct records | 17,106 / 14,467 | 17,562 / 14,841 |
+| Species mean uses / distinct records | 1,517 / 777 | 1,517 / 777 |
+| Public GBIF leads needing evidence of retention | 2 | 2 |
+| Logged searches and comparisons | 577 | 651 |
+
+The nine additions contribute 444 confirmed uses involving 400 records. Of these, 365 enter the confirmed set for the first time. The 456 new decisions add 374 records to the set with any individual evidence. Twelve are new candidate decisions. The combined 208 open decisions involve 177 records. The 84 new uses of records marked as types involve 51 different records. These are primarily distribution records. A type designation alone does not establish research on its type status.
+
+All 193 earlier works and all 17,106 earlier decisions retain their text, identifiers, grades and uses. Five GBIF discovery entries now refer to verified works. The register contains 192 journal articles including notes, four museum serials, three dissertations, two chapters and one dataset.
+
+| Attribution scope | Complete | Partial | Dataset-only | Unresolved |
+| --- | ---: | ---: | ---: | ---: |
+| 163 articles or serials with use | 134 | 22 | 5 | 2 |
+| All 193 graded works | 159 | 24 | 6 | 4 |
+
+Nine more remain ungraded. The roster has 26 entries. The 675 searchable names combine the two Quintero-Díaz forms under Gustavo Ernesto and the Honduras donation credit under Josiah H. Townsend. Shared affiliation and coauthorship support the first pairing. The JHT field numbers and earlier Honduran work support the second. Bylines retain the published forms.
+
+### Newly verified studies
+
+| ID | Confirmed uses | Source and result |
+| --- | ---: | --- |
+| R194 | 6 | [Bañuelos-Alamillo and colleagues, 2017](https://doi.org/10.15560/13.3.2115), Table A1. The citation index led to CM 88751. All six numbered tree snakes matched [the archived download](https://doi.org/10.15468/dl.dkdgzz), including two from one point in Yucatán collected two months apart. |
+| R195 | 11 | [Quintero-Díaz and colleagues, 2016](https://doi.org/10.15560/12.3.1903), Table A1. Historical *Elaphe guttata emoryi* entries match the Mexican records reported under *Pantherophis emoryi*. |
+| R196 | 3 | [Hidalgo-García and colleagues, 2023](https://doi.org/10.15560/19.1.115), pp. 124–125. Two Honduran snakes were recorded as *Dryadophis*. CM 157707 also occurs in R201 and in [the GBIF input](https://doi.org/10.15468/dl.p9kjre). |
+| R197 | 1 | [González-Carvajal and colleagues, 2018](https://doi.org/10.15560/14.6.1047), p. 1051. The Peruvian comparative record CM 90254 agrees with [the cited archive](https://doi.org/10.15468/dl.bly5s8). The catalogue documents a former country error. |
+| R198 | 107 | [Segovia-Ramírez and colleagues, 2023](https://doi.org/10.1002/ece3.10707), pp. 5, 10 and 14–15. The [screened museum deposit](https://zenodo.org/records/8397163) establishes inventory use across 12 species. |
+| R199 | 44 | [Harvey, Aparicio and Gonzales, 2005](https://doi.org/10.2992/0097-4463%282005%2974%5B1%3AROTVSO%5D2.0.CO%3B2), pp. 4, 21–23, 25, 28–29 and 31. Comparative material, illustrated scales, historical measurements and an exchange. |
+| R200 | 259 | [Rautsaw and colleagues, 2022](https://www.nature.com/articles/s41597-022-01323-4), [VenomMaps version 1.2](https://zenodo.org/records/6347133). Of the confirmed records, 247 appear in the cleaned file and 12 only in the full compilation. |
+| R201 | 11 | [Espinal and colleagues, 2014](https://mesoamericanherpetology.com/uploads/3/4/7/9/34798824/mh_1-2_other_contributions.pdf#page=18), pp. 298–300. Six frog records, two lizards and three snakes. Townsend helped with donation. Rogers and Padial accessioned the material. |
+| R202 | 2 | [Johnson, Mata-Silva and Wilson, 2014](https://mesoamericanherpetology.com/uploads/3/4/7/9/34798824/mh_1-2_other_contributions.pdf#page=25), pp. 305–308. A reassessment of Musté on the Pacific slope uses both *Tantilla johnsoni* types. The proposed locality remains a published interpretation. |
+
+### Identity and custody
+
+- **CM R313 and CM R373.** The paper identifies former 313 as [MCZ R-17699](https://mczbase.mcz.harvard.edu/guid/MCZ:Herp:R-17699). Harvard’s transcription of the ledger instead gives 373. Its exchange partner is [MCZ R-17624](https://mczbase.mcz.harvard.edu/guid/MCZ:Herp:R-17624). Carnegie records this *Bothrops insularis* as incoming R2682, explicitly exchanged for 313. The outgoing R313 entry dates the exchange to 25 January 1924. [Griffin’s 1916 table and locality list](https://archive.org/download/memoirsofcarnegi07carn/memoirsofcarnegi07carn.pdf#page=316), pp. 222–223 and 226, distinguish Steinbach’s Bolivian 313 (535 mm, tail 74 mm) and Vance’s Peruvian 373 (369 mm, tail 47 mm). Harvard’s more recent measurements are consistent with the larger snake. Keep the contradictory reading. The 2005 paper illustrates the Bolivian snake and separately discusses the juvenile from Tarma. R2682 supplies evidence for the transaction only.
+- **CM R43 and R121.** The revision used Griffin’s separate counts and the geography to reassess two identifications. Rogers reported the specimens missing in June 2000. A catalogue quantity of one for each does not establish a current location. The authors’ suggested identification remains separate from the recorded name.
+- **CM R2924.** The revision includes this number in a *Bothrops* paratype range on p. 22 and again under *Crotalus* on p. 25. The Buena Vista series supports the first match. VenomMaps contains both readings in its complete file and omits the two conflicting rattlesnake rows after screening. Each work has a single supported link. Which rattlesnake the authors intended remains open.
+- **CM 157704 and 157706.** Page 299 of the 2014 note prints 157704 for two animals. The April road observation belongs to the lizard. The catalogue’s unique 18 November 2013 *Leptophis mexicanus* from Las Moras matches all three collectors and movement along tree branches. The field number is JHT 3625. The printed 157704 remains visible against the supported snake record, 157706.
+
+### Checking the underlying data
+
+The fresh GBIF literature list contained the same 659 IDs. Bionomia’s 105 article identifiers represent 102 normalized DOIs and 19,886 distinct article–occurrence pairs before consolidation by work. The overlaps include three DOI case variants. Citation indexing provides leads. Its one CM association for R194 and ten for R198 miss many entries that can be verified directly. Fourteen archive checks retained 2,971 Carnegie input lines privately, separate from the 57 R198 downloads.
+
+**R198.** The 57 archives contain 38,440 rows against 38,446 reported. Two files each have a shortfall of three. Neither provider list names the Carnegie dataset. The 132 Carnegie rows match all provider counts. Five repeated identifiers leave 127 distinct inputs. Of these, 107 match the authors’ inventory by occurrence, GBIF ID, catalogue number and quantity. Twenty are absent. The deposit has 30,690 rows and 29,791 distinct GBIF identifiers. Its 57 distinct species-field values do not establish a one-to-one mapping to the stated 59 species. Counting each blank quantity as one reproduces only one of the 12 affected species totals in Appendix 2. No new measurement or genetic use is assigned. Seven entries concern paratypes. CM 57715 is a lot of 34. CM 45204, 45206 and 45211 document exchanges and carry zero quantity. Of 58 Carnegie rows without coordinates, four have coordinates in the inputs.
+
+**R200.** The two [versioned worksheets](https://github.com/RhettRautsaw/VenomMaps/tree/v1.2/data/occurrence) have identical blob IDs across tags 1.0, 1.1 and 1.2. They contain 362,220 and 345,020 data rows, compared with the paper’s 373,673 initial and 344,998 cleaned records. The review uses the actual files. [The GBIF source](https://doi.org/10.15468/dl.6fg294) includes 2,246 Carnegie rows. CM 158286 alone matches a direct GBIF workbook identifier and also appears through BISON. Other numbers come from voucher cells. The 53 historical CMNH:CM strings belong to other provider datasets. The review preserves omitted series letters, repeated sources and mixed lists. The 244 source rows under review include 224 also in the cleaned worksheet. Voucher ranges and repetition explain why source rows and catalogue counts differ.
+
+The Carnegie numbers for Powakka and Kabalebo appear reversed in two ABS entries. Separate Herp.net entries support the assignments of CM 44326 and 44327. For CM 145448 the workbook country and locality fields disagree. The catalogue supports the Zimbabwe locality text. For CM 41784 and 41797 the numbers and collecting area are identifiable. The connector is corrupt in both workbooks. CM 41785–41796 remain strong candidates. Other confirmed entries include seven zero-quantity records. No conclusion about survival into an individual distribution model follows from the workbook alone.
+
+### Scope, access and next investigations
+
+All 170,040 records were screened against identifiers in the local corpus. There are 363 text or XML inputs in this pass and 366 possible alias hits across 286 records. The screen cannot replace 170,040 individual literature searches. Later publications on 31 December and delayed indexing remain open. Direct access was limited for three of the new papers. The 2005 [page-numbered copy](https://www.scribd.com/document/478835452/0097-4463-2005-74-1-ROTVSO-2-0-CO-2) and 2014 [issue text](https://studyres.com/doc/7765805/other-contributions---mesoamerican-herpetology) were readable through indexing. Direct retrieval did not supply stable local copies of the complete original papers. Keep the page references and check original scans when available. No previous inference was reversed in this edition. The new reconciliations affect interpretation of published numbers, without editing the catalogue, taxonomy or maps.
+
+1. **CM 135531 and CM 135532 remain strong candidates in both R02 and R51.** Seek numbered labels predating the 2010 determination for the 31 May 1962 Scioto County event, including 135533–135534. Find the Wiens and Hoverman individual measurements, the Adams and colleagues remeasurement key and a publisher copy of the 37-page supplement for comparison. Do not infer an individual from a species average.
+2. Follow the CM 86857 partner, the missing tenth *Eurycea multiplicata* and the letters of CM 30643 and 5873. Resolve the seven R99 groups and R100’s named retained tips. The complete R103 input remains behind a Dryad access step.
+3. Check Harvard’s handwritten ledger and tags for R-17699 and R-17624, the 1924 exchange correspondence, an original Buena Vista rattlesnake listing for 2924 and the custody of R43 and R121. Obtain a clean source for Martins00674–00675 and the Guatemala voucher series.
+4. Seek named retained data for G01, G02 and R148, the rules used for the R198 totals, and a point-level connection for the 2022 viper conservation paper. Its shared GBIF citation cannot establish which points survived. Check the gecko source date and original IDs for CM 51121, 46362, 46305, 29094 and 29093. These five are unique coordinate, country and year matches inside one archive only. The paper describes a different year and the released table mixes sources. Retain these as private leads.
+5. Continue the earliest years through comparative material and regional serials. Check the remaining publication leads from the normalized DOI screen and later 2026 indexing. Maintain separate evidence for physical work, compiled records and model-specific use.
+
+### Local preparation
+
+The standalone reader retains its snake artwork, three featured cases and 41 expandable examples. Four new examples explain the Harvard exchange, duplicate Honduran number, exchanged salamander lot and repeated rattlesnake entry. The public data contain no raw locality or coordinate fields. All 202 study IDs occur in the inline bibliography and in one Herps study sitemap referenced by the master. The GBIF leads stay out of that index.
+
+Validation covered all 253 inclusive year ranges, keyboard and history behavior, all 202 study links and metadata, the no-script bibliography, Atlas cards and both directions of existing review links. The desktop and mobile site tests intercepted external requests. The standalone and both site layouts exported the full index and evidence. Separate CSV comparisons verified the 456 new decisions, all species-mean links and the R149 split. The shared regressions, year controls, directory, analytics and 24 unit tests passed. Both public copies contain the same 33,549,808-byte research payload. The local replay reproduced the 70 mutable tables before the edition-specific corpus scan.
+
+The converter changed only the literature reader and its study sitemap. Repeat application and checking reported no further changes. The offline web-only selection contains 172 local files, including 49 sitemaps and the index, plus four metadata targets. The snake icon precedes the reader, which precedes its directory and homepage links. The owner's normal `python publish_webpage.py publish --web-only` will include this preparation. No upload, staging or commit was performed here.
+
+**Combined taxonomy check for 0.11 and 0.12.** Edition 0.10 had 2,928 targets. Edition 0.11 added 11,539 and 0.12 added 374, for 14,841 distinct targets. Match every record with evidence, regardless of grade, on the exact GBIF and catalogue pair. During validation the companion advanced from 14,467 targets to 14,841. Both its standalone reader and its prepared website copy now include all 11,913 additions across the two editions. No missing or extra pairs remained at final comparison. CM 157693 remains unlinked. No reciprocal refresh is pending for either edition. The taxonomy chat owns its page. Recalculate the difference whenever either review advances.
+
+The final reciprocal test followed CM R313, 157706, 51741 and candidate 41785 back to their exact literature cards on both layouts. The private comparison records both taxonomy file digests and the two edition increments. The shared comparison reported both Herps pages current. A separate AviList refresh notice concerns another project.
+
+## Edition 0.11 · 31 December 2026
+
+**193 works reviewed.** Of these, 157 articles, museum serials and dissertations document **5,002 uses of 2,691 distinct records**. One public research dataset adds **11,642 record-level uses** for collector and determiner attribution. These sets share 162 records. The combined result is **16,644 confirmed uses of 14,171 distinct records in 158 works**. The reader shows both counts and can filter the evidence to either group.
+
+Research ended **31 December 2026 at 09:11:21 EST** (14:11:21 UTC). The last external file arrived at 09:09:53 EST. The cutoff includes the final comparisons with the downloaded material. The rest of 31 December and delayed indexing remain open. No publication year is complete.
+
+### Changes since 0.10
+
+| Measure | 0.10 | 0.11 |
+| --- | ---: | ---: |
+| Catalogue records indexed | 170,040 | 170,040 |
+| Records with individual decisions | 2,928 | 14,467 |
+| Reviewed works | 136 | 193 |
+| Works with confirmed use | 106 | 158 |
+| Articles and museum serials with confirmed use | 103 | 154 |
+| Theses and dissertations with confirmed use | 3 | 3 |
+| Public research datasets with confirmed use | 0 | 1 |
+| Confirmed uses outside the attribution dataset | 4,877 | 5,002 |
+| Distinct records used outside that dataset | 2,592 | 2,691 |
+| All evidence decisions | 5,325 | 17,106 |
+| All confirmed uses | 4,877 | 16,644 |
+| Distinct records used | 2,592 | 14,171 |
+| Records used in multiple works | 916 | 1,055 |
+| Confirmed mentions excluded from uses | 265 | 266 |
+| Strong candidates, links / distinct records | 154 / 128 | 159 / 133 |
+| Unresolved, links / distinct records | 29 / 24 | 37 / 32 |
+| Uses of species means / distinct records | 1,517 / 777 | 1,517 / 777 |
+| GBIF leads awaiting retention evidence | 2 | 2 |
+
+R137–R193 add 54 journal works, two chapters and one dataset. The 52 *Herpetological Review* contributions account for 118 confirmed uses. The Cuban and Pampa papers account for seven more. Those 125 uses involve 123 records, of which 99 enter the confirmed set for the first time. The new dataset accounts for the remaining 11,642 uses. One confirmed type citation, five candidates and eight unresolved entries bring the total increase to 11,781 decisions. No earlier evidence grade, use or study ID changed. The GBIF discovery status for the Pampa paper changed after examination of the published table.
+
+The full register comprises 183 journal publications including short notes, four museum serials, three dissertations, two chapters and one dataset. Seventeen collection-only works, eight with only type citations, nine documenting contributor roles only and one citing earlier datasets without resolved inputs have no confirmed individual uses. The 196 open decisions involve 165 distinct records. Outside Bionomia, 1,556 amphibian records account for 3,816 uses and 1,135 reptile records for 1,186. Across the whole review there are 11,570 uses of 9,214 amphibian records, 5,073 uses of 4,956 reptile records and one unclassified entry, CM S5722. The catalogue flags that specimen as possibly missing.
+
+| Institutional credit | Complete | Partial | Dataset-only | Unresolved | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Articles and museum serials with confirmed use, 0.10 | 79 | 18 | 4 | 2 | 103 |
+| Articles and museum serials with confirmed use, 0.11 | 128 | 20 | 4 | 2 | 154 |
+| All graded works, 0.10 | 99 | 20 | 5 | 4 | 128 |
+| All graded works, 0.11 | 153 | 22 | 5 | 4 | 184 |
+
+Nine contributor-only works are ungraded. R165 and R166 give incomplete institutional identification. The public roster now contains 26 people, including collaborator Michael A. Ewert, Botany collection manager Bonnie Isaac, former bird curator Arthur C. Twomey and Mellon fellow Richard C. Vogt. A historical collecting role does not imply employment at the date of publication. The reader retains the original bylines and groups verified name variants for searching.
+
+### Work and specimen evidence
+
+- **R137–R142.** The [2021 Florida note, p. 577](https://www.dropbox.com/s/55lq98gd6xv17l7/HR_Sept_2021_150dpi.pdf?dl=1#page=107) prints 2745227454. Its count of three, the two endpoints and a single shared locality between Bradenton and Englewood establish CM 27452–27454. The uncertain county remains a separate question. R139 uses 17 Louisiana turtle records, counting CM 62153 once across three comparisons. R140’s printed CM 96028 identifies a Mexican mud turtle. CM 95028 is a candidate for the Mississippi softshell.
+- **R143–R146.** The [2019 map turtle reports, pp. 557–558](https://www.dropbox.com/s/jc85y59khqc4q3g/Sept_2019_HR_final_medres.pdf?dl=1#page=115) document examination of 10 identifiable *Graptemys gibbonsi* and seven *G. pearlensis*. Two printed numbers fall inside consecutive field series of other Alabama turtles. CM 95770 is CMFS 38483, a *G. nigrinoda*. CM 95593 is CMFS 38261, a *Sternotherus minor*. CM 95553 fits the second account but needs independent confirmation. The [2009 account, p. 029.4](https://iucn-tftsg.org/wp-content/uploads/file/Accounts/crm_5_029_gibbonsi_v1_2009.pdf#page=4) credits Vogt and McCoy with measurements. River means of 7.5 and 6.4 eggs agree with the later reports. The individual clutch keys are missing. The 2016 chapter lists CM 62162 as the holotype. That citation adds no examination.
+- **R147.** In [Borroto-Páez et al., pp. 991 and 1012](https://www.herpconbio.org/Volume_10/Issue_3/Borroto-Paez_etal_2015.pdf#page=7), the institution count, species, country and 1912 date identify the only Cuban caiman, CM S9997. The same occurrence appears on line 60,154 of the May 2016 VertNet release and in the baseline. The 2015 search output itself was unavailable. The paper questions the historical record. An undated skin, a date supplied from memory and a doubtful locality make introduction history uncertain.
+- **R148.** [Caseiro-Silva et al.](https://www.herpconbio.org/Volume_21/Issue_1/Caseiro-Silva_etal_2026.pdf#page=4) report 8,920 inputs and 4,893 records after geographic selection. Six exact numbers appear in [Table S2, PDF pp. 19, 171–172, 174 and 185](https://www.herpconbio.org/Volume_21/Issue_1/Caseiro-Silva_etal_2026_Suppl.pdf#page=171). [Row 5](https://doi.org/10.15468/dl.qhgc8f) identifies CM 57006, a lot of ten shown with N = 1. [Rows 3–7](https://doi.org/10.15468/dl.adtvsw) identify CM 147843, 63505, 39142, 39141 and 39140. Count the published compilation only. No numbered final map input was located. All seven linked [download keys](https://api.gbif.org/v1/literature/1d599c49-bff8-3766-b260-c4d64c670ea5) were checked. One unrelated archive, 0074575-240229165702484, has 51 readable rows against 54 reported. Its six listed providers exclude CM. Eight LACM strings refer to Los Angeles.
+- **R149.** The [Bionomia deposit of 19 December 2026](https://zenodo.org/records/25425933) publishes specific assertions about the people who collected or identified specimens. All nine files were checked against the deposit metadata. Count the dataset once across 14 releases. Version 14 has 27 more positively attributed occurrences than version 13. Each of 12,799 positive statements resolves through the GBIF key to an exact catalogue number and full occurrence identifier. The resulting 11,642 uses include 7,754 amphibian records, 3,887 reptile records and one without class. Some records name several people. A use documents an attribution, without judging its truth or implying a physical loan.
+- The statements credit 31 human contributors and one bot, which supplied three rows. [Bonnie Isaac](https://carnegiemnh.org/research/bonnie-isaac/) identified herself on nine collecting records on 9 January 2019. A total of 4,636 statements concern M. Graham Netting, including a determination of CM 10968 at row 4040. The archive flags CM 48368, S6476 and S6477 because the proposed collector died in 1922 before the recorded events. Seven ORCID identifiers in 392 assertions lack profiles in the accompanying users file. Exclusions include 3,286 occurrences without positive statements, 1,190 negative assertions and 19,886 citation rows for 105 articles. None establishes any additional paper’s use. The direct Bionomia site returned 403. Zenodo and DataCite supplied the public release.
+- **R150–R161.** The [2022 snapping turtle account, p. 441](https://www.dropbox.com/s/zqc2lluorn33m53/HR_Sept_2022_Final_2_150dpi_GeographicDistributionNotes.pdf?dl=1#page=5) omits the prefix on CM S9417, S9445 and S9596. Each stem has exactly one matching turtle from the right county and the unprefixed records are Florida amphibians. Restrict this finding to this series. Six notes cite CM 39148.01–.15 as photographs. None identifies the toad CM 39148. In R158 and R161 the likely alternatives to 27363 and 64903 are 27353 and 64093. Both need original voucher lists.
+- **R162–R177.** In [the first diet note on p. 98](https://www.dropbox.com/s/mu7ybubvxtyqb34/HR%20March%202016%20ebook.pdf?dl=1#page=100), the regurgitated two-lined salamander is CM 157697. The hellbender was the predator. The adjacent note has the same title and different authors. [R168, p. 68](https://www.dropbox.com/s/wwq7jdt0q68w87w/HerpRev_March_2018_HiRes.pdf?dl=1#page=70) documents eight green salamanders that agree on date, county and Segars as collector despite a conflicting Valentine initial. This distribution comparison brings CM 134954 and 134955 to nine uses each. R02, R18, R51 and R95 document measurements or their reuse, while R97, R98, R99 and R103 reuse means. A third green salamander, CM 134923, reaches nine through R149 instead. R169’s printed wood turtle reference leads to box turtle CM 116306. Both that number and the alternative CM 116302 remain unresolved.
+- **R178–R193.** Two separately signed Wisconsin accounts on p. 73 have the same title. R178 uses CM 95110 twice and counts once. R179 uses CM 107668. R180 lists seven red salamanders in an eight-voucher comparison. R181 cites the Mexican boa CM 25233 collected by [Twomey](https://carnegiemnh.org/research/birds/) on 2 May 1945. R182 describes the 1952 cork-shipment gecko CM 31440 as unpublished, but [R175 in 2018](https://www.dropbox.com/s/uz4e0i0mymarwrr/HR_Dec2018_press_MedRes.pdf?dl=1#page=136) and [R177 in 2019](https://www.dropbox.com/s/jc85y59khqc4q3g/Sept_2019_HR_final_medres.pdf?dl=1#page=94) already printed the number. These records do not establish breeding. R185 prints CM 37914, a Haitian anole. CM 37194 is a Pennsylvania racer independently listed in R120. A transposition is plausible. R187’s hog-nosed snake CM 19887 has three county assignments across the original label, current catalogue and paper. No catalogue or map change follows. R188 repeats the Valentine initial conflict. R192 uses one three-frog lot and two alligators.
+
+### Limits and next searches
+
+The 63 new dated searches bring the total to 577. The identifier screen includes 348 searchable sources and 170,040 records. All 55 pages in the earlier numbered queue have outcomes. Fifty-one pages overlap new research. Two duplicate R50 and R65, one contains a permit code and one contains a marine turtle study code. The society index provides secondary matches for 41 of the 52 works. No automatic matches were added from the 366 possible field-number or alias hits. The [society archive](https://ssarherps.org/herpetological-review-pdfs/) still has gaps in the checked years and sections. The GBIF refresh returned the same 659 publication IDs. The new corpus does not exhaust that list.
+
+1. **CM 135531 and 135532 remain strong candidates in both R02 and R51.** [R02](https://w.wienslab.com/Publications_files/Wiens_Hoverman_EvDev_2008.pdf) Appendix A1, p. 459, and [R51](https://www.wienslab.com/Publications_files/Adams_et_al_2009.pdf) supplementary pp. 32 and 37 place them under *Pseudotriton montanus*. The later determination as *Gyrinophilus* cannot establish their earlier state. Seek pre-2010 labels or determination sheets for CM 135531–135534, the original individual measurement and remeasurement keys and the original publisher supplement. The 37-page facsimile remains the available comparison. Do not substitute the two neighboring animals.
+2. Recover the CM 86857 partner, the tenth *Eurycea multiplicata* and letters for CM 30643 and 5873. Seek the seven disputed R99 groups, R100’s 199 named tips and the complete [R103 input](https://datadryad.org/dataset/doi%3A10.5061/dryad.mpg4f4rdw), which required sign-in. The [2026 limb study](https://doi.org/10.1111/joa.70115) public species data supplied no new individual key.
+3. Find the 39148 photographic ledger, original map turtle dissection sheets, the distribution exports for R140, R158, R161, R169 and R185 and source records for R187. Revisit R104, R117, R120, R123 and the 2006 Indiana County citation. Gray and Lethaby’s 2008 Erie County paper remains unavailable through the earlier blocked route. Check thin 2005–2009 coverage, missing journal sections, non-English accounts and delayed 2026 indexing.
+4. Recover final inputs for G01, G02 and R148. Investigate the 105 Bionomia article leads individually, beginning with small occurrence sets and independently archived data. Preserve the conflicting collector dates until independently resolved. Check transfers, type histories and contributor credits as new material appears. Next available permanent identifiers are **R194 and G03**.
+
+### Local release checks
+
+- The 0.10 seal passed before and after the research with all 206 archived files and 1,579 source digests. The original input hashes, all six baseline tables and all 170,040 occurrence keys, catalogue numbers and full identifiers matched. A separate in-memory merge from the 0.10 backup reproduced 62 tables before the edition-specific corpus scan. All 70 successfully retrieved files matched their logs. Nine PDF text extracts and the underlying documents stay private. Both failed journal landing paths had independent direct PDF access.
+- The reader contains 166,191 mapped records and 3,849 without positions. The standalone and website copies share an identical 33,240,744-byte research payload. Tests covered the three featured studies and 37 expandable examples, the 26-person roster, keyboard navigation, filters, dialogs, history, sharing, the unchanged snake at 16, 32 and 44 pixels, both credit scopes, all 253 inclusive year ranges against SQLite and actual CSV exports. Separate CSV checks cover all 11,642 attribution records, the other 5,002 confirmed uses, all 1,517 links through species means and twelve sorted study exports. Atlas cards, prefixes and conflicting identifiers passed on both layouts.
+- Preparation changed the local Herpetology literature reader and one study sitemap part. The second application and final check found no changes. The bibliography and study sitemap contain exactly R01–R193. The master index references the part once. Both host layouts passed offline or intercepted checks for all study selections, metadata, history, scripted and unscripted discovery, desktop and narrow mobile navigation and analytics isolation. The shared link and year suites, five shared unit tests and 19 website tests passed.
+- The full web-only selection contained 172 explicit files including the 49 sitemap and index files, plus four metadata operations. The snake was 39th, the reader 120th, Research 122nd, homepage 123rd, study part 170th and master index 172nd. Both readers have exact Git `-diff` entries. Private files remain ignored and untracked. The owner’s ordinary `python publish_webpage.py publish --web-only` command will include the prepared update. No publication, staging or commit took place.
+- **Taxonomy handoff.** The literature reader can open all 170,040 taxonomy records. The prepared taxonomy reader links back for 2,928 of the 14,467 exact pairs with evidence. Its owner should refresh **11,539 additional occurrences** from this edition. Of those, 110 enter through the other works and 11,429 through the attribution dataset alone. These counts include open decisions and citations. They differ from the number of confirmed uses. Both intercepted layouts returned correctly for 20 earlier comparisons. Six newly linked examples including CM 27453 and CM 157606 still need returns. CM 37194 already links back from its earlier use in R120. CM 157693 remains a control with no evidence. No change was made to the taxonomy page.
+
+## Edition 0.10 · 31 December 2026
+
+The review now covers **136 works**. Of these, **106 document 4,877 confirmed uses of 2,592 Carnegie records**. The last public source retrieval ended on **31 December 2026 at 00:15:12 EST** (05:15:12 UTC). Much of the last day of 2026 still lay ahead. Later indexing may also reveal earlier publications. No year is certified complete.
+
+### What changed
+
+| Measure | 0.9 | 0.10 |
+| --- | ---: | ---: |
+| Catalogue records indexed | 170,040 | 170,040 |
+| Records with individual decisions | 2,723 | 2,928 |
+| Reviewed works | 100 | 136 |
+| Works with confirmed use | 75 | 106 |
+| Articles and museum serials with confirmed use | 73 | 103 |
+| Theses and dissertations with confirmed use | 2 | 3 |
+| Evidence decisions | 5,082 | 5,325 |
+| Confirmed uses | 4,642 | 4,877 |
+| Distinct records used | 2,395 | 2,592 |
+| Records used in multiple works | 905 | 916 |
+| Confirmed mentions outside use totals | 265 | 265 |
+| Strong candidates, links / distinct records | 151 / 125 | 154 / 128 |
+| Unresolved, links / distinct records | 24 / 19 | 29 / 24 |
+| Uses of species means / distinct records | 1,484 / 749 | 1,517 / 777 |
+| GBIF leads awaiting retention evidence | 2 | 2 |
+
+The 36 new works add 233 confirmed links. Two additional links in R99 bring the increase to 235. The 243 new decisions also include three strong candidates and five unresolved links. All 5,082 previous evidence rows remain intact. Across the whole review, 1,522 amphibian records account for 3,778 uses and 1,070 reptile records for 1,099. A record can have different grades in different publications. The 183 open decisions concern 152 records.
+
+| Credit scope | Complete | Partial | Dataset-only | Unresolved | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Articles and museum serials with confirmed use, 0.9 | 59 | 10 | 3 | 1 | 73 |
+| Articles and museum serials with confirmed use, 0.10 | 79 | 18 | 4 | 2 | 103 |
+| All graded works, 0.9 | 77 | 12 | 4 | 2 | 95 |
+| All graded works, 0.10 | 99 | 20 | 5 | 4 | 128 |
+
+Eight contributor-only works remain ungraded. The full register comprises 129 journal publications including short notes, four museum serials, two doctorates and one master’s dissertation. Fourteen collection-only works, seven with type citations only and one citing earlier datasets without resolved inputs also remain outside confirmed-use totals.
+
+### Rechecking salamander measurements
+
+- **R99, Table S9, p. 9, row 4.** Edition 0.9 set aside the flatwoods salamander ratio because the name had split. There were no R99 evidence IDs for the two animals. The [type catalogue, p. 8](https://ndownloader.figshare.com/files/38489195#page=16) lists CM 29138–29144 as paratypes of *Ambystoma cingulatum bishopi*. The [name history](https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma-bishopi) documents the species change. R02, pp. 457 and 460, lists only CM 29138–39 and gives a sample size of two. The mean length and width give 53.900 ÷ 5.900 = 9.14. Only the *bishopi* row carries the ratio. The adjacent *cingulatum* row has no adult ratio. E99-786088901 and E99-786088905 now trace to their original R02 records. R02 keeps its original name. No DNA or vertebral evidence follows from this change. Credit stays dataset-only.
+- R99 now has 706 confirmed links in 162 groups. Of 199 retained adult ratios, 165 match complete CM-bearing lists, four lists are short, 27 have no CM series and three taxonomic questions remain. Resolve the two *Eurycea tynerensis* forms, the Florida material in the *E. quadridigitata* comparison with *E. paludicola*, and *Siren intermedia nettingi* versus *intermedia*. R100 still needs the named 199 retained tips. The published supporting tables give no such key.
+- **R02 and R51.** CM 135531 and CM 135532 remain strong candidates in both studies. The source lists place them under *Pseudotriton montanus*. The catalogue records a later 2010 determination as *Gyrinophilus*. The collection totals and available versions cannot establish an earlier identification for either animal. CM 135533–135534 are possible same-event alternatives only. No candidate has been substituted. Repository, archive and publisher checks did not produce the original R51 supplement or individual measurement sheets. The 37-page facsimile remains the working source.
+- **R103.** [Burress and colleagues](https://doi.org/10.1093/evolut/qpaf253) appeared online in 2025 and in the March 2026 issue. The methods identify R18. The [Dryad preview](https://datadryad.org/dataset/doi%3A10.5061/dryad.mpg4f4rdw) exposed 35 complete rows and part of row 37, counting the header as row 1. The first eight species supplied 56 checks against the earlier means. All seven logged values for each of *Aneides aeneus* and *A. hardii* agree within 0.000000001. Preview rows 2 and 5 trace to R18 summary rows 2 and 7, then to the tracker and raw measurements for 16 and 15 animals. The latter includes CM 72360, missing from the old H29 list. These 31 records contributed to published means. The figures supply no missing individual measurements. A complete CSV required sign-in. The other 13 CM-bearing groups remain unassigned.
+
+### New publication evidence
+
+- **R101–R102.** Searching AY046461 led to [Oliveira’s 2014 dissertation](https://repositorio.ufrn.br/handle/123456789/20406), chapter I, pp. 10–11 and 63–65, and the [2015 article](https://doi.org/10.1111/mec.13433), pp. 5961–5962 and 5975. Each work documents the same rate calibration. The [deposited alignment and tree](https://zenodo.org/records/4994598) reproduce all 62 identifiers. Entry 60 matches all 324 ungapped bases of AY046461. The earlier voucher list and R91 connect REE 150 uniquely to CM 147859. The two publications used the 12S sequence. Neither documents a second sampling event, use of AY046503 or when Carnegie took custody. Institutional credit remains unresolved.
+- **R104–R118, R121–R136.** The [society archive](https://ssarherps.org/herpetological-review-pdfs/) supplied 31 additional articles and notes. R104–R105 cover the Jasper County list and the third Tamaulipas survey. R106–R116 include turtle distributions, a salamander’s stomach contents, snake coloration, a newt lot of 19 counted once, a gecko collected by John E. Rawlins and a Moroccan snake whose display is distinct from the Israeli photograph. R114 uses CM 88440–74 as comparative records. The catalogue distinguishes 13 dated turtles and 22 hatchlings. The author did not verify all field locations.
+- **R117, p. 304.** Goldberg named the museum, credited Mariana Marques for the loan and reported depositing slides. Five Burlington County numbers resolve, including the female CM 26235 and the smallest mature male CM 63651. The individual number, species and county match for CM 6266, although the catalogue’s 1933 date precedes the group interval. The sixth printed number, CM 12990, belongs to a Texas lizard. CM 12290 is one of four 1937 Ocean County frogs from the same event. Both readings remain unresolved. Obtain the loan sheet or slide labels. R104’s purported ribbon snake CM 2562 instead identifies a Bolivian frog.
+- **R119 and R120.** The [2008 Powdermill inventory](https://ksherp.com/wp-content/uploads/2019/02/JKH_25.pdf#page=14) used two museum collections without separating individual numbers. The [2016 Columbia County checklist](https://pennsci.org/wp-content/uploads/2015/02/JPAS_V90_1.pdf#page=14) names VertNet on p. 8 and lists records on pp. 11–12. Its 47 CM entries yield 112 confirmed records. The descending 69635–68636 range has a valid final endpoint. The first identifies an Arkansas frog. CM 68635 is a strong candidate because its field number and event pair it with 68636. CM 144563 appears under two animals. The consecutive snake series resolves the p. 12 use. CM 144562, the only red salamander from that county in the catalogue, is a strong candidate for p. 11. The original export or a correction is needed.
+- **R123–R136.** The 2023 notes add thirteen works with confirmed use. R123’s printed CM 13479 is a Texas lizard. CM 134799 is the only matching Tuscaloosa County spring salamander, but the missing final digit needs independent support. R126’s historical 3198 resolves to CM R3198 through the turtle, Atkinson, Verona and 1898. The Arizona spadefoot at CM 3198 remains separate. R136 uses the dated 1939 birth of one litter documented by CM 18752–18760. Exclude the measurements and figure of the separate 2022 animal and its young.
+- **Contributors.** R118 identifies Ian Fisher’s Carnegie affiliation. R121 and R122 separately credit Powdermill staff. The public roster now has 22 people, including contributors from Invertebrate Zoology and Powdermill. R119 prints Neil H. Richmond. The [section history](https://carnegiemnh.org/research/herpetology/) identifies the former curator as Neil D. Richmond. The reader preserves that discrepancy and the original bylines. “S. Rodgers” remains uncertain. The five MCZ assistance references reviewed separately cannot establish Carnegie help.
+
+### Coverage and next checks
+
+The 87 new dated searches bring the register to 514. The screening pass covered 339 searchable files and all 170,040 baseline entries. Name and field-number hits are leads only. The society material comprises 32 full issues from 2013–2016 and 2018–2021 and 26 geographic and natural history sections for 2022, 2023, 2025 and March 2026. The society index supplied author and page matches for 29 earlier items. It does not cover the last two. There are 55 pages in the numbered follow-up queue, including possible duplicates and false positives.
+
+The refreshed GBIF query returned the same 659 publication IDs. G01 has one match, CM 158355, on row 86,018 of the download with a header. Its catalogue number occurs once across all 106,424 input rows. Rechecking [the analysis](https://github.com/bphedrick/E-E-Salamander-Ecology/blob/main/PcinereusSDM2022Final.R#L72) against [scrubr 0.4.0](https://github.com/cran/scrubr/blob/c79b020294cdfbcc0a2d113de3df7da6f77f0f6e/R/coord-funs.R#L342) shows that missing uncertainty alone would not remove this record. The row passes the published tests through the 2001–2020 window with those defaults. The original reformatted input, exact software environment and final gridded predictors remain missing. The helper groups records into cells without retaining catalogue numbers. G02 still has eight input matches and no map key. Neither contributes a confirmed use.
+
+1. Seek the pre-2010 labels or determination ledger for CM 135531–135534 and original Wiens–Hoverman and Adams–Berns–Kozak–Wiens individual keys. Compare any original R51 supplement with the facsimile. Resolve the CM 86857 partner, the tenth *Eurycea multiplicata* and the individual letters for CM 30643 and 5873.
+2. Seek the complete R103 input, the R100 matrix and original sources for the seven short or taxonomically disputed R99 groups. Maintain all prior R02 and R51 exclusions until numbered evidence changes them.
+3. Review the 2021 52(3) issue pages 119–123, 2019 50(2) pages 102–103 and 2022 turtle notes next. These are PDF positions. Keep the 39148 decimal photograph series apart from the amphibian CM 39148. Trace the media register. Follow the 2006 Indiana County citation and obtain Gray and Lethaby’s 2008 Erie County paper from the Maryland society bulletin. The repository request returned 403.
+4. Check the R117 slides, R120 export, R123 number and R104 institutional code. Continue with G01 and G02 retention, recipient numbers and unresolved type events, contributor searches and delayed December indexing. Next available permanent IDs are **R137 and G03**.
+
+### Local release checks
+
+- The 0.9 manifest, 171 archived files and 1,373 retained source hashes passed verification before and after the research. The working page already had later shared presentation changes. The reconstruction used the current layout. A separate SQLite backup protected the pre-merge state. The original archive hashes, all six immutable tables, the 170,040 occurrence identities, the 5,082 earlier decisions and previous reuse links were checked. The repeat merge produced the same totals. All 1,517 reuse links trace to an earlier confirmed record.
+- The portable and prepared readers contain the same 27,308,901 bytes of public research data. The standalone page and both intercepted website layouts passed their browser tests. All 253 inclusive ranges matched the database. Checks covered person and credit filters, real CSV downloads, sorted evidence for the disputed numbers, repeated uses, Atlas cards and conflicts, navigation, copying, dialogs, mobile layouts, and the unchanged snake at 16, 32 and 44 pixels. The catalogue has 166,191 mapped records and 3,849 without map positions.
+- The converter changed only the local Herpetology literature page and its one study sitemap part. Repeat preparation and check found zero changes. The public bibliography and sitemap contain R01–R136. Off-site requests were intercepted during browser tests. JavaScript-disabled study discovery, history, canonical and Open Graph changes, analytics tests, all-reader links and year regressions passed. Five shared link tests and 19 website unit tests passed. This review made no changes to other departments.
+- The study part and master references were checked independently. The local web-only selection contained 172 explicit files and four additional metadata operations. In file order the snake was 39, the reader 120, Research 122, homepage 123, Herpetology study part 170 and master index 172. Both HTML paths have exact Git `-diff` entries. The source cache, database, local outputs and checkpoints are ignored and untracked.
+- The literature reader linked to all 170,040 taxonomy records. During the first check the companion still had 2,723 evidence-bearing return links. The taxonomy project independently refreshed the local page during validation. The repeat comparison matched all 2,928 exact pairs, including the 205 additions. On each of the two host layouts the browser followed 20 links back to their exact literature records and checked a control without evidence. The global freshness check also identified differences for other departments during parallel preparation. Those pages belong to their own chats. The local Herpetology literature page is selected by the owner’s ordinary Webpage command. Nothing was uploaded, staged or committed.
+
+Use [the reproduction instructions](README.md) and `python -B scripts/check_seal.py 0.10 --current` while the working register matches this edition. The private manifest records the exact checksums, three browser validations and cutoff. The research export covers 55 mutable tables with 306,248 rows. Keep the original research archive and local source directory alongside all historical checkpoints.
 
 ## Edition 0.9 · 28 December 2026
 

@@ -17,10 +17,32 @@ const cases=new Set(fs.readFileSync(path.join(root,'atlas_exceptions.csv'),'utf8
 assert.equal(cases.size,18);
 for(const id of ['1271968507','1271928695','1271928605'])cases.add('CMVP-'+id);
 const conflicts=process.argv.includes('--conflicts');
-const sample=data.rows.filter(r=>conflicts?(Object.hasOwn(data.conflictReview,r[0])||Object.hasOwn(data.traceReview,r[0])):cases.has(r[0]));
-assert.equal(sample.length,conflicts?11:21);
+const b036=process.argv.includes('--b036');
+const b034=b036||process.argv.includes('--b034');
+const current=new Map(b036?[
+  ['CMVP-1271930896',['2263 A','.follow-study','Suffix reconciled']],
+  ['CMVP-1271930894',['2263 B','.follow-study','Separate element']],
+  ['CMVP-1271976966',['51237','.follow-study','Name change dated']],
+  ['CMVP-1271929466',['827','.follow-study','Plate locality conflict']],
+  ['CMVP-1271943621',['15016','.follow-study','Partial description reconciled']],
+  ['CMVP-1271950075',['22019','.follow-study','Figure and table reversed']],
+  ['CMVP-1271951356',['23749','.follow-study','Gap in printed list']],
+  ['CMVP-1271951792',['23794','.follow-study','Alternative number located']],
+  ['CMVP-1271971911',['44814','.follow-study','Two published referrals']],
+  ['CMVP-1271972343',['45186','.assessment-study','Check first']]
+]:[
+  ['CMVP-1271928645',['69','.assessment-study','Recommend adoption']],
+  ['CMVP-1271931222',['2505','.assessment-study','Recommend adoption']],
+  ['CMVP-1271949336',['21403','.assessment-study','Check first']],
+  ['CMVP-1271951763',['23787','.number-study','Conflicting accounts']],
+  ['CMVP-1271960800',['33439','.number-study','Published qualifier']],
+  ['CMVP-1271969912',['42137','.number-study','Anatomy conflict']]
+]);
+assert.ok(!b034||!conflicts);
+const sample=data.rows.filter(r=>b034?current.has(r[0]):conflicts?(Object.hasOwn(data.conflictReview,r[0])||Object.hasOwn(data.traceReview,r[0])):cases.has(r[0]));
+assert.equal(sample.length,b034?current.size:conflicts?11:21);
 const cols=Object.fromEntries(data.keys.map((k,i)=>[k,i]));
-const quick=!conflicts && process.argv.includes('--quick');
+const quick=!b034 && !conflicts && process.argv.includes('--quick');
 const browser=await chromium.launch({headless:true,...(fs.existsSync(chromium.executablePath())?{}:{channel:'msedge'}),
   args:['--host-resolver-rules=MAP * ~NOTFOUND','--enable-unsafe-swiftshader']});
 try {
@@ -51,7 +73,7 @@ try {
     await p.waitForFunction(n=>document.querySelector('#detail-title')?.innerText===n,cat);
     assert.equal(await title.innerText(),cat);
     assert.equal(await p.getByRole('link',{name:'GBIF occurrence',exact:true}).getAttribute('href'),'https://www.gbif.org/occurrence/'+gbif);
-    return p.locator('#details .review-links').getByRole('link',{name:'Taxonomy review',exact:true});
+    return p.locator('#details .review-links').getByRole('link',{name:'Taxonomy Review',exact:true});
   };
   const checkPrivacy=async p=>assert.ok(await p.evaluate(()=>!window.opener&&!document.referrer));
   let checked=0;
@@ -81,6 +103,19 @@ try {
         assert.ok((await opened.locator(selector).textContent()).includes(study.title));
         for(const [,u] of study.refs)assert.ok(destinations.includes(u),'Missing '+u);
         assert.doesNotMatch(await opened.locator(selector).textContent(),/pending approval/i);
+      }
+      if(b034){
+        const [number,selector,finding]=current.get(sid);
+        assert.equal(cat,number);
+        const group=data.groups[row[cols.gid]].id;
+        const item=selector==='.follow-study'?data.caseReview[sid]:selector==='.number-study'?data.numberReview[sid]:data.caseAdvice[group]||data.independentReview[group];
+        assert.equal(item.result||item.rating,finding);
+        const visible=opened.locator('.findings>'+selector);
+        assert.ok(await visible.isVisible());
+        assert.ok((await visible.innerText()).includes(finding));
+        assert.ok(item.refs.length);
+        for(const ref of item.refs)assert.ok(destinations.includes(ref[2]),'Missing evidence link for CM '+cat);
+        if(cat==='69')assert.equal(await opened.locator('.change-note strong').innerText(),'Stegodon');
       }
       const globe=opened.locator('.rowfoot .globe');
       assert.equal(await globe.getAttribute('rel'),'noopener noreferrer');

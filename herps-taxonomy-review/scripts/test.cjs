@@ -33,7 +33,7 @@ if(require.main===module)(async()=>{
  const width=async()=>assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'mobile overflow');
  await width();
  if(process.argv[2]==='look')continue;
- await p.locator('#guide-open').focus();await p.keyboard.press('Enter');await p.waitForSelector('#guide[open]');await p.keyboard.press('Escape');
+ await p.locator('#guide-open').focus();await p.keyboard.press('Enter');await p.waitForSelector('#guide[open]');assert.match(await p.innerText('#guide'),/31 December 2026/);await p.keyboard.press('Escape');
  await p.locator('[data-view="types"]').click();await count('1,996');
  for(const [label,n] of [['Syntype','22'],['Paratype','1,822'],['Holotype','152']]){
   await p.selectOption('#type',label);await count(n);
@@ -42,6 +42,13 @@ if(require.main===module)(async()=>{
  await p.click('#unknown');await count('9,726');await p.click('#allTime');await count('170,040');
  await p.focus('#lower');await p.keyboard.press('ArrowRight');await p.waitForFunction(()=>document.getElementById('from').value==='1');
  await p.waitForFunction(()=>!document.getElementById('count').innerText.includes('170,040'));
+ await p.click('#clear');await count('170,040');
+ const end=Number(await p.inputValue('#upper'));
+ await p.focus('#upper');await p.keyboard.press('ArrowLeft');
+ await p.waitForFunction(n=>Number(document.getElementById('upper').value)===n,end-1);
+ await p.click('#clear');await count('170,040');
+ await p.click('#more');await p.selectOption('#order','Testudines');await count('28,896');
+ await p.selectOption('#family','Chelidae');await count('118');
  await p.click('#clear');await count('170,040');
  await p.click('#more');await p.selectOption('#genus','Graptemys');await count('11,223');
  await p.selectOption('#changeLevel','Species');await count('23');
@@ -54,6 +61,12 @@ if(require.main===module)(async()=>{
   await p.click('[data-view="'+view+'"]');await count(fmt(n))
  }
  await p.click('#clear');
+ await p.selectOption('#changeLevel','Class');await count(fmt(report.all_by_rank.Class));
+ await p.selectOption('#changeLevel','Order');await count(fmt(report.all_by_rank.Order));
+ await p.selectOption('#changeLevel','Genus');await count(fmt(report.all_by_rank.Genus));
+ await p.selectOption('#changeLevel','Family');await count(fmt(report.all_by_rank.Family));
+ await p.selectOption('#changeLevel','Multiple ranks');await count(fmt(report.multiple_ranks+report.partial_multiple));
+ await p.click('#clear');await count('170,040');
  await p.click('[data-quick="checked"]');await count(fmt(Object.values(report.individual_checks).reduce((a,b)=>a+b,0)));
  await p.click('#clear');
  if(report.exact_companion_links){
@@ -133,7 +146,7 @@ if(require.main===module)(async()=>{
   assert.match(await p.innerText('.record[open]'),/2010 reidentification/);
   assert.equal(await p.locator('.record[open] .review-links a').getAttribute('href'),(base||'https://cmbirds.org/')+'research/herps/literature/?record=135531');
  }
- for(const [number,words] of [['29084',/seven paratypes/],['43723',/ANSP 9178/],['32806',/intergrades/],['S8116',/CNHM 2535/],['6823',/A-26993/],['32138',/UCM 35886/],['S5633',/R-35551/],['90629',/Wynn/],['52460',/18262/],['39890',/blank class/],['71806',/Jar O accounts for CM 71806–71816/],['71823',/illegible/],['70495',/recording temperature/],['70496',/recording note belongs to CM 70495/],['157393',/conjoined triplet embryos/],['30267',/16 animals/],['39955',/Marshall University/],['145220',/two partly articulated/],['149166',/4\.26 cm/],['143869',/CMFS 68391/],['32664',/Mitchell/],['26238',/58\.62 mm/],['748',/Species only/],['144071',/Fisher/],['83892',/Reported hybrid/],['145300',/Mixed preparation/],['14276',/UF 167776/],['S5829',/UMMZ 76697/],['S4380',/R-18600/],['83051',/12–13 July/],['76257',/FML 00683/],['112377',/paratopotypes/],['41160',/Outside type series/],['20451',/Eleutherodactylus rogersi/],['R101',/407 mm/],['R93',/11860/],['3308',/detached/],['3300',/A3300\/F319/],['P2220',/22561/],['18116',/109226/],['20387',/90348/],['40319',/154773/],['R313',/17699/],['10937',/Brandon/],['S4778',/11819/],['R92',/11825/],['91033',/LJV 1526/],['91037',/LJV 1530/],['P2256',/metal tag 37/],['60584',/12236/],['19325',/possible hybrid/],['6825',/21222/],['33516',/93034/],['40328',/5801/],['P1770',/1952/],['R2722',/52144/],['67931',/67879/],['37900',/aurifer/],['40220',/5861/],['R2145',/Balabac/i],['6613',/pusilla/],['17385',/454 mm/],['S5651',/18484/],['14183',/23055/],['5296',/32680/],['119046',/PSF 3125/],['107285',/LLH 382/],['3301',/84518/],['84517',/A3300\/F319/],['84577',/22507/],['5884',/13\.5 cm/],['15808',/metcalfi/],['S8113',/1294/],['147717',/REE 201/],['53948',/paratopotypes/],['3297',/22515/],['45851',/45821/],['37811',/ten untagged/],['52265',/18 July 1968/],['54140',/52300/],['45933',/35751/],['38800',/57325/],['R2291',/printed range/],['S7371',/121206/],['8679',/59\.5 mm/],['39612',/Antillotyphlops naugus/],['39445',/24 July 1962/],['37806',/7140/],['40592',/direction/],['56790',/ASFS V25884/],['83302',/RT 7685/],['S5724',/51\.5 mm/],['S5932',/46\.6 mm/],['P1947',/juvenile/],['P2504',/R559/],['39991',/UIMNH 20672/],['S5655',/62 mm/],['6754',/72\.1 mm/],['S5646',/38384/],['41595',/17 June 1968/],['36085',/12 paratypes/],['37433',/20 mm adult female/],['50406',/CJG 2317/],['38696',/A-36155/],['52882',/MCZ 43360/],['115565',/63263/],['53198',/63198/],['S8801',/limb skeleton/],['29291',/JCN 1022/],['26263',/Plethodon dixi/],['135235',/45\.5 mm/],['R216',/180 mm/],['14101',/Unflagged paratype/],['5294',/plate XXX/i],['34854',/18597/],['3279',/A-10483/],['36118',/LACM 92096/],['112087',/CJG 2280/],['140202',/137.8 mm/],['140246',/JFB 15235/],['40637',/1961/],['52285',/Panolopus saonae/],['P1975',/This record only/],['P1987',/loose/i],['65203',/DEH 6644/],['R198',/508 mm/],['R2321',/R152/],['53884',/a–d/],['3496',/Platymantis laticeps/],['130371',/35\.6 mm/]]){
+ for(const [number,words] of [['52754',/lineola/],['65381',/roatanae/],['65387',/Trujillo/],['41258',/Cerro Pelón/],['55650',/nigropunctata/],['49530',/Guyana/],['S7920',/Marisora/],['S7986',/39735/],['S7987',/39736/],['S7985',/2427/],['P2404',/20124/],['P1705',/20123/],['R1546',/11738/],['38221',/Banta/],['54549',/36820/],['6714',/21163/],['6703',/21238/],['6854',/21235/],['6755',/21170/],['6646',/6846/],['11030',/Weiss/],['69883',/32236/],['6908',/21188/],['6825',/21222/],['48133',/144744/],['144744',/48133/],['27595',/53831/],['27602',/53829/],['27616',/53832/],['27610',/Barbareta/],['R104',/1515/],['S7977',/337 mm/],['S7981',/147 ventrals/],['S4156',/30541/],['105995',/179343/],['105997',/547-26/],['45933',/4954/],['54554',/37000/],['56751',/195358/],['R48',/568 mm/],['R361',/581 mm/],['R2573',/883/],['R339',/109081/],['R2919',/Buenavista/],['52405',/Powakka/],['32774',/7286/],['17812',/2080/],['6556',/coachwhip/],['32442',/2176/],['42493',/9503/],['56749',/195337/],['54557',/37296/],['36117',/97746/],['P1038',/S9992/],['69133',/philippinensis/],['R2573',/Griffin/],['5507',/emeljanovi/],['45135',/sierrae/],['112289',/disarticulated/],['44474',/54166/],['44530',/SDSNJ/],['44554',/54776/],['6264',/Necturus/],['R2036',/732/],['20395',/90349/],['20406',/Hanlon/],['139392',/26688/],['67930',/255202/],['S6909',/S6908/],['16786',/ramspotti/],['25571',/Sandyrana/],['107284',/1832/],['P875',/R-11142/],['P829',/paternus/],['P830',/head removal/],['P827',/R-11144/],['90370',/23965/],['45933',/3835/],['7177',/FMNH 19929/],['S9365',/DEH 10/],['14940',/Leptopelis rufus/],['P2404',/73376/],['53584',/siamensis/],['36155',/Ameerega boehmei/],['P472',/R-10956/],['S6810',/FMNH 19468/],['S7199',/lineatus/],['157337',/SCF 094/],['P697',/cychlura/],['105696',/Anolis ustus/],['9510',/FMNH 25007/],['92651',/2014 figure 1/],['S7865',/24 November 1929/],['145770',/25 February 1980/],['S7449',/praesignis/],['S7370',/Orosaura nebulosylvestris/],['7822',/missing S/],['S7454',/EGH 412/],['S4291',/FMNH 25014/],['62344',/Aneides vagrans/],['S7272',/1929-07-12/],['9511',/WC 58/],['11607',/Unflagged holotype/],['11609',/A-24521/],['11608',/A-24522/],['12295',/A-24527/],['12296',/A-24526/],['39664',/Mecistops leptorhynchus/],['39665',/Central African/],['7860',/Transfer conflict/],['7351',/albolabris/],['90089',/Ichthyophis/],['146402',/Lampropeltis rhombomaculata/],['P1091',/CM 37312/],['P2039',/old tag 2039/],['P2040',/found mixed/],['R3132',/1978 MCZ/],['P2404',/R-20124/],['R466',/Squamata/],['3803',/wax model/],['S9996',/leg, tail and neck/],['47463',/Mauremys/],['157434',/subglossa/],['114346',/Incilius nebulifer/],['27580',/Kinosternon cruentatum/],['111727',/Pantherophis/],['54540',/Pelophylax saharicus/],['29084',/seven paratypes/],['43723',/ANSP 9178/],['32806',/intergrades/],['S8116',/CNHM 2535/],['6823',/A-26993/],['32138',/UCM 35886/],['S5633',/R-35551/],['90629',/Wynn/],['52460',/18262/],['39890',/blank class/],['71806',/Jar O accounts for CM 71806–71816/],['71823',/illegible/],['70495',/recording temperature/],['70496',/recording note belongs to CM 70495/],['157393',/conjoined triplet embryos/],['30267',/16 animals/],['39955',/Marshall University/],['145220',/two partly articulated/],['149166',/4\.26 cm/],['143869',/CMFS 68391/],['32664',/Mitchell/],['26238',/58\.62 mm/],['748',/Species only/],['144071',/Fisher/],['83892',/Reported hybrid/],['145300',/Mixed preparation/],['14276',/UF 167776/],['S5829',/UMMZ 76697/],['S4380',/R-18600/],['83051',/12–13 July/],['76257',/FML 00683/],['112377',/paratopotypes/],['41160',/Outside type series/],['20451',/Eleutherodactylus rogersi/],['R101',/407 mm/],['R93',/11860/],['3308',/detached/],['3300',/A3300\/F319/],['P2220',/22561/],['18116',/109226/],['20387',/90348/],['40319',/154773/],['R313',/17699/],['10937',/Brandon/],['S4778',/11819/],['R92',/11825/],['91033',/LJV 1526/],['91037',/LJV 1530/],['P2256',/metal tag 37/],['60584',/12236/],['19325',/possible hybrid/],['6825',/21222/],['33516',/93034/],['40328',/5801/],['P1770',/1952/],['R2722',/52144/],['67931',/67879/],['37900',/aurifer/],['40220',/5861/],['R2145',/Balabac/i],['6613',/pusilla/],['17385',/454 mm/],['S5651',/18484/],['14183',/23055/],['5296',/32680/],['119046',/PSF 3125/],['107285',/LLH 382/],['3301',/84518/],['84517',/A3300\/F319/],['84577',/22507/],['5884',/13\.5 cm/],['15808',/metcalfi/],['S8113',/1294/],['147717',/REE 201/],['53948',/paratopotypes/],['3297',/22515/],['45851',/45821/],['37811',/ten untagged/],['52265',/18 July 1968/],['54140',/52300/],['45933',/35751/],['38800',/57325/],['R2291',/printed range/],['S7371',/121206/],['8679',/59\.5 mm/],['39612',/Antillotyphlops naugus/],['39445',/24 July 1962/],['37806',/7140/],['40592',/direction/],['56790',/ASFS V25884/],['83302',/RT 7685/],['S5724',/51\.5 mm/],['S5932',/46\.6 mm/],['P1947',/juvenile/],['P2504',/R559/],['39991',/UIMNH 20672/],['S5655',/62 mm/],['6754',/72\.1 mm/],['S5646',/38384/],['41595',/17 June 1968/],['36085',/12 paratypes/],['37433',/20 mm adult female/],['50406',/CJG 2317/],['38696',/A-36155/],['52882',/MCZ 43360/],['115565',/63263/],['53198',/63198/],['S8801',/limb skeleton/],['29291',/JCN 1022/],['26263',/Plethodon dixi/],['135235',/45\.5 mm/],['R216',/180 mm/],['14101',/Unflagged paratype/],['5294',/plate XXX/i],['34854',/18597/],['3279',/A-10483/],['36118',/LACM 92096/],['112087',/CJG 2280/],['140202',/137.8 mm/],['140246',/JFB 15235/],['40637',/1961/],['52285',/Panolopus saonae/],['P1975',/This record only/],['P1987',/loose/i],['65203',/DEH 6644/],['R198',/508 mm/],['R2321',/R152/],['53884',/a–d/],['3496',/Platymantis laticeps/],['130371',/35\.6 mm/]]){
   // Exercise both shared addresses and the keyboard search with prefixed and plain catalogue numbers.
   if(['8679','39612','S5724','P2504','R198','3496'].includes(number)){
    await p.goto(url+'?record='+number);
@@ -149,6 +162,33 @@ if(require.main===module)(async()=>{
   const detail=await p.innerText('.record[open]');
   assert.equal(await p.locator('.record[open] a[href*="gbif="],.record[open] a[href*="cm_herps"]').count(),0);
   assert.match(detail,words);
+  if(number==='9510'){
+    assert.match(detail,/Unflagged paratype/);
+    assert.match(detail,/Pseudobranchus axanthus/);
+  }
+  if(number==='145770'){
+    assert.match(detail,/Reptilia/);
+    assert.match(detail,/Squamata/);
+  }
+  if(number==='11607'){
+    assert.match(detail,/Caecilia caribea/);
+    assert.match(detail,/A-24520/);
+    assert.match(detail,/Neither CM export flags the type/);
+  }
+  if(['111727','R466','47463','145770'].includes(number)){
+    const d=p.locator('.record[open]');
+    assert.match(await d.locator('.change-note').innerText(),/Proposed ranks only/);
+    const rank=d.locator('summary').filter({hasText:'Rank assessment'});
+    await rank.press('Enter');assert.match(await d.innerText(),/Subspecies/);
+    if(number==='111727'){
+      assert.equal(await d.locator('.change-note dl dt').count(),1);
+      await p.setViewportSize({width:365,height:850});await width();
+      await d.locator('.report').scrollIntoViewIfNeeded();
+      await p.screenshot({path:output+report.version+'/ranks-'+(base?new URL(base).host:'offline')+'.png'});
+      await p.setViewportSize({width:1300,height:920});
+    }
+  }
+  if(number==='3803')assert.equal(await p.locator('.record[open] .change-note').count(),0);
   if(number==='P2220'){
     assert.match(detail,/Hold the group proposal/);
     assert.equal(await p.locator('.record[open] .change-note').count(),0);

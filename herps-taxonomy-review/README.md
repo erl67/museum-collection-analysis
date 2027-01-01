@@ -36,6 +36,322 @@ Dates below are UTC. All editions retain all 170,040 records, including 9,726 wi
 | H024 | 2026-12-29 | 1,138 | 140,487 | 4,007 | 1,996 |
 | H025 | 2026-12-29 | 1,305 | 146,726 | 4,060 | 1,996 |
 | H026 | 2026-12-30 | 1,464 | 150,911 | 4,112 | 1,996 |
+| H027 | 2026-12-31 | 1,712 | 152,538 | 4,338 | 1,996 |
+| H028 | 2026-12-31 | 1,781 | 153,211 | 4,442 | 1,996 |
+| H029 | 2026-12-31 | 1,827 | 153,922 | 4,632 | 1,996 |
+| H030 | 2026-12-31 | 1,885 | 154,837 | 4,817 | 1,996 |
+| H031 | 2026-12-31 | 1,973 | 156,150 | 5,109 | 1,996 |
+| H032 | 2026-12-31 | 2,048 | 156,998 | 5,455 | 1,996 |
+| H033 | 2026-12-31 | 2,132 | 158,194 | 5,808 | 1,996 |
+| H034 | 2026-12-31 | 2,189 | 158,924 | 6,019 | 1,996 |
+| H035 | 2026-12-31 | 2,206 | 159,076 | 6,241 | 1,996 |
+| H036 | 2026-12-31 | 2,266 | 159,720 | 6,403 | 1,996 |
+
+### H036 findings and coverage
+
+H036 adds 60 groups covering 644 records, 162 first individual checks and 11 revisions of earlier findings. Independent rank assessments now include 8 more previously reviewed groups. The 2,266 assessed groups cover 159,720 of 170,040 records (93.93%). All 152 holotypes, 22 syntypes and 1,822 paratypes in 448 groups have individual checks, plus 4,407 records without original type flags. Screening retains 2,620 checklist matches.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H036 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 942 | 66,643 | 81,117 | 286 |
+| Proposed change | 789 | 47,855 | 57,579 | 246 |
+| Needs review | 477 | 44,777 | 20,591 | 90 |
+| Unresolved | 58 | 445 | 433 | 22 |
+| Unreviewed | 3,186 | 10,320 | 10,320 | 0 |
+
+Of 138,696 complete recommendations, all changes await review. New individual decisions include 24 proposals, 19 restrictions and 3 retentions. The [validation](validation.json) includes the transition from H035 and all earlier comparisons. Rank counts overlap. Class 36, Order 37, Family 4,539, Genus 30,583, Species 15,033, Subspecies 28,257. Partial recommendations affect 2,930 open records.
+
+H036 covers the last 52 groups of twelve and eight smaller skink groups. Harvard’s January 1936 ledger pairs CM S7986 and S7987 with MCZ R-39735 and R-39736. Harvard identifies both as paratypes of Mabuya croizati, now Panopa croizati. Both source designations at Carnegie were blank. The original page and the fourth specimen remain to be checked. S7985 shares a field number with S7986 but has separate published evidence for Marisora falconensis.
+
+Four skink papers yield 53 distinct CM numbers after resolving five omitted prefixes. Of 20 records filed as Marisora brachypoda, the 2020 revision explicitly refers 52754 to lineola and 65381–87 to roatanae. The eleven other lineola proposals in Belize and Yucatán are conditional on provenance and morphology. The Oaxaca record 41258 remains open. All nineteen proposals previously needed review. Independent genus changes for older groups include Trachylepis, Indosylvirana and Holcosus. The Philippine myersi problem supports Ceratobatrachidae only.
+
+From H029 through H036 the review added 439 groups, 5,798 covered records and 1,771 first documentary checks. The seven editions include 146 amendments to 115 distinct findings and 68 reassessments of earlier groups by rank. Of the records assessed by H029, eight retentions and nineteen proposed changes returned to review. One retention changed to a proposal and nineteen reviews gained proposals. The additional checks brought further untraced and partial transfers into scope.
+
+The specific priority counts are 9 type conflicts, 45 provisional paratypes, 65 untraced transfers and 296 partial transfers. There are 435 documented transfers and 151 series findings. Among flagged types 282 carry a conflict in the finding label and 684 appear under the broader Conflicts filter.
+
+#### H036 verification
+
+The [scope audit](scripts/audit_current.py) binds 46,063 distinct occurrence triples including 46,032 records in 895 explicitly ranked groups. All 113 new references are cited. There are 35,755 citations, 3,535 used keys, 3,548 declared and 3,512 distinct URLs. The independent check covers 524,785 source rows and all 30 fields for each group. Local tests covered the file, both intercepted host layouts, mobile and desktop controls, record links, exports, the tortoise artwork, 54 Atlas paths across 12 layers and 15,037 reciprocal literature targets. Repeat preparation gave identical bytes. Web-only selection includes this page and the required assets. Nothing was deployed.
+
+**H036 literature link refresh.** The standalone and local website readers now link to 15,050 records in Herpetology literature 0.13.2. The 13 additional matches come from R19. Both catalogue vouchers in R20 already had links through R55. The other 63 R20 vouchers fall outside the original catalogue. The H036 register, comparison groups and assessment database are unchanged. The private link verification is stored separately from the original H036 seal.
+
+### H035 findings and coverage
+
+H035 adds 17 groups covering 152 records, 222 first individual checks and 6 revisions of earlier findings. Independent rank assessments now include 8 more previously reviewed groups. The 2,206 assessed groups cover 159,076 of 170,040 records (93.55%). All 152 holotypes, 22 syntypes and 1,822 paratypes in 448 groups have individual checks, plus 4,245 records without original type flags. Screening retains 2,620 checklist matches.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H035 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 915 | 66,352 | 80,831 | 56 |
+| Proposed change | 767 | 47,612 | 57,314 | 52 |
+| Needs review | 468 | 44,691 | 20,520 | 17 |
+| Unresolved | 56 | 421 | 411 | 27 |
+| Unreviewed | 3,246 | 10,964 | 10,964 | 0 |
+
+Of 138,145 complete recommendations, all changes await review. New individual decisions include 9 proposals, 0 restrictions and 0 retentions. The [validation](validation.json) includes the transition from H034 and all earlier comparisons. Rank counts overlap. Class 36, Order 37, Family 4,527, Genus 30,217, Species 14,880, Subspecies 28,185. Partial recommendations affect 2,689 open records.
+
+The eleven remaining amphibian groups of twelve and six smaller groups are covered. The 133 Boulton frogs with a Schmidt retention note were compared with 136 Field Museum records. Seventy-eight support series correspondences. Only FMNH 21222 carries an original number, 6825, already traced. The January dates still disagree. The new CM 6646 finding identifies a Kassina in the printed account, leaving the Harvard 6846 question open. The two unflagged adiscifera candidates remain unallocated. Both records for the mixed Auyantepui tadpoles name the other number. The split leaves one at 48133 and one at 144744. Nine São Paulo and eastern Paraguay records support ornata conditionally. The two Rio de Janeiro entries and the Viamão animal remain at Rhinella. The twelve Stari Futog newts support dobrogicus without a repeated subspecies. The 84 records filed as ZZ FROG have Anura in the classification and Caudata in the order field. Retain Amphibia while checking the original register.
+
+The specific priority counts are 9 type conflicts, 45 provisional paratypes, 63 untraced transfers and 292 partial transfers. There are 430 documented transfers and 144 series findings. Among flagged types 282 carry a conflict in the finding label and 684 appear under the broader Conflicts filter.
+
+#### H035 verification
+
+The [scope audit](scripts/audit_current.py) binds 44,915 distinct occurrence triples including 44,835 records in 827 explicitly ranked groups. All 160 new references are cited. There are 34,407 citations, 3,422 used keys, 3,435 declared and 3,399 distinct URLs. The independent check covers 524,785 source rows and all 30 fields for each group. Local tests covered the file, both intercepted host layouts, mobile and desktop controls, record links, exports, the tortoise artwork, 54 Atlas paths across 12 layers and 15,037 reciprocal literature targets. Repeat preparation gave identical bytes. Web-only selection includes this page and the required assets. Nothing was deployed.
+
+### H034 findings and coverage
+
+H034 adds 57 groups covering 730 records, 211 first individual checks and 52 revisions of earlier findings. Independent rank assessments now include 12 more previously reviewed groups. The 2,189 assessed groups cover 158,924 of 170,040 records (93.46%). All 152 holotypes, 22 syntypes and 1,822 paratypes in 448 groups have individual checks, plus 4,023 records without original type flags. Screening retains 2,620 checklist matches.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H034 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 909 | 66,296 | 80,775 | 246 |
+| Proposed change | 762 | 47,569 | 57,262 | 291 |
+| Needs review | 465 | 44,665 | 20,503 | 140 |
+| Unresolved | 53 | 394 | 384 | 53 |
+| Unreviewed | 3,263 | 11,116 | 11,116 | 0 |
+
+Of 138,037 complete recommendations, all changes await review. New individual decisions include 25 proposals, 26 restrictions and 15 retentions. The [validation](validation.json) includes the transition from H033 and all earlier comparisons. Rank counts overlap. Class 36, Order 37, Family 4,515, Genus 30,083, Species 14,822, Subspecies 28,169. Partial recommendations affect 2,554 open records.
+
+All 53 remaining 13-record groups and four smaller ones are covered. The linked Roatán investigation grew during review. Field Museum numbers 53807–53834 carry twelve CM numbers. Five allisoni lots account for 21 transfers and 57 retained animals. Wilson and Hahn independently list those balances and identify the transferred Guanaja boa as a head. The proposed oedirhina for 27595 replaces an earlier retention. The current roatanensis proposal covers five exact numbers previously split between sagrei and lemurinus. The date discrepancy on the four Oak Ridge animals remains explicit. Both Colorado transfers from Gafsa are documented but their species is disputed. All nine unresolved type conflicts have additional evidence. Four separate MZHRL 0547 tags clarify the distribution of palaciosi without allocating either Carnegie animal.
+
+The specific priority counts are 9 type conflicts, 45 provisional paratypes, 62 untraced transfers and 243 partial transfers. There are 430 documented transfers and 66 series findings. Among flagged types 282 carry a conflict in the finding label and 684 appear under the broader Conflicts filter.
+
+#### H034 verification
+
+The [scope audit](scripts/audit_current.py) binds 44,093 distinct occurrence triples including 44,038 records in 802 explicitly ranked groups. All 151 new references are cited. There are 31,761 citations, 3,262 used keys, 3,275 declared and 3,239 distinct URLs. The independent check covers 524,785 source rows and all 30 fields for each group. Local tests covered the file, both intercepted host layouts, mobile and desktop controls, record links, exports, the tortoise artwork, 54 Atlas paths across 12 layers and 15,037 reciprocal literature targets. Repeat preparation gave identical bytes. Web-only selection includes this page and the required assets. Nothing was deployed.
+
+### H033 findings and coverage
+
+H033 adds 84 groups covering 1,196 records, 353 first individual checks and 19 revisions of earlier findings. Independent rank assessments now include 14 more previously reviewed groups. The 2,132 assessed groups cover 158,194 of 170,040 records (93.03%). All 152 holotypes, 22 syntypes and 1,822 paratypes in 448 groups have individual checks, plus 3,812 records without original type flags. Screening retains 2,620 checklist matches.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H033 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 890 | 66,051 | 80,530 | 403 |
+| Proposed change | 740 | 47,288 | 56,970 | 467 |
+| Needs review | 454 | 44,522 | 20,363 | 283 |
+| Unresolved | 48 | 333 | 331 | 43 |
+| Unreviewed | 3,320 | 11,846 | 11,846 | 0 |
+
+Of 137,500 complete recommendations, all changes await review. New individual decisions include 77 proposals, 33 restrictions and 63 retentions. The [validation](validation.json) includes the transition from H032 and all earlier comparisons. Rank counts overlap. Class 36, Order 37, Family 4,368, Genus 29,520, Species 14,721, Subspecies 28,094. Partial recommendations affect 2,043 open records.
+
+All 45 remaining groups of 15 and all 36 of 14 have been assessed, with three smaller groups. Bailey and colleagues list the snakes corresponding to R339 and R2919 under the new lanei in Appendix I. These are leads to unflagged paratypes. Page 101 separately places 52405 under pallidus. Bernstein and colleagues transfer the Luzon and Marinduque snakes to Stegonotus philippinensis. The combination is proposed for 14 records, with a source disagreement on authorship. Six earlier complete recommendations return to review. The Crater Lake exchange now has a probable six-member recipient series.
+
+The specific priority counts are 9 type conflicts, 45 provisional paratypes, 51 untraced transfers and 240 partial transfers. There are 416 documented transfers and 66 series findings. Among flagged types 282 carry a conflict in the finding label and 684 appear under the broader Conflicts filter.
+
+#### H033 verification
+
+The [scope audit](scripts/audit_current.py) binds 42,215 distinct occurrence triples including 42,173 records in 733 explicitly ranked groups. All 308 new references are cited. There are 30,281 citations, 3,111 used keys, 3,124 declared and 3,088 distinct URLs. The independent check covers 524,785 source rows and all 30 fields for each group. Local tests covered the file, both intercepted host layouts, mobile and desktop controls, record links, exports, the tortoise artwork, 54 Atlas paths across 12 layers and 14,841 reciprocal literature targets. Repeat preparation gave identical bytes. Web-only selection includes this page and the required assets. Nothing was deployed.
+
+### H032 findings and coverage
+
+H032 adds 75 groups covering 848 records, 346 first individual checks and 39 revisions of earlier findings. Independent rank assessments now include 9 more previously reviewed groups. The 2,048 assessed groups cover 156,998 of 170,040 records (92.33%). All 152 holotypes, 22 syntypes and 1,822 paratypes in 448 groups have individual checks, plus 3,459 records without original type flags. Screening retains 2,620 checklist matches.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H032 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 866 | 65,702 | 80,131 | 275 |
+| Proposed change | 712 | 46,896 | 56,505 | 387 |
+| Needs review | 425 | 44,110 | 20,074 | 186 |
+| Unresolved | 45 | 290 | 288 | 0 |
+| Unreviewed | 3,404 | 13,042 | 13,042 | 0 |
+
+Of 136,636 complete recommendations, all changes await review. New individual decisions include 66 proposals, 30 restrictions and 20 retentions. The [validation](validation.json) includes the transition from H031 and all earlier comparisons. Rank counts overlap. Class 36, Order 37, Family 4,208, Genus 28,981, Species 14,591, Subspecies 27,964. Partial recommendations affect 1,778 open records.
+
+All 37 remaining groups of 16 and 38 smaller groups are covered. The 87 Jameson donations include 55 with concordant San Diego numbers and dates, 14 with a three-day discrepancy, and 18 whose identifiers still need clarification. The Calamajué material is separate from the deserticola types. Campbell’s Bahamian exchange ties three individual numbers and eight members of pooled lots to Michigan. Three Umtali numbers match Zimbabwe records. CM 107284 has unreliable field data. R2036 has a length conflict. Neither receives a species change.
+
+The specific priority counts are 9 type conflicts, 45 provisional paratypes, 48 untraced transfers and 216 partial transfers. There are 415 documented transfers and 45 series findings. Among flagged types 282 carry a conflict in the finding label and 684 appear under the broader Conflicts filter.
+
+#### H032 verification
+
+The [scope audit](scripts/audit_current.py) binds 39,525 distinct occurrence triples including 39,486 records in 635 explicitly ranked groups. All 166 new references are cited. There are 27,656 citations, 2,803 used keys, 2,816 declared and 2,780 distinct URLs. The independent check covers 524,785 source rows and all 30 fields for each group. Local tests covered the file, both intercepted host layouts, mobile and desktop controls, record links, exports, the tortoise artwork, 54 Atlas paths across 12 layers and 14,841 reciprocal literature targets. Repeat preparation gave identical bytes. Web-only selection includes this page and the required assets. Nothing was deployed.
+
+### H031 findings and coverage
+
+H031 adds 88 groups covering 1,313 records, 292 first individual checks and 14 revisions of earlier findings. Independent rank assessments now include 10 more previously reviewed groups. The 1,973 assessed groups cover 156,150 of 170,040 records (91.83%). All 152 holotypes, 22 syntypes and 1,822 paratypes in 448 groups have individual checks, plus 3,113 records without original type flags. Screening retains 2,620 checklist matches.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H031 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 847 | 65,441 | 79,856 | 271 |
+| Proposed change | 681 | 46,568 | 56,118 | 548 |
+| Needs review | 400 | 43,851 | 19,888 | 457 |
+| Unresolved | 45 | 290 | 288 | 37 |
+| Unreviewed | 3,479 | 13,890 | 13,890 | 0 |
+
+Of 135,974 complete recommendations, all changes await review. New individual decisions include 55 proposals, 40 restrictions and 48 retentions. The [validation](validation.json) includes the transition from H030 and all earlier comparisons. Rank counts overlap. Class 36, Order 37, Family 4,120, Genus 28,713, Species 14,432, Subspecies 27,775. Partial recommendations affect 1,641 open records.
+
+The 88 additions include all remaining groups of 18 and 17. Harvard’s register associates P829, P875 and P830 with R-11141–43. All three are new leads for Anolis angusticeps paternus. The conflicting dates and type annotations require the original list. Of 115 Good comparisons with Chicago, 109 support individual transfers. Six mainland Cameroon entries filed as Leptopelis palmatus support rufus. Four earlier ocellatus retentions and 15 toad proposals move back to review with the Chicago evidence. P875 also returns to review with only the family proposal retained.
+
+The specific priority counts are 9 type conflicts, 45 provisional paratypes, 45 untraced transfers and 216 partial transfers. There are 409 documented transfers and 37 series findings. Among flagged types 282 carry a conflict in the finding label and 684 appear under the broader Conflicts filter.
+
+#### H031 verification
+
+The [scope audit](scripts/audit_current.py) binds 37,552 distinct occurrence triples including 37,468 records in 551 explicitly ranked groups. All 264 new references are cited. There are 24,954 citations, 2,637 used keys, 2,650 declared and 2,614 distinct URLs. The independent check covers 524,785 source rows and all 30 fields for each group. Local tests covered the file, both intercepted host layouts, mobile and desktop controls, record links, exports, the tortoise artwork, 54 Atlas paths across 12 layers and 14,467 reciprocal literature targets. Repeat preparation gave identical bytes. Web-only selection includes this page and the required assets. Nothing was deployed.
+
+### H030 findings and coverage
+
+H030 adds 58 groups covering 915 records, 185 first individual checks and 5 revisions of earlier findings. Independent rank assessments now include 7 more previously reviewed groups. The 1,885 assessed groups cover 154,837 of 170,040 records (91.06%). All 152 holotypes, 22 syntypes and 1,822 paratypes in 448 groups have individual checks, plus 2,821 records without original type flags. Screening retains 2,620 checklist matches.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H030 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 832 | 65,216 | 79,589 | 336 |
+| Proposed change | 648 | 46,062 | 55,586 | 393 |
+| Needs review | 363 | 43,306 | 19,411 | 186 |
+| Unresolved | 42 | 253 | 251 | 0 |
+| Unreviewed | 3,567 | 15,203 | 15,203 | 0 |
+
+Of 135,175 complete recommendations, all changes await review. New individual decisions include 29 proposals, 14 restrictions and 25 retentions. The [validation](validation.json) includes the transition from H029 and all earlier comparisons. Rank counts overlap. Class 36, Order 37, Family 4,045, Genus 28,291, Species 14,206, Subspecies 27,508. Partial recommendations affect 1,444 open records.
+
+The 39 remaining groups of 19 and 19 smaller groups are covered. Lötters and colleagues explicitly included CM 36155 in the Ameerega boehmei paratype list. Preserve both blank source fields and check the lot balance. Harvard’s paired numbers identify P472 with MCZ R-10956. P462 links to R-10957 with conflicting dates. Two previously proposed records, CM 36141 and S7199, return to review after comparisons with CAS and FMNH.
+
+The specific priority counts are 9 type conflicts, 45 provisional paratypes, 41 untraced transfers and 207 partial transfers. There are 294 documented transfers and 37 series findings. Among flagged types 282 carry a conflict in the finding label and 684 appear under the broader Conflicts filter.
+
+#### H030 verification
+
+The [scope audit](scripts/audit_current.py) binds 33,549 distinct occurrence triples including 33,491 records in 453 explicitly ranked groups. All 133 new references are cited. There are 22,906 citations, 2,373 used keys, 2,386 declared and 2,350 distinct URLs. The independent check covers 524,785 source rows and all 30 fields for each group. Local tests covered the file, both intercepted host layouts, mobile and desktop controls, record links, exports, the tortoise artwork, 54 Atlas paths across 12 layers and 2,928 reciprocal literature targets. Repeat preparation gave identical bytes. Web-only selection includes this page and the required assets. Nothing was deployed.
+
+### H029 findings and coverage
+
+H029 adds 46 groups covering 711 records, including all 30 outstanding groups of 20, three singletons and related smaller groups. It adds 190 individual investigations and extends five earlier findings. Since H026, the review has added **363 groups, 3,011 records and 520 individual checks**. The 1,827 assessed groups now cover 153,922 of 170,040 records (90.52%). Of the 4,632 individual checks, 2,636 had no original type flag. The remainder cover all 152 holotypes, 22 syntypes and 1,822 paratypes in 448 groups. Screening still yields 2,620 checklist matches.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H029 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 811 | 64,896 | 79,253 | 280 |
+| Proposed change | 623 | 45,694 | 55,195 | 208 |
+| Needs review | 351 | 43,079 | 19,223 | 159 |
+| Unresolved | 42 | 253 | 251 | 64 |
+| Unreviewed | 3,625 | 16,118 | 16,118 | — |
+
+There are 134,448 complete name recommendations. The individual decisions include 85 proposals, 222 restrictions and seven explicit retentions. H029 contributes 26, 14 and seven respectively. The 23,796 earlier geographic comparisons and 191 later additions remain disjoint. All 4,442 prior individual identities and all 1,781 prior group opinions are preserved. Six earlier records changed effective status. CM 9510 moved from review to a proposal. CM S7449 and four Tovar skinks returned to review.
+
+#### A type described under its new number
+
+[Netting and Goin (1942), p. 183](https://archive.org/details/annalsofcar2919421943carn/page/183/mode/1up) list FMNH 25007 among the paratypes of *Pseudobranchus striatus axanthus*, separately from CM 9511–17. [The Field Museum record](https://www.gbif.org/occurrence/668590534/verbatim) gives 9510, Clanton, Alachua County, 27 January 1935 and the paratype designation. [Marx (1958), p. 421](https://archive.org/details/catalogueoftypes364marx/page/421/mode/1up) corroborates the station. Carnegie records a transfer to Chicago on 1 August 1935 and zero remaining. This identifies one more paratype under its former CM number without changing either source flag. The proposal is *Pseudobranchus axanthus*. The shared field code WC 58 on its own would have been insufficient.
+
+[Boundy’s 2014 figure 1](https://www.researchgate.net/figure/Tricheilostoma-greenwelli-CM-92651-paratype-ventral-view-of-head_fig1_309618960) explicitly labels CM 92651 a paratype. [The journal record](https://repository.lsu.edu/opmns/vol1/iss84/1/) confirms the author, one of the original describers. This materially strengthens one of the 45 provisional cases. Keep it under review until the original 2005 list is checked. The caption does not extend the designation to CM 92650 or 92652. No new evidence resolved the nine Taylor, Gadow and JLL 7 disputes.
+
+#### Exchanges and revised applications
+
+* The 1945 Carnegie exchange resolves to 83 Smithsonian entries from [USNM 121131](https://www.gbif.org/occurrence/1321141886/verbatim) through the end of the Venezuelan block at 121213. There are 75 CM records, including the earlier S7371 assignment. Three lots account for the numerical difference. Dates agree in 81 comparisons. For CM 7739 verify March versus May. For S7272 verify 1928 versus 1929. USNM 121139, 121143 and [121167](https://www.gbif.org/occurrence/6120254842/verbatim) report zero. The last concerns CM 7728 and its reported subsequent transfer to Bokermann.
+* [USNM 121197](https://www.gbif.org/occurrence/1321954623/verbatim) uses *Ameiva praesignis*. The later CM name for S7449 is *A. atrigularis* and a possible cross is annotated. Keep only the genus. For S7370 and S7381–83 the Smithsonian determination corresponds to [*Orosaura nebulosylvestris*](https://reptile-database.reptarium.cz/Orosaura/nebulosylvestris), against *Copeoglossum nigropunctatum* in both CM versions. [Hedges and Conn, pp. 136, 240 and 243](https://www.hedgeslab.org/pubs/235.pdf) provide independent comparative evidence. Verify these four specimens before going below family.
+* CM 7822 names 7454 as the source of a stomach specimen. That unprefixed catalogue entry is a 1933 West Virginia frog. The snake [S7454, now USNM 121208](https://www.gbif.org/occurrence/1317625089/verbatim), mentions a toad. Collector, station, 10 September 1929 and consecutive EGH 412–413 support a missing prefix. The reader connects the two while preserving the contradictory wording.
+* [Harvard’s ledger](https://mczbase.mcz.harvard.edu/media/19674) identifies CM S7854, S7865 and S7342 as MCZ R-48780–82. The ledger gives 24 November 1929 for S7865. [The electronic entry](https://mczbase.mcz.harvard.edu/guid/MCZ%3AHerp%3AR-48781) repeats the preceding specimen’s 19 November. In Chicago, the 6123d and 6123e suffixes account for two of ten Monongalia County salamanders. A separate pair, FMNH 25009–10, has a reported collecting year later than the 1935 transfer. Leave the proposed CM 6476 association open.
+
+The individual categories now include 248 documented transfers and 36 series transfers. Another 31 are untraced (17 originally flagged types) and 163 partly traced (35 originally flagged types). The increase in open work includes CM 4228 and 4229 sent to Laurent, P1120 to Whitaker, P1122 to Hahn, and the unresolved Chicago pair. These categories track the main finding on a record. A transfer documented under a type finding or date conflict is counted there.
+
+#### Rank evidence
+
+| Rank | Complete proposals | Open records with this rank proposed | Total |
+| --- | ---: | ---: | ---: |
+| Class | 0 | 36 | 36 |
+| Order | 0 | 37 | 37 |
+| Family | 3,832 | 26 | 3,858 |
+| Genus | 26,735 | 1,086 | 27,821 |
+| Species | 14,098 | 0 | 14,098 |
+| Subspecies | 27,388 | 0 | 27,388 |
+
+Rank counts overlap. Of 14,536 multi-rank comparisons, 37 are partial. In all, 1,110 records needing review and 38 unresolved records have rank-only proposals. The 36 lizard placeholders support Reptilia and Squamata despite the separate Amphibia and Caudata fields. Twenty have explicit skink annotations. Preserve the blank source family fields. The eleven historical *Hypsiboas* receipts support the genus comparison for the larger *Hyla crepitans* set. Retain *Boana* without choosing among the regional species. The remaining *Plethodon jordani*, *P. wehrlei* and *Pseudacris feriarum* groups also retain supported genera outside their narrower comparisons.
+
+The current [*Aneides ferreus*](https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Plethodontidae/Plethodontinae/Aneides/Aneides-ferreus) and [*A. vagrans*](https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Plethodontidae/Plethodontinae/Aneides/Aneides-vagrans) accounts support 17 conditional changes along the Humboldt and Mendocino coast, one Oregon retention and two open assignments. Four preparations have impossible date sequences. The Trinidad *Plica* comparison is limited to six records. Only the two animals whose exchange entries explicitly record sternosignatus receive the numbered *Rhinella sternosignata* proposal. Six Ecuadorian *Gastrotheca* records fall outside the restricted *marsupiata* range.
+
+#### H029 validation and local preparation
+
+The [reconciliation](validation.json) retains the earlier transitions and adds **h028_effective_results**. The independent check covers 524,785 source rows and all 30 fields defining each of the 5,452 identification groups. The [scope audit](scripts/audit29.py) binds 26,758 records in 388 groups with explicit rank assessments, plus individual evidence elsewhere, to 26,805 distinct source triples. There are 107 individual rank exceptions. The [priority export](scripts/priority29.py) carries 248 open cases. The 136 new source keys are all cited. There are 21,695 citation entries, 2,240 used keys, 2,253 declared keys and 2,217 distinct URLs. The 36 prior shared URL pairs are preserved.
+
+The standalone and prepared readers contain the same scientific payload, 12,331 comparisons and 2,928 exact links to Herpetology literature 0.10. These links include evidence of different strengths. All six prepared lookups are current. The local file and both intercepted host paths passed the reader, keyboard, history, mobile, icon, reciprocal link and Atlas checks. The 27 Atlas examples per host cover all 12 layers. All 54 hosted return links and 12 reopened records passed. Checks include the unflagged CM 9510, the prefixed S7454 and CM 11607. The turtle remains unchanged. Shared navigation, intercepted analytics and all 292 Birds, 136 Herpetology and 1,008 Paleo study selections passed, along with 37 website tests and five shared unit tests.
+
+Only `dist/research/herps/taxonomy/index.html` was prepared here. Repeat preparation was byte-identical. The full web-only selection includes the page ahead of both referring pages, with 108 assets, 15 pages, four discovery entries and 49 sitemap entries. The owner handles publication.
+
+### H028 findings and coverage
+
+H028 adds 69 groups, 673 records and 104 individual documentary checks. Fifteen new groups contain one record each. The remaining 15 crocodilian, 28 caecilian and two tuatara groups account for 72, 89 and eight records respectively. All 24 groups of 21 records also received assessments. Of all 5,452 groups, 1,781 have been assessed. They cover 90.10% of the 170,040 records. H027 and H028 together added 317 groups, 2,300 records and 330 individual checks to H026.
+
+| Name review | Groups | Records before exceptions | Records after exceptions | Newly covered in H028 |
+| --- | ---: | ---: | ---: | ---: |
+| No change | 796 | 64,617 | 78,977 | 288 |
+| Proposed change | 608 | 45,508 | 54,987 | 220 |
+| Needs review | 341 | 42,897 | 19,060 | 105 |
+| Unresolved | 36 | 189 | 187 | 60 |
+| Unreviewed | 3,671 | 16,829 | 16,829 | — |
+
+The first two effective categories total 133,964. The H028 additions include ten individual proposals and 27 individual restrictions. The cumulative totals are 59 and 208 respectively. All prior group opinions, 4,338 individual findings, 23,796 earlier limited comparisons and 191 additional H027 comparisons stand. The latter two sets have no common members. The 4,442 investigations comprise 2,446 records without original type flags and all 152 original holotypes, 22 syntypes and 1,822 paratypes in 448 type-bearing groups. The 2,620 machine matches remain a separate screening count.
+
+#### Historical evidence and custody
+
+* **CM 11607 was the former number of the holotype of *Caecilia caribea*.** [Dunn (1942), p. 509](https://archive.org/details/bulletinofmuseum911942harv/page/509/mode/1up) names MCZ 24520 and reports 145 primary annuli and a length of 390 mm. The [Harvard ledger, p. 91](https://mczbase.mcz.harvard.edu/media/33231), [specimen record](https://mczbase.mcz.harvard.edu/guid/MCZ%3AHerp%3AA-24520) and [photographed label](https://mczbase.mcz.harvard.edu/media/985) support the connection. Both Carnegie snapshots leave the type field blank. The review preserves those fields and the zero count. This is the second unflagged holotype finding, after CM 21462.
+* Carnegie recorded a return to Dunn on 5 February 1941. Harvard received the animals on 18 February. The seven former CM numbers in order of MCZ A-24520–22 and A-24524–27 are 11607, 11609, 11608, 12293, 12294, 12296 and 12295. Two pairs occur in reverse numerical order. A-24523 is outside this set. See Dunn pp. 467, 509, 515 and 536. Six of these cases count as documented transfers. The holotype has its own finding.
+* The [Field Museum record for 19961](https://www.gbif.org/occurrence/668586237) begins a run of five numbered matches to CM 7847, 7849, 7851, 7853 and 7855. [19966](https://www.gbif.org/occurrence/668586242) gives 7860. Carnegie recorded 7859 as retained by Schmidt and 7860 with one remaining. Leave both possible connections open. [19994](https://www.gbif.org/occurrence/668586269) matches CM 7351 but identifies it as *albolabris*. The proposed genus is *Hylarana* under either treatment. Recheck the species against the tag and frog.
+* The review now distinguishes 172 documented transfers, 32 series transfers, 162 partial traces and 27 awaiting a recipient number. Two recently identified Bokermann cases, CM 7341 and 15067, account for the increase in the last category. The increases of 12 documented, five partial and two untraced are all new investigations. CM 7860 has a separate conflict finding. Among the untraced records 17 carry an original type flag. Another 35 originally flagged types have partial traces.
+
+#### How the evidence limits each proposal
+
+| Rank | On Proposed change records | On records still open | Total by rank |
+| --- | ---: | ---: | ---: |
+| Order | 0 | 1 | 1 |
+| Family | 3,768 | 22 | 3,790 |
+| Genus | 26,657 | 876 | 27,533 |
+| Species | 14,037 | 0 | 14,037 |
+| Subspecies | 27,345 | 0 | 27,345 |
+
+Ranks overlap. No class replacement is proposed. The 338 group profiles cover 24,582 rows before individual applicability checks. The 60 individual rank profiles override the group where required. Multiple ranks change on 14,464 records, including 14,463 full proposals plus the partial family and genus proposal for CM 47463. Of 898 records with supported changes at a higher rank only, 896 remain Needs review and two remain Unresolved.
+
+* The [revision of *Mecistops*, Table 1](https://doi.org/10.11646/zootaxa.4504.2.1) identifies CM 39664 and 39665 as *M. leptorhynchus*. These two skulls support species proposals. The later catalogue applies the name to CM 35927 too. Its zoo provenance supports a comparison at genus level only. For *Tomistoma*, retain Gavialidae under [Rio and Mannion (2021), p. 75](https://peerj.com/articles/12094.pdf#page=75) and record the competing checklist placement.
+* Three geographically consistent *Caiman sclerops* records support *C. crocodilus*. Five Virginia northern mole kingsnakes support *Lampropeltis rhombomaculata* despite the later broad *calligaster* label. These latter proposals depend on the recorded origin and identification. Verify scalation and dorsal pattern. Do not extend the proposal to the other 16 entries.
+* Of 21 *Hyla japonica* entries, seven support the combination *Dryophytes japonicus*. Fourteen support the genus change only. Two lots labelled *Pseudacris* contain an explicit alternative of *Hyla* and are held at Hylidae. In India CM 90086–88 support Grandisoniidae while the earlier determination of CM 90089 calls even that family into question.
+* [Frost's generic account](https://amphibiansoftheworld.amnh.org/Amphibia/Gymnophiona/Typhlonectidae/Potomotyphlus) supports retaining *Potomotyphlus* for CM 2906 and 2908 despite *Potamotyphlus* in the later display. Dunn p. 538 and the separate CM 2907 record raise a station and number conflict. Keep measurements with the cited specimens. For the tuatara, P1091 was recatalogued as 37312. Preserve both rows when assessing the number of unique animals.
+
+#### H028 validation and local preparation
+
+The [reconciliation](validation.json) preserves the H025 to H026 and H026 to H027 transition counts. The new **h027_effective_results** section compares the previous and current record outcomes. Only previously unreviewed records changed effective status. A second check compared every original archive row and every later publisher row against the private database, including the 14,665 entries outside the baseline. All 30 fields forming each identification ID were checked independently. The [scope audit](scripts/audit28.py) binds the 24,582 ranked records to all three source rows. The [priority register](scripts/priority28.py) includes the nine type conflicts, 45 provisional paratypes, 27 untraced and 162 partly traced transfers.
+
+All 82 new source keys are used. The register has 20,665 citation entries and 2,104 used keys out of 2,117 declared. There are 2,081 distinct source URLs. The 36 earlier pairs of keys pointing to the same URL remain for citation history. The reader has 12,166 consolidated comparisons and 2,928 exact links to Herpetology literature 0.10. A match does not establish a confirmed use. All six prepared companion lookups passed.
+
+The standalone and prepared readers have identical scientific data. Offline and intercepted browser tests passed for both host paths. The turtle was checked in the reader, favicon and directory and at 16 and 32 pixels. Each Atlas test exercised 21 examples on each host, covering all 12 layers. The hosted check verified 42 return links and eight reopened records, including CM 11607 in its original layer. The browser and navigation checks covered the shared typography and research history, narrow screens, keyboard and filters, links, analytics privacy, home and research navigation and the 136 Herps, 292 Birds and 1,008 Paleo study entries. The 37 website and five shared unit tests passed.
+
+The only website file prepared for H028 is `dist/research/herps/taxonomy/index.html`. Repeat preparation was byte-identical. The verified web-only selection includes it ahead of both referring pages, with 108 assets, 15 pages, four discovery entries and 49 sitemap entries in the full list. Publication remains with the owner. All earlier edition reports below describe their respective historical checks.
+
+### H027 findings and coverage
+
+H027 assessed 248 new groups covering 1,627 records, including 74 singletons. This completes the 19 groups of 22 and the 221 remaining turtle groups, with three groups in both sets. All 321 Testudines groups now have a treatment, covering 28,896 records. Some identifications still need evidence. The additional work includes four degraded determinations and seven groups associated with the Taylor or Golding material.
+
+| Name review | Groups | Records before exceptions | Records after exceptions |
+| --- | ---: | ---: | ---: |
+| No change | 756 | 64,317 | 78,689 |
+| Proposed change | 592 | 45,280 | 54,767 |
+| Needs review | 335 | 42,814 | 18,955 |
+| Unresolved | 29 | 127 | 127 |
+| Unreviewed | 3,740 | 17,502 | 17,502 |
+
+H027 adds 837 no-change and 414 proposed records from the unreviewed queue. A further 177 formerly held records have a proposal. The combined total is 133,456, up 1,428. Another 328 new records require review and 48 remain indeterminate. All 1,464 earlier group opinions and 23,796 earlier limited assignments stand. All 4,112 previous individual identities remain bound. Of 226 new documentary checks, 23 hold back an individual recommendation and four make a narrower proposal. The cumulative totals are 181 holds and 49 individual proposals. The 4,338 checks include 2,342 without original type flags and all 152 holotypes, 22 syntypes and 1,822 paratypes across 448 type-bearing groups. None implies examination of an animal or owner approval.
+
+#### Decisions at different ranks
+
+The new register assesses six ranks for 269 groups, including all nine formerly unresolved groups and 12 larger earlier comparisons. These groups cover 23,909 source rows before exceptions. Separate rank assessments protect 23 individual holds. A restricted opinion takes precedence over a geographic comparison, followed by the group treatment. The two kinds of geographic comparison are disjoint. See `rank_review`, `rank_exception` and `comparison_scope` in the private assessment. The `subset` and `selected` tables record the two additional comparisons and their 191 members. Related specimens and records in the same container do not inherit individual decisions.
+
+| Proposed replacement | On Proposed change records | On records still open | Total by rank |
+| --- | ---: | ---: | ---: |
+| Order | 0 | 1 | 1 |
+| Family | 3,694 | 19 | 3,713 |
+| Genus | 26,541 | 839 | 27,380 |
+| Species | 13,978 | 0 | 13,978 |
+| Subspecies | 27,279 | 0 | 27,279 |
+
+Ranks overlap. The reader shows 14,411 multiple-rank records, including 14,410 with a full proposal. A further 856 Needs review records and two Unresolved records support at least one rank change. CM 47463 supports *Mauremys* and Geoemydidae under either competing identification. The evidence for *sinensis* versus *mutica kami* is inadequate. For the missing R466 the old ordinal placement Serpentes can be compared to Squamata without proposing a genus. The remainder of the broad *Elaphe obsoleta obsoleta* group supports *Pantherophis* for 340 records. The 329 residual *Bufo marinus* records support *Rhinella*. These are rank proposals only.
+
+* A second comparison applies *Incilius nebulifer* to 177 singly recorded [Gulf Coast toads](https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Incilius/Incilius-nebulifer) in documented Louisiana and Texas counties. It excludes records with a stated life stage, conflicting history or warning. Another 76 support *Incilius* alone. The two historical uses of *valliceps* remain distinguishable.
+* The [turtle checklist](https://doi.org/10.3854/crm.10.checklist.atlas.v10.2025), pp. 133–134 and 138–139, supports *Kinosternon cruentatum* for 14 Quintana Roo records filed under the named race. Two zoo skeletons lack the necessary provenance. The four Sonoran *K. arizonense* records concern living stock and support *K. stejnegeri*. Ten *Emydura* entries have the structured epithet *subglossa* despite the displayed *subglobosa*. This differs from H026’s DIEROCHELYS, where the structured genus was already correct.
+* Four North African records under *Rana esculenta* support *Pelophylax saharicus*. CM 3803 is described as a wax teaching model and cannot establish a biological identification. Retain the qualifications of the two *Desmognathus cf.* groups. The single *Sternotherus sp.* embryo has a different problem from the five juveniles under the uppercase name. Kinosternidae remains defensible for the embryo.
+
+#### Individual evidence and open questions
+
+* [Harvard R-20156](https://mczbase.mcz.harvard.edu/guid/MCZ%3AHerp%3AR-20156) gives the Carnegie exchange and old tag 2039. This identifies P2039. [R-20157](https://mczbase.mcz.harvard.edu/guid/MCZ%3AHerp%3AR-20157) and [R-20158](https://mczbase.mcz.harvard.edu/guid/MCZ%3AHerp%3AR-20158) record both old tags mixed. P2040 and P2041 are linked as a pair. Keep the two possible assignments open. The documentary categories now include 160 documented, 32 series, 157 partial and 25 untraced transfers. Thirty-six additional partial cases explain that increase. Seven previous partial accounts gained evidence.
+* The [Taylor exchange ledger](https://mczbase.mcz.harvard.edu/media/36686) ties R975 and R974 to Harvard R-20144–45. It conflicts with the digital island hierarchy and supplies no outgoing P numbers. Taylor’s corrected prefrontal counts pool specimens. [R-20124](https://mczbase.mcz.harvard.edu/guid/MCZ%3AHerp%3AR-20124) is a lead for P2404, the only missing record of P2403–07. Its paratype attribution is inferential. The [Harvard ledger](https://mczbase.mcz.harvard.edu/media/37477), p. 199, and five [R-53927 images](https://mczbase.mcz.harvard.edu/guid/MCZ%3AHerp%3AR-53927) establish another division of Chicago 1334 but leave S8113 unassigned.
+* [Rhodin and colleagues](https://chelonian.org/wp-content/uploads/file/Rhodin_etal_1982_P_hogei.pdf), p. 181, cite a Brazilian turtle as CM 3132. The relevant record is R3132. Literal 3132 is a Pennsylvania salamander. [Eigenmann’s itinerary](https://archive.org/details/annalsofcarnegie07carn/page/304/mode/1up) corroborates station 49 and the June 1908 creek collection. The state still needs checking. Compare stations 16 and 130 before assigning the year and drainage for R3133–36. [The later distribution paper](https://chelonian.org/wp-content/uploads/file/Rhodin_etal_1984c_Platemys.pdf), p. 784, gives the Uruguayan vouchers 56469–70 and 62244. The S9995 mount and S9996 bones represent two catalogue entries from one Galápagos animal. Check the island and mount documentation before changing its determination.
+
+#### H027 audit trail
+
+The reader has 12,077 consolidated comparisons. All 72 additional source keys are cited, bringing the number used to 2,022 of 2,035 declarations. The 2,620 machine screening matches remain a separate count. Herpetology literature 0.10 supplies 2,928 exact evidence links. These include evidence categories beyond confirmed uses. The shared matcher compares both occurrence and catalogue identifiers, and public links preserve catalogue prefixes.
+
+The [priority export](scripts/priority27.py) covers the nine type conflicts, 45 provisional paratypes, 25 untraced and 157 partially traced transfers. It records 62 new or expanded accounts among these 236 cases. Elsewhere four existing paratype accounts were expanded, for 30 earlier accounts revised overall. The [scope audit](scripts/audit27.py) records 23,970 distinct source bindings, including the individually investigated records outside the rank groups. Each row has separate digests for the two archive rows and the later publisher row. The private research log distinguishes full scans, accounts, unsuccessful searches and unresolved assignments.
+
+Both reader versions passed the local browser tests and match in scientific content. The prepared page is `/research/herps/taxonomy/`. The repeat preparation produced identical bytes. The local web-only selection included 108 assets, 15 pages, four discovery metadata entries and 49 sitemap entries. These counts describe this build. The prior H026 values below remain historical. No publication was performed.
 
 ### H026 findings and coverage
 
@@ -440,7 +756,7 @@ The configured Darwin Core archive, metadata, dataset XML, rights, citation and 
 
 * `private/herps.sqlite` freezes the paired rows, verbatim determinations, headers and later comparison with triggers. A stable CMH key uses the GBIF occurrence number within the checked dataset. A CMHI key uses the first 24 hex digits of SHA-256 of the versioned UTF-8 determination defined in `scripts/intake.py`. The 30 ordered fields in `baseline.json` preserve rank, qualifiers, authorship, classification, remarks and stated sources. They distinguish 5,452 groups from 5,408 name strings. There are 1,932 qualifiers and 691 records with previous identifications.
 * [CM IPT 9.3](https://ipt.carnegiemnh.org/ipt/resource?r=cm_herps&v=9.3) of 18 December 2026 is a separate comparison. All 170,040 occurrence and catalogue pairs have a unique match. The other 14,665 rows remain outside the baseline. There are 58,373 name differences and 2,077 differences in type wording after trimming and case folding. Expanded designations are common. Among records previously without a flag, 70 topotypes and 11 other status leads require separate interpretation.
-* `private/H026/assessment.sqlite` links the crosswalk, records, individual findings, sources, locators, revision and queue. The paired record keys in `research/H026-bindings.json` guard against attaching findings to a different occurrence. All prior identity files are checked before a later edition is built. Earlier editions remain in their own private folders. Research inputs and earlier reasoning belong in the private workspace. Keep downloads, database contents, logs, screenshots and release snapshots out of public Git and the site.
+* `private/H036/assessment.sqlite` links the crosswalk, records, individual findings, sources, locators, revision and queue. The paired record keys in `research/H036-bindings.json` guard against attaching findings to a different occurrence. All prior identity files are checked before a later edition is built. Earlier editions remain in their own private folders. Research inputs and earlier reasoning belong in the private workspace. Keep downloads, database contents, logs, screenshots and release snapshots out of public Git and the site.
 
 ## Authority and evidence
 
@@ -448,7 +764,79 @@ As checked 28 December 2026, no current section-wide checklist could be establis
 
 The guide separates the original determination, GBIF interpretation, later CM evidence, working treatment and zoological authorship. The independent working choices are [Frost, ASW 6.2](https://amphibiansoftheworld.amnh.org/) for amphibian name histories, [The Reptile Database, October 2026](https://www.reptile-database.org/data/index.html) for reptile comparisons, [SSAR 9th edition](https://ssarherps.org/publications/north-american-checklist/) for North America north of Mexico and [TTWG 10th edition](https://doi.org/10.3854/crm.10.checklist.atlas.v10.2025) for turtles. Use original descriptions, revisions and the Code for disputed cases. The 2,620 groups with a binomial screening match have no automatic decision. [AmphibiaWeb data access](https://amphibiaweb.org/data/access.html) returned a human verification page for the download. Its [terms](https://amphibiaweb.org/data/datause.html) and [ASW conditions](https://amphibiansoftheworld.amnh.org/Copyright-and-terms-of-use) were checked. The reptile checklist terms page was unavailable. Do not redistribute source databases or article files. The dated source declarations, type entries and locators are in `research/evidence.py`, its edition modules from `second.py` through `twentyfirst.py`, `series.py` and the H004 and H005 text tables. The associated identity lists preserve the complete catalogue value. The research input digests include the digitized Annals and Philippine Journal texts as well as downloaded articles and specialist accounts. A secondary report remains a secondary report even when its citation is precise.
 
-## H026 continuation and evidence gaps
+## H036 continuation and evidence gaps
+
+Before assigning H037, check for newer work and verify the manifest under `private/H036/verified/a6c79d0069c3458d7d774613115934e5a342325f92993491b187117d52cbe177/`. The database digest is `14dcd0f34d2171d0bdff8d2f14a17538666d8f035df8b5f557058aee6feac2a5`. Read `research-log.md`, `priority-415.csv`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json` in `private/H036/` alongside the current validation. There are 4,128 identification tasks and 3,264 follow-ups. These overlap assessed material. 163,637 records still lack individual checks.
+
+Begin with the 58 remaining groups of eleven and the largest open groups lacking a rank assessment. Check Microhyla ornata and Iguana iguana (66 each), Sitana ponticeriana and the 65-record Sceloporus series. Seek Horton’s p. 75 and an outgoing list for S7994 and S7995, the missing tag for Taylor’s Bunawan MCZ R-20124, the original P2253–56 list, the split of Gadow numbers 1022, 1026 and 1334, and the ENCB conversion of JLL 7 for CM 45933. Recheck Greer’s 21 Lankascincus, Grobman p. 178, Broadley p. 21, Wallach and Boundy’s complete 2005 type list and Dixon and Michaud’s two lists. Seek the Leberman photograph of CM 105842 under accession 32875, individual receipts for 43561, S5713, 6714, 44421 and S4407, field numbers for FMNH 21170–71 and dates for the Chicago series. Preserve the H034 island distinctions, revisit Harvard’s 6645 and 6646 readings, the USNM dispatches for 40338 and 40353 and the Laurent receipts for 4228, 4229 and 50439–40. The seven H029 provisional numbers without an amended entry are 89457, 89458, 92650–52, R214 and S4843. Keep the 2014 caption for 92651 separate from evidence in the original account.
+
+## H035 continuation and evidence gaps
+
+Before assigning H036, check for newer work and verify the manifest under `private/H035/verified/9fc969461c8da49b67d801d893d42505b5578fa083939f93103211529f202dac/`. The database digest is `f6964ccf54b4e71679b8e76e31062745a29fdcfbc1bba5e34022ed557cace8e7`. Read `research-log.md`, `priority-409.csv`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json` in `private/H035/` alongside the current validation. There are 4,177 identification tasks and 3,224 follow-ups. These overlap assessed material. 163,799 records still lack individual checks.
+
+Begin H036 with the 52 remaining groups of twelve, all Squamata, and related smaller lots. Prioritize the Philippine Lipinia and Rhabdophis series, Caribbean boas, and African toads and reptiles linked to unresolved transfers. The next unranked groups include Platymantis myersi, Hemidactylus brookii and Mabuya varia at 71 each. Recheck the original Taylor inclusion and tag lists for P2253–56 and P2404, the Gadow divisions of 1022, 1026 and 1334, and the JLL 7 conversion for 45933. Seek the original enumeration for Greer’s 21 Lankascincus, Grobman p. 178, Broadley p. 21 and Wallach and Boundy. Find the actual receipt or dated dispatch for CM 43561, S5713 and 6714. Verify FMNH 21170 and 21171 against the CM numbers and measurements. Look for individual Chicago dates on the Chitau series. Revisit the Harvard 6645 and 6646 readings, USNM dispatches for 40338 and 40353, Laurent receipts for 4228, 4229 and 50439–40, and original page images for Elvecia and the 2015 Honduran anole list. Preserve the H034 island and lot distinctions.
+
+## H034 continuation and evidence gaps
+
+Before assigning H035, check for newer work and verify the manifest under `private/H034/verified/fd31d4ad4d10b6958182a56391284d72571063a7bef3c833e8b104534321576b/`. The database digest is `c7cba256e40b52817a8d3f1ebc581edf61eb3f31dacc92b704da2b75294b9232`. Read `research-log.md`, `priority-359.csv`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json` in `private/H034/` alongside the current validation. There are 4,188 identification tasks and 3,223 follow-ups. These overlap assessed material. 164,021 records still lack individual checks.
+
+Begin with the 63 groups of 12 and additional linked lots. Check the 1947 and 1948 islands against Wilson and Hahn's remaining lists, including the island of CM 27610. Reconstruct recipient runs for CM 6714 and S5713 in Chicago by Boulton event and date, not adjacent numbers. Look for the USNM dispatch for 40338 and 40353 and a separate 1978 Laurent receipt for 4228, 4229 and 50439–40. For the Taylor specimens require original inclusion and tag allocation. For Gadow seek the 1022, 1026 and 1334 lot divisions. For CM 45933 require the JLL 7 tag conversion. Prioritize Greer’s actual CM list, Grobman p. 178, Broadley’s catalogue allocations and Wallach and Boundy’s CMFS list. Check the 2015 anole list and the Elvecia entries against original page images. Reassess the next unranked large groups and the newly exposed species limits, including R104 and R361.
+
+## H033 continuation and evidence gaps
+
+Before assigning H034, check for newer work and verify the manifest under `private/H033/verified/bc4ff3833bd82eb930ccd2c34977ddc50dc64a4fef3f754ad66668590176c7db/`. The database digest is `5508e9299516c650a491b91ca82b16d0da0c19390bbe6090fd08971a7096232b`. Read `research-log.md`, `priority-345.csv`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json` in `private/H033/` alongside the current validation. There are 4,229 identification tasks and 3,198 follow-ups. These overlap assessed material. 164,232 records still lack individual checks.
+
+Start with Griffin’s R48 and R361 in the nine-record strigilis group, checking scale counts, dates and provenance against the full revision. Pursue the original Griffin 1910 account of Haplonodon and reconcile the new combination with its authorship. The next large groups comprise 53 of 13 and 63 of 12. Among individual problems prioritize the Taylor and Gadow records, JLL 7 distribution ledger, original type lists and the tag sequences in the Potosí and Bolivian exchanges. Check individual accession records and catalogue ledgers where an event match cannot distinguish members of the lot.
+
+## H032 continuation and evidence gaps
+
+Before assigning H033, check for newer work and verify the manifest under `private/H032/verified/55ac9f4add5bfc1a2de701ba3d53c2b9cbfd4e4475ed5d6695ed53608c3d48b4/`. The database digest is `de67d54ec79b5437c1efff76beb2b8313e593381007952a157a5748b8ef08387`. Read `research-log.md`, `priority-318.csv`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json` in `private/H032/` alongside the current validation. There are 4,281 identification tasks and 3,185 follow-ups. These overlap assessed material. 164,585 records still lack individual checks.
+
+Continue with the 45 groups of 15 and 36 groups of 14. Test the Crater Lake and Brookings exchanges against Louisiana registers, the Taylor material against Harvard and the San José and Buenavista animals against California Academy numbers. Keep the nine conflicts, original paratype enumerations and untraced exchanges in view.
+
+## H031 continuation and evidence gaps
+
+Before assigning H032, check for newer work and verify the manifest under `private/H031/verified/54de038298246c53d7e4bca46e2dec2946b95fb5342daa6fbe35e61a464b4bf3/`. The database digest is `0423825aca23ed78c2f143f72efcb9192007f5b0ede1a9a6cd4fcb56aaf272b8`. Read `research-log.md`, `priority-315.csv`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json` in `private/H031/` alongside the current validation. There are 4,331 identification tasks and 3,132 follow-ups. These overlap assessed material. 164,931 records still lack individual checks.
+
+Continue with the 37 groups of 16. Compare the Bahamian exchange with Michigan’s original numbers, Umtali field numbers with Zimbabwe and the historical paratype series with independent recipient catalogues. Recheck the original lists and the unresolved transfers in the priority file. Seek evidence at each rank separately.
+
+## H030 continuation and evidence gaps
+
+Before assigning H031, check for newer work and verify the manifest under `private/H030/verified/17dbe61d5511da9b04dcfe06d6588fddea2b1a33cc9ed4f3e4854fb16309f58f/`. The database digest is `7f40109088e7596ef7191222f416003024d6aab3c93d16ad7f9efc414e0758f0`. Read `research-log.md`, `priority-302.csv`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json` in `private/H030/` alongside the current validation. There are 4,379 identification tasks and 3,124 follow-ups. These overlap assessed material. 165,223 records still lack individual checks.
+
+Start with groups of 18 and 17. Compare Good’s Cameroon series with FMNH numbers and the G. A. Link series with Harvard’s ledger. Pursue the individual issues in the private log and recheck higher ranks of large open groups.
+
+## H029 continuation and evidence gaps
+
+Check the active instructions, working trees, companion and latest verified folder before assigning H030. The H029 portable digest is `104dee7d98f9a94ca5f01ba9c1377ba03f6f2627bb08ccd2ba9ffd69d9d8551b`. Use that folder name under `private/H029/verified/`. The database digest is `fc2e7d3c95faef3987163ce5f8a3ee95ca55286d62306befd5df0857134ef366`. Read the private `research-log.md`, `priority-248.csv`, `receipt-audit.json`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json` with the current validation. The 4,425 identification tasks and 3,120 follow-ups overlap assessed records. There are 165,408 records without individual checks. Among original types 282 have a conflict in the finding label and 684 appear under the broader Conflicts filter.
+
+1. Pursue Taylor’s dispatch and tag allocations for P2253–56 and P2404, the Chicago subdivisions and diagnostic characters for Gadow’s S8113–15 and the ENCB distribution list for JLL 7 on 45933. Preserve the existing exclusions. Seek Greer p. 62 for the 21 Sri Lankan skinks, Grobman p. 178, Broadley p. 21 and the original Wallach and Boundy CMFS schedule. The 2014 caption specifically corroborates 92651. The journal issue record does not supply the 2005 schedule.
+2. Follow the three zero balances in the Smithsonian block, especially the reported Bokermann transfer. Check the 1935 Field Museum accession register for the 6476 pair. Trace the Laurent, Whitaker, Hahn, Boulton and Umtali receipts alongside the 17 originally flagged transfer cases. Seek a dated source tying A-3339 to an individual Chicago entry.
+3. The remaining unreviewed groups are 870 Anura covering 4,129 records, 157 Caudata covering 773 and 2,598 Squamata covering 11,216. The 39 groups of 19 and 30 of 18 account for 1,281 records. Include related smaller groups, mixed determinations and priority qualifiers. Investigate *Limnonectes keralensis*, *Bufo valliceps valliceps*, *Ambystoma macrodactylum* and *Micrurus fulvius tenere* with their prior regional and species comparisons.
+4. Return to the 1,289 *Desmognathus ochrophaeus*, 721 *D. fuscus fuscus*, 714 *Limnonectes limnocharis* and 704 *Eurycea bislineata* still needing review. Seek drainage-level, call, tissue and numbered evidence. Check the three newly separated North American salamander and chorus frog rank comparisons against individual vouchers. Keep the five Smithsonian conflicts open.
+5. Preserve all prior snapshots, the 4,077 pinned research inputs and the private binding tables. New edition modules and bindings are ignored under the shared research exclusion. A fresh checkout alone cannot reproduce the release. When extending the validator, release an older SQLite attachment after its last comparison. Verify both restricted comparison sets, the seven explicit retentions and all transitions. Use both reader tests and the expanded Atlas cases.
+
+## H028 continuation and evidence gaps, retained for comparison
+
+Check current instructions, the companion and the latest manifests before assigning H029. The H028 portable digest is `427e11b9e74e554674b53401c73b051e1f1462a5c72055db2d0972a0ca272b57`. Verify the corresponding folder under `private/H028/verified/`. The working database digest is `6588a7e4cd40f442d28846b66465dc9f81eeffaaa35ee3c103c98862e5e85854`. Use the [reconciliation](validation.json) and the private files `assessment.sqlite`, `priority-243.csv`, `research-log.md`, `scope-audit.json`, `scope-records.csv`, `evidence-audit.json` and `verification.json`. The queue has 3,065 individual follow-ups and 4,455 identification tasks, which overlap assessed work. There are 165,598 records without individual documentary checks. Of originally flagged types, 282 have an individual conflict label and 684 appear under the broader Conflicts filter. Nine still have the specific finding Type conflict.
+
+1. Seek the original Taylor dispatch schedules and labels for P2253–56 and P2404, and the Chicago split and scalation evidence for Gadow's S8113–15. Keep the ENCB JLL 7 history for CM 45933 distinct from UCM 35751. For the 45 provisional cases prioritize Greer's numbered series, Grobman p. 178, Wallach and Boundy's CMFS list, Broadley's p. 21 and Rivero's actual November list. The failed searches and existing comparison evidence remain in the H027 log.
+2. Check the two new Bokermann transfers, Chicago's notes for 19883 and original-number evidence for 19966, the competing names for 19994 and the unidentified Harvard receipt of P472. Reconcile 2907–08 with Taylor's 1972 correspondence. Preserve the 1941 ledger reversals and distinguish published designation, custody and current identification. Continue the Umtali receipts, Enslow Park, Sonora and Lillo series.
+3. The remaining unreviewed sets are 877 Anura groups covering 4,232 records, 162 Caudata covering 849 and 2,632 Squamata covering 11,748. The 30 groups of 20 and 39 groups of 19 account for 1,341 records. Link related determinations across sizes, including *Gastrotheca*, *Lampropeltis*, *Agama*, *Sceloporus*, *Siren* and the degraded ZZ LIZARD records. Preserve the distinction between a group with an assessment and a resolved specimen.
+4. Revisit the remaining 1,289 *Desmognathus ochrophaeus*, 721 *D. fuscus fuscus*, 714 *Limnonectes limnocharis* and 704 *Eurycea bislineata*. Seek voucher-level sampling, drainage and contact-zone evidence. The 275 *Plethodon jordani*, 265 *Pseudacris feriarum* and 264 *Plethodon wehrlei* still held are priorities for further rank analysis.
+5. Preserve the sealed H028 publication keys and bindings. Use the exact predicates for both regional sets. The private input fingerprints include 188 H028 source files. Extend the edition-specific priority, audit and checkpoint procedures before rebuilding. Compare both effective outcomes and underlying group, individual, rank and regional data against the sealed register, excluding only expected edition metadata. Keep the original flags and the expanded Atlas regression examples.
+
+## H027 continuation and evidence gaps, retained for comparison
+
+Start with the latest verified manifest under `private/H027/verified/`, [validation](validation.json), `private/H027/assessment.sqlite`, `priority-236.csv`, `scope-audit.json`, `scope-records.csv` and `research-log.md`. Verify the working register against the sealed copy and look for later editions before assigning H028. The database has 3,031 individual follow-ups and 4,511 identification tasks. The conflict filter is broader than the 282 flagged cases with conflicts or the nine disputed historical roles. There are 165,702 records without individual documentary checks.
+
+1. Check original dispatch lists and surviving tag or label images for P2253–56 and P2404. For S8113–15 seek the Chicago loan and split schedule with measurements and scalation. Resolve the ENCB distribution of JLL 7 against CM 45933 and UCM 35751. The Colorado match leaves the original type role open.
+2. Seek the original lists for Greer, Grobman, Wallach and Boundy, and Broadley p. 21 for UM 12191 and 12273. The Zimbabwe public records do not establish membership. Resolve the Dixon and Michaud Carnegie numbers separately from the three corrected Harvard numbers. Preserve the 45 provisional designations.
+3. Of the 25 untraced transfers, 17 concern flagged types. Seek the 1967 Umtali receipts, seven Enslow Park gifts, four Sonora exchanges, Lillo records and corresponding numbered recipients. For the 157 partial cases prioritize missing former codes and shipment numbers. The USA and Philippine records with several plausible recipients need individual tags.
+4. No unreviewed group exceeds 21 records. The 24 groups of 21 account for 504 records. Smaller coherent sets include 15 crocodilian groups with 72 records, two tuatara groups with eight, and 28 caecilian groups with 89. Continue the geographic and voucher work on rice frogs and southern Appalachian salamanders. Preserve independent genus and family evidence when species remain open.
+5. The historical 23,796 assignments and additional 191 require separate predicates. Preserve the H027 rank profiles, exceptions, evidence dates and dated transitions. Keep cumulative earlier comparisons separate if needed to stay below SQLite’s attachment limit. The change registry for this edition is `h026_effective_results` in validation.json.
+
+## H026 continuation and evidence gaps, retained for comparison
 
 Resume from H026. There are 3,988 unreviewed groups and 19,129 unreviewed records, 18,804 needing review and 79 unresolved. The individual follow-up queue has 2,997 entries. The 282 flagged records with a conflict include nine disputed type assignments. Worklists overlap.
 
@@ -548,23 +936,38 @@ python -B scripts/review.py
 python -B scripts/historic.py
 python -B scripts/build.py
 python -B scripts/validate.py
-python -B scripts/priority26.py  # H026 only
+python -B scripts/priority_current.py
+python -B scripts/audit_current.py
 $env:NODE_PATH = (Get-Item -LiteralPath '../mammal-taxonomy-review/node_modules').Target
 node scripts/test.cjs offline
 node scripts/check_atlas.cjs
 python -B scripts/website.py
+python -B scripts/website.py --apply
 python -B scripts/website.py --apply
 python -B scripts/website.py --check
 node scripts/test.cjs hosted
 node scripts/check_atlas.cjs --hosted
 python -B ../review-style/check_review.py herps_taxonomy review/index.html
 python -B ../review-style/review_matches.py
+python -B -m unittest discover -s ../review-style -p test_review_matches.py
+node ../review-style/check-links.cjs
+python -B ../review-style/check_review.py herps_literature ../Carnegie-Herps-Audit/deliverables/Carnegie_Herps_Audit_2005-2026.html
+# Run the website unit, study and intercepted analytics tests in the website checkout.
+python -B private/H036/navigation.py
+node private/H036/compare.cjs
+python -B private/H036/evidence_audit.py
+# H036 also verifies the four skink lists and reconciles the seven editions against H029.
+# Use a Python environment with pypdfium2 for the voucher check.
+python -B private/H036/voucher_check.py
+python -B private/H036/comparison.py
+# Confirm the observed test results in the edition-specific receipt before saving it.
+python -B private/H036/record_checks.py
 python -B scripts/checkpoint.py
 ```
 
 Stop on a failed project check. If the shared matcher flags a different project, report the affected owner and leave its files untouched. The page-specific preparation verifies the portable hash, offline test, component freshness, turtle, manifest and unchanged payload. It writes only `dist/research/herps/taxonomy/index.html` in the sibling website. Repeat the preparation and compare hashes. Save the verified source and receipts privately under the portable SHA-256. Never upload from this project.
 
-The builder checks the active Atlas groups and content-addressed chunks for the catalogue and GBIF pair, including unmapped records. All 170,040 catalogue values are unique in this edition. The globe uses the Atlas artwork and sends the layer and complete catalogue number to the Herps route, for example `/atlas/herps?layer=herps-types&record=3312`. Both host layouts are tested against the local Atlas build. Link to record and the literature comparison use the complete catalogue number. Cross-links still require an exact occurrence and catalogue match internally. The separate GBIF link sits with the interpreted name. The hosted test opens 18 addresses in each host layout, checks the occurrence and inspects the raw Taxonomy Review link on each Atlas card. It follows that link for CM 1727, P1772 and 157098 on both hosts, verifies the occurrence and compares the return globe URL. It covers all 12 layers, including an unmapped skeleton, two prefixed geckos and a holotype found outside the type flags. The four initial routing cases are CM 3312 (holotype), P1772 (syntype), 3283 (paratype) and 157606 (alcohol). The 1,844 syntypes and paratypes share one Atlas layer and retain separate reader filters. The 152 holotypes have their own layer. The assigned `assets/turtle.svg` remains unchanged, with the same art embedded in the portable and hosted favicon and masthead and referenced by both website cards.
+The builder checks the active Atlas groups and content-addressed chunks for the catalogue and GBIF pair, including unmapped records. All 170,040 catalogue values are unique in this edition. The globe uses the Atlas artwork and sends the layer and complete catalogue number to the Herps route, for example `/atlas/herps?layer=herps-types&record=3312`. Both host layouts are tested against the local Atlas build. Link to record and the literature comparison use the complete catalogue number. Cross-links still require an exact occurrence and catalogue match internally. The separate GBIF link sits with the interpreted name. The hosted test opens 27 addresses in each host layout, checks the occurrence and inspects the raw Taxonomy Review link on each Atlas card. It follows that link for CM 1727, P1772, 157098, 11607, 9510 and S7454 on both hosts, verifies the occurrence and compares the return globe URL. It covers all 12 layers, including an unmapped skeleton, two prefixed geckos and a holotype found outside the type flags. The four initial routing cases are CM 3312 (holotype), P1772 (syntype), 3283 (paratype) and 157606 (alcohol). The 1,844 syntypes and paratypes share one Atlas layer and retain separate reader filters. The 152 holotypes have their own layer. The assigned `assets/turtle.svg` remains unchanged, with the same art embedded in the portable and hosted favicon and masthead and referenced by both website cards.
 
 The shared link tests exercise the file and both intercepted public URL layouts. The page tests also cover mismatched identifiers, repeated-number choice with synthetic data, history, counts, keyboard, narrow screens and blocked external requests. Run the website's Herps, discovery and navigation tests locally. Public data excludes coordinates, precise site fields, raw remarks, the private crosswalk and the research queue. Companion links use exact evidence in the prepared literature reader. Do not edit or prepare that reader here. Only the owner runs the website publisher.
 

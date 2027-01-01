@@ -12,7 +12,7 @@ from evidence import url
 from subspecies import Subspecies
 from skins import SkinReview
 from largest import Largest
-from priority import Priority,FOLLOWUP,QUEUE
+from priority import Priority,FOLLOWUP,QUEUE,RANKED481,NAMED481
 
 RULES = ROOT/'scripts/research.tsv'
 RESEARCH = ROOT/'research'
@@ -271,6 +271,8 @@ class Research:
         self.priority=Priority(ck,ev)
         self.followup=Priority(ck,ev,FOLLOWUP)
         self.queue=Priority(ck,ev,QUEUE)
+        self.ranked481=Priority(ck,ev,RANKED481)
+        self.named481=Priority(ck,ev,NAMED481)
         with RULES.open(encoding='utf-8-sig',newline='') as f:
             self.rules={}
             for rule in csv.DictReader(f,delimiter='\t'):
@@ -357,6 +359,8 @@ class Research:
         scope=self.priority.apply(g,r,scope,counts)
         scope=self.followup.apply(g,r,scope,counts)
         scope=self.queue.apply(g,r,scope,counts)
+        scope=self.ranked481.apply(g,r,scope,counts)
+        scope=self.named481.apply(g,r,scope,counts)
         if scope=='Pending' and g['status']=='Review' and MIXED not in g['flags']:
             counts['pendingReview'][label]+=1
         counts['secondPass'][scope]+=1
@@ -400,3 +404,5 @@ class Research:
         self.priority.write(RESEARCH/'records.csv',safe)
         self.followup.write(RESEARCH/'records.csv',safe)
         self.queue.write(RESEARCH/'records.csv',safe)
+        self.ranked481.write(RESEARCH/'records.csv',safe)
+        self.named481.write(RESEARCH/'records.csv',safe)

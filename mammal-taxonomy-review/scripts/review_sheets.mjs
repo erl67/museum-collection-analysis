@@ -6,14 +6,16 @@ import { FileBlob, SpreadsheetFile } from '@oai/artifact-tool';
 
 const guide='Review guide', comparisons='Consolidated findings', proposals='Proposed changes',
       details='Finding details', refs='References', finder='Specimen finder';
-const byRank=process.argv.some(a=>a==='b033'||a==='--b033');
+import {followUp,current,display,selected} from './review_terms.mjs';
+const independent=current||process.argv.some(a=>a==='b034'||a==='--b034');
+const byRank=independent||process.argv.some(a=>a==='b033'||a==='--b033');
 const families=byRank||process.argv.some(a=>a==='b032'||a==='--b032');
 const evidence=families||process.argv.some(a=>a==='b031'||a==='--b031');
 const wolves=evidence||process.argv.some(a=>a==='b030'||a==='--b030');
 const montana=wolves||process.argv.some(a=>a==='b029'||a==='--b029');
 const fresh=montana||process.argv.includes('b028')||process.argv.includes('--b028');
 const updated=fresh||process.argv.includes('b027')||process.argv.includes('--b027');
-const releaseTotals=byRank?[66463,7383,702,7684,648]:families?[66463,7383,610,5682,556]:wolves?[66463,7383,610,5682,560]:montana?[66463,7381,610,5682,561]:updated?[66463,7375,610,5683,fresh?562:572]:[66463,7374,610,5683,610];
+const releaseTotals=followUp?[66463,8136,702,7684,648]:independent?[66463,7940,702,7684,648]:byRank?[66463,7383,702,7684,648]:families?[66463,7383,610,5682,556]:wolves?[66463,7383,610,5682,560]:montana?[66463,7381,610,5682,561]:updated?[66463,7375,610,5683,fresh?562:572]:[66463,7374,610,5683,610];
 const tabs=[guide,comparisons,proposals,details,refs,finder];
 export function reserve(wb){
   for(const label of tabs)wb.worksheets.add(label);
@@ -130,12 +132,14 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
     ['CM number / GBIF if shared','Comparison','Original name and qualifier','GBIF occurrence ID'],
     [29,31,64,26],'CMfinder',24,[
     [0,paper,font(dark,true),{format:'@'}],[1,green,font(teal,true),focus],[3,null,font(muted),{format:'@'}]]);
+  const additionalLinks=followUp?['Link 8','Link 9','Link 10','Link 11']:[];
+  const sourceColumns=[3,4,7,8,9,10,11,...additionalLinks.map((_,j)=>j+12)];
   grid(refs,teal,works,
-    ['Comparison','No.','Reference','Link 1','Link 2','Used in','Source notes and locations','Link 3','Link 4','Link 5','Link 6','Link 7','Where cited'],
-    [24,10,64,22,22,39,98,23,23,23,23,23,22],'CMreferences',48,[
+    ['Comparison','No.','Reference','Link 1','Link 2','Used in','Source notes and locations','Link 3','Link 4','Link 5','Link 6','Link 7',...additionalLinks,'Where cited'],
+    [24,10,64,22,22,39,98,23,23,23,23,23,...additionalLinks.map(()=>23),22],'CMreferences',48,[
     [0,paper,font(dark,true)],[1,green,font(teal,true),center],[5,paper,font(muted)],[6,warm,null,focus],
-    ...[3,4,7,8,9,10,11].map(j=>[j,null,linkFont,focus])],
-    row=>{for(let j of [3,4,7,8,9,10,11])if(row[j])row[j]=hyperlink(row[j][1],row[j][0])});
+    ...sourceColumns.map(j=>[j,null,linkFont,focus])],
+    row=>{for(let j of sourceColumns)if(row[j])row[j]=hyperlink(row[j][1],row[j][0])});
   grid(details,teal,questions,
     ['Comparison','Subject','Review stage','Finding','Evidence and numbered sources','Implication and next check','Sources','Decision sheet','Confidence or scope',updated?'Recorded → reviewed':'Recorded → proposed','Supporting details and name history','Decision ID','Identification ID'],
     [24,26,16,25,79,64,24,24,25,39,98,28,32],'CMfindingDetails',52,[
@@ -173,13 +177,14 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
       row[7]='=INDEX('+sourceRange(key,'D',lengths[key])+','+match+')';
       row[8]=jump(key,'D',match,key);
     });
-  for(const [status,fill,color] of [['Approved','#DAF0E5',teal],['Declined','#FCE4DD','#863C2B'],['Deferred',paper,muted]]){
+  for(const [status,fill,color] of [[selected,'#DAF0E5',teal],['Declined','#FCE4DD','#863C2B'],['Deferred',paper,muted]]){
     body(pending,7,changes.length).conditionalFormats.addCustom('=$H2="'+status+'"',{fill,font:{color,bold:true}});
   }
   log('Guide and counts');
   const g=sheet(guide);
   g.showGridLines=false;g.tabColor=teal;g.freezePanes.freezeRows(2);
   const field=(address,v,fill,style,align='left',size=10)=>{
+    v=display(v);
     const cell=g.getRange(address);
     if(address.includes(':'))cell.merge();
     cell.format={fill,font:style||font(ink,false,size),horizontalAlignment:align,verticalAlignment:'center',wrapText:true};
@@ -193,7 +198,7 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
   };
   const nav=(tab,addr='A1',label=tab)=>hyperlink("#'"+tab+"'!"+addr,label);
   field('A1:E1','  Mammal taxonomy review',dark,font('#FFFFFF',true,19));h(1,39);
-  field('A2:E2','  Carnegie Museum  ·  Vertebrate Paleontology     /     2024 catalogue     /     Research through '+(byRank?'B033':families?'B032':evidence?'B031':wolves?'B030':montana?'B029':fresh?'B028':updated?'B027':'B026'),dark,font('#DAE9E7',false,11));h(2,24);
+  field('A2:E2','  Carnegie Museum  ·  Vertebrate Paleontology     /     2024 catalogue     /     '+(followUp?'Research through B036':current?'B035  ·  Research through B034':'Research through '+(independent?'B034':byRank?'B033':families?'B032':evidence?'B031':wolves?'B030':montana?'B029':fresh?'B028':updated?'B027':'B026')),dark,font('#DAE9E7',false,11));h(2,24);
   const max=changes.length+1;
   const count=(sheet,col,n)=>'=COUNTA('+sourceRange(sheet,col,n+1)+')';
   const metrics=[
@@ -223,8 +228,8 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
   band(8,'Explore the review');
   const paths=[
     [comparisons,byRank?'Open A for evidence and E for a change. Filter O for check topics, P–T for separate rank assessments and U for the open identification status. A comparison name is a lead.':'Open a comparison in column A for its evidence. A number after + counts the other records sharing that evidence. The change level opens the relevant proposal.'],
-    [proposals,byRank?'Filter C to Rank only for 92 new suggestions covering 2,002 records. Column H shows the decision. Open I to decide only the rank in E. The original assessment stays on file.':wolves?'Filter H by decision. Pending means a proposal awaits the project owner’s decision. Open the decision in I. Columns P–R show priority questions, findings and next checks.':updated?'Filter H for Approved or Pending. Column I opens the decision. Columns P–R identify the eight questions, findings and next checks. The counts cover one row per proposal.':'Each decision appears once. Blue cells show the proposed values. Column H reads the decision. Select the sheet in column I to change it at its source.'],
-    [details,'Filter by comparison and stage. Current findings come first within each comparison. History retains earlier assessments. The decision link applies to that specific question.'],
+    [proposals,followUp?'See Q and R for recommendations and limits. The 106 reassessed proposals include 92 rank proposals. H shows the decision. Column I opens its source.':independent?'Filter C to Rank only for 92 proposals. Filter Q for advice and read R for limits. Six older priority proposals also have new advice. H shows your decision and I opens it.':byRank?'Filter C to Rank only for 92 new suggestions covering 2,002 records. Column H shows the decision. Open I to decide only the rank in E. The original assessment stays on file.':wolves?'Filter H by decision. Pending means a proposal awaits the project owner’s decision. Open the decision in I. Columns P–R show priority questions, findings and next checks.':updated?'Filter H for Approved or Pending. Column I opens the decision. Columns P–R identify the eight questions, findings and next checks. The counts cover one row per proposal.':'Each decision appears once. Blue cells show the proposed values. Column H reads the decision. Select the sheet in column I to change it at its source.'],
+    [details,followUp?'Filter Subject to Specimen follow-up for 299 individual checks. Earlier assessments and all original readings remain available. Read the evidence and next check together.':'Filter by comparison and stage. Current findings come first within each comparison. History retains earlier assessments. The decision link applies to that specific question.'],
     [refs,'Numbers such as [1] start over for each comparison. Match both the comparison and number. One paper can have several links to pages or figures. Some catalogue entries have no web address.'],
     [finder,'Find any catalogue number, including every member of a shared comparison. Column D identifies the exact GBIF occurrence.'],
     ['Decisions',wolves?'The project owner approves a specific change for this review in D. Notes are in E. Approval leaves the original catalogue unchanged. A type match alone says nothing about approval.':'Record a decision in column D and notes in E. Group opinions, alternatives and specimen opinions have separate rows. A match to a type description leaves the name decision open.'],
@@ -315,6 +320,13 @@ export async function populate({wb,work,read,dim,table,font,hyperlink,linkFont,d
       ['Dire wolf','The genus Aenocyon has support. Review the synonym on CM 2505 separately. Confirm the Talara bones and check the age of CM 40400.'],
       ['Verdigre pronghorns','Cosoryx furcatus is the original combination. Horn variation limits identification. Check the dentition of CM 19661 before referring isolated bones.']
     ];
+    if(independent){
+      notes[0][1]='Family approved for 136 records. Recommend Mioclaenidae for the name on CM 46515 only. Verify the cast separately. Hold three Mioclaenus records.';
+      notes[3][1]='Check the two cast originals and 16 P/5 entries. Compare CM 46617 with MCZ VPM-21006 before accepting the species synonym.';
+      notes[4][1]='Compare the lower third molar of CM 14429 with the parvus type. The gracilis type lacks this tooth. Separate juvenile jaws from adult comparisons.';
+      notes[6][1]='Genus approved for 37 dirus records. For CM 2505, recommend Aenocyon dirus for the historical name only. Check the humerus independently.';
+      notes[7][1]='Recommend Cosoryx for the 37 records under furcatus. Compare teeth at similar wear stages and keep bone identifications separate.';
+    }
     notes.forEach(([name,txt],j)=>{
       const n=25+j,bg=j%2?'#FFFFFF':paper;
       field('A'+n,jump(proposals,'A',findRow(q(name),proposals,max,'P'),name),bg,link,'center');
@@ -342,7 +354,7 @@ export async function checkBeforeExport(book){
 // file never receives probe values. The full specimen block is tested by the
 // office reader after the standard assembly step.
 async function checkViews(){
-  const folder=byRank?'.work/B033/':families?'.work/B032/':evidence?'.work/B031/':wolves?'.work/B030/':montana?'.work/B029/':fresh?'.work/B028/':updated?'.work/B027/':'.work/consolidated/';
+  const folder=followUp?'.work/B036/':current?'.work/B035/':independent?'.work/B034/':byRank?'.work/B033/':families?'.work/B032/':evidence?'.work/B031/':wolves?'.work/B030/':montana?'.work/B029/':fresh?'.work/B028/':updated?'.work/B027/':'.work/consolidated/';
   const data=JSON.parse(await fs.readFile(folder+'tables.json','utf8'));
   const book=await SpreadsheetFile.importXlsx(await FileBlob.load(folder+'layout.xlsx'));
   const cell=(tab,address)=>book.worksheets.getItem(tab).getRange(address);
@@ -350,7 +362,7 @@ async function checkViews(){
   log('Reopened the saved layout');
   console.log((await book.inspect({kind:'sheet',include:'id,name',maxChars:450})).ndjson);
   for(const [tab,range,file] of [
-    [guide,'A1:E19','guide'],...(byRank?[[comparisons,'O21:U23','ranks'],[proposals,'B613:I613','skull'],[comparisons,'O1:U4','levels']]:[]),...(updated?[[guide,'A20:E33','priority'],[proposals,'F66:L69','approvals'],...(fresh?[...(wolves?[[proposals,'F127:L129','genus'],['Decisions','A2125:F2127','dire']]:[]),[proposals,'P89:R91','wolf'],[proposals,'P24:R26','tooth']]:[]),['Decisions','A2275:F2277','decisions']]:[]),[comparisons,'A1:H5','comparison'],[proposals,'A1:I5','changes'],
+    [guide,'A1:E19','guide'],...(independent?[[proposals,'P612:R614','recommendations']]:[]),...(byRank?[[comparisons,'O21:U23','ranks'],[proposals,'B613:I613','skull'],[comparisons,'O1:U4','levels']]:[]),...(updated?[[guide,'A20:E33','priority'],[proposals,'F66:L69','approvals'],...(fresh?[...(wolves?[[proposals,'F127:L129','genus'],['Decisions','A2125:F2127','dire']]:[]),[proposals,'P89:R91','wolf'],[proposals,'P24:R26','tooth']]:[]),['Decisions','A2275:F2277','decisions']]:[]),[comparisons,'A1:H5','comparison'],[proposals,'A1:I5','changes'],
     [details,'A1:H4','details'],[refs,'A1:G5','references'],[finder,'A1:D8','finder'],
     [refs,'A'+(data.refs.findIndex(r=>r[0]==='CM 12048')+2)+':G'+(data.refs.findIndex(r=>r[0]==='CM 12048')+5),'colbert']
   ]){
@@ -363,16 +375,27 @@ async function checkViews(){
   assert.equal(read(guide,'C6'),'CM 12048');
   if(fresh){
     // Exercise the release-specific links in this disposable, reopened copy only.
+    if(current){
+      assert.equal(read(guide,'A21'),'Preferred changes');
+      assert.match(read(guide,'B14'),/Preferred means/);
+      assert.equal(read('Summary','F57'),'Preferred');
+    }
+    if(independent){
+      assert.match(read(guide,'C31'),/historical name only/);
+      for(const r of [90,284,500,613])assert.equal(read(proposals,'Q'+r),display('Recommend approval'));
+      for(const r of [114,465])assert.equal(read(proposals,'Q'+r),'Check first');
+      assert.equal(read(proposals,'Q65'),'Hold as written');
+    }
     if(families){
       for(const [r,n] of [[64,91],[280,34],[281,9],[491,2]]){
-        assert.equal(read(proposals,'H'+r),'Approved');
+        assert.equal(read(proposals,'H'+r),selected);
         assert.equal(read(proposals,'D'+r),n);
       }
       for(const r of [65,90,114,284,465,500])assert.equal(read(proposals,'H'+r),'Pending');
     }
     if(wolves){
-      assert.equal(read('Decisions','D2126'),'Approved');
-      assert.equal(read(proposals,'H128'),'Approved');
+      assert.equal(read('Decisions','D2126'),selected);
+      assert.equal(read(proposals,'H128'),selected);
       assert.equal(read(proposals,'D128'),37);
       cell(guide,'B6').values=[['12625']];
       book.recalculate();
@@ -385,12 +408,12 @@ async function checkViews(){
       const control=cell(who.sheet,'D'+who.row);
       if(montana&&n===25){
         assert.equal(who.row,5101);
-        assert.equal(control.values[0][0],'Approved');
+        assert.equal(control.values[0][0],selected);
         cell(guide,'B6').values=[[cat]];
         cell('Decisions','D184').values=[['Deferred']];
         book.recalculate();
         assert.equal(read(guide,'C6'),match);
-        assert.equal(read(proposals,'H25'),'Approved');
+        assert.equal(read(proposals,'H25'),selected);
         assert.equal(read(proposals,'D25'),62);
         cell('Decisions','D184').values=[['Pending']];
         continue;
@@ -421,6 +444,27 @@ async function checkViews(){
     assert.equal(read(proposals,'H613'),'Deferred');
     assert.equal(read(guide,'E4'),647);
     control.values=[['Pending']];
+  }
+  if(independent){
+    // Force the same MATCH branch that a sort of the decision rows uses.
+    // This reopened object is disposable. Neither source sheet is saved.
+    const a=613,b=614;
+    const [i,j]=[a,b].map(r=>data.owners[data.proposals[r-2][14]]);
+    assert.equal(i.sheet,'Decisions');assert.equal(j.sheet,'Decisions');
+    const [x,y]=[i,j].map(v=>cell(v.sheet,'U'+v.row));
+    const [first,second]=[x.values[0][0],y.values[0][0]];
+    assert.equal(first,read(proposals,'O613'));assert.equal(second,read(proposals,'O614'));
+    x.values=[[second]];y.values=[[first]];
+    cell(j.sheet,'D'+j.row).values=[['Deferred']];
+    book.recalculate();
+    assert.equal(read(proposals,'H613'),'Deferred');
+    assert.equal(read(proposals,'H614'),'Pending');
+    assert.equal(read(guide,'E4'),647);
+    cell(j.sheet,'D'+j.row).values=[['Pending']];
+    x.values=[[first]];y.values=[[second]];book.recalculate();
+    assert.equal(read(proposals,'H613'),'Pending');
+    assert.equal(read(guide,'E4'),648);
+    console.log('Moved decision keys resolved by ID after reordering.');
   }
   const probes=['CM 12048','CM 15799','CM 34803'].map(k=>data.proposals.findIndex(r=>r[1]===k));
   const decisions=probes.map(i=>data.owners[data.proposals[i][14]]);

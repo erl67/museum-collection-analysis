@@ -9,7 +9,7 @@ At the bottom of the open ORNIS specimen card, show a small, underlined group in
 Use the full `row.catalogNumber` and the existing query helper in `dist/ornis/reader.js`. Match each review independently. Keep prefixes, suffixes and any leading zeros. A shared name or numeric portion cannot establish a match.
 
 * **Taxonomy review** opens `../research/avilist/?record=<encoded catalogue number>`. Match the first field of each row in the prepared `dist/research/avilist/index.html` register. Decode `script#payload` from base64 and gzip, then read `rows[][0]` from the JSON. See `embedded_data`, `bird_taxonomy` and `bird_index` in the sibling `museum-atlas/importer/reviews.py` for the exact matching and compact range logic. Preserve gaps and exceptions.
-* **Literature review** opens `../research/literature/?record=<encoded catalogue number>`. Retain the existing evidence rule based on distinct `links[].catalog` values in `script#data` in `dist/research/literature/index.html`. A general occurrence or a download lead alone does not qualify.
+* **Literature review** opens `../research/literature/?record=<encoded catalogue number>`. Retain the existing evidence rule based on distinct `links[].catalog` values in the prepared `dist/research/literature/` register. Read it with `literature_files.read_page`. A general occurrence or a download lead alone does not qualify.
 
 Keep the order stable regardless of which lookup finishes first. A missing lookup must leave the other link usable. Prevent duplicates and stale results when the user switches records.
 

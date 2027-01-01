@@ -12,9 +12,11 @@ function start(D){
  for(const a of D.rows){
   const r={};
   for(let j=0;j<a.length;j++)r[D.keys[j]]=a[j];
-  const g=groups[r.g],basis=r.portion?g.portion:g,note=D.notes[r.gbif],op=note?.specific||basis.op;
+  const g=groups[r.g],basis=r.portion===2?g.subset:r.portion?g.portion:g,note=D.notes[r.gbif],op=note?.specific||basis.op;
   r.note=note;r.op=op;r.name=g.name;
+  r.ranks=note?.specific?note.ranks:basis.ranks;
   r.changes=note?.specific?note.changes:basis.changes;
+  if(r.ranks&&op.status!=='Proposed change')r.changes=r.ranks.pairs;
   r.levels=Object.keys(r.changes); r.change=r.levels.join(', ');
   if(r.levels.length>1)r.levels.push('Multiple ranks');
   if(!r.levels.length)r.levels.push('None');
@@ -59,7 +61,7 @@ function start(D){
   const parts=phrase?[phrase[1]]:raw.split(' ');
   return r=>{
    const g=groups[r.g];
-   const full=searchIndex[r.i]??=norm([r.cat,r.gbif,r.name,g.family,g.order,g.genus,r.country,r.region,r.field,r.other,r.collector,r.previous,r.laterName,r.gbifName,r.gbifAccepted,r.op?.name,r.op?.history,r.note?.original,r.note?.text].join(' '));
+   const full=searchIndex[r.i]??=norm([r.cat,r.gbif,r.name,g.family,g.order,g.genus,r.country,r.region,r.field,r.other,r.collector,r.previous,r.laterName,r.gbifName,r.gbifAccepted,r.op?.name,r.ranks?.reason,...Object.values(r.changes).flat(),r.op?.history,r.note?.original,r.note?.text].join(' '));
    return parts.every(w=>full.includes(w));
   };
  }
@@ -195,8 +197,8 @@ function start(D){
   const op=r.op,g=groups[r.g];
   if(!r.change)return '';
   const pairs=Object.entries(r.changes).map(([label,[from,to]])=>'<dt>'+html(label)+'</dt><dd>'+html(from)+' <span class="arrow">→</span> <strong>'+html(to)+'</strong></dd>').join('');
-  const name=g.name===op.name?'':'<p>'+html(g.name)+' → <strong>'+html(op.name)+'</strong></p>';
-  return '<div class="change-note"><h3>'+(r.note?.specific?'This record only':'Proposed change')+'</h3>'+name+'<dl>'+pairs+'</dl></div>';
+  const name=!op.name||g.name===op.name?'':'<p>'+html(g.name)+' → <strong>'+html(op.name)+'</strong></p>';
+  return '<div class="change-note"><h3>'+(r.status!=='Proposed change'?'Proposed ranks only':r.note?.specific?'This record only':'Proposed change')+'</h3>'+name+'<dl>'+pairs+'</dl></div>';
  }
  const dismissReference=installReferenceReader($('list'));
  function report(r,book){
@@ -222,6 +224,11 @@ function start(D){
   }
   if(r.sourceFlag&&!n)block+='<div class="box specific"><h3>'+html(r.sourceFlag)+'</h3><p>'+(r.sourceFlag==='Later type lead'?'The later publisher record adds a possible designation. Check the original series.':'Check this record against the original register.')+'</p></div>';
   if(o){
+   if(r.ranks){
+    const z=r.ranks;
+    if(z.reason&&z.reason!==o.why)block+='<p>'+once(z.reason)+book.cite(z.refs,'Rank assessment')+'</p>';
+    block+='<details class="history"><summary>Rank assessment · '+html(z.confidence)+' confidence</summary>'+listOf(z.states)+'</details>';
+   }
    if(o.why)block+='<p>'+once(o.why)+book.cite(o.refs,'Name review')+'</p>'+listOf({'Name author':o.author});
    if(r.portion)background('Other records under this name',g.op.why,g.op.refs);
    if(n?.specific)background('Other records under this name',g.op.why,g.op.refs);

@@ -1,5 +1,4 @@
-"""Preview, --apply or --check just the verified Herps literature page and its study map."""
-import argparse
+"""Preview, --apply or --check only the Herps literature folder and study maps."""
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from build import *
@@ -15,13 +14,10 @@ def only(s,old,new):
     if s.count(old)!=1:raise ValueError('Unexpected shell at '+old[:55])
     return s.replace(old,new)
 def render():
-    assert __debug__ and json.loads((PRIVATE/'portable-qa.json').read_text())['sha256']==sha(SOURCE)
-    page=SOURCE.read_text('utf8')
-    c=database()
-    validate(page,c)
+    page=build(write=False)
     head,body=page.split(MARK)
     payload,js=body.split('</script>',1)
-    assert payload==jd(build_data(c)), 'The register or current Atlas changed. Revalidate the portable build.'
+    assert payload==jd(build_data(database())), 'The register or current Atlas changed. Preview again.'
     assert styles('literature', (STYLE/'herps_literature.css').read_text('utf8').strip()) in head
     for name in ['specimen-links.js','literature-links.js']:assert js.count(link_script(PROJECT,name))==1
     assert js.count(link_script(PROJECT,'literature-years.js'))==1
@@ -51,37 +47,7 @@ def verify_site():
     assert URL in (DIST/'llms.txt').read_text('utf8')
     for f in ('assets/analytics.js','assets/contact.js','licensing/index.html'):assert (DIST/f).is_file()
     assert '"/birds/'+ROUTE+'"' in (DIST/'assets/analytics.js').read_text('utf8')
-def prepare(apply,check):
-    if not __debug__:raise RuntimeError('Run with validation enabled')
-    old=TARGET.read_bytes() if TARGET.exists() else None
-    data,_=render()
-    verify_site()
-    master=DIST/'sitemap.xml'
-    previous=master.read_bytes()
-    maps=discovery.study_files(NAME,data.decode(),previous)
-    plan={TARGET:data,**{DIST/n:v for n,v in maps.items()}}
-    before={f:f.read_bytes() if f.exists() else None for f in plan}
-    before.update({TARGET:old,master:previous})
-    changes=[f for f,body in plan.items() if before[f]!=body]
-    for f,body in plan.items():
-        print('changed' if f in changes else 'same',f.relative_to(DIST),len(body),hashlib.sha256(body).hexdigest()[:16])
-    if check and changes:raise ValueError('Website preparation differs')
-    if apply:
-        for f in changes:
-            if (f.read_bytes() if f.exists() else None)!=before[f]:raise ValueError('Concurrent edit to '+str(f))
-        for f in changes:
-            if before[f] is not None:
-                backup=PRIVATE/'website-backup'/hashlib.sha256(before[f]).hexdigest()
-                backup.parent.mkdir(exist_ok=True)
-                if not backup.exists():backup.write_bytes(before[f])
-            rf.write_changed(f,plan[f])
-    if apply or check:
-        assert all(f.read_bytes()==v for f,v in plan.items())
-        assert discovery.study_files(NAME,TARGET.read_text('utf8'),master.read_bytes())==maps
-    print('Herps',VERSION,'checked' if check else 'applied' if apply else 'preview',len(changes),'changes')
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__)
-    group=p.add_mutually_exclusive_group()
-    for arg in ('apply','check'):group.add_argument('--'+arg,action='store_true')
-    args=p.parse_args()
-    prepare(args.apply,args.check)
+    from literature_web import prepare
+    verify_site()
+    prepare(PROJECT, lambda: render()[0].decode(), SITE)

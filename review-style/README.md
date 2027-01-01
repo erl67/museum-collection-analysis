@@ -1,9 +1,9 @@
 # Shared review layout
 
-Each project builds one complete HTML file. The CSS, icons, contact behavior,
-review controls and catalogue or study register travel inside that file. The
-Webpage project serves a prepared copy with site navigation, analytics and
-search metadata. It has no runtime dependency on this folder.
+Literature reviews use [one website folder per department](LITERATURE.md).
+Start there for previews, preparation, publication checks and research handoffs.
+Taxonomy readers continue to embed their CSS, icons, controls and catalogues
+in one HTML file. The website serves local copies of all required files.
 
 ## Where to edit
 
@@ -12,6 +12,8 @@ search metadata. It has no runtime dependency on this folder.
 | [base.css](base.css) | Shared colors, type, widths, margins, masthead, buttons, keyboard focus, summary and footer |
 | [header.html](header.html) and [footer.html](footer.html) | Collection, title, project icon, guide button, summary, contact, licensing and independence notice |
 | [review_layout.py](review_layout.py) | Header text, embedded components and the two builder functions |
+| [literature_web.py](literature_web.py) | Build the website folder, check the complete register and prepare one department |
+| [literature-load.js](literature-load.js) and [literature-web.css](literature-web.css) | Load versioned local data as needed and handle retries |
 | [review_matches.py](review_matches.py) | Match the partner's prepared records and flag pages needing a refresh |
 | [specimen-links.js](specimen-links.js) | Catalogue number lookup, shared numbers, browser history and shareable URLs |
 | [taxonomy-links.js](taxonomy-links.js) and [literature-links.js](literature-links.js) | Expanded records and specimen evidence dialogs |
@@ -31,21 +33,87 @@ with the research cutoff in ISO format and the checkpoint or edition number.
 Only a data update changes the muted date in the subtitle. The shared site footer
 is the only footer. Keep source citations in the guide or study details.
 The builder moves the live counters to the header and opens the reader's
-methods from **Review guide**. The register stays in `script#data`.
+methods from **Review guide**. The website compiler consumes the in-memory
+register and emits the bibliography, asset inventory and its local `reader/` folder.
 
 The bars and **Reviewed works** tab count the same publications. Preserve
 the separate GBIF tab and use each project's article classification for
 the subset with confirmed specimen use. In Birds use `scope === 'Exact'`.
 Its numeric `exact` field also covers other formats. In the other two
-readers `exact` is the article flag. Table filters narrow the result count
-and exports while keeping the year totals visible. VP's guide includes
-a breakdown of the selected specimen records. Run `node check-years.cjs`
-from this folder to check each bar, the unfiltered works, and attribution
-on all three standalone readers and both intercepted website layouts.
+readers `exact` is the article flag. On each tab, every dropdown lists the
+choices that match the selected publication years and all other dropdowns.
+Ignore its own selection so the reader can switch directly between choices.
+The count beside a choice shows how many rows selecting it would return.
+The “All” count shows how many rows clearing that menu would return.
+Match a contributor, their affiliation and their role on the same credit.
+Count a name or role once per work on Reviewed works and once per matching
+evidence row on Specimen evidence. A row can belong to several categories.
+When the years change, retain compatible choices in menu order, starting
+with the study where available. Free text and sorting leave the menus alone.
+Only the year controls change the histogram selection and year totals.
+The result count and CSV export follow the filtered list. VP's guide includes
+a breakdown of the selected specimen records.
+
+Every reviewed work has one evidence level. It describes the connection to
+Carnegie, independently of the attribution grade, publication format and
+release history. Articles with confirmed specimen use match the year chart.
+Other formats with confirmed links go under Other specimen works. Birds
+keeps publication formats in a separate work type menu. In Herpetology
+and VP, display verified mentions without specimen use as Mention in the
+evidence table, details and CSV. Preserve the original register values.
+Use only the opening lookup for these decisions so a later fetch cannot
+change the results. The split reader tests check all levels before and
+after loading details, including the Sarah Davis example in Paleo.
+
+Default order preserves the register. Oldest first and Newest first use the
+review's publication year, then the issue date or online date in that year.
+Birds uses explicit dates from the journal citation. Within a year, works
+without a month follow dated works. Titles break ties in the selected direction.
+Evidence rows for the same work stay in their original order.
+
+Set `REVIEW_PREVIEW` to the project key and run `node check-years.cjs` for preview QA.
+Clear that environment variable to test the actual prepared files.
+After preparation run `node check-years.cjs` to check the bars, menus, sorting,
+reset and attribution on all three readers and both intercepted website layouts.
 
 The Paleo builder embeds [triceratops.svg](triceratops.svg) in the favicon and
 header. Include the SVG in build archives. The website check compares the
 same artwork on the homepage, Research directory and vertebrate paleontology overview.
+
+### Literature contributor filters
+
+**CMNH only** shows documented Carnegie credits. **Everyone** includes
+external and unverified credits. Switching the scope changes the available
+names, roles, career names, credit search, study credits and works CSV.
+It preserves the register and published bylines. Pick a person or category
+to filter the rows. The button inside a single study applies only to that
+dialog. A reset returns to CMNH only.
+
+Keep affiliation on each credit. Match only `cm` credits without an uncertain
+identity in the default view. Keep unidentified spellings out of the name
+picker. Career sources explain individual appointments and do not assign
+institutional credit. An external credit can share a name with a CMNH one.
+
+The [role index](role-categories.json) maps exact source labels to broad
+search categories. Assign every new label before building the reader. A
+combined or ambiguous credit can appear under more than one heading. Read
+the original role and source in the study before interpreting it. Category
+membership alone cannot establish who performed a particular activity.
+Each build embeds only the mappings used in that register. Preserve
+`role-categories.json`, `contribution-filters.js` and `contribution-filters.css`
+in future build archives alongside the other shared layout inputs.
+
+Birds uses the same controls on Reviewed works and Specimen evidence.
+Its local `scripts/bird_credits.py` pairs names and roles with specific
+study IDs, using bylines, the contributor register and the reviewed study
+notes. Preserve this file with the Birds builder and [credit display](bird-credits.js).
+The filter index is included in the reader script, outside the sealed
+research data. A specimen's use and its collectors do not automatically
+establish a contribution to a paper. Keep institutional bylines intact.
+
+Run `node check-contributions.cjs` and `node check-years.cjs`
+on both intercepted website layouts. The legacy `--offline` flag selects
+archived single-file readers only.
 
 ## Study indexing
 
@@ -55,7 +123,7 @@ layouts use the same ID. Only https://cmbirds.org/ supplies the canonical addres
 
 1. Register a new department in `review_matches.ROUTES`, the layout, and the shared
    link and partner helpers. Supply the department's own stable IDs. Keep the reviewed
-   public register in `script#data`. Exclude private and rejected items at the source.
+   public register in the department's versioned files. Exclude private and rejected items at the source.
    The directory uses `papers`, never the queue or the confidence of a specimen match.
    Birds skips `scope == "Queue"`, including GBIF-only entries. A reviewed bird work
    with candidate evidence stays eligible. Herpetology keeps its leads separately.
@@ -76,8 +144,8 @@ layouts use the same ID. Only https://cmbirds.org/ supplies the canonical addres
 4. In the website register the page in `reader_files.RESEARCH_PAGES` and a unique
    group in `discovery.STUDY_PAGES`. Match the eligibility, ID validation and release
    count in `study_paths()`. Plan the local files with
-   `discovery.study_files(name, prepared_html, master_bytes)`. Check for concurrent
-   edits and write only the changed page, study parts and necessary master update.
+   `discovery.study_files(name, prepared_html, master_bytes, assets=assets)`. Check for concurrent
+   edits and write only changed dependencies, page, study parts and necessary master update.
    Keep private files out of dist. The full owner command regenerates maps from dist.
 5. Compare data and IDs with the approved release. Run `check_review.py`, then
    `python -B -m unittest qa.test_studies` and `node qa/study-browser.cjs` in
@@ -122,18 +190,14 @@ Place the external collection links on the specimen itself. Use
 `specimenNav.share('study', query)` at the end of a study and the equivalent
 with `'comparison'` for paired evidence. The specimen dialog already includes
 its own copy button. Shared URLs retain record disambiguation and work IDs.
-The offline copy targets cmbirds.org. Test both the clipboard and the
+Test both the clipboard and the
 manual selection shown when browser clipboard access is unavailable.
 
-Keep the two required JavaScript sources in each project's archived build
-inputs. The finished reader embeds them, so they stay out of the website
-file list. The browser test uses local copies, intercepts both public paths
-and blocks analytics. From this directory, with Playwright and Edge available,
-run `node check-links.cjs` for all readers. The default VP file is
-`Carnegie-Paleo-Audit/deliverables/Carnegie_Paleo_Audit_2005-2026.html`
-under the analysis checkout. The first argument can still supply a different
-absolute VP filename. To select just VP at its usual path, run
-`node check-links.cjs unused paleo`.
+Preserve the JavaScript sources in each project's archived build inputs.
+The website compiler combines the link controllers in `reader/app.js`.
+Run `node check-links.cjs unused birds,paleo,herps_literature` to check the
+literature readers on both intercepted hosts. Use `node check-links.cjs`
+for all readers, including taxonomy. No external requests are required.
 
 ## Links between reviews
 
@@ -148,7 +212,7 @@ The taxonomy project uses `herps_taxonomy` and the assigned
 `dist/assets/turtle.svg`. Generate the embedded index from the partner at
 build time. Test taxonomy with `python -B review-style/check_review.py herps_taxonomy herps-taxonomy-review/review/index.html` from the analysis checkout.
 The literature project uses `herps_literature` and the winding
-snake from `dist/assets/snake.svg`. Its standalone reader embeds this artwork.
+snake from `dist/assets/snake.svg`. The website reader embeds this artwork.
 Only individual evidence in `papers[].evidence` qualifies for a return link
 from `herps_taxonomy`. Neither project needs a prepared partner for its first
 build. Include `herps.py` in the private build inputs for these projects.
@@ -163,9 +227,9 @@ build. Include `herps.py` in the private build inputs for these projects.
   number for a fossil. Exclude outside specimens and fossils missing from
   the mammal reader.
 
-The ordinary build reads the partner's last prepared HTML in the sibling
-`ericlaslo-website/dist` tree and embeds the matching information in the new
-page. The reader makes no background request for another register. Keep
+The ordinary build reads its partner's last prepared data from the sibling
+`ericlaslo-website/dist` tree and includes matching information in the new
+reader. The reader makes no background request for another register. Keep
 `review_matches.py` beside `review_layout.py` in build archives. For a
 reproducible archive, save `review_matches.declaration(html)` from that
 completed page as `<project>-partner.js` beside those modules **inside the
@@ -189,24 +253,24 @@ this work out of the Webpage publish command.
 Follow [the project instructions](../AGENTS.md) for the individual preparation
 command and route. Work on the current approved source. Leave archived releases
 and private research untouched. When changing the design alone, compare the
-embedded register against the last completed release. Preserve the page's
+reassembled register against the last completed release. Preserve the page's
 record links, coordinates policy, citations, attribution and review controls.
 
-Test the standalone file offline. Check keyboard navigation, the guide, date
+Test the literature preview or the standalone taxonomy file. Check keyboard navigation, the guide, date
 range, filters, detail views and downloads. Check the website copy under both
 the domain root and `/birds/`, including narrow screens. For a new project,
 draw a distinct icon in the style of Dippy and use it on all of its cards too.
 
 After preparing an individual page, the following read-only check compares it
-with its local website copy. Supply one of `avilist`, `mammals`, `birds`,
-`paleo`, `herps_literature` or `herps_taxonomy` and the completed standalone HTML. For example, from the analysis
+with its local website copy. Supply the project key. Taxonomy checks also
+need the completed standalone HTML. For example, from the analysis
 checkout, the bird literature chat can run
 
 ```powershell
-python -B review-style/check_review.py birds "Carnegie-Birds-Audit/deliverables/Carnegie_Birds_Audit_2005-2026.html"
+python -B review-style/check_review.py birds
 ```
 
-The check reads the embedded styles, icon, data, links and web-only selection.
+The check reads the styles, icon, data, links and web-only selection.
 For all literature reviews it checks the directory, metadata script and study maps.
 For Birds it allows the documented
 website host change for ORNIS and Atlas links. Keep the individual project's

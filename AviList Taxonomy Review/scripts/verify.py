@@ -1,4 +1,5 @@
 """Independently check the HTML payload, source fields, joins and browser downloads."""
+import hashlib
 import base64
 import csv
 import gzip
@@ -35,8 +36,13 @@ dodo=(ROOT/'favicon-options/dodo-mount.svg').read_bytes()
 assert b'<title>Dodo skeleton</title>' in dodo and (ROOT/'flamingo.svg').read_bytes()==dodo
 assert b'<title>Passenger pigeon skeleton</title>' in (ROOT/'favicon-options/pigeon-mount.svg').read_bytes()
 icon='data:image/svg+xml;base64,'+base64.b64encode(dodo).decode()
+assert page.count('five rank findings document this round')==1
 assert page.count(icon)==2 and 'docs.google.com/spreadsheets' not in page and 'drive.google.com' not in page
 assert not any('google.com' in v for v in map(str,data['sheets'].values()))
+assert digest(WORK/'data.json')==hashlib.sha256(gzip.decompress(base64.b64decode(raw,validate=True))).hexdigest()
+for stage in ('ranked481','named481'):
+    assert stats[stage+'SHA256']==digest(ROOT/'scripts'/(stage+'.tsv'))
+assert stats['studiesSHA256']==digest(ROOT/'scripts/studies.json')
 assert stats['queueSHA256']==digest(ROOT/'scripts/queue.tsv')
 assert stats['followupSHA256']==digest(ROOT/'scripts/followup.tsv')
 assert stats['prioritySHA256']==digest(ROOT/'scripts/priority.tsv')
@@ -298,7 +304,7 @@ mono={k for k in focus if reviewed[k]['refinement'][1] not in poly}
 assert mono=={k for k in focus if reviewed[k].get('monotypic')}
 assert len(mono)==sub['monotypic']==28 and all(reviewed[k]['t']=='Geothlypis velata' for k in mono)
 assert sum(queued[k]['Research result']=='Resolved' for k in focus)==sub['skinResolved']+sub['skinMonotypicResolved']
-assert sub['skinMonotypicResolved']==len(mono) and sub['skinResolved']==534 and sub['skinSpeciesonly']==136
+assert sub['skinMonotypicResolved']==len(mono) and sub['skinResolved']==548 and sub['skinSpeciesonly']==122
 assert sum(queued[k]['Research result']=='Species only' for k in focus)==sub['skinSpeciesonly']
 assert sum(queued[k]['Research result']=='Resolved' for k in related)==sub['otherResolved']
 assert sum(queued[k]['Research result']=='Hold' for k in related)==sub['otherHold']
@@ -310,7 +316,7 @@ waiting={k for k,v in queued.items() if v['Research result']=='Pending' and v['C
          and 'Hybrid or intergrade' not in groups[rows[k][1]]['flags']}
 waiting_skins={k for k in waiting if queued[k]['Preparation']=='Skins'}
 assert Counter(queued[k]['Preparation'] for k in waiting)==stats['pendingReview']
-assert len(waiting)==114 and not waiting_skins
+assert len(waiting)==88 and not waiting_skins
 skin_pass={k:groups[r[1]] for k,r in rows.items() if 'skinPass' in groups[r[1]]}
 with (ROOT/'research/skins.csv').open(encoding='utf-8-sig',newline='') as f:
     skin_rows=list(csv.DictReader(f))
@@ -668,7 +674,7 @@ assert len(batch_links)==15 and batch_links<={v['GitHub source'] for v in checke
 assert len(batch)==605 and len(placements)==175 and not placements&holotypes
 assert Counter(g['large'][2] for g in batch.values())==stats['largeBasis']=={
     'Population':90,'Name mapping':16,'Egg slip':41,'Checklist rank':28,'Hold':430}
-assert Counter(g['status'] for g in batch.values())=={'Review':368,'Match':12,'Update':225}
+assert Counter(g['status'] for g in batch.values())=={'Review':347,'Match':12,'Update':246}
 assert stats['largeReview']==dict(examined=605,placed=175,slips=44,held=430,Review=430,Match=12,Update=163,topTen=479)
 ranks=Counter(g['large'][0] for g in batch.values())
 assert len(ranks)==29 and sum(ranks[i] for i in range(1,11))==479
@@ -710,8 +716,79 @@ followup={k:groups[r[1]] for k,r in rows.items() if 'followup' in groups[r[1]]}
 placed683={k for k,g in followup.items() if g['followup'][2]!='Hold'}
 queue={k:groups[r[1]] for k,r in rows.items() if 'queue' in groups[r[1]]}
 placed560={k for k,g in queue.items() if g['queue'][2]!='Hold'}
-remain560=remaining|placed560
-assert len(remaining)==481 and len(placed560)==79 and not (placed560&remaining or queue.keys()&holotypes)
+ranked481={k:groups[r[1]] for k,r in rows.items() if 'ranked481' in groups[r[1]]}
+named481={k:groups[r[1]] for k,r in rows.items() if 'named481' in groups[r[1]]}
+placed481={k for k,g in ranked481.items() if g['ranked481'][2]!='Hold'}
+remain481=remaining|placed481
+assert len(remaining)==436 and len(placed481)==45 and not remaining&placed481
+assert stats['ranked481Review']==dict(examined=325,held=280,Review=280,Update=45,placed=45)
+assert stats['ranked481Basis']=={'Name mapping':21,'Population':1,'Series':20,'Published number':3,'Hold':280}
+assert stats['named481Review']==dict(examined=6,held=6,Unresolved=6)
+assert set(named481)==set('A1245 A1258 A1311 A1328 A1433 A1436'.split())
+assert not named481.keys()&remain481 and not (named481.keys()|ranked481.keys())&holotypes
+assert Counter(queued[c]['Preparation'] for c in placed481)==dict(Skins=37,Flatskins=1,Skeletons=7)
+assert Counter(l for c in placed481 for l in data['ranks'][rows[c][1]])==dict(Species=24,Genus=2,Subspecies=22)
+levels481=['Order','Family','Genus','Species','Subspecies']
+for stage,case481 in [('ranked481',ranked481),('named481',named481)]:
+    assert Counter(g[stage][2] for g in case481.values())==stats[stage+'Basis']
+    with (ROOT/'research'/(stage+'.csv')).open(encoding='utf-8-sig',newline='') as f:
+        ledger481=list(csv.DictReader(f))
+    assert len(case481)==len(ledger481) and {v['Catalog number'] for v in ledger481}==case481.keys()
+    totals=Counter()
+    for v in ledger481:
+        k=v['Catalog number']
+        g=case481[k]
+        assert [str(a) for a in g[stage]]==list(v.values())[:6]
+        assert all(v[field]==queued[k][field] for field in list(v)[6:23]),k
+        assert not any(field.lstrip().startswith(('=','+','-','@')) for field in v.values()),k
+        assert not strings[rows[k][14]] and 'Hybrid or intergrade' not in g['flags'] and 'skinPass' not in g
+        assert g['status']==('Update' if k in placed481 else 'Review' if stage=='ranked481' else 'Unresolved')
+        assert (g['refs'] or g['dec']) and g['why']!=g[stage][5]
+        findings=g['assessment']
+        assert [v[l] for l in levels481]==findings
+        rowno,key,aid=g['assessmentRow']
+        assert [str(rowno),key,aid]==[v['Support row'],v['Support name'],v['Support ID']]
+        assert [*g['prior481'][:2],*[json.dumps(x,ensure_ascii=False) for x in g['prior481'][2:]]]==list(v.values())[-6:]
+        a=list(map(clean,av['AviList v2026'][rowno-1]))
+        assert key==a[4] and aid==a[19] and findings[:2]==a[2:4]
+        expected=[a[2],a[3],'Open','Open','Open']
+        if a[1]!='family':expected[2]=key.split()[0]
+        if a[1] in ('species','subspecies'):
+            expected[3]=' '.join(key.split()[:2])
+            assert aid
+        if k in placed481:
+            assert key==g['t'] and g['research'][0]=='Resolved'
+            expected[4]=key if a[1]=='subspecies' else 'Not proposed' if key in poly else 'Monotypic'
+        else:
+            for alt in filter(None,[g['t'],*g['also']]):
+                assert findings[:2]==taxa[alt][3:5]
+                if findings[2]!='Open':assert findings[2]==alt.split()[0]
+                if findings[3]!='Open':assert findings[3]==' '.join(alt.split()[:2])
+        assert findings==expected,k
+        totals.update(l for l,x in zip(levels481,findings) if x not in ('Open','Not proposed'))
+    assert totals==stats[stage+'Ranks']
+assert stats['ranked481Ranks']==dict(Order=325,Family=325,Genus=323,Species=154,Subspecies=24)
+assert stats['named481Ranks']==dict(Order=6,Family=6,Genus=6)
+assert all(g['assessment'][1:] == ['Furnariidae','Xiphorhynchus','Open','Open'] and not g['t'] for g in named481.values())
+assert {c for c,g in ranked481.items() if g['assessment'][2]=='Open'}=={'P36660','P36661'}
+assert all(ranked481[k]['status']=='Review' and 'fly22' in ranked481[k]['refs'] for k in ('P49506','P49576','P9018'))
+assert len([k for k,g in ranked481.items() if g['n']=='Empidonax [traillii]' and not g['t']])==76
+assert sum(g['ranked481'][0]==2 and strings[rows[c][4]]=='Skeleton and wing' for c,g in ranked481.items())==17
+for c,t,token in [('P8941','Vireo flavoviridis','MHHS 8941'),('P53192','Vireo chivi chivi','74.5'),
+                  ('P41971','Vireo chivi','11650'),('P69101','Tunchiornis rubrifrons rubrifrons','17782'),
+                  ('P138304','Copsychus cebuensis','18855'),('P54772','Patagioenas plumbea bogotensis','anolaimae')]:
+    assert ranked481[c]['t']==t and token in ranked481[c]['why']
+assert all(not ranked481[c]['t'] and 'N46.md' in queued[c]['Decisions'] for c in ['A3434','A2199','A4785','A4786'])
+assert len({ranked481[k]['ranked481'][0] for k in placed481})==13
+assert {k for k,g in ranked481.items() if g['ranked481'][2]=='Published number'}=={'P8941','P68087','P105437'}
+for key,token,ref in [('P68087','16312','mcz236652'),('P105437','3376','usledger'),('P72186','8922','ripley55')]:
+    assert ranked481[key]['t']=='Vireo chivi' and token in ranked481[key]['why'] and ref in ranked481[key]['refs']
+for key in ['P84019','P55870','P77599','P93694','P8920','P43108','P43111']:
+    assert key in remaining and ranked481[key]['assessment'][3]=='Open'
+    assert any(k.startswith('occ') for k in ranked481[key]['refs'])
+assert all('Vireo flavoviridis' in ranked481[k]['also'] for k in ('P8920','P43108','P43111'))
+remain560=remain481|placed560
+assert len(remain481)==481 and len(placed560)==79 and not (placed560&remaining or queue.keys()&holotypes)
 assert stats['queueReview']==dict(examined=339,placed=79,Update=79,held=260,Review=260,slips=25)
 assert stats['queueBasis']==Counter(g['queue'][2] for g in queue.values())=={
     'Population':35,'Name mapping':18,'Linked preparation':2,'Series':2,'Slip transcription':22,'Hold':260}
@@ -731,7 +808,7 @@ for v in queue_rows:
     assert not strings[rows[k][14]] and 'Hybrid or intergrade' not in g['flags']
     if k in placed560:
         assert g['status']=='Update' and g['research'][0]=='Resolved' and (g['dec'] or g['refs'])
-    else:assert g['status']=='Review'
+    else:assert k in remain481 and g['status']==('Update' if k in placed481 else 'Review')
     if g['queue'][2]=='Slip transcription':assert v['Egg slip'].endswith('?e='+k) and v['Scan revisions']
     if g['queue'][2]=='Linked preparation':
         other=re.search(r'CM (P[0-9]+)',v['Other numbers'])[1]
@@ -744,7 +821,7 @@ assert queue['E708']['t']=='Trogon tenellus' and '3546' in queue['E708']['why'] 
 assert queue['E3654']['t']=='Aphelocoma woodhouseii' and 'Source disagreement' in queue['E3654']['flags']
 assert {'P37454','P91458','P21001','P117425','P166640','E8793','E9439'}<=remaining
 assert len({g['queue'][0] for g in queue.values() if g['queue'][2]!='Hold'})==42
-print('Verified 339 rechecks, 79 proposed changes and 481 remaining outside hybrids and intergrades.')
+print('Verified the prior 339 checks and 79 proposals. The new 325 checks add 45 proposals and leave 436 in Review outside hybrids and intergrades.')
 was683=remain560|placed683
 assert len(remain560)==560 and len(placed683)==123 and len(followup)==401
 assert stats['followupReview']==dict(examined=401,placed=123,Update=123,held=278,Review=278)
@@ -817,14 +894,20 @@ assert current['P121524']['t']=='Aphelocoma woodhouseii woodhouseii'
 assert current['P21001']['status']=='Review' and current['P31979']['status']=='Review'
 print('Verified all 554 rechecks, 199 placements, 18 sets with 19 scan revisions and 683 remaining numbers.')
 
-def check_ranked(prior,stage,cohort,open_ids):
+def check_ranked(prior,stage,cohort,open_ids,other=None):
     allowed={'groups','pubs','stats','rows','ranks','taxa','individual','reassessed'}
+    if other:
+        assert stage=='ranked481'
+        allowed.add('decisions')
+        assert data['decisions'].keys()-prior['decisions'].keys()=={'7174'}
+        assert all(data['decisions'][k]==v for k,v in prior['decisions'].items())
+    members=cohort.keys()|set(other or {})
     assert data.keys()==prior.keys()
     for field in prior.keys()-allowed:assert prior[field]==data[field],field
     for field in ('pubs','taxa','individual'):
         assert all(data[field][k]==v for k,v in prior[field].items())
-    assert set(data['individual'])-set(prior['individual'])<=cohort.keys()
-    assert set(data['reassessed'])^set(prior['reassessed'])<=cohort.keys()
+    assert set(data['individual'])-set(prior['individual'])<=members
+    assert set(data['reassessed'])^set(prior['reassessed'])<=members
     before={r[0]:r for r in prior['rows']}
     assert before.keys()==rows.keys()
     comparisons={}
@@ -836,11 +919,15 @@ def check_ranked(prior,stage,cohort,open_ids):
         if prev['status']=='Review' and 'Hybrid or intergrade' not in prev['flags']:
             key=json.dumps([prev[q] for q in ('n','o','f','s','t','status','mode','flags','why','also','dec','refs')]+[prior['ranks'][r[1]]])
             comparisons.setdefault(key,[]).append(k)
-        if k not in cohort:
+        if k not in members:
             assert prev==g and prior['ranks'][r[1]]==data['ranks'][now[1]],k
             continue
-        assert prev['status']=='Review' and 'Hybrid or intergrade' not in prev['flags']
-        assert g[stage][3:]==[prev.get('research',['Pending'])[0],prev['t'],prev['why']],k
+        local='named481' if other and k in other else stage
+        assert prev['status']==('Unresolved' if local=='named481' else 'Review') and 'Hybrid or intergrade' not in prev['flags']
+        if other:
+            assert g['prior481']==[prev[a] for a in ('status','mode','refs','dec','also','flags')]
+            assert {i for i,n in prev['dec']}<={i for i,n in g['dec']}
+        assert g[local][3:]==[prev.get('research',['Pending'])[0],prev['t'],prev['why']],k
         assert g['research'][1:]==prev.get('research',['Pending',prev['status'],prev['t'],prev['mode']])[1:]
         assert set(prev['refs'])<=set(g['refs']) and set(prev['also'])-{g['t']}<=set(g['also'])
         for field in set(prev)-{'why','refs','status','flags','t','research','mode','also','refinement','dec'}:
@@ -859,9 +946,24 @@ if '--baseline' in sys.argv:
     # existing historical checks against their own unchanged checkpoint.
     assert digest(WORK/'thirteenth.json')=='0c6f8945c3c5dd24e7bd8cf19257372c7995c591d49d8e2a3f862ce40c6a5b2f'
     latest=data,groups,rows
+    assert digest(WORK/'sixteenth.json')=='131dd38aff2d522c14ac1b4046465fe474a8629fc75fa58cb0184183d9193beb'
+    prior=load(WORK/'sixteenth.json')
+    order,targeted,before=check_ranked(prior,'ranked481',ranked481,remaining|named481.keys(),named481)
+    assert len(order)==203 and {k for ids in order for k in ids}==remain481
+    assert len({prior['groups'][before[k][1]]['n'] for k in remain481})==142
+    assert len(targeted)==61 and set(range(1,34))<=targeted and sum(map(len,order[:33]))==281
+    assert {k for rank in targeted for k in order[rank-1]}==ranked481.keys()
+    urls481={url for k in remain481 for i,_ in prior['groups'][before[k][1]]['dec']
+             for _,url in decisions[i]['codes']+decisions[i]['related']}
+    assert len(urls481)==66 and urls481<={v['GitHub source'] for v in checked}
+    assert prior['stats']['subspecies']['skinResolved']==534 and prior['stats']['subspecies']['skinSpeciesonly']==136
+    assert sum(prior['stats']['pendingReview'].values())==114
+    assert Counter(prior['groups'][before[k][1]]['status'] for k in batch)=={'Review':368,'Match':12,'Update':225}
+    print('Verified snapshot 16, all 203 comparisons, 325 rechecks, 6 named unresolved and 207,046 unchanged records.')
+    data,groups,rows=prior,prior['groups'],before
     assert digest(WORK/'fifteenth.json')=='127e1799d39b52c1c03a0596ddfbe2904ce4333f1026104719f1f64910bf9671'
     prior=load(WORK/'fifteenth.json')
-    order,targeted,before=check_ranked(prior,'queue',queue,remaining)
+    order,targeted,before=check_ranked(prior,'queue',queue,remain481)
     assert len(order)==240 and sum(map(len,order))==560 and len(order[24])==5 and len(order[25])==4
     assert {k for ids in order for k in ids}==remain560 and sum(map(len,order[:25]))==267
     assert len(targeted)==69 and set(range(1,26))<=targeted
@@ -1133,13 +1235,13 @@ def verify_csv(expected,export_id=None):
     done = set()
     with (WORK / f'check-{export_id or len(expected)}.csv').open(encoding='utf-8-sig',newline='') as csv_file:
         reader = csv.DictReader(csv_file)
-        assert len(set(reader.fieldnames)) == len(reader.fieldnames)
+        assert len(set(reader.fieldnames)) == len(reader.fieldnames) == 142
         for record in reader:
             cat = record['Catalog number']
             assert cat in expected and cat not in done
             done.add(cat)
             g = groups[rows[cat][1]]
-            assert record['Proposed change levels']==' | '.join(data['ranks'][rows[cat][1]])
+            assert record['Proposed change levels']==' | '.join(data['ranks'][rows[cat][1]]), (csv_file.name,cat,record['Proposed change levels'],data['ranks'][rows[cat][1]])
             assert record['ORNIS name'] == g['n'] and record['AviList comparison'] == g['t']
             assert record['Date note']==data['dateNotes'].get(cat,'')
             if cat=='S2067':assert not record['Year'] and not record['Date collected']
@@ -1162,7 +1264,14 @@ def verify_csv(expected,export_id=None):
             assert [record[col] for col in ["683 review starting group","683 review starting size","683 review evidence","Prior result before 683 review","Prior comparison before 683 review","Prior reasoning before 683 review"]]==[str(a) for a in g.get('followup',['']*6)]
             assert [record[col] for col in ["Latest starting group","Latest starting size","Latest evidence","Prior result before latest review","Prior comparison before latest review","Prior reasoning before latest review"]]==[str(a) for a in g.get('queue',['']*6)]
             assert [record[col] for col in ["882 review group","882 review size","882 review evidence","Result before 882 review","Comparison before 882 review","Reasoning before 882 review"]]==[str(a) for a in g.get('priority',['']*6)]
-            if cat in deep or cat in batch or cat in current or cat in followup or cat in queue:
+            cohort481=g.get('ranked481') or g.get('named481')
+            assert record['481 review cohort']==('Review' if cat in ranked481 else 'Named unresolved' if cat in named481 else '')
+            assert [record[col] for col in ['481 review group','481 review size','481 review evidence','Result before 481 review','Comparison before 481 review','Reasoning before 481 review']]==[str(a) for a in (cohort481 or ['']*6)]
+            assert [record[x+' finding'] for x in levels481]==g.get('assessment',['']*5)
+            assert [record['Support '+x] for x in ['row','name','ID']]==[str(a) for a in g.get('assessmentRow',['']*3)]
+            history=g.get('prior481')
+            assert [record['Prior '+x+' 481'] for x in ['outcome','method','sources','decisions','alternatives','flags']]==([*history[:2],*[json.dumps(x,ensure_ascii=False,separators=(',',':')) for x in history[2:]]] if history else ['']*6)
+            if cohort481 or cat in deep or cat in batch or cat in current or cat in followup or cat in queue:
                 v=queued[cat]
                 assert record['Reason']==v['Reason']
                 assert set(record['GitHub or errata'].split(' | '))==set(v['Decisions'].split(' | ')),cat
@@ -1176,6 +1285,11 @@ def verify_csv(expected,export_id=None):
     assert done == expected
     print(f'Checked {len(done):,} unique CSV records and {len(reader.fieldnames)} columns.')
 if '--csv' in sys.argv:
+    verify_csv(ranked481.keys(),'ranked481')
+    verify_csv(placed481,'placed481')
+    verify_csv(ranked481.keys()-placed481,'held481')
+    verify_csv({k for k,g in ranked481.items() if k not in placed481 and g['assessment'][3]!='Open'},'species481')
+    verify_csv(named481.keys(),'named481')
     verify_csv(queue.keys(),'ranked')
     verify_csv(placed560,'rankedplaced')
     verify_csv(followup.keys(),'followup')

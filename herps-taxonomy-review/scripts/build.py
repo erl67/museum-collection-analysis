@@ -40,11 +40,17 @@ def public():
         groups.append(v)
     for x in con.execute('select * from review.portion'):
         groups[g[x['gid']]]['portion']=dict(op=json.loads(x['opinion']),changes=json.loads(x['rank_changes']))
-    included={x[0] for x in con.execute('select sid from included')}
+    for x in con.execute('select * from review.subset'):
+        groups[g[x['gid']]]['subset']=dict(op=json.loads(x['opinion']),changes=json.loads(x['rank_changes']))
+    for gid,profile in con.execute('select * from review.rank_review'):
+        groups[g[gid]]['ranks']=json.loads(profile)
+    included=dict(con.execute('select sid,segment from comparison_scope'))
     notes={}
     for x in con.execute('select finding.*,gbif from finding join review.record using(sid,gid)'):
         refs={r['ref']:r['locator'] for r in con.execute('select * from citation where subject=?',(x['sid'],))}
         notes[x['gbif']]=dict(kind=x['kind'],original=x['original_type_name'],text=x['evidence'],related=x['related'],specific=json.loads(x['restricted_opinion']),changes=json.loads(x['rank_changes']),refs=refs)
+    for gbif,profile in con.execute('select gbif,profile from review.rank_exception join review.record using(sid)'):
+        notes[gbif]['ranks']=json.loads(profile)
     sources={x['ref']:list(x)[1:] for x in con.execute('select * from publication')}
     h,b=[json.loads(con.execute('select v from meta where k=?',(k,)).fetchone()[0]) for k in ('verbatim','interpreted')]
     cards=atlas()
@@ -65,7 +71,7 @@ def public():
         later=safe(x['later_name'])
         lead='Later type lead' if 'unflagged type lead' in x['lead'] else 'Mixed lot lead' if 'mixed lead' in x['lead'] else 'Remark to check' if 'status lead' in x['lead'] and not t else ''
         # A different interpretation, prior determination or documented exception breaks equivalence.
-        portion=int(x['sid'] in included)
+        portion=included.get(x['sid'],0)
         comparison=(i,portion,previous,core['scientificName'],core['acceptedScientificName'],core['taxonRank'],later,lead)
         if t or lead or k in notes or k+'/'+c in partner: comparison=(k,)
         compid=comp.setdefault(comparison,len(comp))
@@ -89,7 +95,9 @@ def build(refresh=True):
     with sqlite3.connect((WORK/'assessment.sqlite').as_uri()+'?mode=ro',uri=True) as assessment:
         count,covered=assessment.execute("select count(*),sum(n) from crosswalk where status!='Unreviewed'").fetchone()
         individuals=assessment.execute("select count(*) from finding").fetchone()[0]
-    guide=read('guide.html').replace('%GROUPS%',f'{count:,}').replace('%COVERED%',f'{covered:,}').replace('%CHECKED%',f'{individuals:,}')
+    from datetime import date
+    day=date.fromisoformat(ev.DATE)
+    guide=read('guide.html').replace('%REVIEWDATE%',f'{day.day} {day:%B %Y}').replace('%GROUPS%',f'{count:,}').replace('%COVERED%',f'{covered:,}').replace('%CHECKED%',f'{individuals:,}')
     html=html.replace('%GUIDE%',guide).replace('%SCRIPT%',read('references.js')+'\n'+read('reader.js')).replace('%ATLASICON%',atlas_icon()).replace('%PAYLOAD%',base64.b64encode(cache.read_bytes()).decode())
     check(html.count(atlas_icon())==1,'embedded Atlas artwork')
     check(html.count(review_matches.component(PROJECT))==1 and not re.findall(r'%[A-Z]{4,}%',html),'template')

@@ -162,9 +162,18 @@ function recordHistory(i){
      h+=fold('Earlier skin review · Hold','<p>'+esc(g.initialHold)+'</p>');
    }
    if(g.skinPass)h+=fold('Previous comparison · Pending','<p>'+esc(g.skinPass)+'</p>');
+   if(g.prior481){
+     const [rank,size,,scope,priorName,reason]=g.ranked481||g.named481;
+     const [status,mode,refs,dec,also,flags]=g.prior481;
+     h+=fold((rank?'Before the 481-record review · group '+rank+' of 203':'Earlier unnamed species comparison')+' · '+size+(size===1?' record':' records'),
+        '<p>'+esc([status,scope,methods[mode],...flags].filter(Boolean).join(' · '))+'</p><p>'+(priorName?scientific(priorName):'No single candidate')+'</p><p>'+esc(reason)+'</p>'+
+        (also.length?'<p>Other comparisons · '+also.map(x=>scientific(x)).join(' · ')+'</p>':'')+
+        (refs.length?'<p>Earlier sources · '+refs.map(k=>esc(db.pubs[k][0])).join(' · ')+'</p>':'')+
+        dec.map(([k])=>issueLinks(db.decisions[k].codes)).join(' · '));
+   }
    if(g.queue){
      const [rank,size,,scope,priorName,reason]=g.queue;
-     h+=fold('Before the latest review · group '+rank+' of 240 · '+size+(size===1?' record':' records'),
+     h+=fold('Before the 560-record review · group '+rank+' of 240 · '+size+(size===1?' record':' records'),
         '<p>'+esc(scope)+' · '+(priorName?scientific(priorName):'No single candidate')+'</p><p>'+esc(reason)+'</p>');
    }
    if(g.followup){
@@ -184,7 +193,7 @@ function recordHistory(i){
    }
    if(g.refinement){
      const [priorResult,priorName,rationale,basis]=g.refinement;
-     if(basis!=='Open'&&!g.large&&!g.priority&&!g.followup&&!g.queue)h+='<p class="hint">Subspecies evidence · '+esc(basis)+'</p>';
+     if(basis!=='Open'&&!g.large&&!g.priority&&!g.followup&&!g.queue&&!g.prior481)h+='<p class="hint">Subspecies evidence · '+esc(basis)+'</p>';
      h+=fold('Previous comparison · '+esc(priorResult),'<p>'+scientific(priorName)+'</p><p>'+esc(rationale)+'</p>');
    }
    if(g.monotypic)h+='<p>AviList recognizes this species without subspecies. Preserve the proposed name for historical research.</p>';
@@ -201,9 +210,13 @@ function recordHistory(i){
 const largeSources={'Linked preparation':'Linked preparation · same individual, no independent redetermination',Series:'Conditional proposal from a published series',Song:'Song transcribed for this bird','Published number':'Published specimen number',Population:'Conditional population proposal', 'Name mapping':'Recorded name only · individual identification unverified',
  'Slip transcription':'Published slip transcription · confirm against the original', 'Egg slip':'Original egg slip', 'Checklist rank':'Species complete in AviList · historical annotation retained',Hold:'Further evidence needed'};
 function rationale(g,history=''){
- const evidence=g.queue||g.followup||g.priority||g.large;
- const note=evidence?'<p class="hint">'+esc(largeSources[evidence[2]])+'</p>':'';
- return '<div class="box"><h3>'+esc(methods[g.mode])+' '+badge(g.status)+'</h3>'+note+'<p>'+esc(g.why)+'</p>'+comparisons(g)+history+'</div>';
+ const evidence=g.ranked481||g.named481||g.queue||g.followup||g.priority||g.large;
+ const ranks=g.assessment?'<h4>Rank findings · '+(g.named481?'named unresolved records':'481-record review')+'</h4>'+
+   dl(['Order','Family','Genus','Species','Subspecies'].map((label,i)=>[label,g.assessment[i]]))+
+   '<p class="hint">AviList v2026 · row '+fmt(g.assessmentRow[0])+' · '+esc(g.assessmentRow[1])+
+   (g.assessmentRow[2]?' · '+esc(g.assessmentRow[2]):'')+'</p>':'';
+ const note=g.ranked481?.[2]==='Published number'?'<p class="hint">Conditional proposal · matching catalogue or field number</p>':evidence?'<p class="hint">'+esc(largeSources[evidence[2]])+'</p>':'';
+ return '<div class="box"><h3>'+esc(methods[g.mode])+' '+badge(g.status)+'</h3>'+note+'<p>'+esc(g.why)+'</p>'+ranks+comparisons(g)+history+'</div>';
 }
 function evidence(g){
  const x=T[g.t];
@@ -274,7 +287,7 @@ function changeCaptions(g,x){
 function comparisonKeys(){
  const keys=new Map();
  return G.map(g=>{
-   const key=JSON.stringify([g.n,g.o,g.f,g.s,g.t,g.status,g.levels,g.mode,g.flags,g.why,g.also,g.dec,g.refs]);
+   const key=JSON.stringify([g.n,g.o,g.f,g.s,g.t,g.status,g.levels,g.mode,g.flags,g.why,g.also,g.dec,g.refs,g.assessment]);
    if(!keys.has(key))keys.set(key,keys.size);
    return keys.get(key);
  });
@@ -613,6 +626,14 @@ function indexFilters(){
      if(!g.research&&g.status==='Review'&&!g.flags.includes('Hybrid or intergrade'))link('pendingreview');
    }
    if(g.status==='Review'&&!g.flags.includes('Hybrid or intergrade'))link('nonmixed');
+   if(g.named481)link('named481');
+   if(g.ranked481){
+     link('ranked481');
+     const basis=g.ranked481[2];
+     if(basis!=='Hold')link('placed481');
+     link(({Hold:'held481','Name mapping':'names481',Population:'pop481',Series:'series481','Published number':'number481'})[basis]);
+     if(basis==='Hold'&&g.assessment[3]!=='Open')link('species481');
+   }
    if(g.queue){
      const basis=g.queue[2];
      link('ranked');
@@ -785,17 +806,22 @@ function prepare(){
    $('change').append(group);
  }
  const batch=a.largeReview;
- const latest=a.queueReview,basis=a.queueBasis;
- $('prioritySummary').textContent='We rechecked '+fmt(latest.examined)+' of 560 records in 69 comparisons, starting with all 25 groups of five or more. The '+fmt(latest.placed)+' proposals draw on populations ('+basis.Population+'), published series ('+basis.Series+'), recorded names ('+basis['Name mapping']+'), egg slip transcriptions ('+basis['Slip transcription']+') and linked preparations ('+basis['Linked preparation']+'). We used published transcriptions for this round. Check the original slips before accepting those proposals. The first evidence filter shows the '+fmt(560-latest.placed)+' records still in Review outside hybrids and intergrades.';
+ const latest=a.ranked481Review,basis=a.ranked481Basis;
+ $('prioritySummary').textContent='We rechecked '+fmt(latest.examined)+' of 481 records in 61 comparisons, including the 33 largest. The '+fmt(latest.placed)+' conditional proposals cover '+basis['Name mapping']+' records mapped by name, '+basis.Series+' by series, '+basis['Published number']+' by matching numbers and one by population. Each comparison shows findings at five ranks. A separate check covers six unresolved woodcreepers. Choose Review excluding hybrids and intergrades for the '+fmt(481-latest.placed)+' remaining records outside hybrids and intergrades. The preceding review checked 339 of 560 records. Verify its slip transcriptions against the originals.';
  $('largeSummary').textContent='An earlier review ranked 544 comparisons by number of records. It checked '+fmt(batch.examined)+' records across 29 groups, including all '+fmt(batch.topTen)+' in the ten largest. That round added '+fmt(batch.placed)+' placements and left '+fmt(batch.held)+' records for later study.';
  const pass=a.secondPass,sub=a.subspecies,skins=a.skinFollowup,recheck=a.skinRevisit,deep=a.skinDeep;
  $('researchSummary').textContent='The first comparison left 7,676 records in Review and 561 Unresolved. Follow-up research resolved '+fmt(pass.Resolved)+' records. Of the original 698 skins placed to species only, '+fmt(sub.skinResolved)+' now have a proposed subspecies, '+fmt(sub.monotypic)+' are placed in a species with no recognized subspecies and '+fmt(sub.skinSpeciesonly)+' still need subspecies review. Of 465 additional skins, 324 were placed in the first pass and '+fmt(141-recheck.Hold)+' in the review of 141. The review of 79 added '+fmt((deep.Series||0)+deep.Population)+' placements based on population or series evidence and '+fmt(deep['Name mapping'])+' based on the recorded name alone. Name mappings carry forward identifications without independently verifying specimens. The review of 61 added '+fmt(a.skinRound61.Series)+' proposals from series, '+fmt(a.skinRound61.Population)+' from populations and '+fmt(a.skinRound61['Name mapping'])+' from published name corrections. The review of 49 added '+fmt((a.skinRound49.Series||0)+a.skinRound49.Population)+' proposals based on series or localities and '+fmt(a.skinRound49['Name mapping'])+' based on the recorded name. Of the next 39, '+fmt(a.skinRound39.Population)+' received conditional population proposals and '+fmt(a.skinRound39['Name mapping'])+' have a proposed name change based on the recorded identification. The review of 35 added '+fmt(a.skinRound35.Series)+' expedition proposal, '+fmt(a.skinRound35.Population)+' population proposals and '+fmt(a.skinRound35['Name mapping'])+' changes to the recorded name alone. The review of 29 added '+fmt(a.skinRound29.Series)+' conditional California Scrub Jay proposals. Pitelka’s station list also supports revising two earlier Woodhouse’s Scrub Jay proposals. The remaining '+fmt(skins.Hold)+' skins still need evidence, including two Philippine plovers placed only to species. ORNIS remains unchanged.';
  menu('link','All sources',[
    ['nonmixed','Review excluding hybrids and intergrades'],
-   ['ranked','Latest review · all examined'],['rankedplaced','Latest review · proposed placements'],
-   ['rankedheld','Latest review · still open'],['rankedpop','Latest review · population proposals'],
-   ['rankedseries','Latest review · published series'],['rankednames','Latest review · recorded names'],
-   ['rankedslips','Latest review · slip transcriptions'],['rankedpairs','Latest review · linked preparations'],
+   ['ranked481','481 records · examined this round'],['placed481','481 records · proposed placements'],
+   ['names481','481 records · recorded names'],['series481','481 records · series'],
+   ['number481','481 records · matching numbers'],['pop481','481 records · population'],
+   ['held481','481 records · still open'],['species481','481 records · species supported, race open'],
+   ['named481','Named unresolved · woodcreepers'],
+   ['ranked','560 records · all examined'],['rankedplaced','560 records · proposed placements'],
+   ['rankedheld','560 records · held that round'],['rankedpop','560 records · population proposals'],
+   ['rankedseries','560 records · published series'],['rankednames','560 records · recorded names'],
+   ['rankedslips','560 records · slip transcriptions'],['rankedpairs','560 records · linked preparations'],
    ['followup','683 records · all examined'],['followplaced','683 records · proposed placements'],
    ['followheld','683 records · held that round'],['followpop','683 records · population proposals'],
    ['follownames','683 records · recorded names'],['followpairs','683 records · linked preparations'],
@@ -917,7 +943,7 @@ function restore(requested){
  else if(sheet==='Types')$('type').value='worksheet';
  else if(sheet)$('link').value='sheet'+sheet;
  else if(db.labels[params.get('prep')])$('prep').value=db.labels[params.get('prep')];
- else if(['nonmixed','ranked','rankedplaced','rankedheld','rankedpop','rankedseries','rankednames','rankedslips','rankedpairs','followup','followplaced','followheld','followpop','follownames','followpairs','follownumbers','priority','priorityplaced','priorityheld','prioritypop','priorityseries','prioritynames','prioritydirect','priorityslips','prioritysongs','prioritynumbers','largest','largeten','largeplaced','largepop','largecards','largenames','largemono','largeheld','subskins','subresolved','subopen','submono','submore','pendingreview','skins465','skinsplaced','skins141','skinnew','skinrecords','skinnames','skinsheld','skins79','skinlatest','deeprecords','deepnames','skins61','placed61','records61','names61','skins49','placed49','records49','names49','skins39','placed39','records39','names39','partial39','skins35','placed35','records35','names35','skins29','placed29','lakejays','skins27','partial27','species27','blank27','transfer27','missing27','deeporigin','deeplimits','deepcheck'].includes(params.get('research')))$('link').value=params.get('research');
+ else if(['nonmixed','ranked481','placed481','held481','names481','series481','number481','pop481','species481','named481','ranked','rankedplaced','rankedheld','rankedpop','rankedseries','rankednames','rankedslips','rankedpairs','followup','followplaced','followheld','followpop','follownames','followpairs','follownumbers','priority','priorityplaced','priorityheld','prioritypop','priorityseries','prioritynames','prioritydirect','priorityslips','prioritysongs','prioritynumbers','largest','largeten','largeplaced','largepop','largecards','largenames','largemono','largeheld','subskins','subresolved','subopen','submono','submore','pendingreview','skins465','skinsplaced','skins141','skinnew','skinrecords','skinnames','skinsheld','skins79','skinlatest','deeprecords','deepnames','skins61','placed61','records61','names61','skins49','placed49','records49','names49','skins39','placed39','records39','names39','partial39','skins35','placed35','records35','names35','skins29','placed29','lakejays','skins27','partial27','species27','blank27','transfer27','missing27','deeporigin','deeplimits','deepcheck'].includes(params.get('research')))$('link').value=params.get('research');
  else if(params.get('research')==='resolved')$('link').value='Resolved';
  const level=rankNames.find(k=>k.toLowerCase()===params.get('change')?.toLowerCase());
  if(level)$('change').value=level;
@@ -1178,7 +1204,10 @@ async function download(){
    'Starting group','Starting size','Large group evidence','Prior result in group','Prior comparison in group','Prior reasoning in group',
    '882 review group','882 review size','882 review evidence','Result before 882 review','Comparison before 882 review','Reasoning before 882 review',
    '683 review starting group','683 review starting size','683 review evidence','Prior result before 683 review','Prior comparison before 683 review','Prior reasoning before 683 review',
-   'Latest starting group','Latest starting size','Latest evidence','Prior result before latest review','Prior comparison before latest review','Prior reasoning before latest review'];
+   'Latest starting group','Latest starting size','Latest evidence','Prior result before latest review','Prior comparison before latest review','Prior reasoning before latest review',
+   '481 review group','481 review size','481 review evidence','Result before 481 review','Comparison before 481 review','Reasoning before 481 review',
+   '481 review cohort','Order finding','Family finding','Genus finding','Species finding','Subspecies finding','Support row','Support name','Support ID',
+   'Prior outcome 481','Prior method 481','Prior sources 481','Prior decisions 481','Prior alternatives 481','Prior flags 481'];
  const chunks=['\ufeff'+header.map(quote).join(',')+'\r\n'];
  btn.disabled=true;btn.textContent='Preparing…';
  try{
@@ -1196,7 +1225,10 @@ async function download(){
          g.also.filter(n=>T[n][12]).map(n=>n+' '+T[n][12]).join(' | '),
          g.initialHold,g.skinBasis,db.typeNotes[r[0]]?.[0],...(g.skinSource||['','','']),
          g.deepHold,g.round27Basis||g.round29Basis||g.round35Basis||g.round39Basis||g.round49Basis||g.round61Basis||g.deepBasis,g.need,...(g.deepSource||Array(7).fill('')),
-         g.deepBasis,g.round61Hold,g.priorNeed,g.round61Basis,g.locationNote,g.round49Hold,g.need61,g.round49Basis,g.round39Hold,g.need49,g.round39Basis,g.round35Hold,g.need39,g.round35Basis,g.round29Hold,g.need35,g.round29Basis,g.round27Hold,g.need29,g.round27Basis,...(g.lakePrior||['','']),db.dateNotes[r[0]],g.levels.join(' | '),...(g.large||Array(6).fill('')),...(g.priority||Array(6).fill('')),...(g.followup||Array(6).fill('')),...(g.queue||Array(6).fill(''))
+         g.deepBasis,g.round61Hold,g.priorNeed,g.round61Basis,g.locationNote,g.round49Hold,g.need61,g.round49Basis,g.round39Hold,g.need49,g.round39Basis,g.round35Hold,g.need39,g.round35Basis,g.round29Hold,g.need35,g.round29Basis,g.round27Hold,g.need29,g.round27Basis,...(g.lakePrior||['','']),db.dateNotes[r[0]],g.levels.join(' | '),...(g.large||Array(6).fill('')),...(g.priority||Array(6).fill('')),...(g.followup||Array(6).fill('')),...(g.queue||Array(6).fill('')),
+         ...(g.ranked481||g.named481||Array(6).fill('')),g.ranked481?'Review':g.named481?'Named unresolved':'',
+         ...(g.assessment||Array(5).fill('')),...(g.assessmentRow||Array(3).fill('')),
+         ...(g.prior481?g.prior481.map((v,i)=>i<2?v:JSON.stringify(v)):Array(6).fill(''))
        ].map(quote).join(',');
      });
      chunks.push(new Blob([lines.join('\r\n')+'\r\n']));

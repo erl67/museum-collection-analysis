@@ -1,7 +1,8 @@
-"""Audit links in both completed reader copies against the local Paleo Atlas."""
+"""Audit links in both completed reader copies against the Paleo Atlas and literature reader."""
 from collections import Counter
 from contextlib import closing
 import sqlite3
+import sys
 import argparse
 import base64
 import gzip
@@ -12,7 +13,10 @@ from urllib.parse import parse_qs, urlsplit
 
 from atlas_links import DATA, ROOT, destinations, restored
 
-DIST = ROOT.parent.parent / 'ericlaslo-website/dist'
+sys.path.insert(0, str(ROOT.parent / 'review-style'))
+import review_matches as matches
+
+DIST = matches.DIST
 HANDOFF = DATA.parents[1] / '.local/qa/reviews/mammal-return-links.md'
 
 
@@ -25,6 +29,61 @@ def payload(html):
     found = re.findall(rb'<script id="payload" type="application/octet-stream">([^<]+)</script>', html)
     require(len(found) == 1, 'Missing or repeated data')
     return found[0]
+
+
+def check_b036_refresh(page, original_sha256):
+    """Accept a different B036 reader only if its sole change is the live Paleo lookup."""
+    baseline = ROOT / '.work/paleo019/baseline/index.html'
+    original = baseline.read_bytes()
+    require(sha256(original).hexdigest() == original_sha256, 'B036 comparison source has changed')
+    prior = matches.declaration(original.decode('utf8')).encode('utf8')
+    live = matches.component('mammals', dist=DIST).encode('utf8')
+    require(page.read_bytes() == original.replace(prior, live, 1),
+            'Reader changes extend beyond the Paleo lookup. Export the new comparisons separately.')
+
+
+def literature(data, local, hosted=None):
+    """Join evidence to the VP register independently of either generated lookup."""
+    def identity(occurrence, number):
+        compact = re.sub(r'^0+(?=\d)', '', ''.join(number.upper().split()))
+        return occurrence + '/' + compact
+
+    def lookup(html):
+        line = matches.declaration(html.decode('utf8'))
+        return json.loads(line.removeprefix(matches.PREFIX).removesuffix(';'))
+
+    companion = matches.page('paleo', DIST).read_bytes()
+    paleo = matches.payload('paleo', DIST)
+    evidence = {e['record'] for paper in paleo['papers'] for e in paper['evidence']}
+    ordered = [(r[0], identity(*r[:2])) for r in paleo['ix']]
+    eligible = {key for record, key in ordered if record in evidence}
+    sid, cat = (data['keys'].index(k) for k in ('sid', 'cat'))
+    mammals = {identity(r[sid].removeprefix('CMVP-'), r[cat]) for r in data['rows']}
+    require(len(mammals) == len(data['rows']), 'Duplicate mammal occurrence')
+    expected = eligible & mammals
+    require(expected == matches.targets('mammals', DIST) & matches.targets('paleo', DIST),
+            'Shared match logic disagrees with the evidence join')
+    outgoing = set()
+    for page in ([local, hosted] if hosted is not None else [local]):
+        forward = lookup(page)
+        require(forward['path'] == matches.ROUTES['paleo'] and not forward['index'],
+                'Unexpected literature route or lookup')
+        require(forward['matches'] == sorted(eligible), 'Stale Paleo evidence lookup')
+        outgoing = set(forward['matches']) & mammals
+    reverse = lookup(companion)
+    require(reverse['path'] == matches.ROUTES['mammals'] and not reverse['matches'],
+            'Unexpected taxonomy route or lookup')
+    # Paleo offers taxonomy links for every reviewed mammal. Only evidence-bearing
+    # rows belong in the reciprocal count, even when another row shares the number.
+    flagged = {key for (_, key), bit in zip(ordered, reverse['index'], strict=True) if bit == '1'}
+    require(flagged == mammals, 'Stale Paleo taxonomy lookup')
+    incoming = flagged & eligible
+    require(incoming == outgoing == expected, 'Reciprocal occurrence mismatch')
+    require('1271968507/1159' in expected and '1271929670/1159' not in expected,
+            'CM 1159 must be resolved by occurrence')
+    return dict(edition=re.search(rb'data-edition="([^"]+)"', companion)[1].decode(),
+                prepared_paleo_sha256=sha256(companion).hexdigest(),
+                forward=len(outgoing), reverse=len(incoming))
 
 
 def audit():
@@ -82,7 +141,8 @@ def audit():
                 groups=len(data['groups']), specimens=len(seen), distinct_card_urls=len(links),
                 gbif_fallbacks=0, shared_numbers=len({cat for sid,cat in repeated}),
                 occurrence_specific_links=len(repeated), suffixed_numbers=suffixes,
-                restored_cards=len(repaired), handoff_checked=HANDOFF.is_file())
+                restored_cards=len(repaired), handoff_checked=HANDOFF.is_file(),
+                literature=literature(data, local, hosted))
 
 
 if __name__ == '__main__':

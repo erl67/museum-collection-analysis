@@ -435,6 +435,15 @@ def generate(evidence=EVIDENCE):
     import research_b033 as levels
     levels.attach(data)
     stamp.append(digest(levels.OUT))
+    import research_b034 as independent
+    independent.attach(data)
+    stamp.append(digest(independent.OUT))
+    import review_terms
+    review_terms.reader(data)
+    stamp.append(digest(review_terms.TERMS))
+    import research_b036 as follow_up
+    follow_up.attach(data)
+    stamp.append(digest(follow_up.OUT))
     template=TEMPLATE.read_text(encoding='utf-8')
     require(template.count('%PAYLOAD%')==1 and MARKER in template,'Review template')
     for token, filename in [('%CITATIONS%', 'specimen_citations.js'),

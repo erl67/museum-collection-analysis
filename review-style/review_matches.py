@@ -2,6 +2,7 @@
 import argparse
 import base64
 import gzip
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -23,6 +24,14 @@ def page(project, dist=DIST):
 
 def payload(project, dist=DIST):
     source = page(project, dist)
+    if project in ("birds","paleo","herps_literature") and b'id="literature-files"' in source.read_bytes():
+        # The format reader lives with the publisher. Archived single-file inputs
+        # (including frozen partner declarations) remain independently usable.
+        import sys
+        if str(DIST.parent) not in sys.path:
+            sys.path.insert(0, str(DIST.parent))
+        import literature_files
+        return literature_files.register(ROUTES[project]+"index.html", source.read_text("utf8"), dist)
     blocks = re.findall(rb'<script\b[^>]*\bid="(data|payload)"[^>]*>(.*?)</script>', source.read_bytes(), re.S)
     if len(blocks) != 1:
         raise ValueError(f"Expected one embedded register in {source}")
@@ -116,11 +125,29 @@ def embedded(project, data=None):
     return component(project, data)
 
 
-def declaration(html):
+def declaration(html, dist=DIST):
+    """Resolve either a traditional inline declaration or a verified split companion."""
+    mark = '<script type="application/json" id="literature-files">'
+    if mark in html:
+        spec = json.loads(html.split(mark)[1].split("</script>",1)[0])
+        allowed = {ROUTES[key]+"index.html" for key in ("birds","paleo","herps_literature")}
+        if spec["page"] not in allowed or spec["format"] != 1:
+            raise ValueError("Unregistered split companion")
+        path = (dist/spec["page"]).parent / "reader/lookup.json.gz"
+        raw = gzip.decompress(path.read_bytes())
+        if sha256(raw).hexdigest() != spec["files"]["lookup.json.gz"]:
+            raise ValueError("Changed partner lookup")
+        return PREFIX + json.dumps(json.loads(raw)["target"],separators=(",",":")) + ";"
     lines = [line for line in html.splitlines() if line.startswith(PREFIX)]
     if len(lines) != 1:
         raise ValueError("Expected exactly one embedded partner lookup")
     return lines[0]
+
+
+def has_component(dist, html, expected):
+    if 'id="literature-files"' not in html:
+        return html.count(expected) == 1
+    return declaration(html,dist) == expected
 
 
 def main():
@@ -135,7 +162,7 @@ def main():
             continue
         source = page(key, dist).read_text(encoding="utf8")
         fresh = component(key, dist=dist)
-        if source.count(fresh) != 1:
+        if not has_component(dist, source, fresh):
             stale.append(key)
         print(key, "refresh in its own chat" if key in stale else "current", ROUTES[key])
     if stale:

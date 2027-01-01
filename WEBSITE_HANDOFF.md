@@ -12,11 +12,12 @@ The working VP literature project is `museum-collection-analysis/Carnegie-Paleo-
 Run its commands from that local directory. Its public reader, URLs, sitemap
 and publisher selection are independent of the research folder's location.
 Use `python -B scripts/website.py --check` to compare without writing. For
-a new validated reader use `--local` first, then repeat `--check`. Keep the
+a new reader preview without flags, validate, then use `--local` and `--check`. Keep the
 private project files out of the website checkout.
 
-The [review layout](review-style/README.md) is embedded by the review builders.
-Webpage needs no shared stylesheet or data files for these readers. Keep bird
+Use the [shared layout](review-style/README.md) and [literature workflow](review-style/LITERATURE.md).
+Each literature page ships with its own `reader/` folder. Webpage selects the
+fixed public files from `literature_files.py` before the page. Keep bird
 literature at `/research/literature/` and Paleo literature at `/research/vp/literature/`.
 Both now cover 2005–2026. The passenger pigeon belongs to bird literature,
 the Triceratops to Paleo, the dodo to AviList and the mammoth to mammal taxonomy.

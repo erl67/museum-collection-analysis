@@ -10,7 +10,7 @@ from reconcile import review,CHECKS,RANGES
 from research import Research,RULES
 from subspecies import SUBSPECIES
 from largest import LARGEST
-from priority import PRIORITY,FOLLOWUP,QUEUE
+from priority import PRIORITY,FOLLOWUP,QUEUE,RANKED481,NAMED481
 from skins import SKINS, REVISIT, DEEP, ROUND61, ROUND49, ROUND39, ROUND35, ROUND29, ROUND27, LAKE
 
 sys.path.insert(0, str(ROOT.parent/'review-style'))
@@ -142,7 +142,7 @@ def collect():
             if tag=='Possible':tag='Possible paratype'
             bytype[cat]=t
             counts['typeEntries'][tag]+=1
-        if t or cat=='E841' or g.get('queue') or g.get('followup') or g.get('priority') or g.get('large') or g.get('refinement') or g.get('skinPass') or (g.get('research') and ('Hybrid or intergrade' in g['flags'] or cat in {'P171603','P171604','P171605','A6515','P123768','P123769','P123770','P123771'})):
+        if t or cat=='E841' or g.get('assessment') or g.get('queue') or g.get('followup') or g.get('priority') or g.get('large') or g.get('refinement') or g.get('skinPass') or (g.get('research') and ('Hybrid or intergrade' in g['flags'] or cat in {'P171603','P171604','P171605','A6515','P123768','P123769','P123770','P123771'})):
             details[cat]=[clean(r['occurrenceRemarks']),clean(r['RelatedCatalogedItems'])]
         if g['t']:counts['coverage']['withAviListEntry']+=1
         if g['n'] in ck.av:counts['coverage']['recordedStringInChecklist']+=1
@@ -191,7 +191,8 @@ def collect():
     assert all(all(code and url(link) for code,link in v['codes']+v['related']) for v in proposals.values())
     rows.sort(key=lambda row:(re.match('[A-Z]+',row[0])[0],int(re.search(r'\d+',row[0])[0])))
     (WORK/'name-audit.txt').write_text('\n'.join(f'{count}\t'+'\t'.join(s) for s,count in Counter(samples).most_common()),encoding='utf8')
-    stats=dict(queueSHA256=digest(QUEUE),followupSHA256=digest(FOLLOWUP),prioritySHA256=digest(PRIORITY),largestSHA256=digest(LARGEST),researchSHA256=digest(RULES),subspeciesSHA256=digest(SUBSPECIES),skinsSHA256=digest(SKINS),revisitSHA256=digest(REVISIT),deepSHA256=digest(DEEP),round61SHA256=digest(ROUND61),round49SHA256=digest(ROUND49),round39SHA256=digest(ROUND39),round35SHA256=digest(ROUND35),round29SHA256=digest(ROUND29),round27SHA256=digest(ROUND27),lakeSHA256=digest(LAKE),ornisSnapshot=man['snapshot'],ornisWorkbook=man['source'],ornisSHA256=man['inputs']['workbook'],
+    stats=dict(ranked481SHA256=digest(RANKED481),named481SHA256=digest(NAMED481),
+        studiesSHA256=digest(HERE/'studies.json'),queueSHA256=digest(QUEUE),followupSHA256=digest(FOLLOWUP),prioritySHA256=digest(PRIORITY),largestSHA256=digest(LARGEST),researchSHA256=digest(RULES),subspeciesSHA256=digest(SUBSPECIES),skinsSHA256=digest(SKINS),revisitSHA256=digest(REVISIT),deepSHA256=digest(DEEP),round61SHA256=digest(ROUND61),round49SHA256=digest(ROUND49),round39SHA256=digest(ROUND39),round35SHA256=digest(ROUND35),round29SHA256=digest(ROUND29),round27SHA256=digest(ROUND27),lakeSHA256=digest(LAKE),ornisSnapshot=man['snapshot'],ornisWorkbook=man['source'],ornisSHA256=man['inputs']['workbook'],
         releaseManifest=digest(ORNIS/'catalogue.json'),aviListSHA256=digest(WORK/'AviList.xlsx'),
         aliasesSHA256=digest(ATLAS/'reference/avilist-aliases.json'),records=len(rows),
         defaultRecords=default_records,earlierUniqueRecords=len(ev.original),names=len({g['n'] for g in groups}),decisions=len(proposals),discussions=len({u for p in proposals.values() for code,u in p['codes']+p['related'] if 'github.com' in u}),

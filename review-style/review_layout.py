@@ -1,4 +1,4 @@
-"""Build-time components only. All resources used on load stay inside the HTML."""
+"""Shared layout for embedded taxonomy readers and the literature website compiler."""
 from base64 import b64encode
 from pathlib import Path
 from datetime import date
@@ -46,7 +46,42 @@ def link_script(project, name):
 
 
 def styles(family, extra=""):
+    if "/* contribution-filters */" in extra:
+        extra = extra.replace("/* contribution-filters */", read("contribution-filters.css"))
     return "\n".join([read("base.css"), read(family + ".css"), extra.strip()]).strip()
+
+
+def contribution_controls(body, credits):
+    """Use the reviewed labels as keys. Never copy credits from one register to another."""
+    categories = json.loads(read("role-categories.json"))
+    labels = sorted({r["role"] for rows in credits for r in rows})
+    missing = [label for label in labels if not categories.get(label)]
+    if missing:
+        raise ValueError(f"Assign new credits in role-categories.json: {missing}")
+    mapping = json.dumps({k: categories[k] for k in labels}, ensure_ascii=False).replace("<", r"\u003c")
+    script = read("contribution-filters.js").replace("/*ROLE_CATEGORIES*/{}", mapping)
+    controls = []
+    for key in ("staff", "who", "role"):
+        select, = re.findall(fr'<select id="{key}"[^>]*></select>', body)
+        body = body.replace(select, "")
+        controls.append(select)
+    strip = """<div id="contributionFilters" hidden>
+<div class="credit-scope" role="group" aria-label="Contributors">
+<span>Contributors</span>
+<button type="button" id="cmnhOnly" aria-pressed="true">CMNH only</button>
+<button type="button" id="allContributors" aria-pressed="false">Everyone</button>
+</div>""" + "".join(controls) + "</div>"
+    help_text = """<p><b>Contributors.</b> CMNH only shows credits documented for the Carnegie Museum of Natural History. Everyone includes outside contributors and credits with uncertain affiliations. A person can have both kinds of credit. Select a name or role to narrow the list of studies. The same credit must match both choices. A credit may fit several categories, but each matching row counts once. The study shows the original role and source. The works CSV follows the contributor setting. Published bylines always remain visible.</p>"""
+    marker = '<div class="options">'
+    if body.count(marker) != 1:
+        raise ValueError("Expected one register toolbar")
+    body = body.replace(marker, strip + "\n" + marker)
+    body = body.replace('<div id="roster"', help_text + '<div id="roster"', 1)
+    body, count = re.subn(r'(<details [^>]*id="methodsGuide"[^>]*>.*?</summary>)',
+                          lambda m: m[1] + help_text, body, count=1, flags=re.S)
+    if count != 1:
+        raise ValueError("Missing review guide")
+    return body, script + "\n"
 
 
 def data_stamp(as_of, edition):
@@ -138,7 +173,7 @@ def study_index(project, register):
             + "\n".join(rows) + '\n</details>\n<script id="study-metadata">\n' + read("study-index.js") + '\n</script>')
 
 
-def literature(html, project, *, as_of, edition):
+def literature(html, project, *, as_of, edition, bird_credits=None):
     """Unify the audit shells without rewriting any register or study links."""
     if project not in ("birds", "paleo", "herps_literature"):
         raise ValueError(project)
@@ -171,8 +206,22 @@ def literature(html, project, *, as_of, edition):
         raise ValueError("The shared site footer is added by the layout")
     body = (body.replace("Number of works by publication year.", "Reviewed works by publication year.")
             .replace('aria-label="Works by year"', 'aria-label="Reviewed works by publication year"')
+            .replace('<select id="order"', '<select id="order" aria-describedby="sortNote"')
+            .replace('<div class="bar"><span id="summary"',
+                     '<small id="sortNote" role="status" hidden></small>\n<div class="bar"><span id="summary"')
             .replace('>All reviewed works</button>', '>All graded works</button>'))
     register = json.loads(data)
+    contributions = ""
+    if project in ("herps_literature", "paleo"):
+        body, contributions = contribution_controls(body, (p["roles"] for p in register["papers"]))
+    elif project == "birds" and bird_credits is not None:
+        # The historical register has no roles field. Keep the display index
+        # separate to preserve the approved data and all study links.
+        if set(bird_credits) != {p["id"] for p in register["papers"] if p["scope"] != "Queue"}:
+            raise ValueError("Birds credit index must cover only the reviewed works")
+        body, contributions = contribution_controls(body, bird_credits.values())
+        index = json.dumps(bird_credits, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+        contributions += read("bird-credits.js").replace("/*BIRD_CREDITS*/{}", index) + "\n"
     if body.count("<main>") != 1 or 'rel="canonical"' in before:
         raise ValueError("Expected one literature main and no competing canonical")
     body = body.replace("<main>", "<main>\n" + study_index(project, register), 1)
@@ -182,4 +231,4 @@ def literature(html, project, *, as_of, edition):
             + script.replace("function modal(k,v){", "\n" + embedded(project, register) + "\n"
                              + link_script(project, "specimen-links.js") + "\n"
                              + link_script(project, "literature-links.js") + "\n"
-                             + read("literature-years.js") + "\n" + GUIDE + "function modal(k,v){", 1))
+                             + read("literature-years.js") + "\n" + contributions + GUIDE + "function modal(k,v){", 1))

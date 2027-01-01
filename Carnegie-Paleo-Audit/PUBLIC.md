@@ -6,8 +6,8 @@ study links retain the original study identifier.
 
 The [reader controls](scripts/app.js) and [contributor filters](scripts/contributors.js)
 are templates for the [shared literature reader](../review-style/README.md).
-The complete reader runs as a standalone HTML file. Its website address and
-study links stay the same when the local project moves.
+The [website reader](../review-style/LITERATURE.md) keeps its interface and
+data beside the page. Its address and study links remain the same.
 
 Only these two templates, this note and the Git exclusions are shared here.
 The research database, source library, build inputs and historical releases

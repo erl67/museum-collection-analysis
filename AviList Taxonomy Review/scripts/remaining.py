@@ -18,7 +18,7 @@ def write_queue():
         g=data['groups'][row[1]]
         if g['status']!='Review' or 'Hybrid or intergrade' in g['flags']:continue
         key=json.dumps([g[q] for q in ('n','o','f','s','t','status','mode','flags','why','also','dec','refs')]
-                       +[data['ranks'][row[1]]])
+                       +[data['ranks'][row[1]],g.get('assessment')])
         cases[key].append(row)
     ranked=sorted(cases.values(),key=lambda rr:(-len(rr),rr[0][0]))
     folder=ROOT/'research'
@@ -34,12 +34,13 @@ def write_queue():
         prep=Counter(ledger[c]['Preparation'] for c in cats)
         for cat in cats:assert ledger[cat]['Current outcome']=='Review'
         check=sum(bool(data['groups'][r[1]].get('queue')) for r in rr)
-        entries.append([rank,len(rr),' | '.join(f'{k} {n}' for k,n in prep.most_common()),check,
+        recent=sum(bool(data['groups'][r[1]].get('ranked481')) for r in rr)
+        entries.append([rank,len(rr),' | '.join(f'{k} {n}' for k,n in prep.most_common()),check,recent,
                         *[ledger[cats[0]][k] for k in columns],' '.join(cats)])
     assert len(seen)==data['stats']['status']['Review']-data['stats']['flags']['Hybrid or intergrade']
     with (folder/'remaining.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f,lineterminator='\n')
-        w.writerow(['Rank','Records','Preparations','Checked in 560 review',*columns,'Catalogue numbers'])
+        w.writerow(['Rank','Records','Preparations','Checked in 560 review','Checked in 481 review',*columns,'Catalogue numbers'])
         w.writerows(entries)
     print(len(entries),'comparisons covering',len(seen),'records')
 

@@ -1,13 +1,36 @@
 # Carnegie Herpetology literature review
 
-Read the [current checkpoint](CHECKPOINT.md) before resuming. The [standalone page](deliverables/Carnegie_Herps_Audit_2005-2026.html) contains the complete public register. The hosted route is `research/herps/literature/`. The Herps taxonomy project owns its companion and the Atlas project owns its maps.
+## Current website builds
+
+[Edition 0.13.2](CHECKPOINT.md) adds the 78 R19 and R20 specimen references
+and reviews nine contributor records. Verify the current register and website with
+`python -B scripts/check_seal.py 0.13.2 --current`. Use `0.13.1` without
+`--current` when checking the previous seal.
+
+Use the [website-only workflow](../review-style/LITERATURE.md) and the
+[Herps research handoff](../review-style/handoffs/Herps.md).
+The local website folder contains `index.html` and its adjacent `reader/`
+dependencies. Earlier single-file instructions below apply to historical
+research packages. Preserve those packages and their original checksums.
+
+
+Read the [current checkpoint](CHECKPOINT.md) before resuming. The [archived page](deliverables/Carnegie_Herps_Audit_2005-2026.html) preserves the earlier release. The hosted route is `research/herps/literature/`. The Herps taxonomy project owns its companion and the Atlas project owns its maps.
+
+## Contributor display
+
+The [shared contributor filters](../review-style/README.md#paleo-and-herpetology-contributor-filters)
+use CMNH only by default. Everyone restores the full set of credits. The
+archived standalone predates the approved credit revision.
+Retain the role index and both contribution filter files in future builds.
+Run the two shared contributor and year checks in addition to the project tests.
+This presentation update is separate from the historical research checkpoint.
 
 ## Study links
 
 Use the [shared study indexing standard](../review-style/README.md#study-indexing).
 Retain the original R identifiers from reviewed papers and keep GBIF leads separate.
 The converter verifies the HTML directory and all `sitemap-herps_studies-*.xml` parts.
-Run the shared study tests in Webpage after local preparation. Keep the 0.9 seal intact.
+Run the shared study tests in Webpage after local preparation. Preserve every earlier seal.
 
 ## Local research
 
@@ -16,7 +39,50 @@ The project uses Python, SQLite, the shared `../review-style` components, and No
 - `private/audit.sqlite` is cumulative. The immutable input tables are `snapshot`, `headers`, `occurrence`, `verbatim`, `records` and the original `atlas` comparison. The current builder reads the live local Atlas manifest again. Never overwrite the database with a fresh import. `scripts/baseline.py` documents the initial load and refuses to replace an existing database.
 - Local source retrieval and evidence extraction are in `private/collect.py`, `private/extract.py` and the named URL lists. The original sources, query outcomes and access log stay private. The dated roster is in `appointments` and individual credits are in `roles`. Search terms and failures live in `searches`, `sources` and `exclusions`.
 - Append adjudications in `private/works.py`, `private/decisions.py` and their source-specific modules. Retain the printed number and all contradictions. Use `python -B private/register.py` to merge after review. Run `python -B scripts/coverage.py` to refresh the local screening tables. The year, class, family, taxon, person and source summaries are stored in `coverage`. Candidate strings, field numbers and surname hits are discovery aids. They cannot create a confirmed link.
-- `works`, `evidence`, `confirmed`, `leads` and `yearly` drive the reader. The download queue and exact matched input rows stay in `gbif_raw` and `download_rows`. Use `outside_records` for traceable additions beyond this snapshot. There are no accepted outside additions in edition 0.9. Review the public field selection before exposing any such addition.
+- `works`, `evidence`, `confirmed`, `leads` and `yearly` drive the reader. The download queue and exact matched input rows stay in `gbif_raw` and `download_rows`. Use `outside_records` for traceable additions beyond this snapshot. From 0.13, `later_uses` links four verified December 18 additions to three works. The reader lists these separately on study cards and in two works CSV fields. Keep them out of `records`, `evidence`, the snapshot metrics, Atlas routing and companion targets.
+
+### Reproduce edition 0.13 from 0.12
+
+The local reader includes R01–R219. Use the preserved files for a rehearsal on a separate copy. Neither publishing nor a new import of the source archive is part of the build.
+
+1. Verify the 0.12 seal and retain `private/before13/`. The backup was taken with SQLite before adding the new studies. The editable scripts and pre-merge register remain private.
+2. Use the saved `refs13-*.json` and `access.jsonl` for source provenance. `private/fetch13.py` recorded 362 requests, including the failed first attempt for the 2008 pitviper article. Its replacement came from the publisher. `private/pdf13.py` uses PDFium and keeps page breaks for all 16 PDFs. The numbered readings, series, source locations and exclusions in `private/cases13.py` also cover articles available only in an indexed copy. No network access is needed to replay the register.
+3. `cases13.add` checks article lists, prefixes, counts, curator credit, type status and sequence accessions. `cases13.integrate` preserves 254 provider checks, 23 transfers, separate evidence for the four later records and 20,134 input rows from two public downloads. Keep each publication and its supplementary material together. An archived row alone cannot establish analytical use.
+4. The 2014 and 2016 Honduran teams share four authors. The filter combines three shorter names in R201 with the forms in R217. The stored bylines and role rows are unchanged. Search the index by receiving institution and number, for example `FMNH 53810` or `USNM 121185`. For a record outside the snapshot search Reviewed works by CM number, sequence or GBIF ID, or select Outside snapshot.
+5. Follow the validation sequence below. The replay compares 74 mutable tables in both directions before the 0.13 coverage scan. The continuity check retains earlier research and accounts for the three display names. `private/companion13.tsv` preserves the two observed taxonomy digests and the return counts by edition. Compare the current exact pairs again when either companion advances. The preflight compares the six immutable tables with the backup and the archived input hashes with the originals. Leave the return links on the taxonomy page to its owner.
+
+### Historical reproduction of 0.12 from 0.11
+
+Edition 0.12 added R194–R202. Both local readers use the same research payload. The release is local. Preserve all previous editions and keep the ignored research with this checkout.
+
+1. Retain the verified 0.11 seal, the SQLite backup and the working files in `private/before12/`. Use a disposable copy to repeat a historical build. The original six input tables stay unchanged.
+2. Use the saved responses, `private/queries12-*.json`, `private/refs12-*.json` and the access log. The inputs include 57 salamander downloads and provider lists, 14 other GBIF archives and the two published VenomMaps workbooks. Two early PDF requests finished after a log interruption. Repeated requests to the same URLs under new names supplied the verified digests. The unattempted HTTP address was removed. Preserve the duplicate responses and failed requests.
+3. `private/cases12.py` holds page-based readings, including the 2005 pitviper revision and two 2014 research notes. Their indexed texts were accessible when direct full-text requests were unavailable. The page references, source addresses and factual transcriptions remain usable offline. The private copies of Griffin’s tables permit visual comparison.
+4. Run `python -B private/venextract12.py` against the pinned 1.2 workbooks to check their Git blob identities and compare the full worksheet scan with the retained row extract. The file named `venrows12.tsv` contains one JSON array per line so the original cell strings remain unambiguous. `private/retained12.py` checks the evidence against those cells, the deposit, original archives, catalogue and published tables. Its database tables distinguish source rows, screened records, damaged labels and other exclusions. Neither citations nor automated matches alone establish use.
+5. The steps below replay the register, repeat the independent coverage screen and test the release. `private/replay12.py` compares the merge of the 0.11 backup with the new database, excluding only the six independently verified inputs and the new coverage scan. `scripts/continuity.py` verifies all old decisions and the exact five GBIF discovery updates. Preserve the article bylines when combining the two verified person variants in the reader.
+
+### Historical reproduction of 0.11 from 0.10
+
+The research cutoff is **31 December 2026 at 09:11:21 EST** (14:11:21 UTC). The last public file arrived at 09:09:53 EST and the final local comparisons followed. Eligible works published later that day or indexed late still need review. The next available IDs are **R194 and G03**. See [the current evidence and open questions](CHECKPOINT.md).
+
+1. Verify the immutable 0.10 seal before working. Keep the pre-merge SQLite backup and source copies in `private/before11/` alongside all earlier research. The 0.11 merge keeps all 5,325 previous evidence rows and all 136 prior study records. Repeat a historical build only in a separate local copy. Replaying the merge in the live register of a later edition risks changing status fields.
+2. Retain the ignored files under `private/`. The dated `queries11-*.json` batches contain the search history. The `refs11-*.json` lists, `fetch11.py`, `pdf11.py`, `access.jsonl` and cached sources record retrievals and page evidence. The offline checks use Python, Beautiful Soup, openpyxl and the preceding source modules. The saved PDFium text is separated at page boundaries. No new retrievals are needed. The private `v11-check-*.png` crops preserve the page checks for the Florida range, West Virginia series and Pampa table.
+3. `journal11.py` checks the 52 newly reviewed *Herpetological Review* works in the older issue archive. `issue_reviews` records the outcomes of the original 55 pages in `issue_queue`. The latter stays intact. `note_locations` relates print pages to PDF positions. `note_index` contains supplementary title and author leads. `journal_rows` holds 131 decisions with the printed form, page, offset, field and event data. The 15 identifiers in `photo_labels` belong to a separate media series.
+4. `chains11.py` checks turtle evidence across reports, the Cuban caiman record against the older VertNet archive and the Pampa toad compilation. For R148, `compilation_downloads` retains all seven GBIF archives and their discrepancies. `compilation_rows` links six published entries to their original archive rows. Only the status of the corresponding GBIF discovery entry changes. G01 and G02 remain separate.
+5. `attribution11.py` verifies the December Bionomia deposit against the version history, DataCite, file metadata, positive and negative statements and the catalogue. Count one record per work regardless of the number of people or earlier releases. `attribution_claims` preserves 12,799 statements including the flagged ones. The 3,286 entries in `attribution_exclusions` have no positive claim. Study R149 has a paginated evidence table and a full CSV. Select the confirmed links below the year controls to see 5,002 uses in other works. The broader **Exclude Bionomia** filter keeps candidate, unresolved and mention rows too.
+6. Run the release sequence below. `private/replay11.py` replays the merge on an in-memory copy of the original 0.10 database and compares all 62 non-baseline tables before the separate 0.11 corpus scan. The continuity check compares the entire preceding evidence, roles, works, sources, leads, original catalogue and other histories with the immutable 0.10 release. It also checks the one revised discovery status. The 0.11 preflight compares the six baseline tables with the pre-merge database, the three browser digests, payloads and sitemap URLs. Review the current companion totals after preparing the website. Leave the return-link refresh with the taxonomy chat.
+
+### Historical reproduction of 0.10 from 0.9
+
+The last source retrieval was **31 December 2026 at 00:15:12 EST** (05:15:12 UTC). Coverage ends there. Earlier publications can still surface as repositories add or reindex files. Next available identifiers are **R137 and G03**. Never replace an earlier archive. For an existing release, verify its seal before making changes. Omit `--current` when the register or working presentation has advanced.
+
+1. Keep the full local sources, original input archive, database and frozen 0.9 checkpoint. The consistent pre-merge database is under `private/before10/`. Work with a separate copy for recovery. A recent working reader may contain newer shared presentation code than an older research seal. Compare its embedded data before treating a file change as a research change.
+2. The 10-series inputs and modules below live under `private/`. No downloads are needed to replay them. `queries10-*.json` records the local search timestamps. `refs10-*.json` and `access.jsonl` retain the retrieval targets, redirects, status and fingerprints. `fetch10.py` keeps existing files. `pdf10.py` uses PDFium for page-separated text when adding new sources. Keep the original PDFs and the inspected preview transcription `burress10.tsv`. Use Python with Beautiful Soup and openpyxl for the register.
+3. `trace10.py` applies the documented correction to the earlier Table S9 interpretation, verifies all 56 transcribed trait values and retains original evidence IDs. `calibration10.py` checks 62 sequence identifiers, the matching accession, tree and alignment. Check `reviewed_chains`, `adult_ratios`, `logged_traits`, `reuse_links` and `calibration_inputs`. The prior 704-link assertion now isolates the original rows when replaying the 0.9 pass.
+4. `regional10.py` checks all 47 CM entries in the Columbia County appendix, including the reversed range and the repeated snake number. `serial10.py` reconciles note boundaries and individual records. `screen10.py` preserves the scope of 58 society PDFs, an issue queue, and secondary index pointers for 29 of the 31 newly reviewed notes and articles. Index hits and surname matches alone never generate links.
+5. `retention10.py` compares all 659 GBIF literature IDs and tests the G01 row against the dated cleaning code. It does not execute downloaded code. The public summaries omit geographic inputs. The missing map key for G02 and the missing final model crosswalk for G01 keep both leads separate from reviewed studies.
+
+Run the release sequence below with the preserved inputs. Verify the preceding seal before the merge. The current check compares all 170,040 catalogue triples, 5,082 earlier decisions, the expected 243 additions and the previous evidence rows byte for byte in their original database fields. Use the earlier reproduction sections as history for their own editions.
 
 ### Reproduce edition 0.9 from 0.8
 
@@ -98,8 +164,13 @@ The private `refs03-*.json` files identify the public sources. Use the cached fi
 Read the analysis and website instructions and check both working trees before each preparation. Update the edition and date together with the coverage statement and tests. Run from this project with the private register available. Keep Python assertions enabled.
 
 ```powershell
+python -B scripts/check_seal.py 0.12
+python -B private/decisions.py
+python -B private/register.py
+python -B scripts/coverage.py
+python -B private/replay13.py
 python -B scripts/build.py
-python -B scripts/continuity.py 0.8
+python -B scripts/continuity.py 0.12
 python -B scripts/verify.py
 node scripts/check.cjs
 node scripts/atlas.cjs
@@ -113,12 +184,17 @@ python -B scripts/directory.py
 python -B scripts/selection.py
 python -B ../review-style/check_review.py herps_literature deliverables/Carnegie_Herps_Audit_2005-2026.html
 node ../review-style/check-links.cjs unused herps_literature
+node scripts/return_links.cjs
+node scripts/return_links.cjs --new
+python -B private/verify13.py
 ```
+
+The 0.13 preflight in `private/verify13.py` uses the retained pre-merge backup and original source checksums. It compares the six immutable tables, checks both public payloads, the three browser digests, the actual study URLs and sitemap references, and counts any missing companion returns. The filtered CSV tests compare all 1,517 reuse links, R149, the other confirmed uses and ordered exports for 21 earlier studies and all 264 new evidence rows in 11 separate study exports, including conflicting printed numbers. These are local tests.
 
 The converter requires a successful portable browser check for the exact file digest. Preview is read-only. Apply validates the current data and shared scripts before replacing the reader and updating its study sitemap parts and index references. It preserves prior local copies under `private/website-backup/`. A second application must report no changes. The first site's registration is already implemented in Webpage. Do not repeat the initial registration script. The portable and hosted HTML differ in navigation, metadata and website scripts. Their embedded JSON must be identical.
 
-The browser checks block outside requests. The directory test uses only the site's loopback preview handler. The selection check exercises the publisher's local preparation branch with the prebuilt local sitemap inventory in place of network discovery, suppressing writes to other readers. It checks every selected file and separately compares the bird and Herps study URLs with their prepared registers. Use the website's intercepted analytics suite and `python -B -m unittest qa.test_herps_literature qa.test_discovery` there. Run `node ../review-style/check-links.cjs` for all local readers. It finds the sibling Paleo project automatically. Report stale companion links to the owner.
+The browser checks block outside requests. The directory test uses only the site's loopback preview handler. The selection check exercises the publisher's local preparation branch with the prebuilt local sitemap inventory in place of network discovery, suppressing writes to other readers. It checks every selected file and separately compares all registered study URLs with their prepared registers. In `../review-style` run `python -B review_matches.py`, `python -B -m unittest test_review_matches`, `node check-links.cjs` and `node check-years.cjs`. In the Webpage checkout run `python -B -m unittest qa.test_herps_literature qa.test_discovery qa.test_studies`, `node qa/study-browser.cjs` and `node qa/analytics-browser.cjs`. The browser tests intercept requests. Report any stale returns to the owning chat. Do not rebuild the companion here.
 
-When the prepared taxonomy partner also has current literature links, run `node scripts/return_links.cjs` to check both directions on each host. A page can be prepared before its partner exists. Only run this extra check when both are available.
+Run the return-link check when the prepared taxonomy partner exists. It tests previously paired records and an unlinked control. The `--new` test follows a sample of the added comparisons and distinguishes missing taxonomy returns from broken outgoing links. CM 157606 has attribution evidence in R149. The unlinked control is now CM 157693. Use the shared comparison to identify any additional returns needed there.
 
-After validation run `python -B scripts/checkpoint.py` once for the new edition. Private, versioned folders contain exact HTML copies, inputs, mutable register rows, proof of both browser layouts and file hashes. From 0.4 onward the study sitemap also travels with the copies. Immediately run `python -B scripts/check_seal.py 0.9 --current` with the new version to compare the archive and the working tables in export order. Omit `--current` for an older edition once the database has moved on. Retain earlier versions. The canonical website command belongs to the owner. Nothing here runs publication.
+After validation run `python -B scripts/checkpoint.py` once for the new edition. Private, versioned folders contain exact HTML copies, inputs, mutable register rows, proof of both browser layouts and file hashes. From 0.4 onward the study sitemap also travels with the copies. Immediately run `python -B scripts/check_seal.py 0.13 --current` with the new version to compare the archive and the working tables in export order. Omit `--current` for an older edition once the database has moved on. Retain earlier versions. The canonical website command belongs to the owner. Nothing here runs publication.

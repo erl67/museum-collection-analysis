@@ -1,6 +1,19 @@
 # Carnegie Museum bird collection research use and attribution
 
-This project maintains the independent literature and associated data review for 2005–2026. The current public route is `/research/literature/`. The passenger pigeon artwork comes from [the original SVG](../AviList%20Taxonomy%20Review/favicon-options/pigeon-mount.svg). The [shared layout](../review-style/README.md) is embedded at build time.
+## Current website builds
+
+The [attribution revision](CHECKPOINT.md) to Checkpoint 51 is 51.2.
+The working register and the local website include the earlier 26 corrections and 10 more from the review of Dataset-only and Unresolved studies.
+The search remains paused. The original standalone and Checkpoint 51 are unchanged.
+
+Use the [website-only workflow](../review-style/LITERATURE.md) and the
+[Birds research handoff](../review-style/handoffs/Birds.md).
+The local website folder contains `index.html` and its adjacent `reader/`
+dependencies. Earlier single-file instructions below apply to historical
+research packages. Preserve those packages and their original checksums.
+
+
+This project maintains the independent literature and associated data review for 2005–2026. The current public route is `/research/literature/`. The passenger pigeon artwork comes from [the original SVG](../AviList%20Taxonomy%20Review/favicon-options/pigeon-mount.svg). The [shared layout](../review-style/README.md) supplies the split website reader.
 
 ## Study links
 

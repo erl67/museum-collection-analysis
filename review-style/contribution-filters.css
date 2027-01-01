@@ -1,0 +1,34 @@
+#contributionFilters {
+  display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px;
+  margin-top:12px; padding:10px 12px; background:#edf3ed;
+  border:1px solid #c9d8d1; border-radius:5px;
+}
+.credit-scope {display:flex; align-items:center; color:var(--print); font-size:14px; font-weight:600}
+.credit-scope span {margin-right:12px}
+.credit-scope button {padding:8px 12px; color:var(--teal); background:white; border:1px solid #91aba2; border-radius:4px 0 0 4px}
+.credit-scope button+button {border-radius:0 4px 4px 0; border-left:0}
+.credit-scope button:hover {background:#e1ece7}
+.credit-scope button[aria-pressed=true] {background:var(--teal); color:white; border-color:var(--teal)}
+.credit-scope button:focus-visible {outline-offset:3px; z-index:1}
+#contributionFilters select {flex:1 1 235px; min-width:0; max-width:100%; text-overflow:ellipsis; contain:inline-size}
+#contributionFilters #role {flex-basis:285px}
+#contributionFilters select:disabled {color:var(--grey); cursor:default}
+#contributionFilters:not([hidden])+.options {padding-top:10px}
+.credit-heading {display:flex; align-items:baseline; gap:6px 18px; flex-wrap:wrap; margin:20px 0 10px}
+.credit-heading h3 {margin:0}
+.study-person {border-top:1px solid var(--line); padding:9px 0; font-size:14.5px}
+.study-person p,.study-person small {margin:3px 0}
+@media(max-width:850px){
+  .credit-scope {width:100%}
+  .credit-scope span {margin-right:auto}
+  .credit-scope button {padding:9px}
+}
+@media(max-width:620px){
+  #contributionFilters select,#contributionFilters #role {flex-basis:100%}
+}
+@media(max-width:370px){
+  .credit-scope {flex-wrap:wrap}
+  .credit-scope span {width:100%; margin:0 0 6px}
+  .credit-scope button {flex:1}
+}
+@media print {#contributionFilters {display:none}}

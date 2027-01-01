@@ -38,7 +38,7 @@ export async function checkConsolidation(p,url){
     await fits();
   };
   assert.ok(await el('#consolidate').isChecked());
-  await audit(206753,13764);
+  await audit(206753,13795);
   // Keep this independent of the comparison key. A new evidence field must
   // never cause a representative to replace different rendered evidence.
   assert.ok(await p.evaluate(()=>{
@@ -58,10 +58,10 @@ export async function checkConsolidation(p,url){
   assert.ok(await group.locator('.numbers').evaluate(g=>[...g.children].every(a=>a.title.includes('Skins'))));
   await el('#clear').click();
   await el('[data-tab="Update"]').click();
-  await audit(30614,3002);
+  await audit(30659,3025);
   await el('#clear').click();
   await el('[data-tab="Review"]').click();
-  await audit(1548,413);
+  await audit(1503,421);
   await el('#clear').click();
   await allUnder('P25907');
   assert.equal(await el('#records > details').count(),1);

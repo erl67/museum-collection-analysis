@@ -44,12 +44,13 @@ def run():
     else:
         sql = """select coalesce(q.priority,case when g.qualifier<>'' then 4 else 5 end) as priority,
                         r.gid, r.sid, r.cat, r.gbif, coalesce(nullif(b.typ,''),'unflagged') as designation,
-                        g.name, coalesce(json_extract(f.restricted_opinion,'$.status'),json_extract(p.opinion,'$.status'),c.status) as status,
+                        g.name, coalesce(json_extract(f.restricted_opinion,'$.status'),json_extract(p.opinion,'$.status'),json_extract(u.opinion,'$.status'),c.status) as status,
                         coalesce(f.kind,'') as finding, c.n
                  from record r join baseline.records b on (r.sid,r.gid,r.cat,r.gbif,r.occ)=(b.sid,b.gid,b.cat,b.gbif,b.occ)
                  join baseline.groups g on g.gid=r.gid join crosswalk c on c.gid=r.gid
                  left join finding f on f.sid=r.sid left join included i on i.sid=r.sid
-                 left join portion p on p.gid=i.gid left join queue q on q.sid=r.sid
+                 left join portion p on p.gid=i.gid left join selected s on s.sid=r.sid
+                 left join subset u on u.gid=s.gid left join queue q on q.sid=r.sid
                  where """
         sql += {'missing': 'f.sid is null', 'revisit': "q.scope='follow-up' and f.sid is not null",
                 'flagged': "q.scope='record' and f.sid is null", **focused}[args.scope]

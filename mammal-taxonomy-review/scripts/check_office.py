@@ -12,7 +12,11 @@ with (root/'CM_Mammal_Identifications.csv').open(encoding='utf-8-sig',newline=''
     ids=list(csv.DictReader(f))
 book=next(root.glob('outputs/*/CM_Mammal_Taxonomy_Review.xlsx'))
 ninth='--b009' in sys.argv
-by_rank='--b033' in sys.argv
+follow_up='--b036' in sys.argv
+preferred=follow_up or '--b035' in sys.argv
+chosen='Preferred' if preferred else 'Approved'
+independent=preferred or '--b034' in sys.argv
+by_rank=independent or '--b033' in sys.argv
 families=by_rank or '--b032' in sys.argv
 evidence=families or '--b031' in sys.argv
 wolves=evidence or '--b030' in sys.argv
@@ -22,8 +26,8 @@ latest=newdecisions or '--b027' in sys.argv
 consolidated=latest or '--consolidated' in sys.argv
 integrated='--b008' in sys.argv or ninth
 if consolidated:
-    work=work/('B033' if by_rank else 'B032' if families else 'B031' if evidence else 'B030' if wolves else 'B029' if montana else 'B028' if newdecisions else 'B027' if latest else 'consolidated')
-    book=work/('CM_Mammal_Taxonomy_Review_B033.xlsx' if by_rank else 'CM_Mammal_Taxonomy_Review_B032.xlsx' if families else 'CM_Mammal_Taxonomy_Review_B031.xlsx' if evidence else 'CM_Mammal_Taxonomy_Review_B030.xlsx' if wolves else 'CM_Mammal_Taxonomy_Review_B029.xlsx' if montana else 'CM_Mammal_Taxonomy_Review_B028.xlsx' if newdecisions else 'CM_Mammal_Taxonomy_Review_B027.xlsx' if latest else 'CM_Mammal_Taxonomy_Review_B026_Consolidated.xlsx')
+    work=work/('B036' if follow_up else 'B035' if preferred else 'B034' if independent else 'B033' if by_rank else 'B032' if families else 'B031' if evidence else 'B030' if wolves else 'B029' if montana else 'B028' if newdecisions else 'B027' if latest else 'consolidated')
+    book=work/('CM_Mammal_Taxonomy_Review_B036.xlsx' if follow_up else 'CM_Mammal_Taxonomy_Review_B035.xlsx' if preferred else 'CM_Mammal_Taxonomy_Review_B034.xlsx' if independent else 'CM_Mammal_Taxonomy_Review_B033.xlsx' if by_rank else 'CM_Mammal_Taxonomy_Review_B032.xlsx' if families else 'CM_Mammal_Taxonomy_Review_B031.xlsx' if evidence else 'CM_Mammal_Taxonomy_Review_B030.xlsx' if wolves else 'CM_Mammal_Taxonomy_Review_B029.xlsx' if montana else 'CM_Mammal_Taxonomy_Review_B028.xlsx' if newdecisions else 'CM_Mammal_Taxonomy_Review_B027.xlsx' if latest else 'CM_Mammal_Taxonomy_Review_B026_Consolidated.xlsx')
 elif ninth:
     work=work/'B009'/'excel'
     book=book.with_name('CM_Mammal_Taxonomy_Review_B009.xlsx')
@@ -130,7 +134,7 @@ try:
         assert r.getCellRangeByName('U2').String=='Unresolved'
     if consolidated:
         content=json.loads((work/'tables.json').read_text(encoding='utf-8'))
-        for name,cell,value in [('Review guide','A4',66463),('Review guide','B4',7383 if wolves else 7381 if montana else 7375 if latest else 7374),
+        for name,cell,value in [('Review guide','A4',66463),('Review guide','B4',8136 if follow_up else 7940 if independent else 7383 if wolves else 7381 if montana else 7375 if latest else 7374),
             ('Review guide','C4',702 if by_rank else 610),('Review guide','D4',7684 if by_rank else 5682 if montana else 5683),('Review guide','E4',648 if by_rank else 556 if families else 560 if wolves else 561 if montana else 562 if newdecisions else 572 if latest else 610),
             ('Review guide','C6','CM 12048'),('Review guide','D6','Open findings'),
             ('Review guide','E6','Open sources'),('Summary','G387',7),('Teeth and Casts','D8','Pending')]:
@@ -146,33 +150,62 @@ try:
             for pid,owner in content['owners'].items():
                 if owner['sheet']=='Decisions':
                     assert decisions.getCellRangeByName('D'+str(owner['row'])).String==owner['decision'],pid
+            if follow_up:
+                changes=tabs.getByName('Proposed changes')
+                for n in (112,192,223,224,226,286,310,398,620,655,675):
+                    assert changes.getCellRangeByName('H'+str(n)).String=='Pending'
+                    assert changes.getCellRangeByName('Q'+str(n)).String==('Check first' if n==310 else 'Recommend adoption')
+                assert 'Sifrhippus index' in changes.getCellRangeByName('K310').String
+                assert 'CM 23749' in changes.getCellRangeByName('R223').String
+                assert '299 records' in tabs.getByName('Summary').getCellRangeByName('C3').String
+                refs=tabs.getByName('References')
+                for n,ref in enumerate(content['refs'],2):
+                    if ref[12]:
+                        for j in range(12,16):
+                            if ref[j]:
+                                assert refs.getCellByPosition(j,n-1).String==ref[j][0],(n,j)
             assert tabs.getByName('Summary').getCellRangeByName('G57').Value==(53 if families else 49 if wolves else 48 if newdecisions else 38)
             if montana:
                 assert tabs.getByName('Summary').getCellRangeByName('H57').Value==(54 if families else 50 if wolves else 49)
                 if wolves:
-                    assert decisions.getCellRangeByName('D2126').String=='Approved'
+                    assert decisions.getCellRangeByName('D2126').String==chosen
                     assert decisions.getCellRangeByName('U2126').String=='CMVP-B001-O1006'
                     changes=tabs.getByName('Proposed changes')
-                    assert changes.getCellRangeByName('H128').String=='Approved' and changes.getCellRangeByName('D128').Value==37
+                    assert changes.getCellRangeByName('H128').String==chosen and changes.getCellRangeByName('D128').Value==37
                     assert changes.getCellRangeByName('H90').String=='Pending'
                     if families:
                         for row in (64,280,281,491):
-                            assert changes.getCellRangeByName(f'H{row}').String=='Approved'
+                            assert changes.getCellRangeByName(f'H{row}').String==chosen
                             assert 'Mioclaenidae' in changes.getCellRangeByName(f'G{row}').String
                         for row in (65,90,114,284,465,500):
                             assert changes.getCellRangeByName(f'H{row}').String=='Pending'
-                        assert '29 dire wolf' in changes.getCellRangeByName('K90').String
+                        if independent:
+                            assert 'ANSP 11614' in changes.getCellRangeByName('K90').String
+                            assert 'historical name only' in tabs.getByName('Review guide').getCellRangeByName('C31').String
+                            def previous(proposal,topic,col,needle):
+                                key=changes.getCellRangeByName('B'+str(proposal)).String
+                                n,=[j for j,row in enumerate(content['details'],2) if row[:2]==[key,topic]]
+                                assert needle in tabs.getByName('Finding details').getCellRangeByName(col+str(n)).String
+                            previous(90,'Name review','E','29 dire wolf')
+                        else:
+                            assert '29 dire wolf' in changes.getCellRangeByName('K90').String
                 assert decisions.getCellRangeByName('D184').String=='Pending'
-                assert decisions.getCellRangeByName('D5101').String=='Approved'
+                assert decisions.getCellRangeByName('D5101').String==chosen
                 assert decisions.getCellRangeByName('N5101').Value==62
-                assert tabs.getByName('Proposed changes').getCellRangeByName('H25').String=='Approved'
+                assert tabs.getByName('Proposed changes').getCellRangeByName('H25').String==chosen
                 assert tabs.getByName('Proposed changes').getCellRangeByName('D25').Value==62
             if wolves:
-                assert ('UCMP 44777' if evidence else 'strong inner cusp') in changes.getCellRangeByName('R465').String
-                assert ('MCZ VPM-21006' if families else 'MCZ VPM-21004' if evidence else 'Arctodontomys nuptus') in changes.getCellRangeByName('K465').String
+                if independent:
+                    previous(465,'Earlier recommendation for this proposal','F','UCMP 44777')
+                    previous(465,'Name review','E','MCZ VPM-21006')
+                    assert 'MCZ VPM-21006' in changes.getCellRangeByName('R465').String
+                    assert 'Cynodontomys' in changes.getCellRangeByName('K465').String
+                else:
+                    assert ('UCMP 44777' if evidence else 'strong inner cusp') in changes.getCellRangeByName('R465').String
+                    assert ('MCZ VPM-21006' if families else 'MCZ VPM-21004' if evidence else 'Arctodontomys nuptus') in changes.getCellRangeByName('K465').String
                 cave=next(n for n,r in enumerate(content['index'],2) if r[0]=='CM 12625')
                 overview=tabs.getByName('Consolidated findings')
-                assert overview.getCellRangeByName('D'+str(cave)).String=='Approved change'
+                assert overview.getCellRangeByName('D'+str(cave)).String==chosen+' change'
                 assert overview.getCellRangeByName('F'+str(cave)).String=='Genus · Canis → Aenocyon'
                 detail=next(n for n,r in enumerate(content['details'],2) if r[:3]==['CM 12625','Specimen comparison','Current'])
                 study=tabs.getByName('Finding details')
@@ -184,7 +217,7 @@ try:
             rows=tabs.getByName(tab).getCellRangeByName(addr).getDataArray()
             for n,(ref,v) in enumerate(zip(expected,rows),2):
                 assert (ref or '')==(v[0] or ''),(tab,n,col,ref,v)
-        for tab,key,cols in [('Consolidated findings','index','AEHOPQRSTU' if by_rank else 'AEH'),('Proposed changes','proposals','BHILPQR' if newdecisions else 'BHIL'),
+        for tab,key,cols in [('Consolidated findings','index','AEHOPQRSTU' if by_rank else 'AEH'),('Proposed changes','proposals','BHIKLMPQR' if independent else 'BHILPQR' if newdecisions else 'BHIL'),
                             ('Finding details','details','GH'),('References','refs','DEHIJKL'),('Specimen finder','finder','ABCD')]:
             for col in cols:
                 vals=[row[ord(col)-65]for row in content[key]]

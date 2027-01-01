@@ -10,7 +10,7 @@ const sha=file=>require('node:crypto').createHash('sha256').update(fs.readFileSy
 const manifest=path.join(dist,'data/records.json');
 const original=sha(review),atlas=sha(manifest);
 const hosts=['https://cmbirds.org/','https://ericlaslo.com/birds/'];
-const reopen=['1727','P1772','157098'];
+const reopen=['1727','P1772','157098','11607','9510','S7454'];
 const samples = [
  ['1727','785960482','alcohol'],
  ['3312','785967935','types'], ['P1772','786176907','syntypes-paratypes'],
@@ -21,7 +21,13 @@ const samples = [
  ['16515','786032735','skull'], ['157696','1143471722','dry'],
  ['5014','785974571','mount'], ['P2504','786181778','other'],
  ['R198','786178940','types'], ['S5724','786201004','alcohol'],
- ['39612','786125653','syntypes-paratypes'], ['21462','786058180','alcohol']
+ ['39612','786125653','syntypes-paratypes'], ['21462','786058180','alcohol'],
+ ['P2039','786180167','other'], ['39664','786125803','skull'],
+ // Harvard's later type documentation does not change the original category.
+ ['11607','786003733','other'],
+ ['9510','785997724','other'], ['S7454','786207933','other'],
+ ['7822','785986599','alcohol'], ['145770','786488053','dry'],
+ ['92651','786368926','syntypes-paratypes'], ['S7865','786209387','other']
 ];
 async function verify(browser,base) {
  const context=await browser.newContext({serviceWorkers:'block',viewport:{width:base.includes('/birds/')?375:1280,height:840}});
@@ -79,6 +85,19 @@ async function verify(browser,base) {
      const result=again.locator('.record[open]');
      await result.locator('a.globe').waitFor();
      assert.equal(again.url(),tax+'?record='+cat);
+     if(cat==='9510'){
+      assert.match(await result.innerText(),/Unflagged paratype/);
+      assert.match(await result.innerText(),/No type flag/);
+      assert.match(await result.innerText(),/FMNH 25007/);
+     }
+     if(cat==='S7454'){
+      assert.match(await result.innerText(),/USNM 121208/);
+      assert.equal(await result.locator('.see-also a').innerText(),'CM 7822');
+     }
+     if(cat==='11607'){
+      assert.match(await result.innerText(),/Unflagged holotype/);
+      assert.match(await result.innerText(),/No type flag/);
+     }
      assert.equal(await result.locator('.museum .occurrence').getAttribute('href'),'https://www.gbif.org/occurrence/'+id);
      assert.equal(await result.locator('a.globe').getAttribute('href'),target.href);
      await again.close();
@@ -100,12 +119,12 @@ async function verify(browser,base) {
  finally {await browser.close()}
  assert.equal(sha(review),original);
  assert.equal(sha(manifest),atlas);
- if (hosted) {
+ {
   const v=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../validation.json')));
   assert.equal(v.atlas_manifest,atlas);
   assert.deepEqual(new Set(samples.map(s=>s[2])),new Set(Object.keys(v.layers)));
-  const receipt={tested:original,atlas,hosts,samples,verified:hosts.length*samples.length,returnLinks:hosts.length*samples.length,reopened:hosts.length*reopen.length};
-  fs.writeFileSync(path.resolve(__dirname,'../private',v.version,'atlas-links.json'),JSON.stringify(receipt,null,2)+'\n');
+  const receipt={tested:original,atlas,hosts,samples,verified:hosts.length*samples.length,returnLinks:hosted?hosts.length*samples.length:0,reopened:hosted?hosts.length*reopen.length:0};
+  fs.writeFileSync(path.resolve(__dirname,'../private',v.version,hosted?'atlas-links.json':'atlas-offline.json'),JSON.stringify(receipt,null,2)+'\n');
  }
 })().catch(err=>{console.error(err);process.exitCode=1});
 

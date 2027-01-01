@@ -73,7 +73,7 @@ try{
    assert.ok(await p.evaluate(()=>document.querySelector('.projects-home img').naturalWidth>0));
    assert.ok(loaded.has(base+'assets/analytics.js?v=11'));
    await p.locator('#guide-open').focus();await p.keyboard.press('Enter');await p.locator('#guide').waitFor({state:'visible'});
-   assert.match(await p.locator('#guide').textContent(),/Who decides.*project owner.*Proposed change.*Needs review.*further check.*2,153.*5,531/s);
+   assert.match(await p.locator('#guide').textContent(),/What does a preferred change mean.*Preferred change.*currently favors.*Proposed change.*Needs review.*further check.*2,153.*5,531/s);
    await p.keyboard.press('Escape');
    assert.equal(await p.locator('.mast').evaluate(el=>getComputedStyle(el).borderTopWidth),'0px');
    const opened=async(cat,id,suffix='')=>{
@@ -85,31 +85,37 @@ try{
      assert.equal(await p.locator('.record[open] .rowfoot a:first-of-type').getAttribute('href'),query);
      await p.waitForURL(dest+query);
    };
-   await p.selectOption('#status','Approved change');await count('2,153');
+   await p.selectOption('#status','Preferred change');await count('2,153');
    await p.selectOption('#changeLevel','Genus');await count('382');
    await p.click('#clear');await count('66,463');
    await p.selectOption('#filter','question:Open priority proposals');await count('160');
-   await p.selectOption('#filter','question:Approved priority proposals');await count('422');
-   await p.selectOption('#filter','question:Montana approval');await count('62');
+   await p.selectOption('#filter','question:Preferred priority changes');await count('422');
+   await p.selectOption('#filter','question:Montana preference');await count('62');
    assert.equal(await p.locator('.record[data-specimen="CMVP-4455688390"]').count(),0);
    await p.selectOption('#filter','question:Separate specimen');await count('1');
    assert.equal(await p.locator('.record[data-specimen="CMVP-4455688390"]').count(),1);
-   await p.selectOption('#filter','question:Dire wolf approval');await count('37');
+   await p.selectOption('#filter','question:Dire wolf preference');await count('37');
    await p.selectOption('#filter','question:Wolf specimen checks');await count('10');
    await p.selectOption('#filter','question:Two specimens to check');await count('2');
    await p.selectOption('#filter','question:all');await count('583');
    await p.selectOption('#filter','question:Paradjidaumo synonymy');await count('135');
    assert.equal(await p.locator('.record[data-specimen="CMVP-4455688390"]').count(),1);
-   for(const [cat,id,phrase] of [[735,'1271929372',/Approved name.*Paradjidaumo trilophus.*62 Montana/s],[1956,'1271930377',/Approved change.*Altasciurus relictus/s],
-                                  [12625,'1271941416',/Aenocyon dirus.*project owner.*genus/s],
+   for(const [cat,id,phrase] of [[735,'1271929372',/Preferred name.*Paradjidaumo trilophus.*62 Montana/s],[1956,'1271930377',/Preferred change.*Altasciurus relictus/s],
+                                  [12625,'1271941416',/Aenocyon dirus.*This review favors.*genus/s],
                                   [2505,'1271931222',/Elbow width.*29 dire wolf.*70 gray wolf.*43.91.*49.95.*CM 2505/s],
                                   [51890,'4455688390',/Specimen exception.*permanent left p4/s]]){
      await p.goto(dest+'?record='+cat);await opened(cat,id);
      const box=p.locator('.record[open] .name-study').first();
-     assert.match(await box.innerText(),phrase);
-     if(cat===51890)assert.doesNotMatch(await box.innerText(),/Approved name|Proposed name|Group proposal only/);
+     let finding=await box.innerText();
+     if(cat===2505){
+       await p.locator('.record[open] .history>summary').click();
+       finding+=' '+await p.locator('.record[open] .history>.earlier-study').innerText();
+       assert.match(await p.locator('.record[open] .findings>.assessment-study').innerText(),/Recommend adoption.*indianensis/s);
+     }
+     assert.match(finding,phrase);
+     if(cat===51890)assert.doesNotMatch(await box.innerText(),/Preferred name|Proposed name|Group proposal only/);
      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-     if(pre==='/birds/')await box.screenshot({path:'.work/B033/CM'+cat+'-'+width+'.png'});
+     if(pre==='/birds/')await box.screenshot({path:'.work/B036/CM'+cat+'-'+width+'.png'});
    }
    await p.goto(dest+'?record=12625');
    const wolf=p.locator('.record[open] .record-study').first();
@@ -120,7 +126,7 @@ try{
    for(const [name,h]of [['Page 249','#page=259'],['Page 274','#page=284'],['Page 281','#page=291']])
      assert.ok(scans.some(([txt,hash])=>txt===name&&hash===h),JSON.stringify(scans));
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   if(pre==='/birds/')await wolf.screenshot({path:'.work/B033/cave-'+width+'.png'});
+   if(pre==='/birds/')await wolf.screenshot({path:'.work/B036/cave-'+width+'.png'});
    await p.goto(dest+'?record=33');await p.waitForSelector('.record[open] .museum');
    const museum=p.locator('.record[open] .museum');
    assert.equal(await museum.locator('dl').count(),1);
@@ -154,7 +160,7 @@ try{
    assert.equal(await footer26.locator('a').first().innerText(),'Link to record');
    await footer26.locator('.copy-url').click();
    assert.equal(await p.evaluate(()=>window.copied),dest+'?record=26');
-   if(pre==='/birds/')await footer26.screenshot({path:'.work/B033/footer-'+width+'.png'});
+   if(pre==='/birds/')await footer26.screenshot({path:'.work/B036/footer-'+width+'.png'});
    await p.click('#clear');await count('66,463');assert.equal(p.url(),dest);
    assert.equal(await p.isChecked('#consolidate'),true);
    await p.fill('#search','CMI-710874269726eb4ab2ea');await count('38');
@@ -279,13 +285,19 @@ try{
    await p.locator('.rhino-context').scrollIntoViewIfNeeded();
    await p.screenshot({path:'.work/reader-layout/hosted/rhino'+width+'.png'});
    await p.click('#clear');await count('66,463');
+   await p.selectOption('#filter','follow:all');await count('299');
+   await p.selectOption('#filter','follow:Two published referrals');await count('5');
+   await p.selectOption('#filter','');await count('66,463');
    await p.selectOption('#changeLevel','rankSuggestions');await count('2,002');
+   await p.selectOption('#filter','advice:Recommend adoption');await count('1,953');
+   await p.selectOption('#filter','advice:Check first');await count('49');
+   await p.selectOption('#filter','');await count('2,002');
    await p.goto(dest+'?record=69');await opened('69','1271928645');
    const skull=p.locator('.record[open]');
    assert.equal(await skull.locator('.change-note strong').innerText(),'Stegodon');
    assert.match(await skull.locator('.open-topics').innerText(),/Family · Species · Locality · Cast source/);
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   if(pre==='/birds/')await skull.locator('.findings>.name-study').screenshot({path:'.work/B033/skull-'+width+'.png'});
+   if(pre==='/birds/')await skull.locator('.findings>.name-study').screenshot({path:'.work/B036/skull-'+width+'.png'});
    await p.click('#clear');await count('66,463');
    await p.selectOption('#changeLevel','Family');await count('3,669');
    await p.focus('[data-sort=change]');await p.keyboard.press('Enter');

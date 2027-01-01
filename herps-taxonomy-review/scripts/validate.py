@@ -35,15 +35,35 @@ def validate():
     check(len(groups)==len(data['groups'])==5452,'groups')
     portions=ev.portions()
     regional=Counter()
+    ranks=ev.names27.profiles(groups,opinions,ev.opinion,ev.refs)
+    ranks.update(ev.names28.evaluate(groups,ev.opinion,ev.refs)[1])
+    ranks.update(ev.names29.profiles(groups,opinions,ev.opinion,ev.refs))
+    ranks.update(ev.additional(groups,opinions))
+    multi_open=0
+    subsets=ev.names27.subsets(ev.opinion,ev.refs)
+    rank_extra,partial_states,new_regions,all_levels=Counter(),Counter(),Counter(),Counter()
+    new_members=dict(q('select sid,gid from x.selected'))
+    exceptions={s:json.loads(z) for s,z in q('select * from x.rank_exception')}
+    check(len(exceptions)==len(ev.types27.CHECKS)+len(ev.types28.H)+len(ev.types28.PRO)+len(ev.types29.H)+len(ev.types29.PRO)+len(ev.types29.RETAIN)+sum(len(e.holds)+len(e.proposed)+len(e.retain) for e in ev.editions) and len(ranks)==388+sum(len(e.scope)+len(e.again) for e in ev.editions),'rank applicability')
+    check({g:json.loads(z) for g,z in q('select * from x.rank_review')}==ranks,'rank register')
     member={s:g for s,g in q('select sid,gid from x.included')}
     gi={}
     for i,(gid,x) in enumerate(groups.items()):
         g=data['groups'][i];gi[gid]=i
         d=json.loads(x['determination'])
-        check(all((k in ['n','op','changes','portion'] or (k in d and d[k]==v)) for k,v in g.items()),gid)
+        check(all((k in ['n','op','changes','portion','subset','ranks'] or (k in d and d[k]==v)) for k,v in g.items()),gid)
         check(g.get('scientificName','')==x['name'] and g['n']==x['n'],gid)
         o=opinions.get(gid);references(o)
         check(g['op']==o and g['changes']==pairs(d,o),gid)
+        check(g.get('ranks')==ranks.get(gid),gid)
+        if gid in ranks:references(ranks[gid])
+        sub=subsets.get(x['name'])
+        if sub:
+            references(sub)
+            check(g['subset']==dict(op=sub,changes=pairs(d,sub)) and o['status']==ev.HOLD,gid)
+            raw,changes=q('select opinion,rank_changes from x.subset where gid=?',(gid,)).fetchone()
+            check(json.loads(raw)==sub and json.loads(changes)==g['subset']['changes'],gid)
+        else:check('subset' not in g,gid)
         choice=portions.get(x['name'])
         if choice:
             references(choice)
@@ -101,16 +121,44 @@ def validate():
                         check((v['scientificName'],x['later_name'])==ev.HOLDS[c] and 'ipt' in n['refs'],c)
                     else:check(g['op']['status']==ev.PRO and g['changes'],c)
                     holds.append(c)
+                elif c in ev.types29.RETAIN or c in ev.extraNo:
+                    check(n['specific']['status']==ev.NO and not n['changes'] and not t,c)
                 else:restricted.append(c)
         elif t:remaining[t]+=1
-        include=(not n or n['kind']=='Habitat wording') and ev.within(v['scientificName'],v,x['later_name'],x['screened'])
-        check(r['portion']==int(include) and member.pop(sid,None)==(x['gid'] if include else None),c)
+        include=(not n or n['kind']=='Habitat wording' or c in ev.preserve) and ev.within(v['scientificName'],v,x['later_name'],x['screened'])
+        extra=not n and ev.names27.within(v['scientificName'],v,x['later_name'],x['screened'])
+        check(not (extra and include) and new_members.pop(sid,None)==(x['gid'] if extra else None),c)
+        if extra:
+            check(not t and not v['identificationQualifier'] and not v['previousIdentifications'],c)
+            new_regions[v['scientificName']]+=1
+        check(r['portion']==(2 if extra else int(include)) and member.pop(sid,None)==(x['gid'] if include else None),c)
         if include:
-            check(not t and (not n or n['kind']=='Habitat wording') and not v['identificationQualifier'] and g['op']['status']==ev.HOLD,c)
+            check(not t and (not n or n['kind']=='Habitat wording' or c in ev.preserve) and not v['identificationQualifier'] and g['op']['status']==ev.HOLD,c)
             regional[v['scientificName']]+=1
-        selected=g['portion'] if include else g
+        selected=g['subset'] if extra else g['portion'] if include else g
         o=n['specific'] if n and n['specific'] else selected['op']
         changes=n['changes'] if n and n['specific'] else selected['changes']
+        profile=n.get('ranks') if n and n['specific'] else selected.get('ranks')
+        if n:check(n.get('ranks')==exceptions.pop(sid,None),c)
+        if c in ev.extraNo or c in ev.extraPro or any(c in e.holds for e in ev.editions):
+            check(n['ranks']==ev.extra_case(c,json.loads(groups[x['gid']]['determination']),o),c)
+        if c in ev.types29.H or c in ev.types29.PRO or c in ev.types29.RETAIN:
+            check(n['ranks']==ev.types29.exception(c,json.loads(groups[x['gid']]['determination']),o),c)
+        if c in ev.types28.H or c in ev.types28.PRO:
+            check(n['ranks']==ev.types28.exception(c,json.loads(groups[x['gid']]['determination']),o),c)
+        if profile:
+            references(profile)
+            check(profile['states'].keys()==RANKS.keys(),c)
+            for level,(prior,target) in profile['pairs'].items():
+                check(prior==v[RANKS[level]] and prior and target and prior.casefold()!=target.casefold()
+                      and profile['states'][level].startswith('Proposed'),c)
+            if o['status']==ev.PRO:check(changes==profile['pairs'],c)
+            elif profile['pairs']:
+                check(not changes and o['status'] in (ev.HOLD,ev.OPEN),c)
+                rank_extra.update(profile['pairs'].keys())
+                partial_states[o['status']]+=1
+                multi_open+=len(profile['pairs'])>1
+        all_levels.update((changes or (profile or {}).get('pairs',{})).keys())
         if t and g['op']:types_assessed[t]+=1
         by_result[o['status'] if o else NO]+=1
         label=n['kind'] if n else r['sourceFlag']
@@ -121,13 +169,14 @@ def validate():
         key=k+'/'+c
         if key in partner: linked.add(key)
         identity=(k,) if n or t or r['sourceFlag'] or key in partner else (i,r['portion'],r['previous'],*row[18:21],r['laterName'],r['sourceFlag'])
-        check(comps.setdefault(r['cmp'],identity)==identity,'consolidation')
+        check(comps.setdefault(r['cmp'],identity)==identity,('consolidation',c,identity,comps.get(r['cmp'])))
     check(not (by_id or cards or findings or manuscript) and sum(checked.values())==len(notes),'unmatched')
     check(all(v in html for v in [f"assesses {len(opinions):,} of 5,452",f"covering {170040-coverage[NO]:,} records",f"includes {len(notes):,} separate"]),'guide counts')
     check(len(comps)==len(set(comps.values()))==data['comparisons'],'comparison counts')
     check(all(g['n']==uses[i] for i,g in enumerate(data['groups'])),'group coverage')
     check(len(layers)==12 and layers['types']==152 and layers['syntypes-paratypes']==1844 and mapped==166191 and undated==9726,'atlas totals')
     check(set(holds)=={'P2220','P2221'}|set(ev.HOLDS),'individual exceptions to name comparisons')
+    check(not exceptions and not new_members and new_regions=={'BUFO VALLICEPS':177,'KINOSTERNON SCORPIOIDES CRUENTATUM':14},'new scopes')
     check(not member and regional=={'DESMOGNATHUS FUSCUS FUSCUS':5393,'DESMOGNATHUS MONTICOLA':2383,
           'DESMOGNATHUS OCHROPHAEUS':5521,'EURYCEA BISLINEATA':1686,'RANA PIPIENS':389,
           'PLETHODON GLUTINOSUS':1772,'PLETHODON WEHRLEI':257,'DESMOGNATHUS FUSCUS':718,
@@ -163,7 +212,7 @@ def validate():
         if label in portions and 'ss' in portions[label]['refs']:
             check(ref==portions[label]['refs']['ss'],label)
     check(by_kind['Measured voucher']==13,'PLOS specimen list and measurement table')
-    check(set(restricted)=={'15808','17724','17725','17726','20451','39611','39612','S5724','S5655','6754','6756','6788','50406','38696','60946','60950','26263','29290','29291','R216','39565','21462','116128','130371','3724','3496','P1975','P1976','P1981','P2052','65206','65217','65220','65225','65227','65228','65230','65235',*(str(i) for i in range(9511,9518))} and sum(proposed.values())==by_result[ev.PRO],'restrictions')
+    check(set(restricted)=={'25368','54540','54541','54542','15808','17724','17725','17726','20451','39611','39612','S5724','S5655','6754','6756','6788','50406','38696','60946','60950','26263','29290','29291','R216','39565','21462','116128','130371','3724','3496','P1975','P1976','P1981','P2052','65206','65217','65220','65225','65227','65228','65230','65235',*(str(i) for i in range(9511,9518))}|set(ev.types28.PRO)|set(ev.types29.PRO)|set(ev.extraPro) and sum(proposed.values())==by_result[ev.PRO],'restrictions')
     check(q('select count(*) from continuation').fetchone()[0]==q('select count(*) from queue').fetchone()[0],'continuation')
     queue={'record':0,**dict(q('select scope,count(*) from queue group by scope'))}
     con.execute('attach database ? as h20',((PRIVATE/'H020'/'assessment.sqlite').as_uri()+'?mode=ro',))
@@ -532,12 +581,13 @@ def validate():
     check(not q("""select 1 from h25.portion a left join x.portion b using(gid)
                 where a.rank_changes is not b.rank_changes or a.opinion is not b.opinion""").fetchone(),'retain H025 portions')
     # Repeated field labels in other taxa can invalidate apparent one-to-one matches.
+    con.execute('attach database ? as h26',((PRIVATE/'H026'/'assessment.sqlite').as_uri()+'?mode=ro',))
     field_idx=headers[0].index('fieldNumber')
     codes={cat:raw.split('\t')[field_idx].strip() for cat,raw in q('select cat,verbatim from records')}
     uses26=Counter(codes.values())
     field_audit={}
     for kind,expected in [('Paratype to check',(12,20,13)),('Transfer to check',(17,8,0)),('Type conflict',(3,6,0))]:
-        subset=[codes[c] for c, in q("select cat from x.finding join x.record using(sid) where kind=?",(kind,))]
+        subset=[codes[c] for c, in q("select cat from h26.finding join h26.record using(sid) where kind=?",(kind,))]
         counts=Counter('blank' if not x else 'unique' if uses26[x]==1 else 'shared' for x in subset)
         check(tuple(counts[k] for k in ('blank','unique','shared'))==expected,kind)
         field_audit[kind]=counts
@@ -563,14 +613,138 @@ def validate():
     for c in range(37899,37919):
         d=ev_catalogue[str(c)]
         check('aurifer' in d['text'] and d['specific']['status']==ev.HOLD,str(c))
+    check(digest(PRIVATE/'H026'/'assessment.sqlite')=='2f8a85f6ac4b42ce521995151d8a9187cb744fc0d61399d1b6535bc171b18763','H026 source')
+    check(q("select count(*) from h26.record join x.record using(sid,gid,gbif,occ,cat,later_name,later_type,later_identification,flags)").fetchone()[0]==170040,'unchanged input')
+    check(q("select count(*) from h26.finding join x.finding using(sid,gid,kind,original_type_name,restricted_opinion,rank_changes,related)").fetchone()[0]==4112,'H026 findings')
+    check(q("select count(*) from h26.crosswalk join x.crosswalk using(gid,original,n,types,opinion,rank_changes,status) where status!='Unreviewed'").fetchone()[0]==1464,'H026 decisions')
+    check(q("select count(*) from h26.included join x.included using(sid,gid)").fetchone()[0]==len(list(q('select sid from x.included')))==23796,'old memberships')
+    check(not q('select * from h26.portion except select * from x.portion').fetchone(),'old portion treatment')
+    check(not q('select * from h26.publication except select * from x.publication').fetchone(),'sources and dates')
+    con.execute('attach database ? as h28',((PRIVATE/'H028'/'assessment.sqlite').as_uri()+'?mode=ro',))
+    check(digest(PRIVATE/'H028'/'assessment.sqlite')=='6588a7e4cd40f442d28846b66465dc9f81eeffaaa35ee3c103c98862e5e85854','H028 source')
+    revised26=Counter(k for k, in q('select a.kind from h26.finding a join h28.finding b using(sid,gid) where a.evidence!=b.evidence'))
+    check(revised26=={'Paratype evidence':4,'Paratype to check':7,'Transfer evidence':7,'Transfer to check':4,'Type conflict':8},'reviewed old findings')
+    for c,key,phrase in [('P2039','rc2720156','2039'),('P2040','rc2720157','mixed'),('P2041','rc2720158','mixed'),
+           ('P2404','rc2720124','R-20124'),('P2253','led36686','R975'),('R214','dix27','50444'),
+           ('S8113','ledger27','53927'),('R3132','has27','June 1908'),('R3133','has27','1909'),('56469','spix27','1970'),
+           ('S9996','tt','9995'),('3803','a27Pelophylaxlessonae','wax model'),('157399','tt','shell pattern')]:
+        check(key in ev_catalogue[c]['refs'] and phrase in ev_catalogue[c]['text'],c)
+    con.execute('detach database h20')
+    con.execute('attach database ? as h27',((PRIVATE/'H027'/'assessment.sqlite').as_uri()+'?mode=ro',))
+    check(digest(PRIVATE/'H027'/'assessment.sqlite')=='04fa8ae9d57ad6b03a1ad9689cf1525470bd581f19ba986459f010fac44cc320','H027 source')
+    new=list(q("""select a.gid,a.n,json_extract(a.original,'$.order') from h26.crosswalk a join h27.crosswalk b using(gid)
+                   where a.status='Unreviewed' and b.status!='Unreviewed'"""))
+    check({r[0] for r in new}=={r[0] for r in ev.names27.SCOPE} and len(new)==248 and sum(r[1] for r in new)==1627
+          and sum(r[1]==22 for r in new)==19 and sum(r[2]=='Testudines' for r in new)==221,'coverage')
+    check(not q("select 1 from x.crosswalk where status='Unreviewed' and (n>=22 or json_extract(original,'$.order')='Testudines')").fetchone(),'remaining tails')
+    check(all_levels==rank+rank_extra and rank_extra['Class']==36 and rank_extra['Order']==37 and multi_open>=37 and q('select count(*) from h27.finding').fetchone()[0]==4338 and len(notes)==4632+sum(len(e.notes) for e in ev.editions),'rank and record totals')
     decisions={}
-    for before,after,total in q(f"""with a as ({effective('h25')}), b as ({effective('x')})
+    for before,after,total in q(f"""with a as ({effective('h25')}), b as ({effective('h26')})
              select a.status,b.status,count(*) from a join b using(sid) group by a.status,b.status"""):
         decisions.setdefault(before,{})[after]=total
-    check(sum(sum(d.values()) for d in decisions.values())==len(data['rows']) and
-          {s:sum(d.get(s,0) for d in decisions.values()) for s in by_result}==by_result,
-          'H025 to current effective results by occurrence')
-    report=dict(h026_field_numbers=field_audit,h025_effective_results=decisions,h025_changes=changes25,h024_changes=changes24,transition_checks=sorted(boundaries),h023_changes=changes23,h022_changes=changes22,h022_revised_text_or_status=revised,h022_new_links=len(linked-earlier),h021_changes=changes21,h020_record_screen=screened,limited_name_comparisons=regional,h018_followup=priority,griffin_table_records=len(rows18|numbers18),harvard_1916=len(MC),focused_worklist=focused,boulton_reptile_records=len(boulton),additional_skinks_outside_archive=6,supplement_numbered_records=len(explicit),supplement_individually_checked=completed,checked_status_remarks=status_checks,outstanding_status_remarks=pending_leads,status_discrepancies=disagreements,version=ev.VERSION,date=ev.DATE,sha256=digest(OUT),size=OUT.stat().st_size,payload=sha256(capsule).hexdigest(),
+    prev_report=json.loads(next((PRIVATE/'H026'/'verified').glob('*/validation.json')).read_bytes())
+    check(decisions==prev_report['h025_effective_results'],'H025 to H026 effective results')
+    def recent(schema):
+        return f"""select r.sid,coalesce(json_extract(f.restricted_opinion,'$.status'),json_extract(p.opinion,'$.status'),
+                     json_extract(u.opinion,'$.status'),c.status) status
+          from {schema}.record r join {schema}.crosswalk c using(gid) left join {schema}.finding f using(sid,gid)
+          left join {schema}.included i using(sid,gid) left join {schema}.portion p on i.gid=p.gid
+          left join {schema}.selected s using(sid,gid) left join {schema}.subset u on s.gid=u.gid"""
+    def transition(src,dst,old,new):
+        delta={}
+        for before,after,total in q(f"""with a as ({src}), b as ({dst})
+                   select a.status,b.status,count(*) from a join b using(sid) group by a.status,b.status"""):
+            delta.setdefault(before,{})[after]=total
+        check({s:sum(d.values()) for s,d in delta.items()}==old
+              and {s:sum(d.get(s,0) for d in delta.values()) for s in new}==new,'effective transitions')
+        return delta
+    last=json.loads(next((PRIVATE/'H027'/'verified').glob('*/validation.json')).read_bytes())
+    current=transition(effective('h26'),recent('h27'),prev_report['effective_status'],last['effective_status'])
+    check(current==last['h026_effective_results'] and current[ev.HOLD].get(ev.PRO)==177
+          and current[ev.NO]=={ev.NO:77852} and current[ev.PRO]=={ev.PRO:54176},'H026 to H027')
+    old28=json.loads(next((PRIVATE/'H028'/'verified').glob('*/validation.json')).read_bytes())
+    changes27=transition(recent('h27'),recent('h28'),last['effective_status'],old28['effective_status'])
+    check(changes27==old28['h027_effective_results'],'H027 to H028')
+    con.execute('detach database prev')
+    con.execute('attach database ? as h29',((PRIVATE/'H029'/'assessment.sqlite').as_uri()+'?mode=ro',))
+    check(digest(PRIVATE/'H029'/'assessment.sqlite')=='fc2e7d3c95faef3987163ce5f8a3ee95ca55286d62306befd5df0857134ef366','H029 source')
+    old29=json.loads(next((PRIVATE/'H029'/'verified').glob('*/validation.json')).read_bytes())
+    changes28=transition(recent('h28'),recent('h29'),old28['effective_status'],old29['effective_status'])
+    check(changes28==old29['h028_effective_results'],'H029 reconstruction')
+    check(changes28[ev.HOLD].get(ev.PRO)==1 and changes28[ev.NO]=={ev.NO:78973,ev.HOLD:4}
+          and changes28[ev.PRO]=={ev.PRO:54986,ev.HOLD:1} and sum(changes28[NO].values())-changes28[NO][NO]==711,'H028 to H029')
+    check(all(changes27[k]=={k:v} for k,v in last['effective_status'].items() if k!=NO),'preserved determinations')
+    for table in ['finding','publication','portion','included','subset','selected','rank_review','rank_exception','citation']:
+        check(not q(f'select * from h27.{table} except select * from h28.{table}').fetchone(),table)
+    check(q("""select count(*) from h27.crosswalk a join h28.crosswalk b
+               using(gid,original,n,types,status,later_names,checklist_candidates,opinion,rank_changes)
+               where a.status!='Unreviewed' and a.snapshot='H027' and b.snapshot='H028'""").fetchone()[0]==1712,'prior groups')
+    check(q("select count(*) from h28.crosswalk where snapshot='H028'").fetchone()[0]==5452,'edition')
+    fresh=list(q("""select a.gid,a.n,json_extract(a.original,'$.order') from h27.crosswalk a join h28.crosswalk b using(gid)
+                   where a.status='Unreviewed' and b.status!='Unreviewed'"""))
+    check({r[0] for r in fresh}=={r[0] for r in ev.names28.SCOPE} and len(fresh)==69 and sum(r[1] for r in fresh)==673
+          and sum(r[1]==21 for r in fresh)==24,'H028 scope')
+    for order,ng,nr in [('Crocodylia',15,72),('Gymnophiona',28,89),('Rhynchocephalia',2,8)]:
+        counts=[r[1] for r in fresh if r[2]==order]
+        check((len(counts),sum(counts))==(ng,nr),order)
+    check(not q("""select 1 from x.crosswalk where status='Unreviewed' and (n>=21
+                  or json_extract(original,'$.order') in ('Crocodylia','Gymnophiona','Rhynchocephalia'))""").fetchone(),'next size')
+    for c,m in [(11607,24520),(11609,24521),(11608,24522),(12293,24524),(12294,24525),(12296,24526),(12295,24527)]:
+        d=ev_catalogue[str(c)]
+        check(d['kind']==('Unflagged holotype' if c==11607 else 'Transfer documented')
+              and {'dun28','reg28','mz28'+str(m)}<=d['refs'].keys() and 'A-'+str(m) in d['text'],str(c))
+    check(ev_catalogue['11607']['original']=='Caecilia caribea Dunn, 1942' and 'tag28' in ev_catalogue['11607']['refs']
+          and q("select count(*) from records r join x.record a using(sid) where r.cat='11607' and a.later_type='' and r.typ=''").fetchone()[0]==1,'original flags')
+    for j,c in enumerate([7847,7849,7851,7853,7855]):
+        d=ev_catalogue[str(c)]
+        check(d['kind']=='Transfer documented' and 'fm28'+str(19961+j) in d['refs'],str(c))
+    check(ev_catalogue['7859']['kind']=='Transfer evidence' and ev_catalogue['7860']['kind']=='Transfer conflict'
+          and all('fm2819966' in ev_catalogue[c]['refs'] for c in ('7859','7860')),'unassigned 19966')
+    check(ev_catalogue['7351']['specific']['status']==ev.HOLD and 'fm2819994' in ev_catalogue['7351']['refs'],'conflicting frog names')
+    for table in ['record','publication','portion','included','subset','selected','rank_review','rank_exception','citation']:
+        check(not q(f'select * from h28.{table} except select * from h29.{table}').fetchone(),table)
+    check(q("""select count(*) from h28.finding a join h29.finding b using(sid,gid,kind,original_type_name,
+            restricted_opinion,rank_changes,related) where instr(b.evidence,a.evidence)=1""").fetchone()[0]==4442,'prior findings')
+    check({c for c, in q("""select cat from h28.finding a join h29.finding b using(sid,gid)
+            join h29.record using(sid) where a.evidence!=b.evidence""")}=={'92650','92651','92652','92653','S7371'},'follow-up')
+    check(q("""select count(*) from h28.crosswalk a join h29.crosswalk b
+               using(gid,original,n,types,status,later_names,checklist_candidates,opinion,rank_changes)
+               where a.status!='Unreviewed' and a.snapshot='H028' and b.snapshot='H029'""").fetchone()[0]==1781,'prior decisions')
+    check(q("select count(*) from h29.crosswalk where snapshot='H029'").fetchone()[0]==5452,'edition')
+    fresh=list(q("""select a.gid,a.n from h28.crosswalk a join h29.crosswalk b using(gid)
+                   where a.status='Unreviewed' and b.status!='Unreviewed'"""))
+    check({r[0] for r in fresh}=={r[0] for r in ev.names29.SCOPE} and len(fresh)==46 and sum(r[1] for r in fresh)==711
+          and sum(r[1]==20 for r in fresh)==30 and q("select max(n) from h29.crosswalk where status='Unreviewed'").fetchone()[0]==19,'H029 scope')
+    usnums=[]
+    for cat,tag,date,receipts in ev.types29.US:
+        v=dict(zip(headers[0],q('select verbatim from records where cat=?',(cat,)).fetchone()[0].split('\t')))
+        check((tag,date,'0')==(v['fieldNumber'],v['eventDate'],v['individualCount']) and
+              '1945' in v['occurrenceRemarks'] and 'USNM' in v['occurrenceRemarks'],cat)
+        cited=[int(n) for n in re.findall(r'121[12]\d\d',v['occurrenceRemarks'])]
+        check([r[0] for r in receipts]==list(range(cited[0],cited[-1]+1)),cat)
+        for num,key,name,day in receipts:
+            usnums.append(num)
+            specimen={k.split('/')[-1]:v for k,v in json.loads((PRIVATE/f'h29n{num}.json').read_bytes()).items()}
+            check((specimen['catalogNumber'],specimen['datasetKey'],specimen['collectionCode'],specimen['key'],
+                   specimen['scientificName'],specimen['eventDate'])==(f'USNM {num}','821cc27a-e3bb-4bc5-ac34-89ada245069d','HERP',key,name,day)
+                   and 'us29'+str(num) in ev_catalogue[cat]['refs'] and (day!=date)==(cat in ('7739','S7272')),cat)
+    check(usnums==list(range(121131,121214)) and len(ev.types29.US)==75,'Washington exchange')
+    for num,key in ev.types29.FM.items():
+        fm={k.split('/')[-1]:v for k,v in json.loads((PRIVATE/f'h29rc668590{key}.json').read_bytes()).items()}
+        check(fm['catalogNumber']==str(num) and fm['institutionCode']=='FMNH',num)
+        if num==25007:
+            check((fm['typeStatus'],fm['fieldNumber'],fm['scientificName'])==('Paratype','9510','Pseudobranchus striatus axanthus')
+                  and ev_catalogue['9510']['kind']=='Unflagged paratype' and {'ng','mar16','fm2925007'}<=ev_catalogue['9510']['refs'].keys()
+                  and q("select count(*) from records r join x.record a using(sid) where r.cat='9510' and a.later_type='' and r.typ=''").fetchone()[0]==1,'FMNH paratype')
+    check(ev_catalogue['92651']['kind']=='Paratype to check' and 'fig29' in ev_catalogue['92651']['refs'],'author caption')
+    check(ev_catalogue['7822']['related']=='S7454' and ev_catalogue['S7454']['related']=='7822','prefix')
+    check(all('led19674' in ev_catalogue[c]['refs'] for c in ('S7854','S7865','S7342')),'MCZ ledger')
+    for db in ('h21','h22','h23','h24','h25','h26','h27','h28'):
+        con.execute('detach database '+db)
+    from succession import reconcile
+    delta=reconcile(q,ev,PRIVATE,by_result,by_kind,recent,transition)
+    report=dict(**delta,h028_effective_results=changes28,partial_multiple=multi_open,h027_effective_results=changes27,h026_effective_results=current,h026_reassessments=revised26,additional_scopes=new_regions,rank_profiles=len(ranks),
+        partial_by_rank=rank_extra,partial_by_status=partial_states,all_by_rank=all_levels,h026_field_numbers=field_audit,h025_effective_results=decisions,h025_changes=changes25,h024_changes=changes24,transition_checks=sorted(boundaries),h023_changes=changes23,h022_changes=changes22,h022_revised_text_or_status=revised,h022_new_links=len(linked-earlier),h021_changes=changes21,h020_record_screen=screened,limited_name_comparisons=regional,h018_followup=priority,griffin_table_records=len(rows18|numbers18),harvard_1916=len(MC),focused_worklist=focused,boulton_reptile_records=len(boulton),additional_skinks_outside_archive=6,supplement_numbered_records=len(explicit),supplement_individually_checked=completed,checked_status_remarks=status_checks,outstanding_status_remarks=pending_leads,status_discrepancies=disagreements,version=ev.VERSION,date=ev.DATE,sha256=digest(OUT),size=OUT.stat().st_size,payload=sha256(capsule).hexdigest(),
         icon=digest(TURTLE),atlas_icon=digest(ATLAS/'dist/art/atlas-icon.svg'),unique_atlas_numbers=len(data['rows']),atlas_manifest=digest(ATLAS/'dist/data/records.json'),baseline=digest(ROOT/'baseline.json'),
         records=len(data['rows']),groups=len(groups),comparisons=len(comps),types=types,layers=layers,mapped=mapped,undated=undated,
         group_status=group_stats,group_coverage=coverage,groups_with_type=group_types,types_in_assessed_groups=types_assessed,

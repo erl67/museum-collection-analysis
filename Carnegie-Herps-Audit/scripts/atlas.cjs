@@ -3,6 +3,20 @@ const {chromium} = require('playwright');
 const path = require('node:path'), fs = require('node:fs'), assert = require('node:assert/strict');
 const dist = path.resolve(__dirname,'../../../museum-atlas/dist');
 const cards = [
+ ['types','P988','786172690','Holotype'],
+ ['syntypes-paratypes','P985','786172677','Paratype'],
+ ['alcohol','27601','786083158',undefined],
+ ['alcohol','57505','786249737',undefined],
+ ['types','51741','786227636','Holotype'],
+ ['syntypes-paratypes','39983','786126507','Paratype'],
+ ['alcohol','157706','1143472541',undefined],
+ ['alcohol','27453','786083277',undefined],
+ ['alcohol','157697','1143471721',undefined],
+ ['alcohol','S9417','786215336',undefined],
+ ['syntypes-paratypes','29138','786088901','Paratype'],
+ ['alcohol','R3198','786194514',undefined],
+ ['alcohol','147859','786492571',undefined],
+ ['alcohol','26235','786078905',undefined],
  ['types','3312','785967935','Holotype'],
  ['syntypes-paratypes','P1772','786176907','Syntype'],
  ['syntypes-paratypes','3283','785967623','Paratype'],

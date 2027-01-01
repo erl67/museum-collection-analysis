@@ -1,7 +1,7 @@
 {
-  "standalone_sha256": "8b1660bb0cb9e234f530e983702fcf0cab2f56ce262e3e5fd231a5830aaebda1",
-  "prepared_sha256": "a9dbd20c5b989fbdf57e8c2e7220ec098d29cc41feabe4372415c8aac2e0e6a4",
-  "embedded_base64_sha256": "3d5bd07189a5a9d910fcfdde8fa328a3b32e4ed3a71fddbbc8d5da76a84331c2",
+  "standalone_sha256": "c21be2549c8f11056224c09d5e991a18d3d4c5f35f2e2531180d784b24bd4ac2",
+  "prepared_sha256": "00bb5e9b7812e5be9eaa0e03fd779ff7d175d96575195959d5f28dfec7aa4290",
+  "embedded_base64_sha256": "c5a32ae7d448b580add5f484691fd42cd7e35c2d9e1810b61d8d5d3628f2fe12",
   "paleo_manifest_sha256": "c67ed7fd61c66ede61abc8d16cd079bb1a9c340b0c74d6452dc4a4944b605076",
   "paleo_cards": 84309,
   "paleo_shared_numbers": 13,
@@ -13,5 +13,11 @@
   "occurrence_specific_links": 19,
   "suffixed_numbers": 352,
   "restored_cards": 18,
-  "handoff_checked": true
+  "handoff_checked": true,
+  "literature": {
+    "edition": "0.19",
+    "prepared_paleo_sha256": "9e1176b162ebaad1588908a8d2f967ec09c0868bdc8b090d394f5199726fadbb",
+    "forward": 4117,
+    "reverse": 4117
+  }
 }

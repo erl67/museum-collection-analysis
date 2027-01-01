@@ -4,7 +4,9 @@ import { Workbook, SpreadsheetFile, FileBlob } from '@oai/artifact-tool';
 import fs from 'node:fs/promises';
 const read = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 const [mode, block] = process.argv.slice(2);
-const byRank=mode==='b033';
+import {followUp,current,display,selected} from './review_terms.mjs';
+const independent=current||mode==='b034';
+const byRank=independent||mode==='b033';
 const families=byRank||mode==='b032';
 const evidence=families||mode==='b031';
 const wolves=evidence||mode==='b030';
@@ -32,7 +34,7 @@ const tenth = eleventh || mode==='b010';
 const ninth = tenth || mode==='b009';
 const integrated = ninth || mode==='b008';
 const decisionsTab = ninth?'Decisions':'Curator Review';
-const work = byRank ? '.work/B033' : families ? '.work/B032' : evidence ? '.work/B031' : wolves ? '.work/B030' : montana ? '.work/B029' : newApprovals ? '.work/B028' : decisionRelease ? '.work/B027' : consolidated ? '.work/consolidated' : twentysixth ? '.work/B026/excel' : twentyfifth ? '.work/B025/excel' : twentyfourth ? '.work/B024/excel' : twentythird ? '.work/B023/excel' : twentysecond ? '.work/B022/excel' : twentyfirst ? '.work/B021/excel' : twentieth ? '.work/B020/excel' : nineteenth ? '.work/B019/excel' : eighteenth ? '.work/B018/excel' : seventeenth ? '.work/B017/excel' : sixteenth ? '.work/B016/excel' : fifteenth ? '.work/B015/excel' : fourteenth ? '.work/B014/excel' : thirteenth ? '.work/B013/excel' : twelfth ? '.work/B012/excel' : eleventh ? '.work/B011/excel' : tenth ? '.work/B010/excel' : ninth ? '.work/B009/excel' : integrated ? '.work/B008' : '.work';
+const work = followUp ? '.work/B036' : current ? '.work/B035' : independent ? '.work/B034' : byRank ? '.work/B033' : families ? '.work/B032' : evidence ? '.work/B031' : wolves ? '.work/B030' : montana ? '.work/B029' : newApprovals ? '.work/B028' : decisionRelease ? '.work/B027' : consolidated ? '.work/consolidated' : twentysixth ? '.work/B026/excel' : twentyfifth ? '.work/B025/excel' : twentyfourth ? '.work/B024/excel' : twentythird ? '.work/B023/excel' : twentysecond ? '.work/B022/excel' : twentyfirst ? '.work/B021/excel' : twentieth ? '.work/B020/excel' : nineteenth ? '.work/B019/excel' : eighteenth ? '.work/B018/excel' : seventeenth ? '.work/B017/excel' : sixteenth ? '.work/B016/excel' : fifteenth ? '.work/B015/excel' : fourteenth ? '.work/B014/excel' : thirteenth ? '.work/B013/excel' : twelfth ? '.work/B012/excel' : eleventh ? '.work/B011/excel' : tenth ? '.work/B010/excel' : ninth ? '.work/B009/excel' : integrated ? '.work/B008' : '.work';
 const cfg = await read(work+'/workbook.json');
 const m = await read('summary.json');
 const wb = Workbook.create({defaultFont:'Arial'});
@@ -159,7 +161,7 @@ if (mode==='block') {
 // screening ledger supply independent controls for counts outside the detail tabs.
 function makeSummary(s) {
   s.showGridLines=false; s.tabColor='#224D69'; s.freezePanes.freezeRows(3);
-  const set=(ref,value)=>{const a=s.getRange(ref); if(typeof value==='string'&&value.startsWith('='))a.formulas=[[value]];
+  const set=(ref,value)=>{value=display(value);const a=s.getRange(ref); if(typeof value==='string'&&value.startsWith('='))a.formulas=[[value]];
                            else a.values=[[value]];};
   const reg=(where)=>s.getRange(where);
   reg('B2:H54').format={font:font(),verticalAlignment:'center',rowHeight:18};
@@ -169,7 +171,7 @@ function makeSummary(s) {
   reg('B2:H2').format.font=font(dark,true,14); reg('B2:H2').format.rowHeight=29;
   reg('B2:H2').format.borders={bottom:{style:'thin',color:'#9BB6C5'}};
   set('B3','Summary'); reg('B3').format.font=font('#526573',true);
-  set('C3',byRank?'29 Dec 2026     Rank review of 2,024 groups. All 92 new suggestions remain pending. See Consolidated findings.':families?'28 Dec 2026     Four family changes approved for 136 records. Six priority proposals remain open for 160 records.':evidence?'28 Dec 2026     Ten proposals reviewed for 296 records. No new approvals. See Review guide and Proposed changes.':wolves?'28 Dec 2026     See Review guide for 50 approvals including 37 dire wolves. CM 2505 remains open.':montana?'27 Dec 2026     See Review guide for 49 approvals including the 62 Montana records. CM 51890 stays separate.':newApprovals?'27 Dec 2026     See Review guide for 48 approved changes and 12 proposals examined further. Catalogue entries remain as recorded.':decisionRelease?'27 Dec 2026     See Review guide for 38 approved changes and eight taxonomic questions. Catalogue entries remain as recorded.':twentysixth?'27 Dec 2026     See Teeth and Casts for six checks and a type citation. Summary starts at row 386. All decisions remain pending.':twentyfifth?'27 Dec 2026     See Conflict Review for eight disputed identifications and two cast leads. Summary starts at row 371.':twentyfourth?'27 Dec 2026     Family Review and Family Specimens cover 66 groups and 784 records. See row 346.':twentythird?'27 Dec 2026     Cast Sources covers 6 replicas. See row 333 for the evidence and how to read the name fields.':twentysecond?'27 Dec 2026     See Specimen Evidence for 7 checks and Change Levels for 605 proposals. Counts start at row 315.':twentyfirst?'27 Dec 2026     Specimen Tests covers 10 records. See row 293 for results and the new CM 11748 comparison. All decisions are pending.':twentieth?'27 Dec 2026     Evidence Follow-up covers 10 records. See row 278 for counts. All decisions are pending.':nineteenth?'26 Dec 2026     See Detailed Review for 50 specimen checks. Summary starts at row 261. All decisions are pending.':eighteenth?'26 Dec 2026     See Specimen Rechecks and Verdigre Evidence. Decisions are pending. Current totals start at row 235.':seventeenth?'26 Dec 2026     Further Evidence and Verdigre Age start at Summary row 212. All proposals await approval.':sixteenth?'26 Dec 2026     Priority Records and Unresolved Names start at Summary row 191. All proposals await approval.':fifteenth?'26 Dec 2026     Publication Checks and Other Specimens start at Summary row 158. All decisions are pending.':fourteenth?'26 Dec 2026     See Source Review for 28 findings and Summary row 142 for totals. Every proposal awaits approval.':
+  set('C3',followUp?'31 Dec 2026     Specimen follow-ups for 299 records and new advice on 11 pending proposals. See Finding details.':independent?'31 Dec 2026     Independent assessment of 92 rank proposals and six priority changes. All remain pending.':byRank?'29 Dec 2026     Rank review of 2,024 groups. All 92 new suggestions remain pending. See Consolidated findings.':families?'28 Dec 2026     Four family changes approved for 136 records. Six priority proposals remain open for 160 records.':evidence?'28 Dec 2026     Ten proposals reviewed for 296 records. No new approvals. See Review guide and Proposed changes.':wolves?'28 Dec 2026     See Review guide for 50 approvals including 37 dire wolves. CM 2505 remains open.':montana?'27 Dec 2026     See Review guide for 49 approvals including the 62 Montana records. CM 51890 stays separate.':newApprovals?'27 Dec 2026     See Review guide for 48 approved changes and 12 proposals examined further. Catalogue entries remain as recorded.':decisionRelease?'27 Dec 2026     See Review guide for 38 approved changes and eight taxonomic questions. Catalogue entries remain as recorded.':twentysixth?'27 Dec 2026     See Teeth and Casts for six checks and a type citation. Summary starts at row 386. All decisions remain pending.':twentyfifth?'27 Dec 2026     See Conflict Review for eight disputed identifications and two cast leads. Summary starts at row 371.':twentyfourth?'27 Dec 2026     Family Review and Family Specimens cover 66 groups and 784 records. See row 346.':twentythird?'27 Dec 2026     Cast Sources covers 6 replicas. See row 333 for the evidence and how to read the name fields.':twentysecond?'27 Dec 2026     See Specimen Evidence for 7 checks and Change Levels for 605 proposals. Counts start at row 315.':twentyfirst?'27 Dec 2026     Specimen Tests covers 10 records. See row 293 for results and the new CM 11748 comparison. All decisions are pending.':twentieth?'27 Dec 2026     Evidence Follow-up covers 10 records. See row 278 for counts. All decisions are pending.':nineteenth?'26 Dec 2026     See Detailed Review for 50 specimen checks. Summary starts at row 261. All decisions are pending.':eighteenth?'26 Dec 2026     See Specimen Rechecks and Verdigre Evidence. Decisions are pending. Current totals start at row 235.':seventeenth?'26 Dec 2026     Further Evidence and Verdigre Age start at Summary row 212. All proposals await approval.':sixteenth?'26 Dec 2026     Priority Records and Unresolved Names start at Summary row 191. All proposals await approval.':fifteenth?'26 Dec 2026     Publication Checks and Other Specimens start at Summary row 158. All decisions are pending.':fourteenth?'26 Dec 2026     See Source Review for 28 findings and Summary row 142 for totals. Every proposal awaits approval.':
            thirteenth?'26 Dec 2026     See Evidence Review for 41 reassessments and Summary row 127 for totals. All proposals await approval.':
            twelfth?'26 Dec 2026     See Literature Review for the 64 latest findings. Totals start at row 112. All proposals await approval.':
       eleventh?'CMVP-B011     26 Dec 2026     See Type Follow-up for the 95 checks and seven additional records. Totals start at row 96.':
@@ -182,7 +184,7 @@ function makeSummary(s) {
     set('A'+row,'x'); reg('A'+row).format.font=font('#AAC2CC');
     for(const [begin,data] of [[1,one],[5,two]]) {
       const header=dim(s,row-1,begin,1,3);
-      header.values=[data]; header.format={fill:dark,font:font('#FFFFFF',true),horizontalAlignment:'center',
+      header.values=[data.map(display)]; header.format={fill:dark,font:font('#FFFFFF',true),horizontalAlignment:'center',
         verticalAlignment:'center',rowHeight:23};
       header.format.borders={insideVertical:{color:'#FFFFFF',style:'thin'}};
       dim(s,row-1,begin,1,1).format.horizontalAlignment='left';
@@ -834,16 +836,16 @@ function makeDecisions(){
   dim(s,1,3,n,2).format.fill='#FFF5DE';
   dim(s,1,3,n,2).format.font=font('#754511');
   if(decisionRelease)rows.forEach((r,i)=>{
-    if(r[3]==='Approved'||(montana&&i===182))dim(s,i+1,0,1,1).format.rowHeight=montana&&i===5099?235:88;
+    if(r[3]===selected||(montana&&i===182))dim(s,i+1,0,1,1).format.rowHeight=montana&&i===5099?235:88;
   });
   const decision=dim(s,1,3,n,1);
   decision.format.horizontalAlignment='center';
-  decision.dataValidation={rule:{type:'list',values:['Pending','Approved','Declined','Deferred']}};
-  for(const [value,fill,color] of [['Approved','#D8F0E3','#175B3C'],['Declined','#FCE4DD','#863C2B'],
+  decision.dataValidation={rule:{type:'list',values:['Pending',selected,'Declined','Deferred']}};
+  for(const [value,fill,color] of [[selected,'#D8F0E3','#175B3C'],['Declined','#FCE4DD','#863C2B'],
        ['Deferred','#E6EAF3','#43527B']]){
     decision.conditionalFormats.add('cellIs',{operator:'equal',formula:'"'+value+'"',format:{fill,font:{bold:true,color}}});
   }
-  decision.conditionalFormats.addCustom('=AND($D2<>"Pending",$D2<>"Approved",$D2<>"Declined",$D2<>"Deferred")',
+  decision.conditionalFormats.addCustom('=AND($D2<>"Pending",$D2<>"'+selected+'",$D2<>"Declined",$D2<>"Deferred")',
       {fill:'#FCE0DF',font:{color:'#8F2D2A',bold:true}});
   for(const j of [6,13,14]){
     const v=dim(s,1,j,n,1);v.setNumberFormat('#,##0');v.format.horizontalAlignment='center';
@@ -879,8 +881,8 @@ function makeHolotypes(){
   dim(s,1,5,n,2).format.fill='#F1F8F6';
   dim(s,1,2,n,2).format.horizontalAlignment='center';
   const decision=dim(s,1,3,n,1);
-  decision.dataValidation={rule:{type:'list',values:['Pending','Approved','Declined','Deferred']}};
-  decision.conditionalFormats.addCustom('=AND($D2<>"Pending",$D2<>"Approved",$D2<>"Declined",$D2<>"Deferred")',
+  decision.dataValidation={rule:{type:'list',values:['Pending',selected,'Declined','Deferred']}};
+  decision.conditionalFormats.addCustom('=AND($D2<>"Pending",$D2<>"'+selected+'",$D2<>"Declined",$D2<>"Deferred")',
       {fill:'#FCE0DF',font:{color:'#8F2D2A',bold:true}});
   const colors={'Agreement':['#E1F1E9','#215840'],'Needs review':['#D7EAF7','#154867'],
     'Partial match':['#FFF0CF','#754511'],'Discrepancy':['#FCE4DD','#863C2B']};
@@ -917,8 +919,8 @@ function supplementary(name,tableName,rows,links,labels,widths){
   dim(s,0,at,1,2).format.fill=teal;
   dim(s,1,at,n,2).format.fill='#F1F8F6';
   const d=dim(s,1,3,n,1);
-  d.dataValidation={rule:{type:'list',values:['Pending','Approved','Declined','Deferred']}};
-  d.conditionalFormats.addCustom('=AND($D2<>"Pending",$D2<>"Approved",$D2<>"Declined",$D2<>"Deferred")',
+  d.dataValidation={rule:{type:'list',values:['Pending',selected,'Declined','Deferred']}};
+  d.conditionalFormats.addCustom('=AND($D2<>"Pending",$D2<>"'+selected+'",$D2<>"Declined",$D2<>"Deferred")',
       {fill:'#FCE0DF',font:{color:'#8F2D2A',bold:true}});
   for(const [i,row] of rows.entries()){
     const state=dim(s,i+1,2,1,1);

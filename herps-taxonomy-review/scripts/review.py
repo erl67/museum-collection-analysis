@@ -41,8 +41,9 @@ def review():
         sha.update({p.name:digest(p) for p in PRIVATE.glob(pattern) if not p.name.startswith('t19')})
     for file in ['fein20.doc','ssar.txt','ttwg.txt','kauf20.txt']:
         sha[file]=digest(PRIVATE/file)
-    for pattern in ('h22*','n22*.urls','h23*','h24*','h25*','h26*'):
+    for pattern in ('h22*','n22*.urls','h23*','h24*','h25*','h26*','h27*','h28*','h29*',*(f'h{i}*' for i in range(30,int(ev.VERSION[1:])+1))):
         sha.update({p.name:digest(p) for p in PRIVATE.glob(pattern) if p.suffix in ('.txt','.jpg','.json','.urls') or p.name in ('h25br0.pdf','h25wv.pdf')})
+    sha["taylor.txt"]=digest(PRIVATE/"taylor.txt")
     if INPUTS.exists():
         for file,h in json.loads(INPUTS.read_bytes()).items():check(sha.get(file)==h,file)
     if not INPUTS.exists() or sha!=json.loads(INPUTS.read_bytes()):save(INPUTS,sha)
@@ -55,6 +56,11 @@ def review():
     opinions=ev.opinions(groups)
     portions=ev.portions()
     findings=ev.individual()
+    subsets=ev.names27.subsets(ev.opinion,ev.refs)
+    profiles=ev.names27.profiles(groups,opinions,ev.opinion,ev.refs)
+    profiles.update(ev.names28.evaluate(groups,ev.opinion,ev.refs)[1])
+    profiles.update(ev.names29.profiles(groups,opinions,ev.opinion,ev.refs))
+    profiles.update(ev.additional(groups,opinions))
     bindings={}
     fh=json.loads(con.execute("select v from meta where k='verbatim'").fetchone()[0])
     lh=json.loads(con.execute("select v from meta where k='later'").fetchone()[0])
@@ -68,6 +74,10 @@ def review():
         later_type text, later_identification text, flags text,unique(sid,gid));
     create table portion(gid text primary key references crosswalk, opinion text, rank_changes text);
     create table included(sid text primary key, gid text references portion, foreign key(sid,gid) references record(sid,gid));
+    create table subset(gid text primary key references crosswalk, opinion text, rank_changes text);
+    create table selected(sid text primary key, gid text references subset, foreign key(sid,gid) references record(sid,gid));
+    create table rank_review(gid text primary key references crosswalk, profile text);
+    create table rank_exception(sid text primary key references record, profile text);
     create table finding(sid text primary key,gid text, kind text,original_type_name text,evidence text,related text,
         restricted_opinion text,rank_changes text,foreign key(sid,gid) references record(sid,gid));
     create table citation(subject text,ref text references publication,locator text,primary key(subject,ref));
@@ -89,6 +99,14 @@ def review():
         machine=reptiles.get((d['genus']+' '+d['specificEpithet']).casefold(),[]) if d['class']=='Reptilia' else []
         private.execute('insert into crosswalk values(?,?,?,?,?,?,?,?,?,?)',(gid,ev.VERSION,x['determination'],x['n'],x['types'],o['status'] if o else NO,'',dump(machine),dump(o),dump(pairs(d,o))))
         citations(gid,o)
+        if gid in profiles:
+            private.execute('insert into rank_review values(?,?)',(gid,dump(profiles[gid])))
+            citations(gid+'/ranks',profiles[gid])
+        if x['name'] in subsets:
+            sub=subsets[x['name']]
+            check(o['status']==ev.HOLD and not d['identificationQualifier'],gid)
+            private.execute('insert into subset values(?,?,?)',(gid,dump(sub),dump(pairs(d,sub))))
+            citations(gid+'/subset',sub)
         if x['name'] in portions:
             sub=portions[x['name']]
             check(o['status']==ev.HOLD and not d['identificationQualifier'],gid)
@@ -110,8 +128,11 @@ def review():
         private.execute('insert into record values(?,?,?,?,?,?,?,?,?)',(sid,gid,c,r['gbif'],r['occ'],n,typ,dump([p[k] for k in ('class','order','family','genus','specificEpithet','infraspecificEpithet','scientificNameAuthorship','identifiedBy','dateIdentified')]),flags))
         note=findings.get(c)
         name=groups[gid]['name']
-        if name in portions and (not note or note['kind']=='Habitat wording') and ev.within(name,dict(zip(fh,r['verbatim'].split('\t'))),n,flags):
+        if name in portions and (not note or note['kind']=='Habitat wording' or c in ev.preserve) and ev.within(name,dict(zip(fh,r['verbatim'].split('\t'))),n,flags):
             private.execute('insert into included values(?,?)',(sid,gid))
+        if name in subsets and not note and ev.names27.within(name,dict(zip(fh,r['verbatim'].split('\t'))),n,flags):
+            check(not private.execute('select 1 from included where sid=?',(sid,)).fetchone(),c)
+            private.execute('insert into selected values(?,?)',(sid,gid))
         if note and note['kind']=='Measured voucher':
             v=dict(zip(fh,r['verbatim'].split('\t')))
             county='Burlington' if c in ('26238','26242','26243','26244','62005','140094') else 'Ocean'
@@ -121,6 +142,15 @@ def review():
             bindings[c]=[sid,r['occ'],gid]
             original=json.loads(groups[gid]['determination'])
             o=note['specific']
+            if c in ev.types27.CHECKS:
+                changes={'Family':'Geoemydidae','Genus':'Mauremys'} if c=='47463' else {}
+                z=ev.names27.profile(original,ev.types27.CHECKS[c][0],changes,'',o['refs'])
+                if c=='3803':z['states']=dict.fromkeys(RANKS,'Inapplicable · model')
+                private.execute('insert into rank_exception values(?,?)',(sid,dump(z)))
+            case=ev.types28.exception(c,original,o) or ev.types29.exception(c,original,o) or ev.extra_case(c,original,o)
+            if case:
+                private.execute('insert into rank_exception values(?,?)',(sid,dump(case)))
+                citations(sid+'/ranks',case)
             if note['kind']=='Published voucher':
                 check(n in ('Graptemys pearlensis','Graptemys gibbonsi'),c)
                 if r['typ']:
@@ -130,6 +160,23 @@ def review():
                 if c in ev.HOLDS:
                     check((name,n)==ev.HOLDS[c] and o['status']==ev.HOLD and not o['change'] and
                           not o['name'] and not typ and not r['typ'] and 'ipt' in o['refs'],c)
+                elif c in ev.extraNo:
+                    check(not typ and not r['typ'] and (name,n)==ev.extraNo[c][:2] and name.upper()==n.upper()
+                          and o['status']==ev.NO and not o['name'] and not o['change'],c)
+                elif c in ev.extraPro:
+                    old,later_bound,target,author,changes,*_=ev.extraPro[c]
+                    check(not typ and not r['typ'] and (name,n,o['name'],o['author'],o['change'])==(old,later_bound,target,author,changes),c)
+                elif c in ev.types29.RETAIN:
+                    idx,_=ev.types29.RETAIN[c]
+                    check(not typ and not r['typ'] and name==ev.names29.SCOPE[idx][1]==n.upper()
+                          and o['status']==ev.NO and not o['name'] and not o['change'],c)
+                elif c in ev.types29.PRO:
+                    filed,later29,name29,_,changes29,*_=ev.types29.PRO[c]
+                    check(not typ and not r['typ'] and (name,n,o['name'],o['change'])==(filed,later29,name29,changes29),c)
+                elif c in ev.types28.PRO:
+                    i,name28,_,changes28=ev.types28.PRO[c]
+                    check(not typ and not r['typ'] and o['name']==name28 and o['change']==changes28 and
+                          n==('Lampropeltis calligaster' if i==56 else name28),c)
                 elif c in ('P2220','P2221'):
                     check(n=='Pinoyscincus jagori jagori' and o['status']==ev.HOLD and not o['change'] and
                           not o['name'] and not typ and not r['typ'] and 'w17Pinoyscincusabdictus' in o['refs'],c)
@@ -193,6 +240,7 @@ def review():
         private.execute('update crosswalk set later_names=? where gid=?',(dump(names),gid))
     private.executescript("""create index findings_by_group on finding(gid);
     create index records_by_group on record(gid);
+    create view comparison_scope as select sid,gid,1 as segment from included union all select sid,gid,2 from selected;
     create view continuation as select priority,scope,queue.gid,sid,cat,gbif,json_extract(original,'$.scientificName') name,n,reason
       from queue join crosswalk using(gid) left join record using(gid,sid) order by priority,scope,n desc,queue.gid,sid;""")
     check(not private.execute('pragma foreign_key_check').fetchall(),'relational links')

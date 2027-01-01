@@ -27,7 +27,7 @@ def main():
                 if token.split()[0] in {'THE','FOR','MAY','FROM','AND','APR','DEC','MAR','CM','SEP','NOV','JUN','JUL','OCT','JAN','AUG','FEB','YEAR','NOW','ABOUT','LOT','PREP','CAT','COLL'}:continue
                 aliases[token].add((g,category))
     for file in sorted((PRIVATE/'sources').iterdir()):
-        if not(file.suffix=='.txt' or file.match('PMC*.xml') or (file.suffix=='.json' and file.with_suffix('.xlsx').is_file())):continue
+        if not(file.suffix=='.txt' or file.match('PMC*.xml') or file.name=='v13-ustus.xml' or (file.suffix=='.json' and file.with_suffix('.xlsx').is_file())):continue
         text=file.read_text('utf8')
         if file.suffix=='.xml':text=' '.join(ET.fromstring(text).itertext())
         if file.suffix=='.json':text=' '.join(' '.join(row[2:]) for row in json.loads(text))

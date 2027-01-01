@@ -31,6 +31,12 @@ nav button[aria-current=true]{background:var(--print);color:white}
 .options{display:flex;gap:8px;padding:15px 0 10px;flex-wrap:wrap}
 .options input{flex:2 0 230px;min-width:130px}
 .options select{max-width:min(100%,320px);text-overflow:ellipsis}
+.options select:disabled{color:var(--grey);cursor:default;background:var(--paper)}
+@media(min-width:651px){
+  .options #staff,.options #who{width:235px;contain:inline-size}
+  .options #byStudy{width:290px;contain:inline-size}
+}
+#sortNote{color:#415758;font-size:13px}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0;flex-wrap:wrap;font-size:14px}
 .pager button{padding:5px 12px}
 .intro{font-size:14px;color:#415758;padding-top:12px}
@@ -148,6 +154,9 @@ nav button{font-size:13px;padding:8px 5px}
 dialog .top{top:-16px}
 .statusline{font-size:12.5px}
 .intro{padding:8px 0}}
+@media(max-width:520px){
+  .options select:not(#order){flex-basis:100%}
+}
 @media print{body.active .years,body.active button.detail{display:none}}
 
 #creditPanel{padding:19px 0 16px;border-top:1px solid #b8c9c1;border-bottom:1px solid #b8c9c1;margin:0 0 17px;color:#203e38}

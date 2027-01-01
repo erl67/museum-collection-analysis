@@ -1,10 +1,70 @@
 # Follow-up on the bird review
 
-[Open the review](../review/index.html) · [339 latest checks](queue.csv) · [401 previous checks](followup.csv) · [554 earlier checks](priority.csv) · [Largest comparisons](largest.csv) · [27 rechecked skins](round27.csv) · [29 rechecked skins](round29.csv) · [35 rechecked skins](round35.csv) · [39 rechecked skins](round39.csv) · [49 rechecked skins](round49.csv) · [61 rechecked skins](round61.csv) · [79 rechecked skins](deep.csv) · [141 rechecked skins](revisit.csv) · [465 additional skins](skins.csv) · [Subspecies evidence](subspecies.csv) · [Complete record ledger](records.csv) · [Methods and rebuild instructions](../REVIEW.md) · [Website handoff](../WEBSITE_HANDOFF.md)
+[Open the review](../review/index.html) · [325 latest checks](../scripts/ranked481.tsv) · [211 remaining comparisons](remaining.csv) · [339 preceding checks](queue.csv) · [401 previous checks](followup.csv) · [554 earlier checks](priority.csv) · [Largest comparisons](largest.csv) · [27 rechecked skins](round27.csv) · [29 rechecked skins](round29.csv) · [35 rechecked skins](round35.csv) · [39 rechecked skins](round39.csv) · [49 rechecked skins](round49.csv) · [61 rechecked skins](round61.csv) · [79 rechecked skins](deep.csv) · [141 rechecked skins](revisit.csv) · [465 additional skins](skins.csv) · [Subspecies evidence](subspecies.csv) · [Complete record ledger](records.csv) · [Methods and rebuild instructions](../REVIEW.md) · [Website handoff](../WEBSITE_HANDOFF.md)
+
+## The 481 records outside hybrids and intergrades
+
+[325 records and their rules](../scripts/ranked481.tsv) · [Six additional woodcreepers](../scripts/named481.tsv) · [Current queue](remaining.csv) · [References](../scripts/studies.json) · [AviList discussions](discussions.tsv)
+
+The previous reader and full ORNIS ledger agree on **481 records, 203 comparisons and 142 recorded names** after excluding the 1,067 hybrids and intergrades. The first 33 comparisons accounted for 281 records and yielded 33 proposals. Another 28 comparisons covered 44 records and yielded 12. These checks covered 37 recorded names, 246 skins, 47 skeletons, 20 fluids, six mounts, five egg records and one flatskin. Each rule identifies the records, the starting group and a hash over their complete ORNIS rows. The frozen extended AviList v2026 supplies the accepted names. The 66 discussion files linked from the starting queue and nomenclatural discussion N046 were retrieved and checked against their recorded Git blob hashes. The 325 rows now link to 21 distinct discussion paths. A discussion about a genus or a split cannot identify a bird by itself.
+
+**45 conditional proposals** affect 37 skins, seven skeletons and one flatskin. No new Match resulted. Ten original comparisons closed, three closed in part and 48 stayed wholly open. The 280 holds and 156 numbers outside this round form **436 records in 211 current comparisons under 133 names**. Splitting earlier groups by the actual evidence increases the comparison count. The 45 proposals form 23 comparisons in the reader. All figures count catalogue records, including separate preparations of one bird.
+
+| Basis | Records | Interpretation |
+| --- | ---: | --- |
+| Matching number | 3 | A museum record or original ledger supplies a corresponding number with corroborating event details. The identifications still require review. |
+| Series | 20 | Published comparisons or exchange series support a conditional identification. Tags, original measurements or transfer records are needed. |
+| Recorded name | 21 | Translate the recorded determination. Identification of the material itself remains conditional. |
+| Population | 1 | The historical station and associated field numbers support a population comparison. Check the bird. |
+
+### How far the evidence reaches
+
+Order and family have support on all 325 records, genus on 323 and species on 154. Twenty have a proposed trinomial. Four more have a monotypic species, closing the subspecies question. Twenty-one species proposals leave the subspecies unassigned. Among the 280 holds, 109 have species support, 169 reach genus and two reach family. The 109 include 108 of the original skin cases plus S236, a Belize skeleton with structured *decurtatus* and support for *Pachysylvia decurtata* under 0226. Its displayed race remains a candidate. The older **Species only** filter follows the original skin cohort. Fourteen more of those 698 skins have proposed subspecies, bringing that number to 548, alongside 28 monotypic species and 122 open subspecies.
+
+The 45 proposals would change 24 species epithets, 22 subspecies fields and two genera. These counts overlap. Rank support in a held comparison is separate from the Change filter.
+
+Outside the queue, A1245, A1258, A1311, A1328, A1433 and A1436 are the six *Xiphorhynchus* fluids from three Suriname stations. The [woodcreeper classification](https://faculty.lsu.edu/_underconstruction/saccbaseline/saccprop504.php) and frozen genus entry support Passeriformes, Furnariidae and *Xiphorhynchus*. Recover de la Fuente’s field numbers 282, 298, 386, 403, 547 and 550 and the individual determinations. All six remain among the 93 named Unresolved records. No species or species identifier has been inferred.
+
+### Vireo exchanges
+
+Of 41 exchanges in the starting queue, 33 had a day of collection. Country and day searches for all 33 were checked against collector, station, sex, field number, duplicate preparations and the original identification fields. For GBIF records, compare the [original provider fields for UMMZ 68752](https://api.gbif.org/v1/occurrence/1987395654/verbatim) with the interpreted occurrence. The local exchange register includes both links. The most useful entries were sometimes lost in the broad name displayed in search results.
+
+- **P8941** went to Michigan in 1932. [UMMZ 68752](https://www.gbif.org/occurrence/1987395654) carries MHHS 8941. The Bonda male, date and Smith series agree. The recipient identifies *Vireo flavoviridis*, adding a third possibility to the previous Red-eyed and Chivi comparison. Recheck the skin against P9283. [Cornell 15729](https://www.gbif.org/occurrence/1852383847) lacks the number needed for P8920. The two Mamatoco exchanges P43108 and P43111 also remain open despite same-day Yellow-green material.
+- **P68087** agrees with [MCZ 236652](https://mczbase.mcz.harvard.edu/guid/MCZ:Orn:236652) on 68087 and Klages 16312. That separates the female from P68088. The historical determination *griseolus* survives at Harvard. [Zimmer’s comparison](https://digitallibrary.amnh.org/server/api/core/bitstreams/cae4ff9b-fda2-4bbc-b39b-3d6ec0299fc0/content#page=10) supports a Chivi comparison even though the older arrangement used a broader *olivaceus*. AMNH [233963](https://api.gbif.org/v1/occurrence/858720374/verbatim) and [233962](https://api.gbif.org/v1/occurrence/858720375/verbatim) are weaker series evidence for P55797 and P64984. Check the missing numbers, the exact Oyapock station and the questioned Cayenne sex.
+- **P105437** matches 3376 in the [Smithsonian ledger at 325020](https://collections.nmnh.si.edu/media/?i=15823948&h=2000). The collector was Clement in the Holt series. Read the repeated identification with the entry above it and compare the [digital record](https://www.gbif.org/occurrence/1319272529). The original *vividior* supports Chivi. The preceding ledger entry assists the comparison to P103617 but neither it nor A357 supplies identification for skeleton S440.
+- **P41971** gains support from [Minnesota 019103](https://www.gbif.org/occurrence/2265978897). The recipient, Carriker, Santa Marta, sex, 16 May 1913 and the published seasonal material agree. Verify 11650 on the tag. A historical use of *chivi* here does not establish the nominate race.
+
+[Ripley’s account of the transfer](https://elischolar.library.yale.edu/peabody_museum_natural_history_postilla/23/) documents 4,389 Klages specimens passing from Cleveland to Yale after acquisition from Carnegie. This provides a route to check the YPM.06453 series. Earlier numbers below are those in Yale’s records. They are distinct from Klages field numbers. Each comparison in the reader links the individual outside records.
+
+| Earlier numbers at Yale | Carnegie records | Result |
+| --- | --- | --- |
+| 8912–13 | P77599, P93694 | Hold. The old *olivacea* and present *olivaceus* may reflect the same broad usage. Obtain dates and basis of determination. |
+| 8914–15 | P51006, P51783 | Conditional Chivi. Paired Steinbach records agree in both historical and current names. Carnegie documents Cleveland. Ripley’s account covers Klages, so verify the Steinbach transfer separately. |
+| 8916–18 | P91822, P92255, P93203 | The July Nova Olinda pair supports the two earlier comparisons. The September Arimã male supports a new Chivi proposal. |
+| 8919–21, 8926 | P98090, P98349, P98926, P96438 | Conditional Chivi. Compare the other same-day birds at Manacapuru and São Paulo de Olivença. No race inferred. |
+| 8922–25 | P72102, P72186, P72462, P77052 | Conditional Chivi. Historical *vividior* and present *solimoensis* disagree below species. Row 18610 limits the latter farther west. Consider migrants and *agilis*. |
+| 8928, 8930–32 | P56191, P65575, P67937, P68121 | Conditional Chivi. The earlier *griseola* series and present *vividior* agree at species level. |
+| 8929, 8933 | P55870, P84019 | Hold. Yale reports 17 June against 17 January and 26 March against 28 March respectively. Check both registers and the tags. |
+
+Check the original field tags before accepting any Yale equivalence. Similarity alone is insufficient. For example, the three exchanged *Tolmomyias* have same-date Yale comparisons but the sex conflicts on P86850 and the other two repeat an identification that does not diagnose the subspecies boundary.
+
+### Other priority evidence
+
+- **Flycatchers.** All 76 *Empidonax [traillii]* records remain open. [Todd and Carriker, p. 350](https://archive.org/details/annalsofcarnegie14carn/page/350/mode/1up) describe molt in P49576, heavy wear in P49506 and apparently completed molt in P9018. Check primary condition before using [Lee and Birch’s folded-wing method](https://doi.org/10.21199/WB56.1.2). P36660 and P36661 carry a tentative *Myiochanes virens* heading. Compare *Contopus* first. Neither a neighboring singer nor a later station report supplies a song for another specimen. P154589 and S9770 represent one individual.
+- **Shearwaters.** Of 26 *Calonectris* under 0892, 17 skeletons have listed wings. Examine P8–P10 and record white on the inner web of P10. S12239–40 have washed wings. The other skeletons and fluids carry different identifiers. [Olson’s table 1](https://doi.org/10.2988/08-11.1) gives overlapping femur ranges. Do not infer form from size, cruise or ocean alone.
+- **Warblers.** The genus *Phylloscopus* is supported on 18 records. Apply [Saitoh and colleagues’ sex and age restrictions](https://www.jstage.jst.go.jp/article/osj/7/2/7_2_135/_article) before comparing P10 and the primary coverts. A passage station cannot stand in for a breeding population.
+- **Seven pigeons.** [Todd’s series](https://archive.org/details/proceedingsofbi501937biol/page/187/mode/1up) accounts for two El Cauca, two Cerro Hosane and one La Azulita bird. [Hellmayr and Conover](https://archive.org/details/catalogueofbirds1311fiel/page/472/mode/2up) compared the types of *delicata* and *bogotensis*. Map the old name to *Patagioenas plumbea bogotensis* on all seven, keeping the Cochabamba pair outside Todd’s five. Inspect bill and back colour against the competing *subvinacea* interpretation. The six *perplexus* mappings likewise translate a name without inferring breeding origin.
+- **Single birds.** P53192 has a published 75 mm wing against Zimmer’s 74.5 mm limit. Remeasure it before accepting the conditional Embarcación series placement. For P138304 verify Worcester and Bourns 3977, the Cebu station and conflicting *niger* identification. For P69101 verify the Benevides tag and forehead colour against the [population study](https://www.faircloth-lab.org/assets/pdf/buainain-et-al-2021-mpe.pdf#page=12).
+
+### Resuming the work
+
+Start with the [ranked queue](remaining.csv). The largest current comparisons are 17 shearwater wings, 12 Hutton’s Vireos, 12 flycatchers, 12 Arctic Warbler complex birds and 11 Angolan woodpeckers. To isolate the 156 records outside this round, select zero under **Checked in 481 review**. They begin with three *Pica pica* and three *Gallinula chloropus*. Original egg slips from the preceding review still require inspection.
+
+The local registers `ranked481.csv` and `named481.csv` in the research folder supplement the complete [ledger](records.csv). The ignored `.work/ranked481/` folder holds the starting queue, `exchanges.csv`, `inspection.csv`, the 75-skin `flycatchers.csv` examination copy, retrieved material and recovery archives. Observation fields remain blank. See `manifest.json` for checksums and release checks. The decoded baseline is `.work/sixteenth.json`. The rules, reader and export keep the earlier comparisons, citations and flags. No proposal is approved by this review.
 
 ## The 560 records outside hybrids and intergrades
 
-[203 remaining comparisons](remaining.csv) · [339 rechecks](queue.csv) · [Catalogue numbers, source hashes and reasons](../scripts/queue.tsv) · [AviList discussion log](discussions.tsv)
+[339 rechecks](queue.csv) · [Catalogue numbers, source hashes and reasons](../scripts/queue.tsv) · [AviList discussion log](discussions.tsv)
 
 The first 25 of 240 comparisons covered 267 records. They yielded 19 proposals. A further 44 comparisons covering 72 records yielded 60. The 79 recommendations apply to 43 skins, 23 egg records, six skeletons, four fluids, two mounts and one flatskin. They include 30 subspecies proposals in the original group of 698 skins. No ORNIS entry was edited.
 
@@ -28,11 +88,11 @@ All 83 distinct discussion links for the initial 560 already appear in the retri
 
 We used public reader transcriptions for 25 egg numbers and retained their 36 image revision identifiers. No image was inspected in this round. Three transcription checks remained open. The separate egg proposal for E9149 follows a prior determination in ORNIS. S7997 and S7998 refer to skins P153321 and P153322. F339 and S2021 share field number KCP 1605. Record counts therefore need not equal numbers of individuals.
 
-The current 481 records form 203 comparisons under 142 names. Of these records, 260 were held here and 221 were outside this round. The remaining CSV is ordered by record count. The exported comparison history retains the previous reasoning, rank and size for every rechecked record. Use **Evidence & links → Latest review · proposed placements** in the reader.
+The resulting 481 records formed 203 comparisons under 142 names. Of these records, 260 were held here and 221 were outside this round. The remaining CSV is ordered by record count. The exported comparison history retains the previous reasoning, rank and size for every rechecked record. Use **Evidence & links → 560 records · proposed placements** in the reader.
 
 ### Traill’s Flycatcher measurements
 
-The [private examination sheet](flycatchers.csv) covers all 76 open records under the bracketed name across ten comparisons. It has one row for each of 75 skins. S9770 is recorded on the row of P154589 because of their reciprocal references and shared T5647. The sheet includes previously flagged damaged or questionable material. Physical presence and suitability for measurement remain unverified.
+The [blank examination sheet](flycatchers.csv) is tracked. Keep any measurements and private notes in an ignored local copy. The sheet follows the ten starting comparisons for the 76 open records. The more detailed findings now separate these into 21 comparisons. It has one row for each of 75 skins. S9770 is recorded on the row of P154589 because of their reciprocal references and shared T5647. The sheet includes previously flagged damaged or questionable material. Physical presence and suitability for measurement remain unverified.
 
 [Lee & Birch (2025), figure 3](https://doi.org/10.21199/WB56.1.2) number primaries from inside outward. They measured adjacent tips directly on the folded wing with digital calipers. Enter both gaps in millimetres and note wear or missing tips. The P6:7 ratio divides the P6–P5 spacing by the P7–P6 spacing. The reference samples overlap. Check the paper’s selection criteria and any identifiable song notes before proposing a species. Leave missing measurements blank. No ratios, determinations or measurements have been filled in.
 
@@ -352,28 +412,28 @@ At that checkpoint the 389 proposed skin placements all had study links. Of thos
 
 ## Cumulative results
 
-The first comparison left 8,237 records open. Follow-up work has placed 6,204 (75.3%), including 5,144 of 6,519 flagged skins (78.9%). Of those 6,204, 97 agree with AviList and 6,107 have proposed changes.
+The first comparison left 8,237 records open. Follow-up work has placed 6,249 (75.9%), including 5,181 of 6,519 flagged skins (79.5%). Of those 6,249, 97 agree with AviList and 6,152 have proposed changes.
 
 | First outcome | Match now | Update now | Review now | Unresolved now | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Review | 97 | 6,034 | 1,545 | 0 | 7,676 |
+| Review | 97 | 6,079 | 1,500 | 0 | 7,676 |
 | Unresolved | 0 | 73 | 3 | 485 | 561 |
-| Total | 97 | 6,107 | 1,548 | 485 | 8,237 |
+| Total | 97 | 6,152 | 1,503 | 485 | 8,237 |
 
-The three records originally Unresolved and still in Review have a species comparison and an open subspecies question. They are part of the 136 species-only results below.
+The three records originally Unresolved and still in Review have a species comparison and an open subspecies question. They are part of the 122 species-only results below.
 
 | Preparation | Resolved | Species only | Held for evidence | Awaiting follow-up | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Skins | 5,144 | 136 | 389 | 850 | 6,519 |
-| Skeletons | 365 | 0 | 41 | 389 | 795 |
-| Eggs | 498 | 0 | 7 | 20 | 525 |
-| Fluids | 126 | 0 | 12 | 106 | 244 |
-| Taxidermy | 57 | 0 | 6 | 9 | 72 |
+| Skins | 5,181 | 122 | 366 | 850 | 6,519 |
+| Skeletons | 372 | 0 | 43 | 380 | 795 |
+| Eggs | 498 | 0 | 12 | 15 | 525 |
+| Fluids | 126 | 0 | 28 | 90 | 244 |
+| Taxidermy | 57 | 0 | 7 | 8 | 72 |
 | Types | 3 | 0 | 2 | 59 | 64 |
-| Flatskins | 7 | 0 | 2 | 3 | 12 |
+| Flatskins | 8 | 0 | 2 | 2 | 12 |
 | Misc / Other | 3 | 0 | 1 | 0 | 4 |
 | Nests | 1 | 0 | 1 | 0 | 2 |
-| Total | 6,204 | 136 | 461 | 1,436 | 8,237 |
+| Total | 6,249 | 122 | 462 | 1,404 | 8,237 |
 
 Each catalogue number appears once in the ledger, under its primary ORNIS link to the Atlas. E841 counts here under Eggs. On the page its second Atlas membership brings the Types selection to 534, with 61 open records. Type designations also occur within other preparations, including Skins.
 
@@ -383,7 +443,7 @@ Select **Skins** and choose **Resolved in follow-up** under **Evidence & links**
 
 The [comparison table](../scripts/research.tsv) applies to explicit combinations of recorded name, candidate and original method or type conflict. The [record checks](../scripts/research.py) use determinations, locality, date, type series and catalogue remarks where relevant. A single series can therefore have different outcomes. AviList v2026 supplies every accepted name, rank and identifier. Literature informs the interpretation of older names and species limits.
 
-Of the 6,204 placed records, 3,681 have a linked AviList discussion, 2,102 have a bibliographic reference without a linked discussion and 421 rely on checklist information and the catalogue evidence without a separate reference. A discussion can concern a parent taxon or another comparison. The record identifies its scope. The [source log](discussions.tsv) identifies 249 retrieved GitHub discussion files by version and Git blob hash. The review also checks the paths of all 885 linked discussions against the public proposal indexes. A path check does not verify the underlying study.
+Of the 6,249 placed records, 3,687 have a linked AviList discussion, 2,141 have a bibliographic reference without a linked discussion and 421 rely on checklist information and the catalogue evidence without a separate reference. A discussion can concern a parent taxon or another comparison. The record identifies its scope. The [source log](discussions.tsv) identifies 249 retrieved GitHub discussion files by version and Git blob hash. The review also checks the paths of all 885 linked discussions against the public proposal indexes. A path check does not verify the underlying study.
 
 ## Examples worth checking
 
@@ -395,18 +455,18 @@ Of the 6,204 placed records, 3,681 have a linked AviList discussion, 2,102 have 
 
 ## Still open
 
-The 1,548 records still in Review divide into four non-overlapping groups.
+The 1,503 records still in Review divide into four non-overlapping groups.
 
 | Remaining work | Records |
 | --- | ---: |
 | Hybrids or intergrades with no single assigned taxon | 1,067 |
-| Species-only placements from the earlier subspecies review | 136 |
-| Other cases already investigated and held for evidence | 231 |
-| Other records awaiting a first follow-up | 114 |
+| Species-only placements from the earlier subspecies review | 122 |
+| Other cases already investigated and held for evidence | 226 |
+| Other records awaiting a first follow-up | 88 |
 
-Under **Evidence & links**, select **Review excluding hybrids and intergrades** for all 481 remaining records, or **Pending review excluding hybrids and intergrades** for the last group. This selection contains 17 skeletons, 25 fluids, 12 egg sets, 55 Types, four taxidermy records and one flatskin. The counts use primary preparations. The remaining skins in Review include previously examined cases and mixed identifications. None belong to this first-follow-up selection.
+Under **Evidence & links**, select **Review excluding hybrids and intergrades** for all 436 remaining records, or **Pending review excluding hybrids and intergrades** for the last group. This selection contains eight skeletons, 15 fluids, seven egg sets, 55 Types and three taxidermy records. The counts use primary preparations. The remaining skins in Review include previously examined cases and mixed identifications. None belong to this first-follow-up selection.
 
-The two plovers and two thrushes in the 27-skin review count among the 236 investigated holds. The full 485 Unresolved records are counted separately. The default list hides the 392 entries named “Unknown”, leaving 93 visible. Select **More filters → Catalogue entries → Include all entries** to reproduce the unfiltered totals. The remaining 75 skins and one skeleton recorded as *Empidonax [traillii]* need label evidence, field notes or diagnostic measurements. The bracketed identification leaves Alder and Willow Flycatchers open.
+The two plovers and two thrushes in the 27-skin review count among the 226 investigated holds. The full 485 Unresolved records are counted separately. The default list hides the 392 entries named “Unknown”, leaving 93 visible. Select **More filters → Catalogue entries → Include all entries** to reproduce the unfiltered totals. The remaining 75 skins and one skeleton recorded as *Empidonax [traillii]* need label evidence, field notes or diagnostic measurements. The bracketed identification leaves Alder and Willow Flycatchers open.
 
 Fifteen of 22 skin records with conflicting type names now have supported proposals. Six *Dicaeum* syntypes from outside Cebu and one *Todiramphus* paratype from Nendo retain the **Type conflict** flag. Check the original series and labels before acting. The separate **Type citation** flag retains 18 earlier bibliographic questions.
 

@@ -16,7 +16,7 @@ def run():
     assert not c.execute('pragma foreign_key_check').fetchall()
     assert not c.execute("select id from evidence where printed='' or locator='' or reason=''").fetchall()
     assert not c.execute("select lower(doi) from works where doi!='' group by lower(doi) having count(*)>1").fetchall()
-    page=SOURCE.read_text('utf8')
+    page=build(write=False)
     validate(page,c)
     d=json.loads(page.split(MARK)[1].split('</script>',1)[0])
     assert {p['id'] for p in d['papers'] if p['individual']}=={w for w, in c.execute('select distinct work from confirmed')}
@@ -28,8 +28,8 @@ def run():
         assert [row[f] for f in ['records','links','works','gbif_leads']]==ranges[f'{y}-{y}']['metrics']
     credit={}
     for mode,clause in [('all',''),('exact',"and id in (select work from confirmed) and json_extract(public,'$.type') in ('Journal article','Museum serial')")]:
-        credit[mode]=dict(c.execute("select credit,count(*) from works where credit!='Ungraded' "+clause+" group by credit"))
-    report={'sha256':sha(SOURCE),'ranges':ranges,'credit':credit}
+        credit[mode]=dict(c.execute("select credit,count(*) from works where credit!='Contributor only' "+clause+" group by credit"))
+    report={'sha256':hashlib.sha256(page.encode()).hexdigest(),'ranges':ranges,'credit':credit}
     (PRIVATE/'expected.json').write_text(json.dumps(report),encoding='utf8')
     print('Verified',len(ranges),'ranges',ranges['2005-2026'],credit)
 def csv_check(mode,period):
@@ -44,12 +44,30 @@ def csv_check(mode,period):
             exp={k:v for k,v in exp.items() if k in ids}
         assert seen==exp and data.line_num==1+len(exp)
     elif mode=='evidence':
-        seen={(r['work'],r['record'],r['printed'],r['confidence'],r['confirmed_use']) for r in data}
-        exp=set(c.execute("""select work,g,printed,grade,iif(e.id in (select id from confirmed),'Yes','No') from evidence e join works w on w.id=work where year between ? and ?""",(a,b)))
-        assert seen==exp and len(seen)+1==data.line_num
+        rows=list(data)
+        # The shared reader labels a verified passing reference as Mention.
+        # Keep the public label and the independent confirmed-use flag distinct.
+        seen={r['id']:(r['work'],r['record'],r['printed'],r['confidence'],r['confirmed_use']) for r in rows}
+        exp={key:tuple(values) for key,*values in c.execute('''
+            select e.id,e.work,e.g,e.printed,
+                   case when e.grade='Confirmed' and lower(e.usage) in ('mention','mention only')
+                        then 'Mention' else e.grade end,
+                   iif(e.id in (select id from confirmed),'Yes','No')
+              from evidence e join works w on w.id=e.work where year between ? and ?''',(a,b))}
+        assert len(seen)==len(rows) and seen==exp, (len(rows),len(seen),len(exp),
+            [key for key in seen.keys()|exp.keys() if seen.get(key)!=exp.get(key)][:5])
     else:
         table='works' if mode=='works' else 'leads'
-        seen={r['id'] for r in data}
+        rows=list(data)
+        if mode=='works':
+            for row in rows:
+                assert (row['attribution'],row['credit_at'])==c.execute(
+                    "select credit,json_extract(public,'$.credit_at') from works where id=?",(row['id'],)).fetchone()
+                extras=list(c.execute('select g,cat,accession from later_uses where work=?',(row['id'],)))
+                assert int(row['outside_snapshot_uses'])==len(extras)
+                assert int(row['confirmed'])==c.execute('select count(*) from confirmed where work=?',(row['id'],)).fetchone()[0]
+                assert all(all(token in row['outside_snapshot_evidence'] for token in e) for e in extras)
+        seen={r['id'] for r in rows}
         assert seen=={r[0] for r in c.execute('select id from '+table+' where year between ? and ?',(a,b))}
     print(mode,period,len(seen),'rows verified')
 if __name__=='__main__':

@@ -1,4 +1,5 @@
 // Run against local HTML only. Fulfil the two public URL layouts from dist
+const local = require('./literature-test.cjs');
 // without contacting those sites, loading a tracker or sending a page view.
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
@@ -32,7 +33,9 @@ async function check(browser, project, base) {
   await p.route(/^https?:/,r=>{
     const u=new URL(r.request().url());
     const full=u.origin+u.pathname;
-    if(base && full===url)return r.fulfill({path:path.join(dist,route,'index.html')});
+    if(base && full===url)return r.fulfill({path:path.join(local.folder(dist,route),'index.html')});
+    const reply = base && local.asset(r,url,dist,route);
+    if (reply) return reply;
     if(base && full===base+'assets/contact.js')return r.fulfill({path:path.join(dist,'assets/contact.js')});
     if(base && full===base+'assets/analytics.js')return r.fulfill({contentType:'application/javascript',body:''});
     errors.push('Unexpected request '+full);
@@ -100,7 +103,7 @@ async function check(browser, project, base) {
       await go('?record=1159&gbif=1271929670');
       await companion(tax?null:'1159','1271929670');
       if(!tax){
-        const outside=await p.evaluate(()=>Object.entries(JSON.parse(document.getElementById('data').textContent).outside)[0]);
+        const outside=await p.evaluate(()=>Object.entries(D.outside)[0]);
         if(outside){
           await go('?'+new URLSearchParams({record:outside[1][1],id:outside[0]}));
           await companion(null);
@@ -190,7 +193,10 @@ async function check(browser, project, base) {
   const browser=await chromium.launch({channel:process.env.REVIEW_BROWSER||'msedge',headless:true});
   try {
     for(const name of process.argv[4]?[process.argv[4]]:Object.keys(bases)) {
-      for(const k of process.argv[3]?process.argv[3].split(','):Object.keys(projects)) await check(browser,k,bases[name]);
+      for(const k of process.argv[3]?process.argv[3].split(','):Object.keys(projects)) {
+        if (name==='file' && local.routes[projects[k][0]] && !process.argv[4]) continue;
+        await check(browser,k,bases[name]);
+      }
     }
   } finally {await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,10 @@
+/* On a slow connection keep the bibliography available, including in case of a retry. */
+#reader-status:not([hidden]){
+  position:fixed;z-index:20;bottom:1rem;left:50%;transform:translateX(-50%);
+  display:flex;align-items:center;gap:.85rem;max-width:calc(100vw - 2rem);
+  width:max-content;padding:.65rem 1rem;border:1px solid var(--line);
+  border-radius:8px;background:#fffdf8;color:#263b37;box-shadow:0 2px 10px #17291e26
+}
+#reader-status button{flex:none}
+#info #reader-status:not([hidden]){position:sticky;left:auto;transform:none;margin:auto;max-width:100%}
+@media print{#reader-status{display:none!important}}

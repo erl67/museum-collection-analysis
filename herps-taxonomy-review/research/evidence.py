@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 DATE='2026-12-29'
 ACCESSED='2026-12-28'
-VERSION='H026'
+VERSION='H036'
 SOURCES={}
 def cite(key,title,url,where):
     SOURCES[key]=[title,url,where,ACCESSED]
@@ -107,8 +107,44 @@ import names26,types26
 DATE='2026-12-30'
 names26.sources(cite23,SOURCES)
 types26.sources(cite23)
-HOLDS={**twentieth.HOLDS,**names22.HOLDS,**names23.HOLDS,**names24.HOLDS,**names25.HOLDS,**names26.HOLDS}
-assert len(HOLDS)==len(twentieth.HOLDS)+len(names22.HOLDS)+len(names23.HOLDS)+len(names24.HOLDS)+len(names25.HOLDS)+len(names26.HOLDS)
+import names27,types27
+DATE='2026-12-31'
+names27.sources(cite23)
+types27.sources(cite23)
+import names28,types28
+names28.sources(cite23)
+import names29,types29
+names29.sources(cite23)
+types29.sources(cite23)
+HOLDS={**twentieth.HOLDS,**names22.HOLDS,**names23.HOLDS,**names24.HOLDS,**names25.HOLDS,**names26.HOLDS,**types27.HOLDS,**types28.HOLDS,**types29.HOLDS}
+assert len(HOLDS)==len(twentieth.HOLDS)+len(names22.HOLDS)+len(names23.HOLDS)+len(names24.HOLDS)+len(names25.HOLDS)+len(names26.HOLDS)+len(types27.HOLDS)+len(types28.HOLDS)+len(types29.HOLDS)
+
+from importlib import import_module
+editions=[import_module(f'edition{n}').E for n in range(30,int(VERSION[1:])+1)]
+extraPro={}
+extraNo={}
+preserve=set()
+for e in editions:
+    assert not (set(HOLDS)|set(extraPro)|set(extraNo)) & (set(e.holds)|set(e.proposed)|set(e.retain))
+    for k,src in e.sources.items():
+        assert src[1] not in {v[1] for v in SOURCES.values()},src[1]
+        cite23(k,*src)
+    HOLDS.update({c:v[:2] for c,v in e.holds.items()})
+    extraPro.update(e.proposed)
+    extraNo.update(e.retain)
+    preserve.update(e.keep)
+
+def additional(groups,ops):
+    ranks={}
+    for e in editions:
+        add=e.profiles(groups,ops,opinion,refs)
+        assert not ranks.keys()&add.keys()
+        ranks.update(add)
+    return ranks
+
+def extra_case(c,d,o):
+    for e in editions:
+        if (case:=e.exception(c,d,o)):return case
 
 def portions():
     common=(opinion,refs,NO,PRO)
@@ -299,6 +335,17 @@ def opinions(groups):
     names24.names(add,refs,NO,PRO,HOLD)
     names25.names(add,refs,NO,PRO,HOLD)
     names26.names(add,refs,NO,PRO,HOLD)
+    names27.names(groups,result,opinion,refs)
+    added,_=names28.evaluate(groups,opinion,refs)
+    assert not added.keys() & result.keys()
+    result.update(added)
+    new,_=names29.evaluate(groups,opinion,refs)
+    assert not new.keys() & result.keys()
+    result.update(new)
+    for e in editions:
+        fresh,_=e.evaluate(groups,opinion,refs)
+        assert not fresh.keys()&result.keys()
+        result.update(fresh)
     return result
 
 def individual():
@@ -444,4 +491,8 @@ def individual():
     types25.cases(item,opinion,refs,HOLD,out)
     names26.cases(item,opinion,refs,HOLD)
     types26.cases(refs,out)
+    types27.cases(item,refs,opinion,out)
+    types28.cases(item,refs,opinion)
+    types29.cases(item,refs,opinion,out)
+    for e in editions:e.cases(item,refs,opinion,out)
     return out

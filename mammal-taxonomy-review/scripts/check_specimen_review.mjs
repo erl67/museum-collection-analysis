@@ -33,23 +33,45 @@ try{
  assert.equal(await p.locator('.record').count(),50);
  await savePreview('all');
  assert.equal(await p.isChecked('#consolidate'),true);
- assert.equal(await p.innerText('#count'),'66,463 records · 7,383 comparisons · 4,128 identification groups');
+ assert.equal(await p.innerText('#count'),'66,463 records · 8,136 comparisons · 4,128 identification groups');
  const optionFor=async(id,value)=>p.locator('#'+id+' option[value="'+value+'"]');
  const assertMenu=async(id,v,label)=>assert.equal(await (await optionFor(id,v)).textContent(),label);
  await assertMenu('type','yes','Holotype (336)');
  await assertMenu('changeLevel','Family','Family (3,669)');
- await assertMenu('status','Approved change','Approved change (2,153)');
+ await assertMenu('status','Preferred change','Preferred change (2,153)');
  await assertMenu('changeLevel','proposed','Still proposed (5,531)');
- await pick('status','Approved change');await count(2153,54);
+ await pick('status','Preferred change');await count(2153,54);
  await assertMenu('changeLevel','Family','Family (1,637)');
  await pick('changeLevel','Genus');await count(382,7);
  await p.locator('.record>summary').first().click();
- assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Approved change.*(Altasciurus|Pseudadjidaumo|Aenocyon)/s);
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Preferred change.*(Altasciurus|Pseudadjidaumo|Aenocyon)/s);
  await reset();
  await pick('changeLevel','openNames');await count(23709,2025);
  await pick('changeLevel','check:Locality');await count(6149,138);
  assert.ok((await p.locator('.record>summary .change-level').evaluateAll(els=>els.map(x=>x.dataset.checks))).every(v=>v.includes('Locality')));
+ await reset();
+ await pick('filter','advice:all');await count(2254,106);
+ await pick('filter','advice:Hold as written');await count(3,1);
+ await pick('filter','advice:Latest proposal checks');await count(98,11);
+ await pick('filter','follow:all');await count(299,35);
+ for(const [tag,n] of [['Earlier follow-ups',26],['Early horses',113],['Badwater primates',106],['Additional accounts',54],['Two published referrals',5],['Excluded horse numbers',2],['Unprinted leads',11]]){
+   await pick('filter','follow:'+tag);await count(n);
+ }
+ await pick('filter','number:all');await count(589);
+ await pick('filter','number:Illustrated');await count(20);
+ await pick('filter','number:Individual measurements');await count(29);
+ for(const [cat,test,selector] of [['51237',/22 December 2022/,'follow'],['15016',/m1 fragment and m2/,'follow'],['23794',/23796.*1\/72/,'follow'],['22019',/Table 5.*M2/,'follow'],['39690',/Bown and Kihm.*Kitts/s,'follow'],['61770',/weak rear transverse crest/,'follow'],['44814',/Minippus index.*Protorohippus venticolum/s,'follow'],['827',/Plate locality conflict/,'follow'],['45186',/Check first.*Sifrhippus index/s,'assessment'],['42137',/lower m2 or m3.*an upper tooth/s,'number'],['23787',/upper M1.*upper M2/s,'number'],['2505',/Recommend adoption.*indianensis/s,'assessment']]){
+   await p.goto(url+'?record='+cat);await count(1,1);
+   const box=p.locator('.record[open] .findings>.'+selector+'-study');
+   assert.match(await box.innerText(),test);
+   assert.ok(await box.locator('a.cite').count());
+ }
+ await reset();
  await pick('changeLevel','rankSuggestions');await count(2002,92);
+ await pick('filter','advice:Recommend adoption');await count(1953,86);
+ await pick('filter','advice:Check first');await count(49,6);
+ await pick('filter','advice:Moderate rank proposals');await count(870,24);
+ await pick('filter','');await count(2002,92);
  await pick('status','Unresolved');await count(58,13);
  await reset();
  await p.goto(url+'?record=69');await count(1,1);
@@ -64,9 +86,9 @@ try{
  await pick('filter','question:all');await count(160,6);
  await reset();
  await pick('filter','question:Open priority proposals');await count(160,6);
- await pick('filter','question:Approved priority proposals');await count(422,16);
- await pick('filter','question:Montana approval');await count(62,1);
- await pick('filter','question:Dire wolf approval');await count(37,1);
+ await pick('filter','question:Preferred priority changes');await count(422,16);
+ await pick('filter','question:Montana preference');await count(62,1);
+ await pick('filter','question:Dire wolf preference');await count(37,1);
  await pick('filter','question:Wolf specimen checks');await count(10,1);
  await pick('filter','question:Separate specimen');await count(1,1);
  await pick('filter','question:Two specimens to check');await count(2,2);
@@ -76,25 +98,35 @@ try{
     await pick('filter','question:'+name);await count(n,g);
  }
  await reset();
- for(const [cat,phrase] of [[42864,/Approved change.*Mioclaenidae.*Family only/s],[18114,/Approved change.*Mioclaenidae.*Family only/s],[76958,/Approved change.*Mioclaenidae.*V20571/s],[43895,/Approved change.*Mioclaenidae.*Family only/s],[46515,/Proposed change.*five specimens.*paraconid/s],[11458,/Proposed change.*Bunophorus/s],[14531,/Proposed change.*FM2042/s],[19661,/Proposed change.*lower jaw/s],[46617,/Proposed change.*AMNH 15073/s]]){
+ for(const [cat,phrase] of [[42864,/Preferred change.*Mioclaenidae.*Family only/s],[18114,/Preferred change.*Mioclaenidae.*Family only/s],[76958,/Preferred change.*Mioclaenidae.*V20571/s],[43895,/Preferred change.*Mioclaenidae.*Family only/s],[46515,/Proposed change.*five specimens.*paraconid/s],[11458,/Proposed change.*Bunophorus/s],[14531,/Proposed change.*FM2042/s],[19661,/Proposed change.*lower jaw/s],[46617,/Proposed change.*AMNH 15073/s]]){
    await p.goto(url+'?record='+cat);
    const focus=p.locator('.record[open] .name-study').first();
    await focus.locator('.cite').first().waitFor();
-   assert.match(await focus.innerText(),phrase);
+   let finding=await focus.innerText();
+   const prior=p.locator('.record[open] .history>.earlier-study');
+   if([46515,11458,14531,19661,46617].includes(cat)){
+     await p.locator('.record[open] .history>summary').click();
+     await prior.waitFor();
+     finding+=' '+await prior.innerText();
+     assert.match(await p.locator('.record[open] .findings>.assessment-study').innerText(),/Pending/);
+   }
+   assert.match(finding,phrase);
  }
  await p.goto(url+'?record=2505');
  await p.locator('.record[open] .name-study .cite').first().waitFor();
- assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Elbow width.*29 dire wolf.*70 gray wolf.*43.91.*49.95.*CM 2505/s);
+ await p.locator('.record[open] .history>summary').click();
+ const oldWolf=await p.locator('.record[open] .history>.earlier-study').innerText();
+ assert.match((await p.locator('.record[open] .name-study').first().innerText())+' '+oldWolf,/Elbow width.*29 dire wolf.*70 gray wolf.*43.91.*49.95.*CM 2505/s);
  await p.goto(url+'?record=51890');
  await p.locator('.record[open] .name-study .cite').first().waitFor();
  assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Specimen exception.*permanent left p4/s);
- assert.doesNotMatch(await p.locator('.record[open] .name-study').first().innerText(),/Approved name|Proposed name|Group proposal only/);
+ assert.doesNotMatch(await p.locator('.record[open] .name-study').first().innerText(),/Preferred name|Proposed name|Group proposal only/);
  await p.goto(url+'?record=735');
  await p.locator('.record[open] .name-study .cite').first().waitFor();
- assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Approved name.*Paradjidaumo trilophus.*62 Montana/s);
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Preferred name.*Paradjidaumo trilophus.*62 Montana/s);
  await p.goto(url+'?record=12625');
  await p.locator('.record[open] .name-study .cite').first().waitFor();
- assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Aenocyon dirus.*project owner.*genus/s);
+ assert.match(await p.locator('.record[open] .name-study').first().innerText(),/Aenocyon dirus.*This review favors.*genus/s);
  await p.locator('.record[open] .record-study').first().waitFor();
  assert.match(await p.locator('.record[open] .record-study').first().innerText(),/12625a.*C4.*53.2.*1964.*1965/s);
  await p.goto(url);await count(66463,4128);

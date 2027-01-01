@@ -32,6 +32,7 @@ function checkSources(r,targets){
     if(x)marker(k==='CMVP-B004-R0009'&&x.url.endsWith('1337506105.pdf')?'https://rhinoresourcecenter.com/library/references/the-evolution-of-perissodactyls/the-history-of-the-rhinocerotoidea/':x.url,x.doi);
  };
  for(const ref of data.rankAudit[g.id]?.refs||[])marker(ref[2],ref[5]);
+ for(const ref of [...(data.independentReview[g.id]?.refs||[]),...(data.numberReview[sid]?.refs||[]),...(data.caseReview[sid]?.refs||[]),...(data.caseAdvice[g.id]?.refs||[])])marker(ref[2],ref[5]);
  for(const op of [g.opinion,...g.alt,...(ind.limited||[])])for(const [k] of data.opinions[op].refs)pub(k);
  for(const study of [data.separateCheck[sid]?null:data.priorityReview[g.id],data.intermediateQuestions[g.id],data.priorAssessments[g.id],data.lastQuestions[g.id],data.recentQuestions[g.id],data.recordChecks[sid],data.previousRecords[sid],data.previousQuestions[g.id]])for(const ref of study?.refs||[])marker(ref[2],ref[5]);
  for(const line of (ind.check?.locators||'').split(' | '))pub(line.split(' ')[0]);
@@ -100,6 +101,7 @@ try{
         if(d.querySelector('.ref-head span'))issues.push('Preview hint');
         if(d.querySelectorAll('.works').length!==1)issues.push('Expected one reference list');
         if(d.querySelector('.change-note')&&d.querySelector('.change-level.empty'))issues.push('Unexpected change panel');
+        if(/\bapprov(?:al|als|ed|es|e)\b|project owner/i.test(d.textContent.replaceAll('request to designate a neotype not approved','')))issues.push('Stale decision wording '+d.dataset.specimen);
         if(/CMVP-|CMI-[0-9a-f]{12}|pending approval|\bB0\d\d\b|curator review/i.test(d.textContent))issues.push('Private label '+d.textContent.match(/.{0,20}(?:CMVP-|CMI-[0-9a-f]{12}|pending approval|\bB0\d\d\b|curator review).{0,20}/i)[0]);
         for(const a of refs){
          const li=document.getElementById(a.hash.slice(1));
@@ -186,29 +188,29 @@ try{
           assert.deepEqual(data.individual[first[col.sid]],data.individual[s]);
           assert.ok(!row[col.type]&&!row[col.warning]&&!data.individual[s]?.check&&!data.individual[s]?.limited&&!data.recordChecks[s]&&!data.separateCheck[s]);
           for(const study of [data.cases,data.ages,data.companions,data.followups,data.other.held,data.other.matches,
-              data.revisit,data.quarry,data.detailed,data.familyStudy.records,data.conflictReview,data.traceReview]){
+              data.caseReview,data.revisit,data.quarry,data.detailed,data.familyStudy.records,data.conflictReview,data.traceReview]){
             assert.ok(!study[s],'Independent finding hidden for '+s);
           }
         }
       }
     }
     if(!page.more)break;
-    assert.ok(pages<=(individually?1330:148));
+    assert.ok(pages<=(individually?1330:163));
   }while(true);
-  assert.deepEqual([seen.size,types,n,groups.length],[66463,336,individually?66463:7383,4128]);
+  assert.deepEqual([seen.size,types,n,groups.length],[66463,336,individually?66463:8136,4128]);
   assert.deepEqual(errors,[]);
   console.log(JSON.stringify({pages,comparisons:n,combined,singles,markers,works,targets,unmarked,duplicateLinks,issueCount,biggest,types,records:seen.size,shared}));
   assert.deepEqual([issueCount,unmarked,duplicateLinks],[0,0,0]);
   if(exporting){
-    const work=new URL('../.work/B033/',import.meta.url);
+    const work=new URL('../.work/B036/',import.meta.url);
     if(comparing){
       const saved=JSON.parse(readFileSync(new URL('comparisons.json',work),'utf8'));
-      const release=JSON.parse(readFileSync(new URL('../validation_B033.json',import.meta.url),'utf8'));
+      const release=JSON.parse(readFileSync(new URL('../validation_B036.json',import.meta.url),'utf8'));
       assert.equal(saved.reader,release.reader_sha256);
       for(const [k,v] of Object.entries({comparisons,markers,targets,works})){
         assert.ok(JSON.stringify(v)===JSON.stringify(saved[k]),'Workbook content differs in '+k);
       }
-      console.log('All findings, group memberships and references match the saved B033 export.');
+      console.log('All findings, group memberships and references match the saved B036 export.');
     }else{
     mkdirSync(work,{recursive:true});
     writeFileSync(new URL('comparisons.json',work),JSON.stringify({
