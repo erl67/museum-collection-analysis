@@ -3,7 +3,7 @@ import base64,sys,html,json,re,sqlite3,hashlib,collections
 from baseline import HOME, PRIVATE, ATLAS, DB, KEY, atlas, read, sha
 STYLE=HOME.parent/'review-style'
 sys.path.insert(0,str(STYLE))
-from review_layout import literature, data_stamp
+from review_layout import literature, data_stamp, PAGES
 from review_matches import component
 from people import people_index
 VERSION='0.13.2'
@@ -133,11 +133,11 @@ def build(*, write=True):
     c=database()
     d=build_data(c)
     icon=base64.b64encode(ICON.read_bytes()).decode()
-    title='Amphibian and reptile specimens in published research'
+    title=PAGES[PROJECT][1]
     shell=f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · 2005–2026</title>
-<meta name="description" content="Trace how researchers used and credited Carnegie Museum of Natural History amphibian and reptile records. Search publications, specimen comparisons and the CM Herps catalogue.">
+<meta name="description" content="Trace how researchers used and credited Carnegie Museum of Natural History herpetology records. Search publications, specimen comparisons and the CM Herps catalogue.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,{icon}">
 <style></style></head><body><header></header>
 <section class="metrics" aria-label="Totals for the selected years">'''

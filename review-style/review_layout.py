@@ -13,17 +13,17 @@ from review_matches import embedded, ROUTES
 HERE = Path(__file__).resolve().parent
 PAGES = {
     "avilist": (
-        "Birds", "Bird specimen review",
+        "Specimen review", "Birds",
         'ORNIS and <a href="https://www.avilist.org/checklist/v2026/">AviList v2026</a>'
         ' · <button id="openIndex" aria-haspopup="dialog" aria-controls="library" disabled>Source index</button>'),
     "herps_taxonomy": (
-        "Herpetology", "Amphibian and reptile specimen review",
+        "Specimen review", "Herpetology",
         "Catalogue identifications, type specimens and proposed name changes"),
     "herps_literature": (
-        "Herpetology", "Amphibian and reptile specimens in published research",
+        "Herpetology", "Herpetology in published research",
         "2005–2026 · How researchers used and credited Carnegie’s herpetology collection"),
     "mammals": (
-        "Vertebrate Paleontology", "Mammal specimen review",
+        "Vertebrate Paleontology", "VP Mammals",
         "Fossil mammal identifications, type specimens and geologic ages"),
     "birds": (
         "Birds", "Bird specimens in published research",
@@ -94,6 +94,8 @@ def data_stamp(as_of, edition):
 
 def mast(project, icon, summary, stamp=""):
     collection, title, subtitle = PAGES[project]
+    if project == "herps_literature":
+        collection = "Literature review"
     return Template(read("header.html")).substitute(
         collection=collection, title=title, subtitle=subtitle + (" " + stamp if stamp else ""), icon=icon, summary=summary,
         icon_class=" dodo" if project == "avilist" else "",
@@ -118,7 +120,8 @@ def taxonomy(template, project):
     tabs, end = rest.split("%ENDHEADER%")
     routes = ('<script id="specimen-links">\n' + embedded(project) + "\n" + link_script(project, "specimen-links.js")
               + "\n" + read("taxonomy-links.js") + "\n</script>")
-    return (start.replace("%STYLE%", styles("taxonomy", read(project + ".css")))
+    return (start.replace("%TITLE%", PAGES[project][1])
+            .replace("%STYLE%", styles("taxonomy", read(project + ".css")))
             + mast(project, favicon(start), tabs.strip())
             + end.replace("%FOOTER%", read("footer.html") + "\n" + routes))
 

@@ -1,6 +1,6 @@
 {
-  "standalone_sha256": "c21be2549c8f11056224c09d5e991a18d3d4c5f35f2e2531180d784b24bd4ac2",
-  "prepared_sha256": "00bb5e9b7812e5be9eaa0e03fd779ff7d175d96575195959d5f28dfec7aa4290",
+  "standalone_sha256": "7217a2257c288d3fcaacab0c0847923f4349835339adbc3a2589829ebae22d90",
+  "prepared_sha256": "9b660864e75efed602bb62f05c909466d36edb39dc9a67c8e42afbb243ff858c",
   "embedded_base64_sha256": "c5a32ae7d448b580add5f484691fd42cd7e35c2d9e1810b61d8d5d3628f2fe12",
   "paleo_manifest_sha256": "c67ed7fd61c66ede61abc8d16cd079bb1a9c340b0c74d6452dc4a4944b605076",
   "paleo_cards": 84309,
@@ -15,8 +15,8 @@
   "restored_cards": 18,
   "handoff_checked": true,
   "literature": {
-    "edition": "0.19",
-    "prepared_paleo_sha256": "9e1176b162ebaad1588908a8d2f967ec09c0868bdc8b090d394f5199726fadbb",
+    "edition": "0.19.3",
+    "prepared_paleo_sha256": "e19dd0504f2b2da84d77ecdc684fb798e752e96652155651df5e549f23f9f931",
     "forward": 4117,
     "reverse": 4117
   }

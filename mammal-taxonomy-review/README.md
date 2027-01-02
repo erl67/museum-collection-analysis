@@ -1,6 +1,6 @@
 # Carnegie Museum vertebrate paleontology mammal review
 
-**[Open the mammal specimen review](review/index.html)** · 66,463 catalogue records in 4,128 identification groups. The page works offline as a single file in modern browsers. The **Review guide** explains the findings and how to use the filters. The footer of each expanded record offers a direct link, a copy action and the Paleo Atlas globe. All 66,463 records have a direct card link, including the 18 restored cards. The reader sends the GBIF occurrence ID for every number shared anywhere in the Paleo Atlas. The small literature link appears only for occurrences indexed in the companion review.
+**[Open the VP Mammals specimen review](review/index.html)** · 66,463 catalogue records in 4,128 identification groups. The page works offline as a single file in modern browsers. The **Review guide** explains the findings and how to use the filters. The footer of each expanded record offers a direct link, a copy action and the Paleo Atlas globe. All 66,463 records have a direct card link, including the 18 restored cards. The reader sends the GBIF occurrence ID for every number shared anywhere in the Paleo Atlas. The small literature link appears only for occurrences indexed in the companion review.
 
 **[Current workbook · B036](outputs/01a2a508-4cc1-7ab0-8ac9-2a95a8bbec98/CM_Mammal_Taxonomy_Review_B036.xlsx)** · [Decision register](research/B036/current-queue.csv) · [Specimen findings](research/B036/individual-evidence.csv) · [Methods and results](research/B036/README.md) · [Workbook checks](validation_B036.json)
 
@@ -254,7 +254,7 @@ node scripts/check_b035_links.mjs --handoff ../Carnegie-Paleo-Audit/private/text
 node scripts/check_b035_links.mjs --handoff ../Carnegie-Paleo-Audit/private/text19/mammal-links.json --alternate
 ```
 
-The B036 workbook validation retains the hash of its original 0.18 reader. Keep `.work/paleo019/baseline/` with that exact reader, the original website copy and the earlier checks. Read-only verification compares the current page with the archived bytes after replacing only the partner lookup with the one generated from the prepared Paleo register. Keep the workbook, saved comparison export and research manifests unchanged for a link update.
+The B036 workbook validation retains the hash of its original 0.18 reader. Keep `.work/paleo019/baseline/` with that exact reader, the original website copy and the earlier checks. Read-only verification updates the archived reader in memory with the current Paleo lookup, browser title and VP Mammals heading, then compares every byte with the current page. Keep the workbook, saved comparison export and research manifests unchanged for a link or label update.
 
 ### Reproduce the consolidated workbook
 

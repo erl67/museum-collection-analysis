@@ -15,6 +15,7 @@ from atlas_links import DATA, ROOT, destinations, restored
 
 sys.path.insert(0, str(ROOT.parent / 'review-style'))
 import review_matches as matches
+from review_layout import PAGES
 
 DIST = matches.DIST
 HANDOFF = DATA.parents[1] / '.local/qa/reviews/mammal-return-links.md'
@@ -32,14 +33,18 @@ def payload(html):
 
 
 def check_b036_refresh(page, original_sha256):
-    """Accept a different B036 reader only if its sole change is the live Paleo lookup."""
+    """Verify the live Paleo lookup and the two display labels against the sealed B036 reader."""
     baseline = ROOT / '.work/paleo019/baseline/index.html'
     original = baseline.read_bytes()
     require(sha256(original).hexdigest() == original_sha256, 'B036 comparison source has changed')
     prior = matches.declaration(original.decode('utf8')).encode('utf8')
     live = matches.component('mammals', dist=DIST).encode('utf8')
-    require(page.read_bytes() == original.replace(prior, live, 1),
-            'Reader changes extend beyond the Paleo lookup. Export the new comparisons separately.')
+    title = PAGES['mammals'][1].encode('utf8')
+    expected = original.replace(prior, live, 1)
+    expected = expected.replace(b'<title>Mammal specimen review ', b'<title>' + title + b' specimen review ', 1)
+    expected = expected.replace(b'<span>Mammal specimen review</span></h1>', b'<span>' + title + b'</span></h1>', 1)
+    require(page.read_bytes() == expected,
+            'Reader changes extend beyond the Paleo lookup and review labels. Export the new comparisons separately.')
 
 
 def literature(data, local, hosted=None):

@@ -11,7 +11,6 @@ ROUTE=review_matches.ROUTES[PROJECT]
 NAME=ROUTE+'index.html'
 FILE=DIST/NAME
 URL=discovery.HOME+ROUTE
-TITLE='Amphibian and reptile specimen review'
 SUMMARY='Search 170,040 Carnegie Museum herpetology records, compare original and proposed names, and examine the evidence for type specimens.'
 def single(text,old,new):
     check(text.count(old)==1,'Expected one '+old[:80])
@@ -30,13 +29,14 @@ def candidate():
         check(raw.count(review_layout.link_script(PROJECT,script))==1,script)
     check(review_layout.styles('taxonomy',review_layout.read(PROJECT+'.css')) in raw,'Stale CSS')
     check(review_layout.read('footer.html') in raw,'Stale footer')
+    title,=re.findall(r'<title>([^<]+)</title>',raw)
     tags=f"""<meta name="description" content="{SUMMARY}">
-<meta property="og:title" content="{TITLE} · Carnegie Museum">
+<meta property="og:title" content="{title}">
 <meta property="og:type" content="website">
 <meta property="og:description" content="{SUMMARY}">
 <meta property="og:url" content="{URL}">
 <link rel="canonical" href="{URL}">
-<script src="../../../assets/analytics.js?v=14" defer></script>"""
+<script src="../../../assets/analytics.js?v=15" defer></script>"""
     html=single(raw,'</head>',tags+'\n</head>')
     html=single(html,'href="https://cmbirds.org/"','href="../../../"')
     html=single(html,'href="https://cmbirds.org/licensing/"','href="../../../licensing/"')

@@ -71,7 +71,7 @@ try{
    assert.equal((await ctx.request.get(base+'licensing/',{maxRedirects:0})).status(),200);
    assert.equal(await p.locator('footer #contact a').count(),1);
    assert.ok(await p.evaluate(()=>document.querySelector('.projects-home img').naturalWidth>0));
-   assert.ok(loaded.has(base+'assets/analytics.js?v=11'));
+   assert.ok(loaded.has(base+'assets/analytics.js?v=15'));
    await p.locator('#guide-open').focus();await p.keyboard.press('Enter');await p.locator('#guide').waitFor({state:'visible'});
    assert.match(await p.locator('#guide').textContent(),/What does a preferred change mean.*Preferred change.*currently favors.*Proposed change.*Needs review.*further check.*2,153.*5,531/s);
    await p.keyboard.press('Escape');
